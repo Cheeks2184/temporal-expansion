@@ -15,6 +15,7 @@ python3 -m experiments.clock_transfer
 python3 -m experiments.propagation
 python3 -m experiments.optical_microwave
 python3 -m experiments.molecular_clock
+python3 -m experiments.supernova_aging
 ```
 
 The first clock experiment fits all 11 frequency-ratio campaigns, checks sensitivity to a correlated calibration error and measures the influence of each campaign. The second compares the inferred constant alpha drift with an earlier experiment at a different laboratory. The propagation command reproduces the nearby-source gravitational-wave timing calculation and checks the leading lattice response. To re-download PTB's release into memory and compare its SHA-256 digest, run `python3 -m experiments.ptb_clock --verify-upstream`.
@@ -22,6 +23,8 @@ The first clock experiment fits all 11 frequency-ratio campaigns, checks sensiti
 The optical–microwave experiment projects out the leading alpha response and quantifies the leakage that mismatched observing windows can produce. [Analysis and assumptions](research/05-optical-microwave.md)
 
 The [molecular extension](research/07-molecular-rank.md) adds the reported SF6/Cs ratio and tests whether the inferred second response is specific to proton mass.
+
+The [supernova experiment](research/08-cosmological-clocks.md) replays published spectroscopic aging rates and measures how much discrimination survives a change of template calibration. Its [figure](research/spectral-aging.png) can be regenerated with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.aging_figure`.
 
 ## Where evidence lives
 

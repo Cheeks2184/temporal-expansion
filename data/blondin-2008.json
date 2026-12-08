@@ -1,0 +1,96 @@
+{
+  "authors": "S. Blondin et al.",
+  "published": "2008-08-01",
+  "article_doi": "10.1086/589568",
+  "version": "ApJ 682, 724, Table 3, high-redshift block; arXiv:0804.3595v1",
+  "source": "https://arxiv.org/pdf/0804.3595v1",
+  "source_pdf_sha256": "e9ecaa24d075fb6938d33dd3367db6d4ce30cc32c24626cf3e9d82f943c6b3eb",
+  "columns": [
+    "object",
+    "redshift",
+    "inferred spectral age days per observed day",
+    "quoted aging-rate standard uncertainty"
+  ],
+  "acquisition": "Read Table 3 of arXiv:0804.3595v1 with pdftotext -layout. Copy every row of the high redshift block, omitting the calculated reciprocal-redshift column. Names, dates and rounded factual values only; no article text, figures or spectra redistributed.",
+  "assumptions": "Redshift fixed; published rates from spectral-template fits. No cross-object covariance or separate systematic covariance in Table 3. The low-z library calibrates ages.",
+  "measurements": [
+    [
+      "1996bj",
+      0.574,
+      0.527,
+      0.369
+    ],
+    [
+      "1997ex",
+      0.361,
+      0.745,
+      0.076
+    ],
+    [
+      "2001go",
+      0.552,
+      0.652,
+      0.062
+    ],
+    [
+      "2002iz",
+      0.427,
+      0.655,
+      0.089
+    ],
+    [
+      "b027",
+      0.315,
+      0.823,
+      0.092
+    ],
+    [
+      "2003js",
+      0.363,
+      0.718,
+      0.082
+    ],
+    [
+      "04D2an",
+      0.621,
+      0.567,
+      0.341
+    ],
+    [
+      "2006mk",
+      0.475,
+      0.753,
+      0.06
+    ],
+    [
+      "2006sc",
+      0.357,
+      0.619,
+      0.121
+    ],
+    [
+      "2006tk",
+      0.312,
+      0.835,
+      0.181
+    ],
+    [
+      "2007tg",
+      0.502,
+      0.687,
+      0.102
+    ],
+    [
+      "2007tt",
+      0.374,
+      0.718,
+      0.108
+    ],
+    [
+      "2007un",
+      0.283,
+      0.759,
+      0.135
+    ]
+  ]
+}

@@ -16,4 +16,6 @@ The initial investigation established two obstructions and tested two ways of in
 
 **Molecular comparison.** Adding the SF6/Cs slope supplies a third response under a common affine history. It constrains the effective molecular mass relative to the electron and is limited by the molecular systematic. Identifying proton mass requires nuclear-mass scaling assumptions. [Derivation](research/07-molecular-rank.md)
 
+**Cosmological clock comparison.** Replaying published spectral aging rates for 13 distant supernovae favors the usual reciprocal-redshift rate with the nearby clock calibration. Allowing an arbitrary common distant normalization reduces the difference in chi-square from 120.03 to 1.65. The redshift-corrected aging observable measures a source-phase rate relative to the frequency standard used for redshift. A factor shared by both cancels. [Derivation and calibration sensitivity](research/08-cosmological-clocks.md)
+
 **Active frontier.** The remaining clock ambiguity calls for independently calibrated nuclear sensitivities and well-matched observing epochs. The causality direction now needs a mechanism relating inequivalent matter and signal sectors and the clocks used to compare them. See the [roadmap](ROADMAP.md), [claim ledger](ledgers/claims.md) and [review record](ledgers/review.md).
