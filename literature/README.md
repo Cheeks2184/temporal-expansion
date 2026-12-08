@@ -106,3 +106,5 @@ The [orbital clock rank test](../research/75-orbital-clock-rank.md) compares two
 The [matched-orbit calculation](../research/76-common-orbits.md) uses the IAU orientation model, ESA's measured Earth orientation and an independent JPL ephemeris check. [IERS conventions](https://iers-conventions.obspm.fr/content/chapter5/icc5.pdf) · [ESA primary release](https://gssc.esa.int/news/galileo-general-relativity-tests-published/) · [JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html)
 
 The [controlled-clock comparison](../research/77-controlled-clocks.md) uses Chou et al.’s two interventions and the companion calibration of the trap fields. [Optical Clocks and Relativity](https://doi.org/10.1126/science.1192720) · [Optical Clocks with Quantum Logic](https://doi.org/10.1103/PhysRevLett.104.070802)
+
+The [strontium frequency scan](../research/78-magic-frequency.md) compares two RF zero methods and a direct mid-infrared optical intensity measurement. [Dubé et al.](https://doi.org/10.1103/PhysRevLett.112.173002) · [Lindvall et al.](https://doi.org/10.1103/52by-28mr) · [Steinel](https://doi.org/10.7795/110.20260204)

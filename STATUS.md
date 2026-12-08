@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Strontium clock calibration.** All seven trap-frequency scans measure where motion cancels an electric shift. Their common absolute scale remains free. A separate optical-power measurement on the same transition gives 0.847 ± 0.054 of the RF-inferred response under the published wavelength transfer. The cause of the method disagreement remains open. [24 measurements and an external calibration](research/78-magic-frequency.md)
+
 **Height and motion in two aluminum clocks.** A 33 cm lift gives a redshift excess of 0.14 ± 0.45 (statistical). Seven plotted speed comparisons accommodate the standard dilation slope within one pixel of the printed bars. An independently calibrated RF shift is essential to interpret that slope. [Two clock interventions](research/77-controlled-clocks.md)
 
 **The same clock orbit in two solutions.** Two orbit products agree on the weak separating rate to about 0.05 m²/s². Adding the Sun and Moon changes the same rate by about 8 m²/s². The gravitational model matters much more than the difference between the two fitted orbits. [Matched epochs and receiver reference](research/76-common-orbits.md)

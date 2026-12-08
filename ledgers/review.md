@@ -326,3 +326,7 @@ Sol 6.2 high retrieved the ESA data, checked native velocity units, frames, cloc
 ## Controlled aluminum-clock interventions · 8 December 2026
 
 Astra 6.2 high independently checked the same-species attribution, effective gravity, sideband calibration, field-shift degeneracy and all seven graphical envelopes. Its independent pixel selection confirmed the two-pixel result within 0.003 and showed that unity changes status with edge choice. The lead checked source image bytes, reconstructed the exact pairwise feasibility inequalities and retained the speed-scale nuisance. Accept C29 only for the calibrated design and the printed data. The exact large-amplitude speed reduction and residual Stark correction remain unresolved.
+
+## Strontium RF cancellation and optical power · 8 December 2026
+
+Astra 6.2 high independently derived the scale invariance, located the VTT numerical release and the PTB direct optical measurement, traced the reported RF fields to the shift slopes and flagged conventional thermal corrections. Sol 6.2 high checked the detector calibration and optical dispersion prior, uncovered a reverse-beam conversion discrepancy and identified circular ytterbium transfers to exclude. The lead replayed the full inverse-square fit on all 24 rows and checked the thesis against PTB bytes. Accept C30 as an observable and calibration comparison. The independent intensity normalization is real, but its disagreement with the RF method has no established cause.

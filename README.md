@@ -14,6 +14,7 @@ python3 -m experiments.ptb_clock
 python3 -m experiments.annual_clocks
 python3 -m experiments.orbital_clock
 python3 -m experiments.orbital_clock_rank
+python3 -m experiments.magic_frequency
 python3 -m experiments.controlled_clocks
 python3 -m experiments.common_orbits
 python3 -m experiments.seasonal_slope
