@@ -138,3 +138,5 @@ The [Sr⁺ thermal contrast](../research/96-sr-thermal.md) compares the informat
 The changing disformal coefficient and its derivative appear separately in the principal and lower-order scalar equation. The [gravitating crossing and slope cost](../research/97-variable-coupling.md) use a universally coupled fluid. [Koivisto et al., Eqs. 7–9](https://arxiv.org/pdf/1205.3167v2)
 
 The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compares two exact distance integrals using the original GW170817 trigger, host flow redshift and SBF observations. [Abbott et al.](https://arxiv.org/abs/1710.05834v2) · [Hjorth et al.](https://arxiv.org/abs/1710.05856v1) · [Cantiello et al.](https://arxiv.org/abs/1801.06080v2)
+
+[Conformal history and local gravity](../research/100-conformal-history.md) distinguishes the chameleon no-go and the Lombriser–Lima minimum-modification calculation from the unrestricted chord bound. [Radial BAO](../research/99-desi-expansion.md) gives the comparison with the original DESI DR2 galaxy and forest analyses and the earlier two-tracer ruler test.
