@@ -1,0 +1,17 @@
+{
+  "article": "10.1103/PhysRevLett.100.150801",
+  "authors": "A. Shelkovnikov, R. J. Butcher, C. Chardonnet and A. Amy-Klein",
+  "published": "2008-04-18",
+  "version": "Published PRL 100, 150801, Fig. 3 and adjacent text",
+  "source": "https://arxiv.org/abs/0803.1829",
+  "observable": "Fractional temporal drift of the SF6 P(4) E0, 2 nu3 rovibrational frequency divided by Cs hyperfine frequency",
+  "campaign": "487 measurements over roughly 2004–2006. Frequency fit against time and fringe periodicity.",
+  "units": "per year",
+  "rate": 1.9e-14,
+  "stat_error": 0.12e-14,
+  "estimated_systematic_slope_error": 2.7e-14,
+  "interpretation": "Reported rounded two-year linear slope. Estimated uncontrolled systematic error has no specified sampling law or joint covariance with PTB. H/Cs-assisted and published mass-ratio inferences are not additional observations.",
+  "preprocessing": "Transcribe the ratio slope and separate errors beside Fig. 3; do not digitize its plot. Use the leading harmonic mass sensitivity and the Cs sensitivity in the text. This repository redistributes only factual summary values.",
+  "molecular_alpha_K_in_Rydberg_units": 0.0,
+  "molecular_mass_K_in_Rydberg_units": -0.5
+}

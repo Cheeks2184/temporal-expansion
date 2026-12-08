@@ -28,3 +28,9 @@ Accept the scoped mathematical equivalences and the numerical replays under thei
 Astra 6.2, high independently verified the support induction, the positive leading term at either edge and the site-by-site quantifiers needed to rule out a strict cone. Its two-field strain model supplies the positive-energy exchange-symmetric counterexample. The implemented proof uses integer sites directly, avoiding a separate half-line reflection argument.
 
 Luna 6, xhigh replayed the pinned toolchain, source and compiled module. The source SHA-256 was `015129130a3e95a2273c9d5fce3367c01e0115ba3c861467df9dfe97cf50d9f6`. The build, warning-as-error source replay and `lake env leanchecker Lattice` passed. Both theorems report only propext and Quot.sound. CI now explicitly checks the compiled module as well. The integer spatial coefficients receive proved-formal status. The analytic limit, two-field spectrum and physical interpretation retain their separate classifications.
+
+## Molecular rank and sensitivity · 8 December 2026
+
+Sol 6.2, high checked the published SF6/Cs sign, estimator, uncertainty budget and frequency scaling. Fig. 3 is the two-year 2004–2006 campaign. Its 487 measurements were fitted with time and fringe periodicity; the estimated uncontrolled systematic dominates. The primary article gives no sampling law for that contribution. The H/Cs results discussed there are unused here.
+
+Astra 6.2, high independently obtained the determinant 3.475 at fixed molecular mass/proton scaling and the null vector (0,1,1,−1) when that scaling is free. It reproduced the signed estimate and noted that fitting three identifiable rates to three slopes leaves zero residual degrees of freedom. Accept the rank and error-budget conclusions under the stated assumptions. Retain the nuclear-response ambiguity and affine-history qualification.

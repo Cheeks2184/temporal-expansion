@@ -22,3 +22,5 @@ These are bibliographic records of published observations. No raw releases, cova
 CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A parameter posterior already conditioned on a baseline cosmology cannot independently replace the underlying observations in a competing theory.
 
 **PTB secular projection.** The [summary manifest](ptb-secular.json) records the published Table II slopes, theoretical coefficients and data columns used by the sampling diagnostic. Both slopes share the optical E3 transition. The fit projection and date-only diagnostic reuse PTB-2021 and provide no independent replication.
+
+**SF6-2008.** The molecular-clock [manifest](sf6-2008.json) records the Fig. 3 SF6/Cs slope and its separately reported statistical and systematic errors. Only the factual summary enters the analysis. Its comparison with PTB assumes constant rates over noncontemporaneous observing periods. No joint covariance or distribution for the uncontrolled systematic is supplied. [Shelkovnikov et al.](https://doi.org/10.1103/PhysRevLett.100.150801)
