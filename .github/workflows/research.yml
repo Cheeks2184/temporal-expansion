@@ -22,6 +22,7 @@ jobs:
       - run: python -m experiments.disformal
       - run: python -m experiments.disformal_dust
       - run: python -m experiments.fluid_cones
+      - run: python -m experiments.lattice_beat
       - run: python -m experiments.rotating_cavities
       - run: python -m experiments.calcium_projection
       - run: python -m experiments.winding_clocks

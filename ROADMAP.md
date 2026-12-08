@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** Do two gapped lattice modes prepared at the same group velocity supply a moving beat clock with a universal dilation law when their continuum gradient speeds agree? Derive the observable at the packet center and on sampled lattice sites, distinguish the two momentum branches, and compare the finite-spacing answer with the continuum limit before using any beam data. [Existing lattice model](research/02-causal-propagation.md) · [Sonically constructed clocks](https://doi.org/10.1007/s10701-017-0109-0)
+**Next bounded question.** What part of the difference between the two Boulder optical-clock campaigns can be tested against one common change in the fine-structure constant? Use two independent log ratios, publish their signed sensitivity projection before computing it, and treat the third as a closure check only with compatible coverage. Audit the 2026 version of record, dated observations, clock replacements, redshift and covariance. A free offset per clock per campaign or unmatched exposure may erase attribution even when the alpha-only hypothesis with fixed calibrations is testable. [First campaign](https://doi.org/10.1038/s41586-021-03253-4) · [Second campaign](https://doi.org/10.1103/g865-9mk1)
+
+The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. A finite-bandwidth measurement still needs a common observation window with demonstrable overlap, phase unwrapping and sufficiently small dispersion bias.
 
 The [calibrated circumference](research/24-calibrated-circumference.md) distinguishes causal barotropic stress from some canonical scalars for exact coasting returns. A real transfer requires an identified path, independent ruler, expansion calibration and joint errors.
 
