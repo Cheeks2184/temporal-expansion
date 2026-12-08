@@ -359,6 +359,63 @@ Astra 6.2 high independently checked the sign, the height ambiguity, shared cold
 
 Astra 6.2 high constructed both Green-potential products and the simpler reflected cosh extremizer, initially obtaining a rank-one lower bound with a full inverse power of the block index. A separate Astra 6.2 high review improved the detector normalization by a square root and obtained a matching upper estimate from curvature cancellation and the damped spectral vector. A third Astra 6.2 high falsification independently checked the slit tips, phase curvature, Hilbert-valued Fourier bound for mixed and singular spectra, moment normalization and coverage of every small tolerance. It objected to any whole-line L²-time bound on the amplified vector and to a priority claim. The lead checked the four rectangle corners, residue, signs and probability difference, and reproduced the edge phase and frequency tests. Accept B24 as written mathematics in the stated unrestricted receiver class. No spacetime-local sharpness follows.
 
+## Unanchored light returns · 8 December 2026
+
+Astra 6.2 high derived the exact width threshold and common affine offset, and proposed the short-window extension. An independent Astra 6.2 high review required an open collar for gluing, distinguished true and nominal widths, and verified the continuous δ¹⁄⁴ law with the rotation argument. The lead checked the scale acceleration identity, both endpoints, and supplied a sign-definite conformal-rate ripple keeping the true width above the threshold. Accept A17 for the predeclared launch and extended-listening experiment. Its implicit rotation does not prescribe a finite launch schedule in measured proper time.
+
+## Supernova reference-clock dependence · 8 December 2026
+
+Sol 6.2 high independently derived the fixed-filter degeneracy, reproduced the nominal published width fit and the four band dispersion minima, and found the difference between the paper and driver binning. Astra 6.2 high independently matched all eight width files, confirmed the signed slopes, object counts and g-band redshift range and challenged any one-setting-only attribution to the labeled products. The lead pinned and read twelve arrays, verified their numerical layouts, matched redshifts and regenerated the per-row two-point dispersion counts. Accept D30 as a descriptive archive comparison. Shared references and selection preclude independent confidence intervals.
+
+## Starting point of the DES width optimizer · 8 December 2026
+
+Astra 6.2 high independently derived the piecewise constant criterion, audited eight products and supplied the retrospective g case, including an independently reproduced reference count and lower score at fixed coverage. Sol 6.2 high independently reconstructed the preselected i case, tested fourteen starts, and found that the published initialization reached the best plateau on the stated domain. The lead rebuilt both from three hashed files, enumerated all open cells, and replayed three starts with SciPy 1.16.3. Accept D31 with the two selection rules explicit. The other fits and the population exponent have not undergone this search.
+
+## DES passband mixing and bin definitions · 8 December 2026
+
+Astra 6.2 high independently reconstructed all 121 contributors, separate redshift ranges, the two main binning curves and the flat equal-redshift controls. It flagged tied single-band minima, confirmed the archived grid minimum and 0.00395 maximum reconstruction difference, and found no empty or singleton equal-time bin in its 30-bin scans. The lead checked all four bin/count combinations and counted strict epoch-order reversals directly. Accept D32 as a single-stack calibration test. These reference rows share data with D30 and D31.
+
+Luna 6 xhigh independently verified the clean 40729fd tree with 83 documented experiments, 65 tests, all four existing Lean kernels, the pressure certificate, the SciPy optimizer for both events and the local document links. The new DES and continuation results have numerical or written-math classifications.
+
+## Finite frequency schedule without anchors · 8 December 2026
+
+The lead derived the support-grid coordinate and slope estimates and their product in the scheduled residual. Astra 6.2 high independently challenged interpolation across the circle cut and moving a nominal launch outside the true domain. Its one-sided extrapolation and fixed interior launch margin resolve those objections. It verified both lower constructions and limited the result to strict nominal width. The lead checked the interval intersection, word lifts, acceleration normalization, and an unanchored nonlinear replay. Accept A18 as a written result at the coasting record.
+
+## Rolling scalar, force prior and the speed gap · 8 December 2026
+
+The lead derived the force inequality, positive-potential dust limit and dimensionless numerical replay. An independent Astra 6.2 high cell checked the sourced momentum and constructed a fixed stiff-fluid counterexample. A second Astra 6.2 high cell rederived both signs and the endpoint duration inequality, flagged the negative minimum of the fixed quadratic, the q₀≤2 scope of its example, and the zero sound speed in the dust sharpness family. The lead verified the Friedmann derivative along the equations of motion, and restricted the positive-potential sharpness statement to 0<q₀<1. Accept D33 as a written conditional result. The conventional logarithmic slope prior and a sustained fitted cosmology remain separate questions.
+
+## Conventional logarithmic slope · 8 December 2026
+
+The lead bounded the force through Friedmann enthalpy, then derived a tight small-gap coefficient. One independent Astra 6.2 high cell sharpened the initial enthalpy estimate and obtained the same coefficient with a stiff-fluid example. A second Astra 6.2 high cell checked the infimum and supplied the positive-D family. It found a loss of precision in the double-precision time derivative at extreme slopes and checked the signed families by a 60-digit derivative. The lead restricted that diagnostic to moderate parameters, directly replayed both signs, and checked the finite bracket. Accept D34 as written mathematics under the pressure cap, with the steep limit restricted to 0<m<2. Luna 6 xhigh independently replayed all 86 documented experiments at 9cb0a69, 65 tests, four Lean kernels, the pressure certificate and 688 local links. The lead also regenerated the DES subsets from the pinned upstream inputs and repeated the optimizer comparisons.
+
+## Held-out supernova predictions · 8 December 2026
+
+Astra 6.2 high independently implemented the five folds, confirmed the support counts and both weighting rules, and obtained the same sign with balanced bin sizes. It identified per-event SALT3 normalization, proposed the band-median proxy and reproduced its scores. The lead replayed the proxy using training CIDs only and checked identical eligibility and predictions for a common redshift. Accept D35 for this one reference stack. The reduction is conditional on the fitted source quantities. The resampling supplies no independent survey estimate.
+
+## Finite scalar slope and endpoint · 8 December 2026
+
+One Astra 6.2 high cell identified the endpoint pressure obstruction, sharp coefficient and exact endpoint crossing. A second Astra 6.2 high cell independently derived the endpoint optimum, extended the force optimization to 0<m<2, and compared the opposite sign. The lead checked the sign transformations, derivatives, regularity, strict threshold and 195 off-corner Friedmann states. The zero-slope crossing uses its analytic value to avoid floating-point endpoint rounding. Accept D36 for the specified fluid and potential class. A mandatory positive coupling has a distinct optimization problem.
+
+## Critical launch width · 8 December 2026
+
+The lead considered extrapolating residuals across the unknown launch boundary. An independent Astra 6.2 high cell gave a translation of the whole comparison orbit inside the actual domain and imposed a virtual edge in the lower construction. The lead checked the telescoping signs, projected interval, derivative loss, signed ripple and event clearance, and replayed both boundary controls. Accept A19 under the integral prior. The separate one-sided pointwise bound lacks the slack used for the lower examples. Luna 6 xhigh independently verified 87 baseline experiments at 8bd5649, 65 tests, four Lean kernels, the pressure certificate and the pinned optional optimizer.
+
+## Mean excitation with a certain later click · 8 December 2026
+
+An Astra 6.2 high cell reduced arbitrary effects to a survival projector, supplied the product argument and positive Chebyshev weights, and derived a one-strip improvement. Another Astra 6.2 high cell checked the trace construction and used monotonicity of the tilted mass to bound both strip boundaries in the same strip. The lead verified the Poisson normalization, both derivative limits, the factor two for probability, and the finite spectral replay. Accept B25 as a bound on the unrestricted coefficient. The observed effect itself need not be reflection symmetric.
+
+## Strontium thermal scale · 8 December 2026
+
+Sol 6.2 high traced the fixed PTB polarizability, distinguished the final publication from arXiv v1, located independent VTT field thermometry, reconstructed all ten monthly budgets and checked the covariance model. Astra 6.2 high independently extracted six vector ordinates, identified their common reference, verified conditional curvature precision and derived the middle-temperature perturbation. The lead checked the graphical tick and bar paths in the final PDF, independently retrieved and verified the Zenodo files, checked Table IV and replayed both sensitivity calculations. Accept C32 as a conditional sensitivity statement. The total-diagonal VTT result is a diagnostic. The independent readout floor subsists without the full international transfer covariance.
+
+## Variable disformal coupling and coincident speeds · 8 December 2026
+
+An Astra 6.2 high cell independently derived the sourced momentum equation, checked conservation at the zero, identified the fixed-theory stiff-fluid witness and required a product bound across a sign change. A second Astra 6.2 high cell checked the characteristic order against the primary field equation and the lead’s sharp relative-slope family. It verified the uniform division for variable q_E and the positive endpoint potential only at negative D. The lead checked the field-coordinate qualification, variation at fixed material current, and the finite-difference material Hubble derivatives. Accept D37 in its local canonical model. Note 49 already gave a test-matter coincidence example. No observational fit or dynamical selection of the coupling was established.
+
+## Common cone at photon reception · 8 December 2026
+
+The lead derived the two integral bounds, the coasting extremizer and a redshift-dependent source-lag threshold. Independent Astra 6.2 high recovered both inequalities and showed that moving the common-cone epoch to tensor reception can destroy even the positive floor at fixed redshift. The lead checked the small-distance sign, saturated kernels, input epochs and both high-precision inversions. Accept D38 for flat common-scale kinematics. A marginal event bound does not by itself impose sustained acceleration, source-lag transfer or the local cone calibration.
 ## Independent scientific review · 8 December 2026
 
 This entry records a review from outside the research loop, requested by the project owner. The lead for this entry was Claude Fable 5.2. It did not contribute to notes 01–84.
@@ -372,6 +429,10 @@ This entry records a review from outside the research loop, requested by the pro
 | Claude Fable 5.2 | Referee notes 18, 19, 36, 51, 59, 68, 74, 84 and rate novelty against classical theorems. Read-only. | 8 of 8 correct, one moderately new (B24, a sketch), six routine corollaries, one textbook. Objections: the B17 bound is valid but about 14 orders loose on the note's own example, and the B24 replay does not sample the supremum it reports. Both recorded. Neither changes a classification. |
 | Claude Fable 5.2 | Literature search on ten mechanisms and bounds absent from the project. No file access. | Returned sourced statements for generalized unimodular gravity, projectable and mimetic dust, everpresent Λ, the DESI results through July 2026, bounds on $\dot G$ and on species speed differences, emergent Lorentz symmetry, kinematic groups, screening no-go theorems and the 2017 disformal prior art. Accepted as a map. Items it marked unverified stay unverified. |
 
-**Disposition.** The review does not change any existing classification. It adds candidates R1–R6 to the [claim ledger](claims.md), freezes five lines of work in the [roadmap](../ROADMAP.md) and sets a new next bounded question. The referees are one model family and did not see the review's conclusions. The review's own algebra (R3) had no second reviewer and is entered as conjectural.
+The cell reports are stored in full under [reviews/2026-12-08-cells](../reviews/2026-12-08-cells/disformal-referee.md), with the referees' scripts.
 
-**Unresolved.** The DESI comparison in R2 needs a pinned primary release. R4 and R5 need a research pass. The proposed charter changes in the review are for the project owner; `AGENTS.md` is unchanged.
+**Disposition.** The review does not change any existing classification. It adds candidates R1–R6 to the [claim ledger](claims.md), freezes six lines of work in the [roadmap](../ROADMAP.md) and sets a new next bounded question. The referees are one model family and did not see the review's conclusions. The review's own algebra (R3) had no second reviewer and is entered as conjectural.
+
+**Unresolved.** The DESI comparison in R2 needs a pinned primary release. R4 and R5 need a research pass. Notes 85–98 reached main during the review and were not audited.
+
+**Charter.** The project owner approved the review's six charter changes and the merge to main on 8 December 2026. They are written into `AGENTS.md`: a named ledger row for each pass, the cheapest decisive test first, relevance and novelty on each row, reviews that may decline a correct result and are stored in full, a synthesis pass after every eight notes, and registered predictions.

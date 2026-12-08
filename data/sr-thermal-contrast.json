@@ -1,0 +1,267 @@
+{
+  "ptb": {
+    "source": {
+      "title": "Evaluation of a 88Sr+ Optical Clock with a Direct Measurement of the Blackbody Radiation Shift and Determination of the Clock Frequency",
+      "doi": "10.1103/PhysRevLett.131.083002",
+      "figure": 3,
+      "page_pdf": 5,
+      "publisher_pdf_sha256": "ab5e8fd572b138e1970b555b05d8006c9c1d5dcb3613a085397c2816f8f0bdd9",
+      "license": "CC BY 4.0",
+      "thesis_power_temperature_reference": "https://doi.org/10.7795/110.20260204 §6.2 pp.129–130, Eq. 6.13",
+      "authors": "M. Steinel et al., Phys. Rev. Lett. 131, 083002 (2023), final publisher version. Project extracted coordinates and normalized comparisons.",
+      "pdf_url": "https://harvest.aps.org/v2/journals/articles/10.1103/PhysRevLett.131.083002/fulltext",
+      "bytes": 519876
+    },
+    "replay": {
+      "command": "pdftocairo -f 5 -l 5 -svg temporal-thermal-prl-final.pdf temporal-sr-p5.svg",
+      "color_order": [
+        "blue star at 0 dB",
+        "purple cross at +3 dB",
+        "red circle at +6 dB"
+      ],
+      "algorithm": "Use zero-based direct child path elements of SVG root. Axis 0 and 1 K tick paths 2, 14. Axis 0 and 80 in 1e-18 tick paths 31,50. Paths 55 through 60 are the six colored error bars, index 59 being a filled rectangle. Transform coordinates to SVG document coordinates, read their vertical midpoints and half lengths. Check marker centers using paths 62 through 75 (five-point stars are not box-centered).",
+      "x_zero_svg": 110.2890625,
+      "x_one_K_svg": 198.75390625,
+      "y_zero_svg": 121.83984375,
+      "y_80e_minus18_svg": 52.359375,
+      "svg_point_per_1e_minus18": 0.868505859375,
+      "precision": "Printed geometry rounds to 1/256 of an SVG point, equivalent to 0.0045 in the ordinate units and 0.000044 K. Report y and bar to nearest 0.1 x 1e-18. These are figure-derived averages, not raw events. Tiny near-zero numerical residue is a graphical rounding effect."
+    },
+    "ordinate": "1e18*(R_T-R_T,Ref)/R_T,Ref; positive means the Sr/Yb ratio exceeds the reference. Sr is corrected for non-BBR shifts, Yb is fully corrected. Same-power ambient variations were corrected for. The reference is the most statistically precise measurement. T-T_ref contains clock-inferred effective heating.",
+    "rows": [
+      {
+        "svg_path_index": 55,
+        "power_db": 0,
+        "x_svg": 110.39453125,
+        "y_svg_top": 84.292969,
+        "y_svg_bottom": 152.16015625,
+        "display_delta_temperature_K": 0.00119,
+        "ordinate_fraction_1e18": 4.1603,
+        "printed_statistical_half_bar_1e18": 39.0712
+      },
+      {
+        "svg_path_index": 56,
+        "power_db": 0,
+        "x_svg": 110.2890625,
+        "y_svg_top": 101.375,
+        "y_svg_bottom": 142.30078125,
+        "display_delta_temperature_K": 0.0,
+        "ordinate_fraction_1e18": 0.0022,
+        "printed_statistical_half_bar_1e18": 23.561
+      },
+      {
+        "svg_path_index": 57,
+        "power_db": 3,
+        "x_svg": 162.72265625,
+        "y_svg_top": 83.105469,
+        "y_svg_bottom": 140.640625,
+        "display_delta_temperature_K": 0.59271,
+        "ordinate_fraction_1e18": 11.4758,
+        "printed_statistical_half_bar_1e18": 33.1231
+      },
+      {
+        "svg_path_index": 58,
+        "power_db": 3,
+        "x_svg": 163.91015625,
+        "y_svg_top": 78.347656,
+        "y_svg_bottom": 123.6171875,
+        "display_delta_temperature_K": 0.60613,
+        "ordinate_fraction_1e18": 24.0153,
+        "printed_statistical_half_bar_1e18": 26.0617
+      },
+      {
+        "svg_path_index": 59,
+        "power_db": 6,
+        "x_svg": 266.67773450000004,
+        "y_svg_top": 49.164062,
+        "y_svg_bottom": 154.539062,
+        "display_delta_temperature_K": 1.76781,
+        "ordinate_fraction_1e18": 23.0146,
+        "printed_statistical_half_bar_1e18": 60.6645
+      },
+      {
+        "svg_path_index": 60,
+        "power_db": 6,
+        "x_svg": 269.3359375,
+        "y_svg_top": 96.027344,
+        "y_svg_bottom": 143.70703125,
+        "display_delta_temperature_K": 1.79785,
+        "ordinate_fraction_1e18": 2.2713,
+        "printed_statistical_half_bar_1e18": 27.4493
+      }
+    ],
+    "nominal": {
+      "background_K": 296.7,
+      "low_power_rise_K": 0.6,
+      "coefficient_Hz_per_K4": 3.0616e-11,
+      "Sr_frequency_Hz": 444779044095485.25,
+      "alternative_fraction": 0.847,
+      "source": "Final paper pages 4–5, thesis section 6.2. Alternative response is the central optical comparison in note 78."
+    }
+  },
+  "vtt": {
+    "source": {
+      "article": "https://doi.org/10.1103/czlf-bfvp",
+      "article_pdf": "https://harvest.aps.org/v2/journals/articles/10.1103/czlf-bfvp/fulltext",
+      "article_pdf_bytes": 2175319,
+      "article_pdf_sha256": "a6c4311d8384e80fa2e455ce6725ffb19a25a5b59d7a7ecb76d06744637d4419",
+      "article_version": "version of record, 27 October 2025, Physical Review Applied 24, 044082",
+      "dataset": "https://doi.org/10.5281/zenodo.17070662",
+      "dataset_version": "v1, published September 7, 2025",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "checksums": {
+        "Fig7_9_per_month.txt": {
+          "sha256": "dbc17f0dbbc07a5bcc7a44ac51abe2b40d3255c7c980e0c130c73a9c27e32570",
+          "md5": "44261457a1934d90b3ac5ef1e31ecc53",
+          "bytes": 1546
+        },
+        "PSFS_weights.csv": {
+          "sha256": "1fe02e616b3cfe46f8c18ad823d2e556f971cab8adb8b5435a4dc47ab8624b85",
+          "md5": "9d6d4049e02fd0df18e9ce1038ada8bc",
+          "bytes": 2588
+        },
+        "u-budget_CirT438.csv": {
+          "sha256": "1c78bb562c33120af3db7e10a30846697f88e6836141c3f4c06481c191a5cb1e",
+          "md5": "df50ea8647aad4da018a7c8001c2a55b",
+          "bytes": 1022
+        },
+        "u-budget_CirT439.csv": {
+          "sha256": "03001650dc432df7d0fc04a23950c2fceaac693f96892f359c83fa1bf787a206",
+          "md5": "bc366488ab27732a2b7f73f2482f0c92",
+          "bytes": 1021
+        },
+        "u-budget_CirT440.csv": {
+          "sha256": "2b39b079b47c8c1292c1b64148de7a999136c62aa70a54f8e83611b38f807475",
+          "md5": "e428f7890afb1d2051b7265006c44185",
+          "bytes": 1024
+        },
+        "u-budget_CirT441.csv": {
+          "sha256": "4d8392eab30d9a5cd246e470fcd20a2b00472e36b83fae86422234b5782c0a45",
+          "md5": "7ca01cec97b64ebe89271c18d5910bbf",
+          "bytes": 872
+        },
+        "u-budget_CirT442.csv": {
+          "sha256": "a497189f2bf22ea5241a1e214ac3dfcad9a1ac8667a6c18830a007a0602c21fb",
+          "md5": "06fd66b69df0d6d4601a45086d166140",
+          "bytes": 1034
+        },
+        "u-budget_CirT443.csv": {
+          "sha256": "ac48b7343eadf1e6841dc4054608a98f7739dea8ab614a0d2aa1b854e71a8b14",
+          "md5": "1c233c82d2cec2b8974c8c245d8cf4b6",
+          "bytes": 1037
+        },
+        "u-budget_CirT444.csv": {
+          "sha256": "1a383df499533efe72a2ed85c984a2da357274ae353d98a6011d0056ed476bd7",
+          "md5": "692b219a31982039edb089efa3653379",
+          "bytes": 1035
+        },
+        "u-budget_CirT445.csv": {
+          "sha256": "268e948150f3676730761156b414e8ffc9da14aff362bc5c05b44d1336d2f3df",
+          "md5": "75e606fb1b4383097c58c791c159a122",
+          "bytes": 1023
+        },
+        "u-budget_CirT446.csv": {
+          "sha256": "38fa868db14c3cdfd8396ab79bbf59416aca8d9a5d6698b030ef9fb318c9cf99",
+          "md5": "0e2a380a220d2019bbe155e7dc87e081",
+          "bytes": 1034
+        },
+        "u-budget_CirT447.csv": {
+          "sha256": "3a4bc055c30fbfba433fa1ba0b6ef543d41e79a3495c1de35b94ae5e5f173799",
+          "md5": "0ba642d947f817bb40f606f88a085230",
+          "bytes": 1036
+        }
+      },
+      "authors": "T. Lindvall, K. J. Hanhijärvi, T. Fordell and A. E. Wallin. Project extraction from the monthly rows and E1 budgets. Sr readout errors from published Table IV."
+    },
+    "columns": [
+      "Circular T",
+      "MJD (center)",
+      "corrected Sr/SI fractional deviation",
+      "total fractional standard uncertainty",
+      "positive modeled E1 shift (fractional)",
+      "Sr readout uA (fractional)"
+    ],
+    "rows": [
+      [
+        438,
+        60474.0,
+        -2.155757865563259e-15,
+        2.3157866880321794e-16,
+        5.25941503502906e-16,
+        1.7e-18
+      ],
+      [
+        439,
+        60504.0,
+        -2.0661144845805208e-15,
+        3.4112957070134863e-16,
+        5.2648521399945e-16,
+        1.9e-18
+      ],
+      [
+        440,
+        60534.0,
+        -2.0422383849142884e-15,
+        2.998683135030012e-16,
+        5.2686353912646e-16,
+        1.9e-18
+      ],
+      [
+        441,
+        60564.0,
+        -1.974544347720838e-15,
+        1.826218973384576e-16,
+        5.2642006e-16,
+        1.6e-18
+      ],
+      [
+        442,
+        60596.5,
+        -1.9366055893632742e-15,
+        2.3691551964349954e-16,
+        5.259863853710789e-16,
+        2.4e-18
+      ],
+      [
+        443,
+        60629.0,
+        -1.913172500725962e-15,
+        2.4616893746961466e-16,
+        5.2680969440251e-16,
+        3e-18
+      ],
+      [
+        444,
+        60659.0,
+        -1.8109499345452753e-15,
+        2.907460050208587e-16,
+        5.263733955915059e-16,
+        4.1e-18
+      ],
+      [
+        445,
+        60689.0,
+        -2.1498483206554096e-15,
+        2.0278798574971559e-16,
+        5.26433779849671e-16,
+        2.9e-18
+      ],
+      [
+        446,
+        60719.0,
+        -2.293118401457736e-15,
+        1.9449274781665087e-16,
+        5.25569794066612e-16,
+        2.3e-18
+      ],
+      [
+        447,
+        60749.0,
+        -2.1502703136881615e-15,
+        1.8388313796243603e-16,
+        5.24973330960642e-16,
+        2.1e-18
+      ]
+    ]
+  }
+}

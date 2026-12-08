@@ -12,7 +12,7 @@ Three targets recur below. **U** is the existence of one maximum signal speed sh
 4. **The strongest branch was closed the hard way.** The disformal acceleration models were excluded with a multimessenger timing argument and nine notes of sharp constants. The project's own formulas refute them from two published expansion-rate measurements, and the general conclusion was already in the 2017 literature.
 5. **The original intuition was abandoned one step too early.** Claim A1 shows a freely varied homogeneous lapse is gauge. The natural next question is what happens when the lapse is *not* freely varied but tied to spatial geometry. That case is known, it is exactly a relation between temporal and spatial expansion, it produces a dark sector without touching clocks or signal speeds, and it is testable against data released this year. The project never looked at it.
 
-The recommendation is to freeze five lines of work, spend two passes consolidating, and then put the effort on the lapse–volume mechanism with a prediction registered before the final DESI results expected in 2027.
+The recommendation is to freeze six lines of work, spend two passes consolidating, and then put the effort on the lapse–volume mechanism with a prediction registered before the final DESI results expected in 2027.
 
 ## What was checked
 
@@ -151,19 +151,26 @@ Each pass below names the ledger row it can change.
 
 **Stopping.** If Passes 3 to 6 all fail, commission the adversarial audit the charter requires. The project's product is then a specific impossibility statement: no temporal mechanism is distinguishable from general relativity with a dark fluid by any current local or cosmological observation.
 
+## Notes 85–98
+
+Fourteen notes reached main while this review was being written. They were read in summary and not audited. Three continue the winding-light problem, four test supernova light-curve widths on measured DES photometry, five extend the disformal family to potentials and a field-dependent coupling, one bounds a detector and one calibrates a clock. The supernova notes are the first to use cosmological data, which is a step in the right direction. The rest continue the pattern described above.
+
+The disformal notes matter for Pass 1. Note 97 finds that a coupling passing through zero lets all four speeds coincide while matter clocks still report acceleration, and note 98 closes that case with another timing bound. Note 97's own identity $d(D\dot\phi^2)/d\ln a=2b^2(q_E-q_m)$ gives a shorter route. If the solar-system limit $|D\dot\phi^2|<4\times10^{-7}$ holds as the referee read it, the coincidence lasts at most $4\times10^{-7}/(q_E-q_m)$ e-folds, about twelve thousand years for a difference of one half. The useful form of the result is therefore a ceiling on $q_E-q_m$, the part of the measured acceleration that is a clock effect. Pass 1 should state it that way for the whole family, potentials and variable couplings included.
+
 ## Frozen lines and reopening conditions
 
 | Line | Reopen only if |
 | --- | --- |
 | Winding and ring clock inverse problems (13 notes, and the previous "next bounded question") | A compact direction or a guided closed light path is identified in data |
 | Past-boundary regularity of the disformal models (5 notes) | Pass 1 fails to exclude the models |
+| Further sharp constants inside the disformal family (potentials, variable couplings) | Pass 1 leaves a history that passes every non-timing bound |
 | Detector continuation and lattice front bounds (18 notes) | A candidate substrate predicts a measurable leakage or dispersion scale |
 | Atomic-clock archive replays (20 notes) | A candidate predicts a differential clock response of stated size and sign |
 | Lens delays, burst dispersion, absorber spectra | A candidate predicts energy- or path-dependent propagation |
 
-## Proposed charter changes
+## Charter changes
 
-These are for the project owner. `AGENTS.md` was not edited.
+The project owner approved these on 8 December 2026 and they are now in `AGENTS.md`.
 
 1. **Mission gate.** A pass opens by naming the ledger row whose classification could change and the observation that would change it. At most one pass in five may proceed without one.
 2. **Cheapest test first.** Before deriving bounds inside a model, compare its background history with expansion-rate, solar-system and $\dot G$ data.
@@ -174,7 +181,7 @@ These are for the project owner. `AGENTS.md` was not edited.
 
 ## Limits of this review
 
-- The proof audit sampled 14 of 84 notes. The estimate of correctness has a wide interval.
+- The proof audit sampled 14 of the first 84 notes. The estimate of correctness has a wide interval. Notes 85–98 were not audited.
 - The referees are instances of one model family, different from the family that wrote the project. They did not see this review's conclusions.
 - The stability band, the closed family and the reading of the DESI fit are this review's own algebra on published formulas. They are entered in the ledger as conjectural and are the first thing Pass 3 should check.
 - Literature numbers came from fetched abstracts and full-text pages, and the DESI distances from papers that tabulate them. None is pinned by checksum.
@@ -184,7 +191,7 @@ These are for the project owner. `AGENTS.md` was not edited.
 
 **Replay.** `python3 -m unittest discover -s tests` (65 tests before this review, 71 after); every `python3 -m experiments.*` module documented in the README; `lake build` and `lake env leanchecker` for Lattice, Dust, Burst and Kinetic on Lean 4.32.1. `experiments.tidal_figure` needs two external PDFs and was not run.
 
-**Cells.** The reviewer was Claude Fable 5.2. Two Claude Haiku 5.5 workers at xhigh effort did the source check and the note coding. Three Claude Fable 5.2 cells did the disformal referee report, the sampled-proof referee report and the literature search. None could edit the repository.
+**Cells.** The reviewer was Claude Fable 5.2. Two Claude Haiku 5.5 workers at xhigh effort did the source check and the note coding. Three Claude Fable 5.2 cells did the disformal referee report, the sampled-proof referee report and the literature search. None could edit the repository. Their reports are stored in full: [disformal referee](2026-12-08-cells/disformal-referee.md), [sampled-proof referee](2026-12-08-cells/sampled-proofs-referee.md), [literature scout](2026-12-08-cells/literature-scout.md), [source check](2026-12-08-cells/source-check.md) and the [note coding table](2026-12-08-cells/note-coding.tsv).
 
 **Source check.** All 20 records exist. The PRL record and arXiv:2512.21428 are the same paper. Four descriptions are loose: the Thiele experiment is feedforward, not a heralded gate; Zhou et al. report a new measurement combined with earlier beam results; the ENGRAVE paper concerns SN2025ulz, which its authors judge unrelated to the trigger; and Magueijo's abstract does not say the disformal relation is constant.
 

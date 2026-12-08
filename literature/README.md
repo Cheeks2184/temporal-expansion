@@ -120,3 +120,21 @@ The [local energy-tail comparison](../research/82-local-energy-tail.md) uses the
 **Calcium thermal scale.** Independent thermometry and the RF cancellation probe the same transition under different controls. The second warm-clock experiment reuses the cold reference. [RF null](https://doi.org/10.1103/PhysRevA.99.011401) · [First thermal comparison](https://doi.org/10.1103/PhysRevApplied.17.034041) · [Transportable clock](https://doi.org/10.1103/PhysRevApplied.19.064004)
 
 **Exponential-budget continuation.** Annulus and focal-interval extremizers provide analytic precedents. The quantum boundary estimate uses the second-derivative oscillatory integral lemma and the energy-weighted norm of a normalized preparation. [Grabovsky and Hovsepyan](https://arxiv.org/abs/1907.13325v2) · [Carbery, Christ and Wright](https://math.berkeley.edu/~mchrist/Papers/ccw.pdf)
+
+**Two frequencies without receipt anchors.** Finite-interval periodicity and commuting return equations supply prior mathematical context for the [common-window proof](../research/85-unanchored-returns.md). [Fine and Wilf](https://doi.org/10.1090/S0002-9939-1965-0174934-9) · [Jarczyk, Łoskot and Zdun](https://doi.org/10.4064/ap-60-2-119-135)
+
+**DES time dilation.** The analysis authors distinguish a direct flux-dispersion scan from their scaled-reference width fit. The [matched-release audit](../research/86-des-reference-clocks.md) traces both reductions. [White et al.](https://arxiv.org/abs/2406.05050v2)
+
+White et al. distinguish the fitted peak normalization from the normalized flux scatter. The [whole-event prediction check](../research/92-des-held-out.md) conditions on both fitted peak quantities and retains one stack. [Original methods](https://arxiv.org/html/2406.05050v2#S4)
+
+The [finite-slope optimization](../research/93-finite-slope.md) uses the positive canonical potential and the local disformal characteristics from notes 90–91. [Background coupling](https://arxiv.org/abs/1205.3167v2) · [Exponential potentials](https://arxiv.org/abs/gr-qc/9711068v2)
+
+The [critical-width design](../research/94-critical-launch.md) uses the same bounded-type rotation spacing as note 71. Its shift is a comparison of admissible histories in calibrated proper time. [Slater, 1967](https://doi.org/10.1017/S0305004100042195)
+
+The [certain-click bounds](../research/95-certain-click.md) combine semibounded survival amplitudes with an explicit positive spectral distribution from a classical array window. [Facchi and Lonigro](https://arxiv.org/abs/2309.03625v1) · [Dolph](https://doi.org/10.1109/JRPROC.1946.225956)
+
+The [Sr⁺ thermal contrast](../research/96-sr-thermal.md) compares the information in a clock-inferred local rise at PTB with independently modeled radiation at VTT. A separate Ca⁺ reference experiment also infers part of the local heating through the Sr⁺ response. [PTB](https://doi.org/10.1103/PhysRevLett.131.083002) · [VTT](https://doi.org/10.1103/czlf-bfvp) · [Sr⁺/Ca⁺ comparison](https://arxiv.org/abs/2602.05626v1)
+
+The changing disformal coefficient and its derivative appear separately in the principal and lower-order scalar equation. The [gravitating crossing and slope cost](../research/97-variable-coupling.md) use a universally coupled fluid. [Koivisto et al., Eqs. 7–9](https://arxiv.org/pdf/1205.3167v2)
+
+The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compares two exact distance integrals using the original GW170817 trigger, host flow redshift and SBF observations. [Abbott et al.](https://arxiv.org/abs/1710.05834v2) · [Hjorth et al.](https://arxiv.org/abs/1710.05856v1) · [Cantiello et al.](https://arxiv.org/abs/1801.06080v2)

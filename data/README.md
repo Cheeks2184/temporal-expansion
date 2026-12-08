@@ -178,3 +178,23 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Calcium thermal comparisons.** The [manifest and graphical coordinates](calcium-thermal.json) pin both author manuscripts, signed clock budgets, the shared cold reference and all 39 graphical bars. The two clock differences have opposite sign conventions.
 
 **Exponential-budget receiver.** The [rectangle-edge quadrature](../experiments/exponential_receiver.py) uses specified synthetic times and precision. A finite sampled frequency maximum checks the estimated decay. The uniform bound follows from the proof.
+
+**Anchor-free return experiment.** The [clock offset and ripple replay](../experiments/unanchored_returns.py) uses prescribed synthetic path lengths, unit reference time and a bounded conformal-rate derivative.
+
+**DES reference clocks.** [Release manifest and sufficient statistics](des-widths.json) pin twelve width and flux-scatter products at the analysis commit. Download those named files into one directory and run python3 -m experiments.des_widths --verify-dir DIR to reconstruct all recorded aggregates.
+
+**DES epoch width fits.** The [three input hashes and attribution](des-epoch-width.json) cover the legacy survey photometry, metadata and the analysis roster. The [i subset](des-1303317-i.json.gz) and [g subset](des-1282736-g.json.gz) retain project-normalized reference flux and phase, and target flux, phase and error. See the manifest for upstream credit and CC BY 4.0 terms.
+
+**DES passband mixing.** Both compressed epoch records now retain the contributing event, observer band, heliocentric redshift and observer-frame phase for each reference point. The [epoch manifest](des-epoch-width.json) records the 30 archived trial values used for the single-stack reproduction check.
+
+**Untimed finite return schedule.** The [paired word check](../experiments/unanchored_schedule.py) uses an explicit nonlinear conformal history and solves each true edge as a diagnostic. Receptions do not enter the proposed data vector.
+
+**Rolling-potential backgrounds.** The [dimensionless replay](../experiments/potential_cones.py) evaluates specified initial data derived in [note 90](../research/90-rolling-potential.md). It uses the existing fluid characteristic implementation. No sky data, fitted parameters or external downloads enter this calculation.
+
+**Logarithmic potential slope.** The [bracket calculation](../experiments/log_slope_gap.py) evaluates necessary and example-based thresholds for the dimensionless initial data in [note 91](../research/91-log-slope-gap.md), with no external input.
+
+**DES event holdout.** The [replay](../experiments/des_held_out.py) consumes only the i reference subset above, SHA-256 `62988d22605f7686b3af6345cd566e4e2a5af58abbe2cf4e7ff24525964a13c4`. Fold assignments use the recorded event IDs. No new survey release or independent photometry enters this comparison.
+
+**Strontium thermal contrast.** [Measurement manifest](sr-thermal-contrast.json) gives six project-extracted vector bars from Steinel et al., with axis calibration and SHA-256 of the final CC BY 4.0 PDF. Ten project-derived rows pair the measured Sr/SI monthly column in the Lindvall et al. CC BY 4.0 release with the nominal E1 shifts and published Sr statistical errors. The sources and the checksum of each input are recorded. The paper gives a covariance prescription but the complete numeric matrix was unavailable. [Steinel et al.](https://doi.org/10.1103/PhysRevLett.131.083002) · [Lindvall et al. release](https://doi.org/10.5281/zenodo.17070662)
+
+**GW170817 common-cone reception.** The [sharp lag calculation](../research/98-common-cone-flight.md) reuses only the [NGC 4993 manifest](ngc4993.json). The burst and HST endpoint ceilings represent different transfers of the same data.

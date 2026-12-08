@@ -16,6 +16,7 @@ python3 -m experiments.orbital_clock
 python3 -m experiments.orbital_clock_rank
 python3 -m experiments.magic_frequency
 python3 -m experiments.calcium_thermal
+python3 -m experiments.sr_thermal
 python3 -m experiments.controlled_clocks
 python3 -m experiments.common_orbits
 python3 -m experiments.seasonal_slope
@@ -37,6 +38,7 @@ python3 -m experiments.hidden_channel
 python3 -m experiments.rhombic_cage
 python3 -m experiments.driven_front
 python3 -m experiments.positive_click
+python3 -m experiments.certain_click
 python3 -m experiments.local_current
 python3 -m experiments.local_tail
 python3 -m experiments.marginal_continuation
@@ -52,6 +54,10 @@ python3 -m experiments.optical_microwave
 python3 -m experiments.molecular_clock
 python3 -m experiments.proton_clocks
 python3 -m experiments.supernova_aging
+python3 -m experiments.des_widths
+python3 -m experiments.des_epoch_width
+python3 -m experiments.des_stack_dispersion
+python3 -m experiments.des_held_out
 python3 -m experiments.absorber
 python3 -m experiments.yukawa
 python3 -m experiments.beam_clock
@@ -87,6 +93,14 @@ python3 -m experiments.winding_precision
 python3 -m experiments.winding_slab
 python3 -m experiments.winding_cadence
 python3 -m experiments.coordinated_frequency
+python3 -m experiments.unanchored_returns
+python3 -m experiments.unanchored_schedule
+python3 -m experiments.critical_launch
+python3 -m experiments.potential_cones
+python3 -m experiments.log_slope_gap
+python3 -m experiments.finite_slope
+python3 -m experiments.varying_coupling
+python3 -m experiments.crossing_flight
 python3 -m experiments.coordinated_returns
 python3 -m experiments.return_interval
 python3 -m experiments.calibrated_circumference
@@ -149,3 +163,5 @@ Regenerate the [radio delay-set figure](research/lens-delay-set.png) with `uv ru
 Regenerate the [radio product comparison](research/bc214-products.png) using the bc214_figure module with Matplotlib 3.10.7.
 
 To re-extract the selected DE440 records from the kernel pinned in the [solar manifest](data/e3-sr-solar-ranges.json), run the experiments.solar_blocks_build module with jplephem 2.23 and the downloaded kernel path as its argument. The standard replay uses the included squared-range coefficients.
+
+For the two [DES width reconstructions](research/87-des-width-plateaus.md), the standard command replays the measured score and scans every open cell in the stated search range. Add --verify-dir DIR with the three files named in the manifest to rebuild the compressed subsets. To reproduce the local optimization as well, run uv run --no-project --with scipy==1.16.3 python -m experiments.des_epoch_width --optimizer.

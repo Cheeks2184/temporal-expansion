@@ -1,0 +1,73 @@
+{
+  "survey": "https://github.com/des-science/DES-SN5YR/tree/95cf14c8e057ef3c2d6bf72ae22cf0d5ee796e1c",
+  "archive": "https://doi.org/10.5281/zenodo.12720778",
+  "credit": "Dark Energy Survey Supernova Program, DES Supernova 5YR Data Release v1.2, CC BY 4.0. Project-derived normalized fluxes, relative epochs and selected subset. The two git blobs are identical in v1.0 and v1.2.",
+  "inputs": {
+    "DES-SN5YR_HD+MetaData.csv": "80e081d13145a7ee66730b59826ed83e6414087fd1e26a5a206a196f650f02c5",
+    "DES5YR_SALT3_LCFIT.LCPLOT.gz": "9167662582c406d9cd3ac34c6cceb3a167c8b057dd011288b742f1a87972450a",
+    "reference_pops_gband": "3d2a52ff4d01b18134c9d17ca0aedeb5370f98fca8c7317a8f93162eddedb26f"
+  },
+  "roster_source": "https://github.com/ryanwhite1/DES-Time-Dilation/blob/8ebec41f9a4c82dbccd0eaea700ac4ba91e5baca/reference_pops_gband",
+  "cases": [
+    {
+      "cid": 1303317,
+      "band": "i",
+      "subset": "des-1303317-i.json.gz",
+      "trial_widths": [
+        1.47545,
+        1.4904350390625,
+        1.4961985156249997,
+        1.496093750000001,
+        1.4925000000000002
+      ]
+    },
+    {
+      "cid": 1282736,
+      "band": "g",
+      "subset": "des-1282736-g.json.gz",
+      "trial_widths": [
+        1.37908,
+        1.3984733125000002,
+        1.3996093750000012,
+        1.4000000000000004
+      ]
+    }
+  ],
+  "archived_i_dispersion": {
+    "row_zero_based": 10,
+    "cid": 1303317,
+    "values": [
+      0.16582532451381948,
+      0.16183200597800623,
+      0.16298306772362314,
+      0.15940495734771584,
+      0.15762007189512078,
+      0.15477454588260434,
+      0.14994950711383093,
+      0.15206146733478493,
+      0.15497190204042252,
+      0.15469841006778706,
+      0.15352752787699422,
+      0.155461305660003,
+      0.15282563601258686,
+      0.15493410134045435,
+      0.15493410134045435,
+      0.15365494902234259,
+      0.15429933736824125,
+      0.1489321866856191,
+      0.14835549608727613,
+      0.13984732858644408,
+      0.1511070619233864,
+      0.14867270632549984,
+      0.14197681094293227,
+      0.14870584794974084,
+      0.1473868252868591,
+      0.14583788045368049,
+      0.1462756987326123,
+      0.14343114302525792,
+      0.1458339982472165,
+      0.14571603672705807
+    ],
+    "source": "power_dispersion_pickle_i at the commit and hash in des-widths.json; 1541 rows in the same order as the 1541 candidate IDs in reference_pops_gband."
+  }
+}
