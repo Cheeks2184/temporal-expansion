@@ -194,3 +194,5 @@ Run `python3 -m experiments.lensing_transfer /absolute/path/to/class` with the s
 For the [ACT expected-separation test](research/116-act-lensing-reach.md), extract the two members listed in the [ACT manifest](data/act-lensing-resolution.json). In the pinned NumPy environment, run `python -m experiments.act_resolution /absolute/path/to/class /path/to/v1.2`, pointing the last argument at the directory containing both files.
 
 For the [Everpresent Λ ensemble](research/117-everpresent-ensemble.md), run `OPENBLAS_NUM_THREADS=1 uv run --no-project --with numpy==2.5.5 --with scipy==1.18.1 python -m experiments.everpresent_log --score`. Compile `c++ -O3 -std=c++17 experiments/everpresent_uniform.cpp -o /tmp/ep-uniform` and run `/tmp/ep-uniform 4096 1` for the separate uniform-a survival gate. Columns are label, mesh (1 coarse, 2 refined), survival and survivor H₀. Repeat with final argument 2 to double the deterministic quadrature.
+
+With the same NumPy/SciPy environment, run `python -m experiments.everpresent_transverse` and `python -m experiments.everpresent_pair` for the two measurement-transfer checks.

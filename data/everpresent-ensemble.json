@@ -76,5 +76,25 @@
       0.7607956303,
       1.2215405157
     ]
+  },
+  "finite_pair": {
+    "coarse_crash_transverse_radial_pass": [
+      2556,
+      1425,
+      115,
+      0
+    ],
+    "fine_crash_transverse_radial_pass": [
+      2770,
+      1219,
+      107,
+      0
+    ],
+    "unresolved": [
+      0,
+      0
+    ],
+    "vacuum_chi2_fixed_ruler": 10.00053344,
+    "vacuum_chi2_reprofiled": 9.97296984
   }
 }

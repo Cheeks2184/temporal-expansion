@@ -1,4 +1,4 @@
-# State of the question after note 118
+# State of the question after note 119
 
 **A prescribed relation between lapse and spatial volume can generate viable acceleration and a calculable growth history. Its origin remains undetermined.** A lapse is normally a coordinate choice. Fixing it as a function of volume *before* varying the gravitational action changes the constraint and produces an effective dark fluid. A conventional scalar with the matched action, couplings and initial data gives the same classical observables. No tested parameter independently predicts both cosmic acceleration and universal relativistic clock behavior. [Claim ledger](ledgers/claims.md) · [Original action and stable branch](research/101-lapse-fluid.md) · [Preferred-coordinate check](research/110-preferred-shift.md)
 
@@ -21,4 +21,6 @@ Exact cones on a continuous-time finite-range linear lattice restrict transport 
 
 At fixed fluctuation amplitude and physical matter density, none of 4096 unselected histories from the verified Simon implementation passed a freely ruler-profiled DESI DR2 shape test on either mesh. The separate uniform-scale-factor calculation missed its published survival benchmark and received no DESI classification. [Computation and scope](research/117-everpresent-ensemble.md)
 
-**Next question.** Transverse distances alone leave 2.6–2.8% of the fixed ensemble within the ceiling. Does a single finite radial pair reproduce those surviving distances? [Exact transverse relaxation](research/118-transverse-rescue.md) The full primary CMB likelihood remains a distinct test of the lapse fluid. [Frontier](ROADMAP.md)
+Transverse distances alone admit 115 and 107 possible rescues. Giving each history one finite acoustic ruler and integrating the exact redshift separation rules out all of them under the symmetric-pair assumption. A physical survey transfer still needs tracer-specific clustering and estimator weights. [Transverse relaxation](research/118-transverse-rescue.md) · [Finite ruler](research/119-finite-radial-pair.md)
+
+**Next question.** Does the lapse fluid retain its six-unit improvement when primary CMB TT/TE/EE replaces the distance compression in the joint fit? The [registered comparison](predictions/primary-planck.md) begins with three published likelihood controls. [Frontier](ROADMAP.md)
