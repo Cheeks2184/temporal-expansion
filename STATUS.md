@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Annual clock transfer.** Berkeley dysprosium and NIST Al/Hg allow both the historical PTB alpha-only prediction and zero annual coupling. A later, overlapping PTB calibration changes the predicted sign. [Signed transfers and archive replay](research/45-annual-clock-transfer.md)
+
 **Lattice energy.** An internal viscous load receives positive work at every distance by every positive time. At the calibrated horizon nine cells exceed the finite threshold. [Heat balance and local readings](research/44-lattice-energy.md)
 
 **Individual past light rays.** Even a ray whose transverse tide vanishes cannot cross an open twice-differentiable material boundary if arbitrarily nearby rays have nonconvergent focusing. [Exceptional directions and crossing proof](research/43-exceptional-rays.md)

@@ -1,0 +1,29 @@
+{
+  "scope": "Factual published annual-amplitude summaries. Underlying articles and figures are not redistributed. PTB campaign tables and license are in ptb-2021.json.",
+  "perihelion_mjd": 58121.2326388889,
+  "phase_source": "US Naval Observatory, 2018 Jan 3 05:35 UTC, https://aa.usno.navy.mil/api/seasons?year=2018",
+  "period_days": 365.259636,
+  "fractional_potential_semiamplitude": 1.65e-10,
+  "PTB_reference": "https://arxiv.org/pdf/2010.06620v2, p. 4, perihelion-positive convention",
+  "external": [
+    {
+      "clock": "Al/Hg",
+      "newtonian_coupling": -5.4e-8,
+      "standard_error": 5.1e-8,
+      "source": "https://arxiv.org/pdf/0806.4317v2, Eq. 3; Barrow and Shaw fit five groups of Rosenband optical ratios",
+      "units": "dimensionless d ln alpha / d(U/c^2), U=-GM/r"
+    },
+    {
+      "clock": "Dy",
+      "newtonian_coupling": -5.5e-7,
+      "standard_error": 5.2e-7,
+      "source": "https://arxiv.org/pdf/1304.6940v1, Eq. 6; Leefer et al. fit opposite signed radio-frequency shifts in two isotopes",
+      "units": "dimensionless d ln alpha / d(U/c^2), U=-GM/r"
+    }
+  ],
+  "extended_PTB": {
+    "perihelion_positive_coupling": -2.4e-9,
+    "standard_error": 3.0e-9,
+    "source": "https://doi.org/10.1103/PhysRevLett.130.253001, Supplemental Material section I Eq. 2; expanded series through 2022 includes the earlier observations"
+  }
+}

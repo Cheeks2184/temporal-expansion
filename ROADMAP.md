@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does a fixed annual solar-potential coupling trained on Yb⁺ transfer with the predicted sign and magnitude to independent Al/Hg and dysprosium measurements? Verify potential conventions, comparison epochs and available covariance.
+**Next bounded question.** What does one burst with multiple detected energies identify about dispersive propagation if its emission duration and individual event energies are only bounded? Use the original Kamiokande-II SN1987A table, a massless baseline and explicit emission and membership controls.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

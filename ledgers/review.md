@@ -192,3 +192,7 @@ Astra 6.2 high independently derived the screen tensor, classified its zero dire
 ## Integrated and dissipative detectors · 8 December 2026
 
 Two independent Astra 6.2 high cells checked the conservative integral and the loaded dashpot, respectively. The first used an independent polynomial integration and identified that a source-off error alone gives no bound with the source present. The second used Fourier modes and quadrature, independently checked an infinite-chain rational recurrence, and flagged the initial energy on the neighboring bonds and the need to retain locally converted work. Its total heat at x=1 was 0.216815 in initial-energy units. The lead checked the mechanical balance, Bloch polynomial, earliest paths and source-minus-control uncertainty, and integrated the exact polynomials. Accept B11 for the specified synthetic instruments.
+
+## Annual solar clock transfer · 8 December 2026
+
+Sol 6.2 high independently replayed all 11 optical and 82 microwave campaigns, found the Al/Hg reanalysis and identified the overlapping PTB update. Astra 6.2 high checked both external signs against the authors’ definitions, the dysprosium isotope response, the weaker systematic verification of three NIST groups and the 2023 supplement. The lead profiled extra phase and fountain terms, checked the primary equations and repeated both transfers under each PTB calibration. Accept C21 only for the declared source, atomic sensitivities and covariance assumptions.

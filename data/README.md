@@ -98,3 +98,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Exceptional material rays.** The [dimensionless replay](../experiments/exceptional_ray.py) uses the synthetic oscillatory law of D17 with zero charge, ε=0.3 and shear eigenvalues ±0.7,0. Its finite quadrature checks the analytic coefficients. No observed density or tidal data enter.
 
 **Local energy measurements.** The [energy replay](../experiments/lattice_energy.py) uses synthetic dimensionless initial conditions, index-space integer recurrences and rational time integrals. Absolute thresholds are design choices. No observed heat data enter.
+
+**Annual solar transfer.** The [source manifest](annual-clocks.json) records the phase, period, signed potential coefficients, reported errors and overlapping PTB update. The two [PTB tables](ptb-2021.json) are used under CC BY 4.0. External reductions are factual published summaries with no redistribution of article figures or tables.
