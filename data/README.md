@@ -220,3 +220,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **PR4 CamSpec.** The [release and cache manifest](../reviews/2026-12-08-primary-fit/npipe-foreground-profile.md) records the archive, fixture, reference spectra and derived inverse hashes, likelihood version, nuisance settings and native scores. Raw collaboration products are obtained from the linked upstream release. The project distributes its calculations.
 
 **PR4 temperature contrast.** The [release manifest and numerical outputs](pr4-temperature-null.json) record the two registered diagnostics and the foreground parameters at three project search points. Raw spectra and covariance remain in the external release. The replay verifies all three extracted members against the pinned archive before forming the projected covariance.
+
+**PR4 precision.** The [physical-coordinate controls](pr4-precision.json) record all six likelihood blocks with identical nuisance settings at neighboring vacuum points, together with grouped spectrum-precision runs. These are numerical solver tests on the same release, selected retrospectively from a nonfinal optimization point.
