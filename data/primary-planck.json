@@ -2,12 +2,46 @@
   "product": "Planck Collaboration PR3 high-l Plik_lite v22 TTTEEE + Commander TT + SimAll EE, as repacked by CobayaSampler (v1, abcbf96ae4a88f966f572b4209ef45d35098c4b4).",
   "archive_root": "https://github.com/CobayaSampler/planck_native_data/releases/download/v1/",
   "archives": {
-    "plik_lite_2018_AL.zip": [1546224, "06304103221bc692e280fb4ac92b9834fd3f6e2e27a7926fed71aadfabc08fe7"],
-    "planck_2018_lowT.zip": [5523441, "ca6310b737c314131e45144be85cfa0e526401e6f49592c79fcc799a43659e6d"],
-    "planck_2018_lowE.zip": [841455, "7537a97805952b862198b4319bf2dbc286200b945631f96583f254fd42a4183c"]
+    "plik_lite_2018_AL.zip": [
+      1546224,
+      "06304103221bc692e280fb4ac92b9834fd3f6e2e27a7926fed71aadfabc08fe7"
+    ],
+    "planck_2018_lowT.zip": [
+      5523441,
+      "ca6310b737c314131e45144be85cfa0e526401e6f49592c79fcc799a43659e6d"
+    ],
+    "planck_2018_lowE.zip": [
+      841455,
+      "7537a97805952b862198b4319bf2dbc286200b945631f96583f254fd42a4183c"
+    ]
   },
   "rights": "ESA Planck science archive terms CC BY-NC 3.0 IGO; native-data repack declares no separate license. External cache only. https://www.cosmos.esa.int/web/esdc/terms-and-conditions",
   "reference": "https://github.com/CobayaSampler/cobaya/blob/v3.6.2/tests/test_cosmo_planck_2018.py",
   "likelihood_paper": "https://doi.org/10.1051/0004-6361/201936386",
-  "target_components": [584.64, 23.25, 396.05]
+  "target_components": [
+    584.64,
+    23.25,
+    396.05
+  ],
+  "vacuum_transfer": {
+    "protocol": "predictions/primary-theory-transfer.md",
+    "class_h0_km_s_mpc": 67.308427401046,
+    "class_version": "3.3.4",
+    "camb_version": "1.6.6",
+    "diagnostics": "research/122-primary-transfer.md",
+    "replay": "experiments.primary_transfer"
+  },
+  "halo_transfer": {
+    "protocol": "predictions/primary-halo-history.md",
+    "base_source": "data/class-growth.json",
+    "extra_patch": "experiments/class-v3.3.4-halo-history.patch",
+    "sha256": "b1b86baeef07ca11a82c93c3a949f8355d0ec9bdde2c453fcc94b41524ac9865",
+    "squared_high_band_changes": {
+      "vacuum": 0,
+      "cpl": 0,
+      "lapse": 5.914608242886875e-06,
+      "linear_vs_legacy_lapse": 0.11202831440363344,
+      "linear_vs_corrected_lapse": 0.11361649164245614
+    }
+  }
 }

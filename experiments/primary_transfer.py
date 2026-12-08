@@ -12,11 +12,11 @@ GAIN = 1.00044
 
 
 def vacuum_inputs():
-    # Cobaya v3.6.2 control: theta_MC fixes this H0 in CAMB 1.6.6.
+    # Direct CAMB 1.6.6 replay of the Cobaya control at the sampled theta_MC.
     # Match the relativistic density and the measured present neutrino density.
     neff_massive = 3.044 / 3
     return {
-        "H0": 67.30812009034535, "omega_b": .022383, "omega_cdm": .12011,
+        "H0": 67.308427401046, "omega_b": .022383, "omega_cdm": .12011,
         "N_ncdm": 1, "omega_ncdm": .000644866570625114,
         "T_ncdm": (4/11)**(1/3)*neff_massive**.25, "N_ur": 3.044-neff_massive,
         "T_cmb": 2.7255, "tau_reio": .0543, "YHe": .24540053575933432,
@@ -31,12 +31,17 @@ def vacuum_inputs():
 def lensed_spectra(binary, inputs, *, unlensed=False):
     with TemporaryDirectory(prefix="temporal-primary-") as scratch:
         run_class(binary, scratch, dict(inputs, root=Path(scratch)/"sky_"))
-        path, = Path(scratch).glob("*cl.dat" if unlensed else "*cl_lensed.dat")
-        ell, tt, ee, _, te = np.loadtxt(path, usecols=range(5)).T
-        if not np.array_equal(ell[:2507], np.arange(2, 2509)):
-            raise ValueError("Incomplete CLASS lensed multipole coverage")
-        # CAMB format writes microkelvin-squared D_ell. Insert the omitted monopole and dipole.
-        return tuple(np.r_[0., 0., spectrum[:2507]] for spectrum in (tt, te, ee))
+        return read_spectra(Path(scratch), unlensed)
+
+
+def read_spectra(directory, unlensed=False):
+    path, = directory.glob("*cl.dat" if unlensed else "*cl_lensed.dat")
+    ell, tt, ee, _, te = np.loadtxt(path, usecols=range(5)).T
+    if not np.array_equal(ell[:2507], np.arange(2, 2509)):
+        raise ValueError("Incomplete CLASS lensed multipole coverage")
+    # CAMB format writes microkelvin-squared D_ell. Insert the omitted monopole and dipole.
+    return tuple(np.r_[0., 0., spectrum[:2507]] for spectrum in (tt, te, ee))
+
 
 
 def diagnostics(like, reference, trial):
