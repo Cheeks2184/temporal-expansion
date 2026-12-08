@@ -54,5 +54,14 @@
       0.00012793558325280646,
       0.00014307435296716326
     ]
+  },
+  "induced_volume_fit": {
+    "type": "project inference using full released precision and DESI DR2",
+    "protocol_commit": "8245864",
+    "protocol": "predictions/induced-volume-distances.md",
+    "replay": "experiments.induced_distances",
+    "fixed_kappa": 2,
+    "gain_common_magnitude": 7.16642326,
+    "gain_separate_magnitudes": 0.22476821
   }
 }

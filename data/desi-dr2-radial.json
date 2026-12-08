@@ -35,5 +35,14 @@
       0,
       0.0102136194
     ]
-  ]
+  ],
+  "induced_matter_screen": {
+    "type": "project inference using full 13-coordinate likelihood",
+    "protocol_commit": "97a36ef",
+    "protocol": "predictions/induced-matter-bao.md",
+    "replay": "experiments.induced_matter_bao",
+    "zero_charge_dust_chi2": 60.1592761942,
+    "flat_lcdm_chi2": 10.2710410026,
+    "nominal_dof": 11
+  }
 }
