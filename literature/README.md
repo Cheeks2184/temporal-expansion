@@ -142,3 +142,5 @@ The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compar
 [Conformal history and local gravity](../research/100-conformal-history.md) distinguishes the chameleon no-go and the Lombriser–Lima minimum-modification calculation from the unrestricted chord bound. [Radial BAO](../research/99-desi-expansion.md) gives the comparison with the original DESI DR2 galaxy and forest analyses and the earlier two-tracer ruler test.
 
 [Note 108](../research/108-mixed-modes.md) applies the explicit spectator modification of Barvinsky, Kolganov and Vikman §6 and the k-essence rest-frame sound speed. [Note 107](../research/107-timescape-tracker.md) compares the published timescape null-distance integral with the December 2026 implementation using the same DESI release.
+
+[Finite-wavelength growth](../research/109-finite-growth.md) applies the Einstein and fluid equations of [Ma and Bertschinger](https://arxiv.org/abs/astro-ph/9506072) and the rest-pressure prescription examined by [Ballesteros and Lesgourgues](https://arxiv.org/abs/1004.5509) to the independently fitted logistic history. No new measurements enter.
