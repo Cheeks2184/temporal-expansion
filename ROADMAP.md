@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** On the rolling pressureful branch extending to all higher densities, is the material past boundary a curvature singularity, a regular null boundary, or a failure of the matter description? Separate affine null reach, comoving elapsed time, curvature in a freely falling frame, and extension of the coupled fields. [Past persistence](research/27-pressure-history.md)
+**Next bounded question.** Can two finite-bandwidth lattice clocks with equal rest beats stay distinguishable over one actual grid of site crossings? Bound overlap, phase winding and rest calibration for both packets, then give a concrete window or a counterexample. [Carrier baseline](research/25-lattice-beat-clock.md)
+
+The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. At and above the threshold, a bounded principal-axis Ricci contraction leaves open the extension of the metric.
 
 The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. A finite-bandwidth measurement still needs a common observation window with demonstrable overlap, phase unwrapping and sufficiently small dispersion bias.
 

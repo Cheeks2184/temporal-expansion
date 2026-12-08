@@ -66,3 +66,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **External Sr comparisons.** [Inputs and document hashes](external-clock-ratios.json) use the printed ratio and absolute standard uncertainty from Dawel v2 Eq. 2 and Hou v2 Eq. 1. They enter as separate metrology estimates at distinct dates. The PDFs remain upstream.
 
 **Pressureful history.** The [symbolic certificate](../experiments/pressure_certificate.py) uses exact integer coefficients, with no sampled grid or new astronomical data. Its observational transfer reuses the [NGC 4993 manifest](ngc4993.json).
+
+**Past material boundary.** The [numerical control](../experiments/material_past.py) uses an exact theoretical Bianchi I family. In units k=M=B=1 it checks the isotropic limit and both signs of a radiation shear. Primary regularity papers arXiv:1803.07085v2 and arXiv:2305.01676v2 have PDF SHA-256 hashes 5cc2ca609c78107f95c3633c34555a2b5433c298eff018413ecb1e699b02c84c and d833a3855d2581817e4e80756b65273c24679ec25064f9bfce7a34daee657efd. No measured past boundary enters.
