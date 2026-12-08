@@ -1,0 +1,143 @@
+{
+  "source": "Spingola et al. arXiv:1601.03591v1 Figure 5 vector error-bar origins and extents, and NRAO BC214 target scan metadata. Factual coordinates only; no article or artwork redistributed.",
+  "source_archive": "https://arxiv.org/src/1601.03591v1",
+  "archive_sha256": "c76e722038f603470051ff9438cffdbdbf984cf3c17c07fbe743ead934a4e706",
+  "member": "fig12.ps",
+  "member_sha256": "78795464557b91c789e47260ad1040f4c698797220009a56b806a7605b31741a",
+  "plot_axes": {
+    "x_mjd": [
+      [
+        729,
+        56220
+      ],
+      [
+        1905,
+        56260
+      ]
+    ],
+    "y_ratio": [
+      [
+        255,
+        2
+      ],
+      [
+        2261,
+        5
+      ]
+    ]
+  },
+  "plot_columns": [
+    "x",
+    "y",
+    "upper_length",
+    "lower_length"
+  ],
+  "plot_points": [
+    [
+      346,
+      1251,
+      5,
+      5
+    ],
+    [
+      435,
+      1291,
+      2,
+      2
+    ],
+    [
+      582,
+      1268,
+      1,
+      2
+    ],
+    [
+      670,
+      1326,
+      1,
+      1
+    ],
+    [
+      699,
+      1338,
+      2,
+      1
+    ],
+    [
+      876,
+      1185,
+      1,
+      2
+    ],
+    [
+      964,
+      1495,
+      3,
+      4
+    ],
+    [
+      1082,
+      1200,
+      2,
+      2
+    ],
+    [
+      1199,
+      1239,
+      3,
+      2
+    ],
+    [
+      1288,
+      1133,
+      3,
+      2
+    ],
+    [
+      1435,
+      1308,
+      3,
+      2
+    ],
+    [
+      1582,
+      1467,
+      2,
+      1
+    ],
+    [
+      1817,
+      1471,
+      3,
+      2
+    ],
+    [
+      1876,
+      1432,
+      2,
+      2
+    ],
+    [
+      2052,
+      1396,
+      2,
+      2
+    ],
+    [
+      2170,
+      1380,
+      2,
+      2
+    ]
+  ],
+  "tap_service": "https://data-query.nrao.edu/tap/sync",
+  "tap_params": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT obs_publisher_did, MIN(t_min) AS first_mjd, MAX(t_max) AS last_mjd, MIN(freq_min) AS min_hz, MAX(freq_max) AS max_hz, COUNT(*) AS n FROM tap_schema.obscore WHERE project_code LIKE 'BC214%' AND 1=CONTAINS(POINT('ICRS',s_ra,s_dec),CIRCLE('ICRS',35.273,35.937,0.01)) AND freq_min>2e10 AND t_min>56188 AND t_max<56260 GROUP BY obs_publisher_did ORDER BY first_mjd"
+  },
+  "tap_retrieved_utc": "2026-12-08",
+  "tap_response_sha256": "f687488bbd77acfd9a4e3f8f6cb157e67998b13007c8c30330687a9e2c6afdb2",
+  "use": "Public archive metadata snapshot and factual quantities from the paper; no visibility or licensed image products redistributed. t_min/t_max enclose target scan records, not exposure weights. Duplicate products grouped within project segment."
+}

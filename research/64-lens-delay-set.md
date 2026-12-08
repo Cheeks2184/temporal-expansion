@@ -8,7 +8,7 @@
 | Second | 10.420440031 | 36.732009589 |
 | Third | 37.267990411 | Unbounded |
 
-All finite endpoints are included. The gaps describe the inverse problem for exact central values at the stipulated rate. Within the separate reported error boxes every delay admits a constant source. The figure shows the measured flux ratios above and this conditional feasible set below. The source paper does not supply paired ratio error bars.
+All finite endpoints are included. The gaps describe the inverse problem for exact central values at the stipulated rate. Within the separate reported error boxes every delay admits a constant source. The figure shows the measured flux ratios above and this conditional feasible set below. Table 1 supplies separate flux errors. Figure 5 displays paired ratio error bars on a light curve whose central values differ materially at five epochs. [Published product audit](67-bc214-products.md)
 
 ![Sixteen measured ratios and the three compatible delay ranges](lens-delay-set.png)
 

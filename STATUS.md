@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Two published radio light curves disagree.** Five of sixteen B0218+357 flux ratios differ materially between the table and the plotted light curve. Even after averaging over archive scan windows, the plot admits a slower source than the table requires. Both trial delays still fit each point-date reduction. [Source comparison and finite-exposure test](research/67-bc214-products.md)
+
 **Finite sampling of light returns.** Even exact returns on a roughly uniform schedule can hide acceleration of order h^(4/5) for duration and h^(3/4) for frequency, where h is the spacing in log proper time. These are sharp worst-schedule rates in the anchored experiment. [Construction and calibration](research/66-winding-cadence.md)
 
 **A sharp observing window for acceleration.** Continuous coverage of two winding paths needs a conformal width equal to the sum of their lengths to guarantee the primitive precision rates. Below that width, even exact return times and redshifts can conceal a different acceleration at the marked event. [Finite-window proof and counterexample](research/65-winding-slab.md)

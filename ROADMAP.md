@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Audit the observation dates and frequency setup of the sixteen BC214 radio flux pairs against NRAO target scans before transferring their published point-date delay set. If dates differ, compare the binding paired-epoch source-rate constraint under explicit alternatives. Keep the printed-date analysis reproducible. A separate mathematical target is whether deliberate orbit-aligned launches improve the [worst-schedule cadence rate](research/66-winding-cadence.md).
+**Next bounded question.** Replace the externally timed lattice swaps with an autonomous Hamiltonian bounded below, including its controller. Can a fixed distant detector have exactly zero click probability throughout an earlier interval and a positive probability later? Seek a quantitative bound under a total mean-energy budget and distinguish raw clicks from source-induced signalling. [Driven baseline](research/57-driven-front.md). For the [radio discrepancy](research/67-bc214-products.md), discriminating evidence would be a joint aperture remeasurement of BC214M/N or the authors’ numerical reductions with exposure weights.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

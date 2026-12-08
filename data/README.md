@@ -142,3 +142,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Finite-slab clock control.** The [legal-word and bump replay](../experiments/winding_slab.py) uses synthetic lengths 1 and √2 and synthetic log-time coverage. No astronomical winding sample is input.
 
 **Finite-cadence winding returns.** The [staggered-grid replay](../experiments/winding_cadence.py) uses synthetic lengths, launch times, anchors and smoothness priors. All inputs are generated locally.
+
+**BC214 observation times and light curve.** The [manifest](bc214-products.json) records the primary vector member, chart registration, sixteen plotted values and cap sizes, query and SHA-256 of the [target-window CSV](bc214-target-windows.csv). The UTC envelopes cover target records in nineteen K-band files for sixteen sessions. Only factual metadata and coordinates are included. [Primary paper](https://doi.org/10.1093/mnras/stw136) · [NRAO documentation](https://science.nrao.edu/facilities/vla/archive/scripted-access-to-the-nrao-archive)
