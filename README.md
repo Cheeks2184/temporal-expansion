@@ -206,3 +206,5 @@ For notes [122](research/122-primary-transfer.md) and [123](research/123-halo-hi
 For the [D39 relative-calibration test](research/124-lowz-calibration.md), run `OPENBLAS_NUM_THREADS=1 python -m experiments.lowz_calibration /path/to/Dovekie-cache` using the same two hash-checked files as note 104.
 
 Use `python -m experiments.lowz_width /path/to/Dovekie-cache` for the [finite magnitude allowance](research/125-finite-calibration.md).
+
+For the [released calibration budget](research/126-calibration-budget.md), use `OPENBLAS_NUM_THREADS=1 python -m experiments.lowz_budget /path/to/Dovekie-cache --fetch`. The three additional hash-checked products occupy about 12.5 MB. Omit `--fetch` to replay offline.

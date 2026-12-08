@@ -12,9 +12,9 @@ from scipy.linalg import cholesky
 from experiments.mixed_bao import DATA, MODELS, DistanceFit, hubble_distance
 
 
-def verify_inputs(directory, fetch):
+def verify_inputs(directory, fetch, group="inputs"):
     manifest = json.loads((DATA / "des-dovekie.json").read_text())
-    for name, (digest, size) in manifest["inputs"].items():
+    for name, (digest, size) in manifest[group].items():
         path = directory / name
         if fetch and not path.exists():
             with urlopen(manifest["raw_base"] + name, timeout=30) as response:
@@ -24,8 +24,18 @@ def verify_inputs(directory, fetch):
         if len(raw) != size or sha256(raw).hexdigest() != digest:
             raise ValueError(f"release mismatch for {name}")
         if not path.exists():
-            directory.mkdir(parents=True, exist_ok=True)
+            path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(raw)
+
+
+def read_precision(path, count):
+    with np.load(path) as packed:
+        n = packed["nsn"].item()
+        if n != count or n != 1820:
+            raise ValueError("Unexpected DES-Dovekie row count")
+        precision = np.zeros((n, n))
+        precision[np.triu_indices(n)] = packed["cov"]
+    return precision + np.triu(precision, 1).T
 
 
 class SupernovaFit:
@@ -36,12 +46,7 @@ class SupernovaFit:
         z, helio, mu = [table[:, rows[0].index(name)].astype(float) for name in ("zHD", "zHEL", "MU")]
         if not np.all(z > 0):
             raise ValueError("redshift cut requires covariance marginalization")
-        with np.load(directory / "STAT+SYS.npz") as packed:
-            n = packed["nsn"].item()
-            assert len(z) == n == 1820
-            precision = np.zeros((n, n))
-            precision[np.triu_indices(n)] = packed["cov"]
-        precision += np.triu(precision, 1).T
+        precision = read_precision(directory / "STAT+SYS.npz", len(z))
         cholesky(precision)  # Check positivity once while retaining the precision for evaluation.
         self.z = z
         self.precision = precision

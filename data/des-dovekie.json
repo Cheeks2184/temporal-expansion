@@ -24,5 +24,35 @@
     ],
     "offset_error_mag_conditional": 0.01196136919282919,
     "replay": "experiments.lowz_calibration"
+  },
+  "calibration_budget_inputs": {
+    "STATONLY.npz": [
+      "ba596d4f035530e53bf5bf2c24359e2dc00ef6449661a30c83bdbe50ae26f6b2",
+      19366
+    ],
+    "SingleSYS_CovMatrix/CALSPEC.npz": [
+      "1b02810041724665462f5482a7d3560a471669424696fb5f27736ef02db84999",
+      6257566
+    ],
+    "SingleSYS_CovMatrix/CAL_SALT3.npz": [
+      "dd26f9003b9402b57543cae7c291452ef259a437a8a6f13dc1a4e64ea4cc803d",
+      6242310
+    ]
+  },
+  "calibration_budget": {
+    "registration": "predictions/dovekie-calibration-budget.md",
+    "replay": "experiments.lowz_budget",
+    "order": [
+      "stat",
+      "CALSPEC",
+      "CAL_SALT3",
+      "total"
+    ],
+    "fixed_contrast_variance_mag2": [
+      0.00010653406963395143,
+      0.00010655996245038438,
+      0.00012793558325280646,
+      0.00014307435296716326
+    ]
   }
 }
