@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Calibrated circumference.** A stable single barotropic fluid in flat GR cannot reproduce both the duration and circumference of a coasting light return. For a redshift factor of two and the coasting duration, the sharp minimum circumference exceeds coasting by 0.44%. Canonical scalar histories can match both measurements exactly while having opposite emission acceleration. [Sharp band and scalar control](research/24-calibrated-circumference.md)
+
 **Trapped-ion test.** A 2014 calcium clock experiment tests a combination of spatial photon and electron anisotropies reconstructed from the 2007 cavities. The difference is 0.24–0.36 standard errors when campaign errors are independent, allowing every Perth component correlation compatible with the published marginal errors. [Covariance and clock transfer](research/23-calcium-projection.md)
 
 **Rotating cavities.** Rotating fused-silica and sapphire resonators distinguish two spatial anisotropy coefficients under the published material calibration. The later 2012–13 sapphire comparison differs from the earlier prediction by 1.26 standard errors for independent campaigns. The same sapphire response enters both epochs. [Measurements and covariance](research/22-rotating-resonators.md)

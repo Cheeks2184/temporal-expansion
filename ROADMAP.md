@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** At a fixed return redshift and calibrated coasting duration, can a stable causal barotropic fluid match the coasting physical circumference as well? Seek sharp extremal histories and a scalar-field control with the same two observations. [One-return integrals](research/20-return-interval.md)
+**Next bounded question.** Do two gapped lattice modes prepared at the same group velocity supply a moving beat clock with a universal dilation law when their continuum gradient speeds agree? Derive the observable at the packet center and on sampled lattice sites, distinguish the two momentum branches, and compare the finite-spacing answer with the continuum limit before using any beam data. [Existing lattice model](research/02-causal-propagation.md) · [Sonically constructed clocks](https://doi.org/10.1007/s10701-017-0109-0)
+
+The [calibrated circumference](research/24-calibrated-circumference.md) distinguishes causal barotropic stress from some canonical scalars for exact coasting returns. A real transfer requires an identified path, independent ruler, expansion calibration and joint errors.
 
 
 The [positive-pressure calculation](research/21-fluid-cones.md) establishes the local speed gap, including a fixed-fluid four-mode sharpness family. Whether acceleration at one epoch persists over a finite-redshift path in a pressureful fluid remains open.

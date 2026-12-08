@@ -30,6 +30,7 @@ python3 -m experiments.calcium_projection
 python3 -m experiments.winding_clocks
 python3 -m experiments.winding_stability
 python3 -m experiments.return_interval
+python3 -m experiments.calibrated_circumference
 ```
 
 The first clock experiment fits all 11 frequency-ratio campaigns, checks sensitivity to a correlated calibration error and measures the influence of each campaign. The second compares the inferred constant alpha drift with an earlier experiment at a different laboratory. The propagation command reproduces the nearby-source gravitational-wave timing calculation and checks the leading lattice response. To re-download PTB's release into memory and compare its SHA-256 digest, run `python3 -m experiments.ptb_clock --verify-upstream`.
@@ -68,3 +69,5 @@ The same Dust module verifies the polynomial inequality behind the sharp lower b
 Regenerate the lithium calibration comparison with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.beam_clock_figure`. Its calibration choices use the same stored-ion beam frequencies.
 
 Regenerate the winding-clock stability figure with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.winding_figure`.
+
+The [circumference band](research/24-calibrated-circumference.md) can be plotted with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.circumference_figure`.
