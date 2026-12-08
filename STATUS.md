@@ -2,7 +2,7 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
-**Latest result.** Gravitating dust permits material acceleration with the two signal speeds arbitrarily close at one instant. On the flat, constant-disformal, potential-free solutions, acceleration at reception forces an accelerating past. For GW170817 and its host, the predicted upper angular distance conflicts with the electromagnetic distance under the stated source-lag, redshift and stellar-calibration assumptions. [Dust dynamics and exact distance test](research/12-gravitating-dust.md)
+**Latest result.** In the flat, potential-free, constant-disformal dust model, material acceleration at even one instant forces the fastest of the scalar, tensor and photon waves to exceed the slowest by a factor greater than 2/√3 (about 1.155). The limit is sharp. The statement concerns local characteristics and uses no scalar arrival-time measurement. [Derivation](research/15-scalar-cone.md)
 
 | Question | Result and scope |
 | --- | --- |

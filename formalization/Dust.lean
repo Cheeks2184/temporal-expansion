@@ -129,4 +129,35 @@ end PhysicalInterval
 /-- info: 'DisformalDust.interval_persists' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms interval_persists
+
+section ConeSpread
+variable [LE R] [LT R] [LawfulOrderLT R] [IsLinearOrder R] [OrderedRing R]
+
+/-- The material deceleration numerator is nonnegative whenever both
+squared tensor/photon speed and scalar kinetic coefficient are at least 3/4.
+Use scaled inequalities to avoid division and extra field assumptions. -/
+theorem cone_square {s k : R} (hs : 3 ≤ 4*s) (hs1 : s ≤ 1)
+    (hk : 3 ≤ 4*k) (hk1 : k ≤ 1) :
+    0 ≤ k*(3-k-2*s) - 3*(1-s)*(3-2*k-s) := by
+  let a := 4*(1-k)
+  let b := 4*(1-s)
+  have ha : 0 ≤ a := by dsimp [a]; grind
+  have hb : 0 ≤ b := by dsimp [b]; grind
+  have hac : 0 ≤ 1-a := by dsimp [a]; grind
+  have hbc : 0 ≤ 1-b := by dsimp [b]; grind
+  have := OrderedRing.mul_nonneg ha hbc
+  have := OrderedRing.mul_nonneg hb hac
+  have := OrderedRing.mul_nonneg ha hac
+  have := OrderedRing.mul_nonneg hb hbc
+  have hid : 16*(k*(3-k-2*s) - 3*(1-s)*(3-2*k-s)) =
+      3*(a*(1-b)) + 5*(b*(1-a)) + a*(1-a) + 3*(b*(1-b)) := by
+    dsimp [a,b]
+    grind
+  grind
+
+end ConeSpread
+
+/-- info: 'DisformalDust.cone_square' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms cone_square
 end DisformalDust
