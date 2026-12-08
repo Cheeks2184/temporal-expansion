@@ -1,0 +1,27 @@
+# Can the same metric fix the expansion law and the dark propagation speed?
+
+**D3-E, D42 and D47.** Fixing the four-volume of a metric built from the clock gradient selects one member of the previously fitted lapse family and fixes its dark scalar cone. There is a converse once two physical calibrations are specified. The decision criterion is whether either result survives an independent choice of the scalar propagation law. The comparison is classical and local. The logarithmic slope and the cone are outputs, while the volume postulate, reference fields, density and matter coupling are inputs. [Independent adversarial derivation](../reviews/2026-12-08-primary-fit/induced-cone.md)
+
+### From a volume to a wave speed
+
+Start with the [covariant constrained theory](130-covariant-family.md) on an oriented patch with an invertible reference map, future rolling clock φ=φ⁰ and X=g⁻¹(dφ,dφ)<0. Gravity and ordinary matter use g, with matter light speed one. A graph in a product metric with one flat spacelike extra coordinate has induced metric h=g+A dφ⊗dφ, A>0 constant. Use this as a geometrical motivation. Impose the separate physical premise vol(h)=b dφ⁰∧dφ¹∧dφ²∧dφ³, b>0, before varying the action. The determinant identity gives P(X)=√(1+AX)/b in the multiplier action of note 130. All lengths and times here use common reference units, so AX and bP are dimensionless. The Lorentzian branch has 1+AX>0. [Covariant action](https://arxiv.org/pdf/2011.06521v1)
+
+In reference coordinates, X=−1/N² and Z=1/(NV), with V=√γ the spatial volume per label cell, V=a³ in flat FLRW units. Equating P and Z gives
+
+    N² = A+b²/V²,      w = −b²/(AV²+b²),      ρ = C/√(AV²+b²).
+
+Hence the logistic power in w is six in a, or κ=2 in the project's parameterization. At fixed y₀=−w(1), ρ(a)/ρ(1)=[y₀+(1−y₀)a⁶]⁻¹ᐟ². Separate matter changes H through the ordinary Friedmann equation. The density is conserved in proper time and has positive enthalpy at finite V and C>0. A common change of clock units rescales N. The ratio b/√A measured against the reference volume and the physical density C/N(1) remain independent.
+
+The finite-wavelength dark principal tensor for the matched scalar K(φ)P(X) is proportional to g⁻¹+(2Pₓₓ/Pₓ)∇φ⊗∇φ. For this P the coefficient equals −A/(1+AX), exactly the inverse-metric correction for h. Thus h gives the dark scalar characteristics as well as the constrained volume. The dark rest speed satisfies cₛ²=1+AX=−w. Both kinetic and gradient signs are healthy on the finite regular branch. Minimally coupled spectator matter modifies the background H and carries its own modes. Gravitational waves and minimally coupled light still use g. At X→0 the clock ceases to be a regular coordinate at the endpoint; at 1+AX→0 the induced metric degenerates. The proof gives neither a global continuation nor a nonlinear stability theorem. [Principal scalar equation](https://arxiv.org/pdf/0708.0561v1) · [Mixed perturbations](108-mixed-modes.md)
+
+### Which calibrations are essential?
+
+Conversely, take any healthy P>0 with Pₓ≠0. Choose the representative of its acoustic cone that gives the same spatial lengths as g on clock-orthogonal slices. In the clock rest frame its volume relative to g is cₛ. Requiring this volume to equal b times the label four-form gives y=bP=cₛ. Write z=X dy/dX. The rest-speed equation becomes 2 dz/dy=1+y⁻². Integration gives dy/d ln(−X)=(y−1/y)/2+d. If the rolling interval extends to X→0⁻ with cₛ→1, its right side must vanish at y=1: a finite limit cannot have a nonzero limiting slope over an infinite logarithmic interval. Therefore d=0 and y²=1+AX. A nonconstant subluminal branch selects A>0.
+
+Both calibrations do work. At finite X, d≠0 gives other regular local solutions. Without fixing the spatial lengths, a conformal rescaling of the acoustic metric by √(bP/cₛ) fits the volume of any regular branch. Even fixing its cone to that of a constant disformal metric alone allows P=p₀+p₁√(1+AX). Its additive constant changes the pressure and the lapse at fixed charge. The constant-volume premise removes that freedom. Published results on caustic-free planar simple waves also select a DBI kinetic term under particular shift and background assumptions; they do not fix a constrained cosmological stress law. [Planar simple waves](https://arxiv.org/abs/1605.06418v1)
+
+**Empirical viability.** The background belongs to the transient generalized Chaplygin family. Its dark rest speed and couplings must be specified separately from that background. Previous fits with κ varied did not score this restricted model. [Prior transient backgrounds](https://arxiv.org/abs/astro-ph/0507717v2) · [Frozen distance comparison](../predictions/induced-volume-distances.md)
+
+**Predictive superiority.** The principle fixes κ and cₛ on the stated domain. The matched constrained action predicts the same observables. No held-out measurement enters this derivation.
+
+**Explanatory superiority.** Relative to arbitrary geometric lapse laws, the metric-volume rule derives a specific shape and links it to the dark cone. The covariant comparator recovers both with the same square-root constraint. The law's independent physical justification, the transition scale, the positive charge fixing the dark density, and the origin of universal matter coupling remain open. GR with Λ needs one vacuum scale and no rolling dark mode. No economy over that account for common clocks or acceleration has been demonstrated.
