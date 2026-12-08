@@ -380,3 +380,7 @@ Luna 6 xhigh independently verified the clean 40729fd tree with 83 documented ex
 ## Finite frequency schedule without anchors · 8 December 2026
 
 The lead derived the support-grid coordinate and slope estimates and their product in the scheduled residual. Astra 6.2 high independently challenged interpolation across the circle cut and moving a nominal launch outside the true domain. Its one-sided extrapolation and fixed interior launch margin resolve those objections. It verified both lower constructions and limited the result to strict nominal width. The lead checked the interval intersection, word lifts, acceleration normalization, and an unanchored nonlinear replay. Accept A18 as a written result at the coasting record.
+
+## Rolling scalar, force prior and the speed gap · 8 December 2026
+
+The lead derived the force inequality, positive-potential dust limit and dimensionless numerical replay. An independent Astra 6.2 high cell checked the sourced momentum and constructed a fixed stiff-fluid counterexample. A second Astra 6.2 high cell rederived both signs and the endpoint duration inequality, flagged the negative minimum of the fixed quadratic, the q₀≤2 scope of its example, and the zero sound speed in the dust sharpness family. The lead verified the Friedmann derivative along the equations of motion, and restricted the positive-potential sharpness statement to 0<q₀<1. Accept D33 as a written conditional result. The conventional logarithmic slope prior and a sustained fitted cosmology remain separate questions.

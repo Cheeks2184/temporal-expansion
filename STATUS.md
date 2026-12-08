@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Rolling scalar potential.** A bound on the potential force relative to Hubble damping gives a sharp minimum spread among the tensor, photon and scalar speeds during material acceleration with Einstein deceleration. Removing that force bound permits the speeds to approach coincidence at an instant. Sustaining the acceleration for a fixed number of e-folds forces a metric speed gap at one endpoint. [Derivation and two limiting families](research/90-rolling-potential.md)
+
 **Finite light returns without a timed anchor.** On a launch window with a strict width margin, N deliberately scheduled frequency reports determine acceleration at coasting to sharp order max(N⁻¹, δ¹⁄⁴) at log-redshift tolerance δ. [Unknown launch-coordinate correction and matching examples](research/89-unanchored-schedule.md)
 
 **One supernova reference stack under two binning rules.** On 1,404 DES epochs, 98.4% of strict changes in time ordering cross observer bands. The minimum-scatter grid point moves from 0.966 with equal-count bins to the search boundary of 2.0 with 30 equal-time bins. [Passbands and matched-epoch controls](research/88-des-stack-dispersion.md)
