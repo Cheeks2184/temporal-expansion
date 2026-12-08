@@ -31,3 +31,5 @@ The initial investigation established two obstructions and tested two ways of in
 **Proof status.** Lean now checks the positive-charge polynomial step on its physical interval. [Formal proof](formalization/Dust.lean) · [Comparison at the host imaging epoch](research/host-distance.png)
 
 **UVES blue iron pair.** The weaker of two opposite-sensitivity Fe II lines has a fixed-window flux deficit of 0.996 km/s in the released coadd. A common continuum shift of 0.824% erases it. The nominal pair response is 24.08 m/s per ppm, conditional on relative wavelength calibration and profile transfer. [Pixel replay and limitations](research/13-blue-iron.md)
+
+**Precision of the blue iron pair.** On the four published 1611 epoch grids, a known positive line of total area 1 km/s has a best-case local shift error above 70.0 m/s under the adopted Gaussian instrument profiles and independent pixel noise. That is 2.90 ppm even with a perfect reference line. The observed finite-window area cannot set this total. [Derivation and pixel replay](research/14-shift-information.md)

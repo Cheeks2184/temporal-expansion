@@ -1,0 +1,220 @@
+{
+  "source_repository": "https://github.com/kotushsrdjan/alpha_HE_0515-4414",
+  "source_commit": "d4df6d6578b4f549a999fb562eaf287a807c11b7",
+  "fit_input": {
+    "path": "UVES/right/fiducial.13",
+    "sha256": "37d9c71d9e236a91d2a25a3e0c9db1cc176e627a809632594b3a9dec1a218c23",
+    "size_bytes": 36614,
+    "git_blob_sha1": "d7d91b64a958858c20ff11e97ef94f180a96cef7",
+    "license": "CC BY 4.0 via the cited deposit"
+  },
+  "window_angstrom_center_inclusive": [
+    3465.0,
+    3466.4
+  ],
+  "sampling": "Native FITS log-linear pixel centers; selected all centers in window plus one neighboring center at either side. No resampling.",
+  "epochs": {
+    "1999_bin": {
+      "path": "UVES/he0515m4414_1999_without_naThAr_psh_sl_f_2015_05_28_bin.fits",
+      "size_bytes": 10670400,
+      "sha256": "b9f0e209e349cfdb33be6cdd7f3b6b9191f59a762db757ae4c46a511d20f9e2e",
+      "fits_header": {
+        "NAXIS1": "147718",
+        "NAXIS2": "9",
+        "CRVAL1": "3.48326651992278",
+        "CD1_1": "3.62161104717198E-06",
+        "CRPIX1": "1",
+        "DATE": "2015-05-28T06:58:45",
+        "UP_WLSRT": "3042.75174332819",
+        "UP_WLEND": "10428.9368807655",
+        "UP_DISP": "2.5"
+      },
+      "target_center_indices_zero_based_inclusive": [
+        15584,
+        15631
+      ],
+      "stored_center_indices_zero_based_inclusive": [
+        15583,
+        15632
+      ],
+      "stored_rows": {
+        "1": "normalized flux",
+        "2": "normalized marginal error",
+        "5": "status",
+        "6": "contributors before clipping",
+        "7": "contributors after clipping"
+      },
+      "status_counts_in_stored_window": {
+        "1.0": 50
+      },
+      "native_center_step_angstrom_near_3465": 0.028894912962641683,
+      "geometric_pixel_edge_range_angstrom": [
+        3464.976344892274,
+        3466.4213797277466
+      ],
+      "header_declared_data_bytes": 10635696,
+      "file_bytes_after_header": 10664640,
+      "header_row_stride_bytes": 1181744,
+      "status_semantics": "FITS header says 1=valid and negative integers=clipped; raw values retained.",
+      "git_blob_sha1": "21af84a501f227022508240054b68ea03dd2c04a",
+      "published_feii_1611_instrumental_fwhm_km_s": 5.263,
+      "fiducial_vsig_km_s": 2.235,
+      "vsig_interpretation": "Gaussian sigma; 2*sqrt(2*ln(2))*vsig agrees with the paper Table 2 FWHM to rounding."
+    },
+    "2000": {
+      "path": "UVES/he0515m4414_2000_without_naThAr_psh_sl_f_2015_05_28.fits",
+      "size_bytes": 20488320,
+      "sha256": "7fc28328f12b96b3cf0e7a98717dc33a321906f631b9ad5409fcf245dcd84279",
+      "fits_header": {
+        "NAXIS1": "284072",
+        "NAXIS2": "9",
+        "CRVAL1": "3.48326565073801",
+        "CD1_1": "1.88324151360398E-06",
+        "CRPIX1": "1",
+        "DATE": "2015-05-28T23:11:51",
+        "UP_WLSRT": "3042.74565365648",
+        "UP_WLEND": "10428.9347620803",
+        "UP_DISP": "1.3"
+      },
+      "target_center_indices_zero_based_inclusive": [
+        29969,
+        30061
+      ],
+      "stored_center_indices_zero_based_inclusive": [
+        29968,
+        30062
+      ],
+      "stored_rows": {
+        "1": "normalized flux",
+        "2": "normalized marginal error",
+        "5": "status",
+        "6": "contributors before clipping",
+        "7": "contributors after clipping"
+      },
+      "status_counts_in_stored_window": {
+        "1.0": 95
+      },
+      "native_center_step_angstrom_near_3465": 0.015025373683783982,
+      "geometric_pixel_edge_range_angstrom": [
+        3464.9876481661863,
+        3466.415346526991
+      ],
+      "header_declared_data_bytes": 20453184,
+      "file_bytes_after_header": 20482560,
+      "header_row_stride_bytes": 2272576,
+      "status_semantics": "FITS header says 1=valid and negative integers=clipped; raw values retained.",
+      "git_blob_sha1": "c5b13449f5041d53185a915c073d3afa48f70e54",
+      "published_feii_1611_instrumental_fwhm_km_s": 4.728,
+      "fiducial_vsig_km_s": 2.008,
+      "vsig_interpretation": "Gaussian sigma; 2*sqrt(2*ln(2))*vsig agrees with the paper Table 2 FWHM to rounding."
+    },
+    "2003_2007": {
+      "path": "UVES/he0515m4414_0307_without_naThAr_psh_sl_f_2015_05_28.fits",
+      "size_bytes": 20488320,
+      "sha256": "98ce61d80e3221c5333545f9d45c425e60c5775cb67a1dd07b5e54764e97e444",
+      "fits_header": {
+        "NAXIS1": "284072",
+        "NAXIS2": "9",
+        "CRVAL1": "3.48326565073801",
+        "CD1_1": "1.88324151360398E-06",
+        "CRPIX1": "1",
+        "DATE": "2015-05-28T23:08:05",
+        "UP_WLSRT": "3042.74565365648",
+        "UP_WLEND": "10428.9347620803",
+        "UP_DISP": "1.3"
+      },
+      "target_center_indices_zero_based_inclusive": [
+        29969,
+        30061
+      ],
+      "stored_center_indices_zero_based_inclusive": [
+        29968,
+        30062
+      ],
+      "stored_rows": {
+        "1": "normalized flux",
+        "2": "normalized marginal error",
+        "5": "status",
+        "6": "contributors before clipping",
+        "7": "contributors after clipping"
+      },
+      "status_counts_in_stored_window": {
+        "1.0": 95
+      },
+      "native_center_step_angstrom_near_3465": 0.015025373683783982,
+      "geometric_pixel_edge_range_angstrom": [
+        3464.9876481661863,
+        3466.415346526991
+      ],
+      "header_declared_data_bytes": 20453184,
+      "file_bytes_after_header": 20482560,
+      "header_row_stride_bytes": 2272576,
+      "status_semantics": "FITS header says 1=valid and negative integers=clipped; raw values retained.",
+      "git_blob_sha1": "41f46a3157746626d0b1dbecb3e4f3c738fe8fb9",
+      "published_feii_1611_instrumental_fwhm_km_s": 4.361,
+      "fiducial_vsig_km_s": 1.852,
+      "vsig_interpretation": "Gaussian sigma; 2*sqrt(2*ln(2))*vsig agrees with the paper Table 2 FWHM to rounding."
+    },
+    "2008_2009": {
+      "path": "UVES/he0515m4414_0809_without_naThAr_psh_sl_f_2015_05_28.fits",
+      "size_bytes": 20488320,
+      "sha256": "568707f190d3b541695a2ed68666c4d32097b9cfdb0d055873d521d842c90855",
+      "fits_header": {
+        "NAXIS1": "284072",
+        "NAXIS2": "9",
+        "CRVAL1": "3.48326565073801",
+        "CD1_1": "1.88324151360398E-06",
+        "CRPIX1": "1",
+        "DATE": "2015-05-28T23:10:18",
+        "UP_WLSRT": "3042.74565365648",
+        "UP_WLEND": "10428.9347620803",
+        "UP_DISP": "1.3"
+      },
+      "target_center_indices_zero_based_inclusive": [
+        29969,
+        30061
+      ],
+      "stored_center_indices_zero_based_inclusive": [
+        29968,
+        30062
+      ],
+      "stored_rows": {
+        "1": "normalized flux",
+        "2": "normalized marginal error",
+        "5": "status",
+        "6": "contributors before clipping",
+        "7": "contributors after clipping"
+      },
+      "status_counts_in_stored_window": {
+        "1.0": 95
+      },
+      "native_center_step_angstrom_near_3465": 0.015025373683783982,
+      "geometric_pixel_edge_range_angstrom": [
+        3464.9876481661863,
+        3466.415346526991
+      ],
+      "header_declared_data_bytes": 20453184,
+      "file_bytes_after_header": 20482560,
+      "header_row_stride_bytes": 2272576,
+      "status_semantics": "FITS header says 1=valid and negative integers=clipped; raw values retained.",
+      "git_blob_sha1": "d3c9380f7e5e3e5ad67d52b119dd7480a127de91",
+      "published_feii_1611_instrumental_fwhm_km_s": 4.385,
+      "fiducial_vsig_km_s": 1.862,
+      "vsig_interpretation": "Gaussian sigma; 2*sqrt(2*ln(2))*vsig agrees with the paper Table 2 FWHM to rounding."
+    }
+  },
+  "license": "CC BY 4.0 (Zenodo deposit 10.5281/zenodo.51715)",
+  "references": {
+    "data_release": "https://zenodo.org/records/51715",
+    "paper": "https://doi.org/10.1093/mnras/stw2543",
+    "repository_pinned_commit": "https://github.com/kotushsrdjan/alpha_HE_0515-4414/tree/d4df6d6578b4f549a999fb562eaf287a807c11b7"
+  },
+  "limitations": [
+    "The CSV retains flux, quoted normalized marginal error, raw status, and before/after clipping contributor counts. It does not add an interpixel or cross-epoch covariance.",
+    "Status=1 for every retained pixel; negative status codes denote clipped pixels per FITS header, but none occur in these retained windows. No separate mask file is present.",
+    "fiducial.13 carries Voigt-component fit parameters and per-transition fit windows, plus vsig resolution values. It does not store a per-pixel fitted profile vector or per-pixel fit mask.",
+    "The paper reports per-transition instrumental FWHM values, derived from ThAr lines and position along the echelle orders; these are summarized above. The precise empirical LSF/profile kernel is not present as a pixel-level artifact in the selected fit input or subset."
+  ],
+  "subset_sha256": "95d248b2886e336522281e606d17e88673b0988c0998009dc04dde5bd6c1acc6",
+  "attribution": "S. M. Kotuš, M. T. Murphy and R. F. Carswell. FITS subsets converted to decimal CSV, with neighboring pixel centers retained."
+}
