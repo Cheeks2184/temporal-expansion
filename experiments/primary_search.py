@@ -54,6 +54,7 @@ def search(fit, model, initial, iterations, radius, profile_gain=True, centered=
 
     def record(iteration):
         print(json.dumps(dict(model=model,iteration=iteration,params=[info[5],*point[1:]],
+                              acoustic_input=point[0] if fit.acoustic else None,
                               blocks=blocks.tolist(),total=float(blocks.sum()),radius=radius,
                               derived=list(map(float,info)))),flush=True)
     record(0)
