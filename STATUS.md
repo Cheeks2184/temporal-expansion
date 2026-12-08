@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**How much leaks beyond the front?** The total exterior probability obeys a factorial bound in the number of unwanted hops required. In a four-step cold-atom experiment, the measured edge spin is about 0.10 compared with a minimum of 0.410 for a model with only the deliberately applied pulse errors. [Bound and experimental contrast](research/58-front-leakage.md)
+
 **An exact moving lattice front.** Alternating smooth swaps transport a localized excitation by two sites per period. An arbitrary launch phase requires a two-site allowance even at arbitrarily short elapsed times. Simultaneous nonzero hopping throughout the scalar chain restores distant tails. [Continuous drive and pulse errors](research/57-driven-front.md)
 
 **Which fastest clock?** Two stationary rings can give exactly the same readings on arbitrarily fine grids and have different curvature at their respective unique fastest points. A quantified isolation margin restores convergence at the true maximum. [Counterexample and recovery rates](research/56-competing-clocks.md)

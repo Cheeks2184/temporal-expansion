@@ -246,3 +246,7 @@ Astra 6.2 high constructed the two-peak ambiguity for both continuum redshift no
 ## Continuous dimer drive · 8 December 2026
 
 Astra 6.2 high independently derived the sharp arbitrary-phase radius, identified Romero-Isart and García-Ripoll as direct prior art and strengthened the overlap test to a Baire-category proof. It challenged zero-intercept fronts, claims for isolated overlaps and inference from an exact revival. The lead checked phase counting, the one-path edge, group-velocity square and analytic obstruction. Accept B14 under its stated hypotheses. A native Luna worker assigned GPT-6 Luna xhigh priority replayed the clean 47d604d baseline: all 52 offline experiments, 65 tests, four Lean kernel checks and SymPy 1.14.0 certificate passed. Served tier was not independently reported.
+
+## Weak unwanted bonds and cold-atom edge · 8 December 2026
+
+A separate Astra 6.2 high challenge verified the exact unitary remainder, improved the truncated exponential to a factorial bound, and constructed sharp-order and coherent accumulation controls. Sol 6.2 high identified the Xiao four-period test and the signed-spin factor of two. The lead checked the reachability of both edge-cell sites, paper equations, randomization range, plotted axis and both error bars, and replayed the addressable constructions in exact rational arithmetic. Accept B15 with the figure comparison distinct from the norm theorem. The baseline area hypothesis includes perfect preparation and measurement. The previous 321c4a3 clean archive passed 53 offline modules and 65 unit tests.

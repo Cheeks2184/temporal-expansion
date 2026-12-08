@@ -66,3 +66,5 @@ The [sharp seasonal threshold](../research/55-seasonal-slope.md) uses scalar Lip
 The [finite-grid clock result](../research/56-competing-clocks.md) combines separated maximizers and stable numerical differentiation in the calibrated optical coordinate. [van der Vaart, ch. 5](https://doi.org/10.1017/CBO9780511802256)
 
 The [smooth dimer drive](../research/57-driven-front.md) credits the optical-superlattice swap proposal and uses partitioned walks as the discrete baseline. [Romero-Isart and García-Ripoll v2](https://arxiv.org/abs/0709.3463v2) · [Gross et al. v2](https://arxiv.org/abs/0910.3675v2) · [Portugal et al. v2](https://arxiv.org/abs/1605.02774v2)
+
+The [front leakage bound](../research/58-front-leakage.md) uses an interaction-picture remainder and compares the ideal edge spin with the noisy four-period momentum-lattice experiment. [Low and Wiebe v2](https://arxiv.org/abs/1805.00675v2) · [Xiao et al. v1](https://arxiv.org/abs/2009.09643v1)

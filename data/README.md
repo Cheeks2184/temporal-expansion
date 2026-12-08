@@ -124,3 +124,5 @@ The [seasonal calibration](../experiments/seasonal_slope.py) reuses only the ele
 The [competing-clock replay](../experiments/competing_clocks.py) uses two synthetic metrics and regular finite station grids. No astronomical clock location or station calibration is assumed.
 
 **Driven-front controls.** The [exact pulse replay](../experiments/driven_front.py) uses synthetic rational rotations on the infinite line. No observed site populations or device timing enter B14.
+
+**Xiao-2020.** Published momentum-space spin contrast, Fig. 5(c), four periods and ten noisy realizations. The ±10% refers to applied mixing angles. The approximate blue bar at m=4 is a visual reading, with no digitized event list or inferred uncertainty distribution. The file [arXiv v1 PDF](https://arxiv.org/pdf/2009.09643v1) has SHA-256 35f879c2e785f8df60f6388527fedb596aa8d0cfdfc9bb50a65f114c777df5f7. Factual settings only are reproduced. No publication artwork is redistributed. [Journal version](https://doi.org/10.1140/epjd/e2020-10019-6)

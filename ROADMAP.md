@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** If the supposedly idle bonds are weak, can their integrated strength bound the total probability outside the ideal moving front? Establish the distance dependence and test coherent accumulation before interpreting a finite detector record. The [continuous drive](research/57-driven-front.md) settled the exact-support question.
+**Next bounded question.** For two known winding lengths and a bounded third derivative of the conformal clock calibration, determine the optimal acceleration precision at coasting. Distinguish two primitive returns from independently timed multiple windings. For the [leakage test](research/58-front-leakage.md), audit whether the released photonic detector counts can identify an exterior probability.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 
