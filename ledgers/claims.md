@@ -2,7 +2,7 @@
 
 Classification applies to the statement in the same row. Each source links to assumptions, calculations and counterexamples. Review dispositions are in the [review record](review.md). Relevance rates impact on the three D3 questions. Novelty records the contribution claimed here. Corollary includes applications of existing measurements or mathematics. Textbook includes standard theory and established research questions. New is provisional where a gap is recorded. These are editorial assessments informed by the independent audit, not literature priority certifications.
 
-For consequential decisions record empirical viability, predictive superiority and explanatory superiority separately under the [charter](../AGENTS.md). D39 and D40 retain their registered fit thresholds and numerical results. D3, D3-A, D3-L, D3-J and D3-E ask what the mechanism derives. Their disposition can change through an independently reviewed derivation even when every tested observable agrees with the baseline.
+For consequential decisions record empirical viability, predictive superiority and explanatory superiority separately under the [charter](../AGENTS.md). D39 and D40 retain their registered fit thresholds and numerical results. D3, D3-A, D3-L and D3-E can advance through an independently reviewed derivation even when every tested observable agrees with the baseline. D3-J retains the separate test of an independent prediction.
 
 | ID | Statement or candidate | Classification | Evidence and reopening condition | Relevance | Novelty |
 | --- | --- | --- | --- | --- | --- |
