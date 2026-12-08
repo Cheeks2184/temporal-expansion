@@ -1,4 +1,4 @@
-# State of the question after note 132
+# State of the question after note 133
 
 **A single volume constraint can fix both an accelerating dark fluid's expansion law and its wave speed. Ordinary clocks and light still require a separately supplied metric coupling.** The open explanatory question is which independent physical principle could justify that coupling, the volume calibration or the dark density scale. [Derivation and independent challenge](research/131-induced-volume.md) · [Claim ledger](ledgers/claims.md)
 
@@ -10,4 +10,4 @@
 
 **Other directions.** The tested growth and lensing measurements have little power to distinguish the fitted histories. The stochastic causal-volume ensemble failed its registered DESI shape screen. Earlier clock and propagation tests require a material or source response that the candidate specifies independently. [Growth](research/112-lrg1-resolution.md) · [Lensing](research/116-act-lensing-reach.md) · [Causal volume](research/119-finite-radial-pair.md) · [Frontier and reopening rules](ROADMAP.md)
 
-**Next discriminants.** Place material clocks on the induced metric and derive their observed expansion and tensor speed with gravity on each possible metric. The split-coupling expansion screen is [registered](predictions/induced-matter-bao.md). The independent PR4 primary-spectrum reduction has passed its [vacuum instrument check](reviews/2026-12-08-primary-fit/npipe-control.md) and still needs full candidate and foreground refits. A prospective DESI test awaits the cross-release covariance. [Five-year protocol](predictions/desi-five-year.md)
+**Next discriminants.** [Moving clocks onto the induced metric](research/133-material-volume.md) recovers classical unimodular gravity if tensors also follow it. Keeping tensors on the original metric permits acceleration from dust alone, but fails the registered DESI shape test. Test whether a symmetric four-volume action can fix a vacuum scale at unchanged gravitational strength. The independent PR4 primary-spectrum reduction has passed its [vacuum instrument check](reviews/2026-12-08-primary-fit/npipe-control.md) and still needs full candidate and foreground refits. A prospective DESI test awaits the cross-release covariance. [Five-year protocol](predictions/desi-five-year.md)

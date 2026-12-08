@@ -50,6 +50,10 @@ class DistanceFit:
     def evaluate(self, model, params):
         radial = hubble_distance(self.z, model, params)
         transverse = self.z * (hubble_distance(self.nodes, model, params) @ self.weights)
+        return self.score_distances(radial, transverse)
+
+    def score_distances(self, radial, transverse):
+        """Profile one common ruler for flat-FLRW distances in Hubble units."""
         volume = np.cbrt(self.z * radial * transverse**2)
         predictions = np.select(
             [self.kind == "DH_over_rs", self.kind == "DM_over_rs", self.kind == "DV_over_rs"],

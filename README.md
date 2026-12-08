@@ -216,3 +216,5 @@ Replay the [primary joint fit](research/127-primary-fit.md) with `OMP_NUM_THREAD
 [The stress-map algebra](formalization/Spectator.lean) checks the determinant cancellation and sound-speed identity in the [fixed-action comparison](research/129-spectator-family.md). The physical premises and local inverse argument are given in the note.
 
 Replay the fixed-shape [induced-volume distance test](research/132-induced-distances.md) with `OPENBLAS_NUM_THREADS=1 python -m experiments.induced_distances /path/to/Dovekie-cache` in the note 104 NumPy/SciPy environment.
+
+Replay the [induced-matter DESI screen](research/133-material-volume.md) with `OPENBLAS_NUM_THREADS=1 python -m experiments.induced_matter_bao` in the note 103 NumPy/SciPy environment. The two hash-checked inputs are included.

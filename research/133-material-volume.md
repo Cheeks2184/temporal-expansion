@@ -1,0 +1,26 @@
+# Can ordinary clocks share the induced metric and keep its acceleration?
+
+**B2, D3-E and D48.** Assign ordinary clocks and photons to the induced metric h=g+A dφ² of [note 131](131-induced-volume.md). Placing the Einstein action on h gives classical unimodular gravity. Keeping the Einstein action on g instead ties acceleration from pressureless matter without a vacuum charge to a large tensor–light speed difference. Its expansion history also fails the full DESI shape screen. The source action and matter-frame redshift must be rederived when changing the couplings. [Independent action derivation](../reviews/2026-12-08-primary-fit/common-metric.md)
+
+### One metric for gravity and matter
+
+On a patch with invertible labels, vol(h)=b d⁴φ. Use h and φᴬ as variables with g=h−A dφ², transforming the *entire* action and boundary data. A disappears from the Einstein and material actions. Varying the reference fields gives cof(∂φ)∂λ=0, so the multiplier λ is constant. Varying h gives M²G(h)+λh=T(h). Conversely any regular local GR solution at the chosen vacuum density admits coordinates with this volume form. Tensors and light share h, ordinary clocks measure its proper time by assumption, and the spectrum contains the two Einstein tensor polarizations and the specified matter fields. The original rolling dark mode disappears. Classical empirical and predictive equivalence to GR with the same vacuum constant holds locally. The law leaves that density free. Fixed boundary volume, global sectors and quantization require separate arguments. [Covariant unimodular action, Eqs. 2–6](https://arxiv.org/pdf/1409.3573v2)
+
+### Two metrics with a conserved material fluid
+
+Put the Einstein term on g, the matter action on h and impose the same volume equality. In a flat aligned homogeneous cell set V=a³, let N be the g-lapse, and set n²=N²−Aφ̇². Clocks measure dτ=n dt. Light uses h, while the transverse tensor principal term comes from g. In matter light units their speed ratio is R=N/n. It exceeds one for a regular timelike gradient and A>0. For a nonzero g-null vector k, h(k,k)=A[dφ(k)]²>0. A relabeling cannot remove this difference.
+
+The reduced Lagrangian before imposing the constraint is −3M²aȧ²/N+L_m−λ(Vn−bφ̇). Variation of the matter lapse gives ∂L_m/∂n=−Vρ. Varying N and taking the conserved clock momentum C gives, with Vn=bφ̇,
+
+    3M² H_g² = R(ρ+λ),       C/b = R²(ρ+λ)−ρ,
+    3M² H_h² = R(ρ+C/b),     R² = 1+A a⁶/b².
+
+Only ρ and H_h are measured in the matter rest frame here. Conservation in h gives dρ/d ln a=−3(ρ+p). When C=0, the deceleration is q_h=−1+(3/2)(R⁻²+p/ρ). For ρ>0 and p≥0, acceleration requires **R>√(3/2)**. Dust achieves acceleration in this branch. If C/b is freely positive, it can supply acceleration at R close to one and restores an independent vacuum scale. These statements concern the homogeneous background and tensor/photon characteristics. Dark scalar stability under the changed matter coupling and a time-of-flight transfer with a source model are separate questions. [Independent Hamiltonian check](../reviews/2026-12-08-primary-fit/common-metric.md)
+
+### Direct expansion test
+
+For C=0 and conserved dust, set s=R₀⁻². Then E(z)=[1+s((1+z)⁶−1)]¹ᐟ⁴ and q₀=−1+3s/2. A flat GR universe containing *only* an ordinary Chaplygin gas, p=−B/ρ, has the identical expansion: its conservation equation yields ρ²=B+D/a⁶. This gives a baseline with the same material distances and a different tensor coupling. [Original Chaplygin model](https://arxiv.org/abs/gr-qc/0103004)
+
+The [retrospective rule frozen at 97a36ef](../predictions/induced-matter-bao.md) uses all 13 DESI DR2 BAO distances with their full covariance, one positive common ruler and one shape parameter. The best accelerating split model has s=0.08427723, R₀=3.44465, ruler scale 27.23978 and **χ²=60.15928**. Flat ΛCDM gives Ωm=0.29746182, ruler scale 29.52463 and **χ²=10.27104**. Both minima are interior. The nominal 1% upper-tail threshold with 11 degrees of freedom is 24.725. The split-model upper and lower tails are 8.66×10⁻⁹ and 0.999999991; the corresponding vacuum tails are 0.506 and 0.494. Quadrature refinement and independent closed-interval searches agree. This statistic tests the released distance compression assuming a transferable comoving ruler. It is not a calibrated tail probability for the original galaxy catalog. [Pinned DESI data](../data/desi-dr2-radial.json) · [Independent direct fit and transfer challenge](../reviews/2026-12-08-primary-fit/induced-matter-bao.md) · [Replay](../experiments/induced_matter_bao.py)
+
+**Empirical viability.** The zero-charge dust branch is disfavored by this named expansion test. This verdict does not cover extra fluids, nonzero charge, or the fixed-volume model with ordinary matter on g. **Predictive superiority.** Pure Chaplygin GR ties these distances; there is no held-out win. **Explanatory superiority.** Putting all sectors on h recovers the same independent vacuum scale as GR. Splitting them permits acceleration without that scale at C=0, but loses the common cone and fails the measured expansion test. A symmetry deriving both a common metric coupling and a physical vacuum density would reopen the question.
