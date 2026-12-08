@@ -1,0 +1,7 @@
+# D40 numerical transfer of the vacuum control
+
+Base 3452c55. Before scoring new CLASS spectra, compare the published Cobaya control point from note 120 across independent Einstein–Boltzmann solvers. Use the same physical Hubble rate, helium mass fraction, sampled primordial spectrum, optical depth, temperature, neutrino sector and Planck gain. Use RECFAST and Mead 2016 dark-matter-only lensing. Repeat at increased CLASS precision. No lapse or CPL likelihood enters this control.
+
+For each solver form the vector of 613 lensed TT, TE and EE bands after the common gain. Whiten the difference with the complete released Plik covariance. Report its squared norm and the signed changes in all three likelihood components. The norm tests the prediction even if its error is orthogonal to the measured residual. Declare the control interchangeable at this point only if the norm is below 0.1 in squared units and every absolute block discrepancy is below 0.15 (the calibration budget in note 120). A failure calls for a matched-physics diagnosis, or accounting for the residual at reoptimized minima before interpreting D40. A pass certifies only this point. Keep the previously registered six-unit physical threshold and two-fit convergence requirement.
+
+Prior art compared lensed CAMB and CLASS spectra with matched recombination and noise-weighted differences. This test uses the actual PR3 band covariance and native low-multipole likelihoods. [Lesgourgues 2011](https://arxiv.org/abs/1104.2934)
