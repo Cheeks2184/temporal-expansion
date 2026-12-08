@@ -19,6 +19,7 @@ python3 -m experiments.tidal_response
 python3 -m experiments.european_tide
 python3 -m experiments.european_harmonic
 python3 -m experiments.repeated_phase
+python3 -m experiments.burst_network
 python3 -m experiments.burst_window
 python3 -m experiments.propagation
 python3 -m experiments.chain_precursor
@@ -78,7 +79,7 @@ The [clock covariance figure](research/clock-drift.png) uses the same measuremen
 With Elan installed, run the following from the repository root. The package pins Lean 4.32.1, uses its standard library and has no external Lake dependencies. The first run needs the pinned toolchain if it is not installed.
 
 ```sh
-(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust)
+(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust && lake env leanchecker Burst)
 ```
 
 [The Lean theorems](formalization/Lattice.lean) verify the signed Pascal coefficients, support and edge coefficients of all iterates on the infinite lattice. The analytic step to early-time response and the [two-sector speed calculation](research/06-common-acoustic-cone.md) are written mathematical arguments.
@@ -98,3 +99,5 @@ The pressureful acceleration history has an additional exact coefficient replay.
 For the optional optical tide figure check, take `figs/figS2_fit_grid_page1.pdf` and `figs/figS2_fit_grid_page2.pdf` from the [Hou v2 source archive](https://arxiv.org/src/2610.34250v2). Run `python3 -m experiments.tidal_figure PAGE1.pdf PAGE2.pdf` with Poppler 24.02.0. The script checks both hashes before reading the plotted windows.
 
 The [European sampling test](research/33-european-tide.md) runs offline. Supply `--verify-zip PATH` to rederive the mask from the Pizzocaro ZIP.
+
+[The burst-window proof](formalization/Burst.lean) checks the finite-interval intersection test and its ordered-pair rearrangement. The photon and neutrino propagation models, event calibration and numerical inputs are separate.

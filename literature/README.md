@@ -44,3 +44,5 @@ Frazier and Hussein analyze damped mass-in-mass dispersion. The [loaded energy c
 The [annual clock transfer](../research/45-annual-clock-transfer.md) uses the original [PTB fit](https://arxiv.org/abs/2010.06620v2), the [Al/Hg seasonal analysis](https://arxiv.org/abs/0806.4317v2), the [two-isotope Dy comparison](https://arxiv.org/abs/1304.6940v1) and the overlapping [later PTB analysis](https://doi.org/10.1103/PhysRevLett.130.253001).
 
 [Arnett and Rosner](https://doi.org/10.1103/PhysRevLett.58.1906) already tested a four-second source duration on the eight prompt Kamiokande events. [Kolb, Stebbins and Turner](https://doi.org/10.1103/PhysRevD.35.3598) examined the energy, reaction-channel and source assumptions. The [interval replay](../research/46-burst-window.md) computes an exact set conditional on hard bounds.
+
+Bionta et al. published the first IMB timing and energy estimates. Bratton et al. revised the response and angular reconstruction. The [two-clock analysis](../research/47-two-burst-clocks.md) uses both versions separately. [Original](https://doi.org/10.1103/PhysRevLett.58.1494) · [Reconstruction](https://doi.org/10.1103/PhysRevD.37.3361)

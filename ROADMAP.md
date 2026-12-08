@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Do the independent IMB event times narrow the Kamiokande-II dispersion set when both source chronology and the relative clock zero are treated as uncertain? Test shared calibration, one global deletion and exact source-window logic.
+**Next bounded question.** Can the scalar and material photon cones coincide throughout a kinetically driven cosmology? Vary the scalar kinetic action, retain a constant disformal matter metric and test acceleration, finite matter stress and the tensor cone.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Two supernova detectors.** IMB adds no precision to the one-error Kamiokande calculation with the recorded clock uncertainties. With wider energy allowances the revised IMB energies can restore a finite ceiling. [Two-clock comparison](research/47-two-burst-clocks.md)
+
 **SN1987A dispersion.** With an assumed 13-second emission interval, allowing each reconstructed energy to move by one quoted error increases the compatible dispersion ceiling sixfold. Without a source-duration bound every finite coefficient fits. [Original events and exact feasible sets](research/46-burst-window.md)
 
 **Annual clock transfer.** Berkeley dysprosium and NIST Al/Hg allow both the historical PTB alpha-only prediction and zero annual coupling. A later, overlapping PTB calibration changes the predicted sign. [Signed transfers and archive replay](research/45-annual-clock-transfer.md)

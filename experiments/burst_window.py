@@ -35,18 +35,22 @@ def feasible(events, width):
     """Exact half-line intersection. None as upper endpoint means unbounded."""
     if not events or width < 0:
         raise ValueError("Require events and a nonnegative width")
+    return intersect_half_lines((j.min_inverse_square-i.max_inverse_square,
+                                 width+j.latest-i.earliest)
+                                for i in events for j in events)
+
+
+def intersect_half_lines(constraints):
+    """Intersect k≥0 with signed slope*k≤bound inequalities."""
     lower, upper = Fraction(0), None
-    for i in events:
-        for j in events:
-            slope = j.min_inverse_square-i.max_inverse_square
-            bound = width+j.latest-i.earliest
-            if slope > 0:
-                cap = bound/slope
-                upper = cap if upper is None else min(upper, cap)
-            elif slope < 0:
-                lower = max(lower, bound/slope)
-            elif bound < 0:
-                return None
+    for slope, bound in constraints:
+        if slope > 0:
+            cap = bound/slope
+            upper = cap if upper is None else min(upper, cap)
+        elif slope < 0:
+            lower = max(lower, bound/slope)
+        elif bound < 0:
+            return None
     if upper is not None and lower > upper:
         return None
     return lower, upper
