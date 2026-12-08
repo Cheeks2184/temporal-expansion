@@ -73,17 +73,23 @@ class PrimaryPlanck:
         residual = solve_triangular(self.low_chol, transformed-self.low_mean, lower=True)
         return residual @ residual - 2*np.log(jacobian).sum()
 
+    def bandpowers(self, tt, te, ee):
+        bands = []
+        for spectrum, bins in ((tt,215),(te,199),(ee,199)):
+            for lo, hi in zip(self.starts[:bins], self.ends[:bins]):
+                bands.append(self.weight[lo:hi+1] @ spectrum[30+lo:31+hi])
+        return np.array(bands)
+
+    def whiten_bands(self, bands):
+        return solve_triangular(self.high_chol, bands, lower=True)
+
     def components(self, tt, te, ee, calibration):
         if not np.isfinite(calibration) or calibration <= 0:
             raise ValueError("calibration must be finite and positive")
         if any(len(spectrum) < limit for spectrum, limit in ((tt,2509),(te,1997),(ee,1997))):
             raise ValueError("Incomplete multipole coverage")
-        bands = []
-        for spectrum, bins in ((tt,215),(te,199),(ee,199)):
-            for lo, hi in zip(self.starts[:bins], self.ends[:bins]):
-                bands.append(self.weight[lo:hi+1] @ spectrum[30+lo:31+hi])
         cal2 = calibration**2
-        residual = solve_triangular(self.high_chol, np.array(bands)/cal2-self.high_data, lower=True)
+        residual = self.whiten_bands(self.bandpowers(tt, te, ee)/cal2-self.high_data)
         low_ee = ee[2:30]/cal2
         indices = np.floor(low_ee/.0001).astype(int)
         valid = np.all((indices >= 0) & (indices < len(self.low_ee)))
@@ -92,17 +98,21 @@ class PrimaryPlanck:
                          -2*self.low_ee[indices, np.arange(28)].sum() if valid else np.inf])
 
 
-def reference_spectra():
+def reference_spectra(*, boosted=False, linear=False, unlensed=False):
     import camb
     params = camb.CAMBparams()
     params.set_cosmology(cosmomc_theta=.01040909, ombh2=.022383, omch2=.12011,
                          tau=.0543, mnu=.06, nnu=3.044, num_massive_neutrinos=1,
                          bbn_predictor='PArthENoPE_880.2_standard.dat')
     params.InitPower.set_params(As=np.exp(3.0448)*1e-10, ns=.96605)
-    params.set_for_lmax(2508, lens_potential_accuracy=1)
+    if boosted:
+        params.set_accuracy(AccuracyBoost=1.5, lAccuracyBoost=1.5, lSampleBoost=1.5)
+    params.set_for_lmax(2508, lens_potential_accuracy=3 if boosted else 1,
+                        lens_margin=800 if boosted else 150, nonlinear=not linear)
     params.NonLinearModel.set_params(halofit_version='mead2016')
     result = camb.get_results(params)
-    tt, ee, _, te = result.get_total_cls(lmax=2508, CMB_unit='muK').T
+    get_cls = result.get_unlensed_scalar_cls if unlensed else result.get_total_cls
+    tt, ee, _, te = get_cls(lmax=2508, CMB_unit='muK').T
     return tt, te, ee
 
 

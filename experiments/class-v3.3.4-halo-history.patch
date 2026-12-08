@@ -1,0 +1,106 @@
+--- a/external/HMcode/hmcode.h
++++ b/external/HMcode/hmcode.h
+@@ -6,6 +6,7 @@
+ #define __HMCODE__
+ 
+ struct hmcode_growth {
++  struct background *background; /* Physical expansion history for a logistic fluid. */
+   double * a_table;
+   int a_size;
+   double * growth_table;
+@@ -188,6 +189,7 @@
+                      double a,
+                      double w,
+                      double wa,
++                     int use_fluid_history,
+                      double *growth
+                      );
+ 
+--- a/external/HMcode/hmcode.c
++++ b/external/HMcode/hmcode.c
+@@ -563,14 +563,14 @@
+   case hmcode_version_2020_baryonic:
+   case hmcode_version_2020_unfitted:
+     /* Dark Energy Dolag correction */
+-    class_call(hmcode_growint(ppr,pba,pfo,1./(1.+z_at_tau),-1.,0.,&g_lcdm),
++    class_call(hmcode_growint(ppr,pba,pfo,1./(1.+z_at_tau),-1.,0.,_FALSE_,&g_lcdm),
+                pfo->error_message, pfo->error_message);
+     //There are different ways to define this, but the uncommented one is the one consistent with HMcode 2020
+     /*class_call(background_w_fld(pba,1.,&w0,&dw_over_da_fld,&integral_fld),
+       pba->error_message,
+       pfo->error_message);
+ 
+-      class_call(hmcode_growint(ppr,pba,pfo,1./(1.+z_at_tau),w0,dw_over_da_fld*(-1.),&g_wcdm),
++      class_call(hmcode_growint(ppr,pba,pfo,1./(1.+z_at_tau),w0,dw_over_da_fld*(-1.),_TRUE_,&g_wcdm),
+       pfo->error_message,
+       pfo->error_message);
+       DEcorr = phw->dark_energy_correction*g_lcdm/g_wcdm;*/
+@@ -1054,10 +1054,10 @@
+                pba->error_message,
+                pfo->error_message);
+ 
+-    class_call(hmcode_growint(ppr,pba,pfo,1./(1.+pfo->z_infinity),-1.,0.,&g_lcdm),
++    class_call(hmcode_growint(ppr,pba,pfo,1./(1.+pfo->z_infinity),-1.,0.,_FALSE_,&g_lcdm),
+                pfo->error_message, pfo->error_message);
+ 
+-    class_call(hmcode_growint(ppr,pba,pfo,1./(1.+pfo->z_infinity),w0,dw_over_da_fld*(-1.),&g_wcdm),
++    class_call(hmcode_growint(ppr,pba,pfo,1./(1.+pfo->z_infinity),w0,dw_over_da_fld*(-1.),_TRUE_,&g_wcdm),
+                pfo->error_message,
+                pfo->error_message);
+ 
+@@ -1394,6 +1394,7 @@
+  * @param a      Input: scalefactor
+  * @param w0     Input: dark energy equation of state today
+  * @param wa     Input: dark energy equation of state varying with a: w=w0+(1-a)wa
++ * @param use_fluid_history Input: use the physical fluid for the model leg only
+  * @param growth Output: scale independent growth factor at a
+  * @return the error status
+  */
+@@ -1405,6 +1406,7 @@
+                    double a,
+                    double w0,
+                    double wa,
++                   int use_fluid_history,
+                    double *growth
+                    ){
+ 
+@@ -1440,7 +1442,15 @@
+       z = 1./scalefactor-1.;
+ 
+       /* This will compute Omega_m(z) for the input values of w0 and wa, to let the user compare the wCDM and LCDM cases. This is why we cannot extract Omega_m(z) fromn the background module in this place. */
+-      X_de = pow(scalefactor, -3.*(1.+w0+wa))*exp(-3.*wa*(1.-scalefactor));
++      if (use_fluid_history && pba->fluid_equation_of_state == logistic_lapse) {
++        double w, dw_da, integral;
++        class_call(background_w_fld(pba,scalefactor,&w,&dw_da,&integral),
++                   pba->error_message,pfo->error_message);
++        X_de = exp(integral);
++      }
++      else {
++        X_de = pow(scalefactor, -3.*(1.+w0+wa))*exp(-3.*wa*(1.-scalefactor));
++      }
+       Hubble2 = (pba->Omega0_m*pow((1.+z), 3.) + pba->Omega0_k*pow((1.+z), 2.) + pba->Omega0_de*X_de);
+       Omega_m = (pba->Omega0_m*pow((1.+z), 3.))/Hubble2;
+       /* Samuel brieden: TBC: check that the matching between the
+@@ -2362,6 +2372,7 @@
+   //phg->a_nu = pba->T_cmb*pow(4./11.,1./3.) /(mnu/pba->Neff)*(1.38064852e-23/1.60218e-19);
+   //phg->Omega_nu = Omega_nu_rad*(pow(1.+pow(0.3173*1./phg->a_nu,1.83),1./1.83));
+ 
++  phg->background = pba;
+   phg->Omega_w = pba->Omega0_fld;
+   phg->w0 = pba->w0_fld;
+   phg->wa = pba->wa_fld;
+@@ -2681,6 +2692,14 @@
+   double AH_norad, H2_norad;
+   double a3;
+ 
++  /* Halo formation uses both density and pressure in the no-radiation ODE. */
++  if (phg->background->has_fld && phg->background->fluid_equation_of_state == logistic_lapse) {
++    double dw_da, integral;
++    class_call(background_w_fld(phg->background,a,&w_de,&dw_da,&integral),
++               phg->background->error_message,phg->error_message);
++    X_de = exp(integral);
++  }
++
+   a3 = a*a*a;
+ 
+   if( a > phg->a_nu ){
