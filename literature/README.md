@@ -110,3 +110,5 @@ The [controlled-clock comparison](../research/77-controlled-clocks.md) uses Chou
 The [strontium frequency scan](../research/78-magic-frequency.md) compares two RF zero methods and a direct mid-infrared optical intensity measurement. [Dubé et al.](https://doi.org/10.1103/PhysRevLett.112.173002) · [Lindvall et al.](https://doi.org/10.1103/52by-28mr) · [Steinel](https://doi.org/10.7795/110.20260204)
 
 The [finite-interval continuation calculation](../research/79-quantitative-continuation.md) uses [Trefethen’s continuation analysis](https://doi.org/10.1007/s10543-020-00802-7), the [rectangle map](https://dlmf.nist.gov/19.32) and the [quasianalytic norm literature](https://arxiv.org/abs/math/0208233).
+
+The [redshift-only return design](../research/80-coordinated-frequency.md) uses bounded-type gaps on a rotation, building on [Slater](https://doi.org/10.1017/S0305004100042195) and the project’s earlier calibrated [interval reconstruction](../research/65-winding-slab.md).

@@ -334,3 +334,7 @@ Astra 6.2 high independently derived the scale invariance, located the VTT numer
 ## Finite-error continuation · 8 December 2026
 
 Astra 6.2 high independently bounded the strip extension, supplied a harmonic barrier, then checked every mixed boundary and normalization of the lead’s elliptic formula. It constructed the common-generator binomial example and checked that the qualitative critical modulus survives. The lead verified the interval maximum, energy prior, independence from n of the receiver, grid corollary and 56 high-precision numerical values. Accept B20 as written mathematics under a calibrated common budget. No assertion of optimality for physical quantum contrasts.
+
+## Frequency-only return design · 8 December 2026
+
+Astra 6.2 high independently found the paired translated-word proof and resolved the arbitrary interior cut by the gap between extreme representatives. It checked the lead’s separate true-composition proof on the lower-edge slab, highlighted its interior boundary hazard and identified the anchored joint ripple. The lead adopted the paired-word proof, checked both clock derivatives and implemented the independently solved nonlinear reception control. The multi-resolution schedule avoids needing the tolerance in advance. Accept A16 under the stated calibrated model. The number and accuracy of external anchor measurements remain experimental assumptions.

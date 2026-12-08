@@ -168,3 +168,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Strontium RF shifts.** The [two original files and optical source manifest](lindvall/README.md) distinguish the 24 frequency comparisons, seven associated fits and the independent PTB optical calibration.
 
 **Finite-time continuation.** The [dimensionless continuation replay](../experiments/continuation.py) uses no observational data. Its inputs are explicit synthetic bounds on energy, time and probability.
+
+**Designed redshift returns.** The [translated-word experiment](../experiments/coordinated_frequency.py) generates its own nonlinear calibration-preserving history and solves each return to check the finite difference. The inputs are synthetic.
