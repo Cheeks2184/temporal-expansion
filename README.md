@@ -198,3 +198,5 @@ For the [Everpresent Λ ensemble](research/117-everpresent-ensemble.md), run `OP
 With the same NumPy/SciPy environment, run `python -m experiments.everpresent_transverse` and `python -m experiments.everpresent_pair` for the two measurement-transfer checks.
 
 For the three-component [primary Planck reference](research/120-primary-calibration.md), run `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project --with camb==1.6.6 --with numpy==2.5.5 --with scipy==1.18.1 python -m experiments.primary_planck /tmp/te-planck-primary --fetch`. The first retrieval is 7.9 MB. Omit `--fetch` for offline replay.
+
+For the [CMB scalar matching response](research/121-primary-entropy.md), use the doubly patched CLASS 3.3.4 binary from [the growth manifest](data/class-growth.json) and run `OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 python3 -m experiments.primary_entropy /absolute/path/to/class` with NumPy installed. The module runs twelve finite-band angular calculations.
