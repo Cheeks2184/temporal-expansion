@@ -180,3 +180,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Exponential-budget receiver.** The [rectangle-edge quadrature](../experiments/exponential_receiver.py) uses specified synthetic times and precision. A finite sampled frequency maximum checks the estimated decay. The uniform bound follows from the proof.
 
 **Anchor-free return experiment.** The [clock offset and ripple replay](../experiments/unanchored_returns.py) uses prescribed synthetic path lengths, unit reference time and a bounded conformal-rate derivative.
+
+**DES reference clocks.** [Release manifest and sufficient statistics](des-widths.json) pin twelve width and flux-scatter products at the analysis commit. Download those named files into one directory and run python3 -m experiments.des_widths --verify-dir DIR to reconstruct all recorded aggregates.

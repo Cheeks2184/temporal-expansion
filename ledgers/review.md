@@ -362,3 +362,7 @@ Astra 6.2 high constructed both Green-potential products and the simpler reflect
 ## Unanchored light returns · 8 December 2026
 
 Astra 6.2 high derived the exact width threshold and common affine offset, and proposed the short-window extension. An independent Astra 6.2 high review required an open collar for gluing, distinguished true and nominal widths, and verified the continuous δ¹⁄⁴ law with the rotation argument. The lead checked the scale acceleration identity, both endpoints, and supplied a sign-definite conformal-rate ripple keeping the true width above the threshold. Accept A17 for the predeclared launch and extended-listening experiment. Its implicit rotation does not prescribe a finite launch schedule in measured proper time.
+
+## Supernova reference-clock dependence · 8 December 2026
+
+Sol 6.2 high independently derived the fixed-filter degeneracy, reproduced the nominal published width fit and the four band dispersion minima, and found the difference between the paper and driver binning. Astra 6.2 high independently matched all eight width files, confirmed the signed slopes, object counts and g-band redshift range and challenged any one-setting-only attribution to the labeled products. The lead pinned and read twelve arrays, verified their numerical layouts, matched redshifts and regenerated the per-row two-point dispersion counts. Accept D30 as a descriptive archive comparison. Shared references and selection preclude independent confidence intervals.

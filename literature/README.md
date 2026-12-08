@@ -122,3 +122,5 @@ The [local energy-tail comparison](../research/82-local-energy-tail.md) uses the
 **Exponential-budget continuation.** Annulus and focal-interval extremizers provide analytic precedents. The quantum boundary estimate uses the second-derivative oscillatory integral lemma and the energy-weighted norm of a normalized preparation. [Grabovsky and Hovsepyan](https://arxiv.org/abs/1907.13325v2) · [Carbery, Christ and Wright](https://math.berkeley.edu/~mchrist/Papers/ccw.pdf)
 
 **Two frequencies without receipt anchors.** Finite-interval periodicity and commuting return equations supply prior mathematical context for the [common-window proof](../research/85-unanchored-returns.md). [Fine and Wilf](https://doi.org/10.1090/S0002-9939-1965-0174934-9) · [Jarczyk, Łoskot and Zdun](https://doi.org/10.4064/ap-60-2-119-135)
+
+**DES time dilation.** The analysis authors distinguish a direct flux-dispersion scan from their scaled-reference width fit. The [matched-release audit](../research/86-des-reference-clocks.md) traces both reductions. [White et al.](https://arxiv.org/abs/2406.05050v2)
