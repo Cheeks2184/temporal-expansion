@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Independent review.** An outside audit replayed every test, experiment and formal proof, fetched 20 cited sources and rederived 14 notes. It found no error and no fabricated source. It also found that most results restate classical theorems, that no note after 48 changes the standing of any mechanism for acceleration, and that the disformal acceleration models are refuted by their own expansion history without any timing argument. The project is redirected to a lapse tied to spatial volume, which is equivalent to a dark fluid and has never been compared with data. Five lines of work are frozen. [Assessment and direction](reviews/2026-12-08-independent-review.md) · [Seed calculation](experiments/lapse_volume.py)
+
 **Sharp error bound for an exponential energy budget.** A finite quiet interval limits later detector contrast by the harmonic-measure power times a logarithmic correction. A single fixed receiver attains this order as preparations vary. [Proof and receiver construction](research/84-exponential-receiver.md)
 
 **Calcium clock calibration.** Warm and cryogenic calcium clocks give a thermal-to-RF polarizability ratio of 1.0031 ± 0.0261 under the published corrections. A later comparison uses the same cold clock. [Two campaigns and the plotted observable](research/83-calcium-thermal.md)

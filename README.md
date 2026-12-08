@@ -2,7 +2,7 @@
 
 Can a relation between temporal and spatial geometry make a measurable prediction beyond relativity? This project follows the question from the definition of a clock through mathematical counterexamples to comparison with published observations.
 
-Start with [the current findings](STATUS.md), [the research queue](ROADMAP.md) and [the claim ledger](ledgers/claims.md). The [research charter](AGENTS.md) specifies how to open and review a pass. The repository borrows scoped claims, independent review, replayable evidence and preservation of negative results from the [Lonely Runner project](https://github.com/Cheeks2184/lonely-runner-formalization).
+Start with [the current findings](STATUS.md), [the research queue](ROADMAP.md) and [the claim ledger](ledgers/claims.md). The [independent review of 8 December 2026](reviews/2026-12-08-independent-review.md) assesses the first 84 notes and sets the current direction. The [research charter](AGENTS.md) specifies how to open and review a pass. The repository borrows scoped claims, independent review, replayable evidence and preservation of negative results from the [Lonely Runner project](https://github.com/Cheeks2184/lonely-runner-formalization).
 
 ## Reproduce the experiments
 
@@ -90,7 +90,10 @@ python3 -m experiments.coordinated_frequency
 python3 -m experiments.coordinated_returns
 python3 -m experiments.return_interval
 python3 -m experiments.calibrated_circumference
+python3 -m experiments.lapse_volume
 ```
+
+The last command replays the review's seed calculations: a lapse tied to the scale factor acts as a dark fluid, the published stability band for such a fluid, and the expansion history of the disformal branch.
 
 The first clock experiment fits all 11 frequency-ratio campaigns, checks sensitivity to a correlated calibration error and measures the influence of each campaign. The second compares the inferred constant alpha drift with an earlier experiment at a different laboratory. The propagation command reproduces the nearby-source gravitational-wave timing calculation and checks the leading lattice response. To re-download PTB's release into memory and compare its SHA-256 digest, run `python3 -m experiments.ptb_clock --verify-upstream`.
 
