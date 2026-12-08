@@ -26,6 +26,7 @@ python3 -m experiments.disformal
 python3 -m experiments.disformal_dust
 python3 -m experiments.winding_clocks
 python3 -m experiments.winding_stability
+python3 -m experiments.return_interval
 ```
 
 The first clock experiment fits all 11 frequency-ratio campaigns, checks sensitivity to a correlated calibration error and measures the influence of each campaign. The second compares the inferred constant alpha drift with an earlier experiment at a different laboratory. The propagation command reproduces the nearby-source gravitational-wave timing calculation and checks the leading lattice response. To re-download PTB's release into memory and compare its SHA-256 digest, run `python3 -m experiments.ptb_clock --verify-upstream`.
