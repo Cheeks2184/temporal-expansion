@@ -1,6 +1,6 @@
 name = "TemporalExpansion"
 version = "0.1.0"
-defaultTargets = ["Lattice", "Dust", "Burst", "Kinetic", "Spectator", "VolumeModes"]
+defaultTargets = ["Lattice", "Dust", "Burst", "Kinetic", "Spectator", "VolumeModes", "OrbitalSpacing"]
 leanOptions = { warningAsError = true }
 
 [[lean_lib]]
@@ -20,3 +20,6 @@ name = "Spectator"
 
 [[lean_lib]]
 name = "VolumeModes"
+
+[[lean_lib]]
+name = "OrbitalSpacing"

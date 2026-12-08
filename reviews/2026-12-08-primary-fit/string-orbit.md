@@ -1,0 +1,40 @@
+# B26 independent review · magnetic orbital spacing
+
+Examined revision `aa1f362c3c80628e788953b3995650372ec1caeb`, following [note 143](../../research/143-charged-clock.md). Reviewer assignment was GPT-6.2 Astra at high effort for theoretical verification and prior art. The discriminant is whether one constant Born–Infeld tension reproduces the fixed-spin string orbital ladder over a weak-field interval after its first nonlinear coefficient is matched.
+
+**Verdict.** Record a supporting, proved-math corollary for B26. Even a single physical charged sector rules out this common-metric orbital ansatz as an exact representation of the tree-level string spectrum. The discrepancy first appears at order |B|⁵ if the tension is fitted, and can appear at order |B|³ if the neutral cone fixes it independently. Conventional charged open-string theory derives the same result. Universal internal clock rates and gravity remain open.
+
+### Independent check
+
+Use flat embedding coordinates, steady external magnetic flux density B along z, fixed longitudinal mechanical momentum, negligible probe density and ℏ=c=1. In four-dimensional canonical Maxwell normalization, B has mass dimension 2, α′ has dimension −2, the Born–Infeld energy density T has dimension 4 and the signed endpoint couplings are dimensionless. The string tension 1/(2πα′) has dimension 2. Put x=2πα′B and Q=e₁+e₂. At each endpoint the transverse Lorentz force imposes a phase on a circularly polarized standing wave. For a profile cos(ωσ+φ), the phases obey tan φ=e₁x and tan(πω+φ)=−e₂x. The conjugate polarization has the opposite shift. Quantization gives an orbital coefficient |atan(e₁x)+atan(e₂x)|/π in α′E², yielding D=E²(n+1)−E²(n) by division by α′. Spin, intercept and longitudinal momentum cancel. The weak-field limit is 2|QB|. [Ferrara and Porrati, Eqs. 3–7](https://arxiv.org/pdf/hep-th/9306048v1) · [Russo, Eqs. 2.1–2.4](https://arxiv.org/pdf/hep-th/0504187v4)
+
+For Q≠0, let t be uniform between −e₂ and e₁ in either order, y=x² and μ=⟨t²⟩. Integrating the derivative of atan(tx) gives f=D/(2|QB|)=⟨1/(1+yt²)⟩, taking the continuous limit at B=0. For the comparator, a regular positive conformal rescaling of diag(−1,d,d,1), d=1+B²/T, cancels between the temporal and transverse kinetic terms. In a uniform field the minimally coupled transverse magnetic Laplacian has eigenvalues (2n+1)|QB|. Any common scalar mass within this ladder changes only the additive intercept of E². Thus the comparator gives f₀=1/d in the same calibrated time and field. Allowing a separate mass for every orbital n would change the number of independent inputs.
+
+Matching the term linear in y requires 1/T=(2πα′)²μ. Explicitly,
+
+    μ = Q²/12 + (e₁−e₂)²/4,
+    Var(t²) = Q⁴/180 + Q²(e₁−e₂)²/12.
+
+The coefficient of y² in f−f₀ is this positive variance. More strongly, subtraction of the tangent to the convex function s↦1/(1+ys) at s=μ gives the exact remainder
+
+    f−f₀ = y² ⟨(t²−μ)²/(1+yt²)⟩ / (1+yμ)² > 0.
+
+This holds for any real B≠0 and Q≠0 as an identity between functions. The physical comparison only needs a stable weak-field interval. The leading residual in D is 2|QB|(2πα′B)⁴ Var(t²). At Q=0 the charged Landau ladder disappears. Its normalized response has a smooth limit as the endpoints coalesce.
+
+### Charge assignments, stability and readout
+
+At fixed Q and independently fixed α′, consistency requires μ≥Q²/12. The first nonlinear coefficient then fixes the unordered pair {e₁,e₂}; all higher moments follow. Exchanging endpoints is unobservable in this spectrum. Endpoint weights belong to representations of the chosen gauge generator. Two continuously variable partitions with the same Q should only be compared as realizable states when the charge spectrum permits them. A string with both ends on one isolated U(1) brane carries Q=0. An oriented off-diagonal string on two branes with opposite Cartan weights gives e₁=e₂=e and Q=2e. The neutral brane metrics then coincide, f=atan(ex)/(ex), and the actual neutral orbital factor is 1/(1+e²x²). Even in this charge-constrained example the neutral metric already misses the cubic correction. The fitted tension merely postpones the mismatch.
+
+Positive energies for the measured levels alone leave a background-stability objection. In one magnetic plane Russo's massless aligned charged vector has α′M²=−|ε|/2 in the lowest orbit. The bosonic string already has a vacuum tachyon. A controlled one-plane example uses a tachyon-free superstring with separated branes, gapping the charged connecting strings. For the potentially dangerous vector require m²_stretch>|ε|/(2α′) and choose a sufficiently weak field with no other unstable charged sector. Here m_stretch depends on the brane separation, an extra input. Lifetimes and line strengths additionally matter for an actual measurement. [Russo, Eqs. 2.5–2.6](https://arxiv.org/pdf/hep-th/0504187v4)
+
+A transverse weak drive measures a frequency a=E₁−E₀ at fixed spin. An independently calibrated E₀ with the same stationary time and electrostatic energy reference gives D=a(2E₀+a). Alternatively, two successive allowed transitions a and b=E₂−E₁ in an equally spaced squared-energy ladder determine D=ab(a+b)/(a−b): eliminate E₁ from 2aE₁−a²=2bE₁+b². This construction uses only resonance differences, remains invariant under a common additive energy shift, and requires resolving a−b. Field calibration and an independent frequency standard are needed to compare D/(2|QB|) across fields. These are orbital transitions. Internal transition matrix elements and coherence still require a matter model.
+
+### Prior art, strongest baseline and judgments
+
+The uniform-field open-string spectrum dates at least to Abouelsaood, Callan, Nappi and Yost. Hashimoto and Taylor and subsequently Denef, Sevrin and Troost tested effective Born–Infeld actions with angle-dependent magnetic spectra, including off-diagonal modes. Their effective actions have more structure than the single metric tested here. The moment proof is a short diagnostic for the restricted ansatz and warrants no priority claim for the magnetic mismatch. [Abouelsaood et al.](https://doi.org/10.1016/0550-3213(87)90164-7) · [Hashimoto and Taylor](https://arxiv.org/abs/hep-th/9703217v4) · [Denef, Sevrin and Troost, §§2, 4–5](https://arxiv.org/pdf/hep-th/0002180v1)
+
+A local anisotropic kinetic tensor can recover the spacing by multiplying the transverse covariant Laplacian by f. Porrati, Rahman and Sagnotti actually derive this magnetic factor in G/(eF) for the bosonic open string's leading Regge trajectory. Their separate characteristic calculation finds causal propagation there. A Landau spectrum alone cannot identify characteristics of all modes or the front of a general ultraviolet completion. [Porrati, Rahman and Sagnotti, Eqs. 4.58–4.65](https://arxiv.org/pdf/1011.6411v2)
+
+- **Empirical viability.** The two models agree in the point-charge limit. The discrepancy is a theoretical counterexample over the stated field interval. Agreement with a measured charged material spectrum remains untested.
+- **Predictive superiority.** Fixing the string slope and permitted endpoint weights predicts every orbital coefficient. Matching the restricted comparator to the first nonlinear term gives a qualitative sign prediction for its next residual. No observation was withheld or scored. Conventional string theory ties exactly.
+- **Explanatory superiority.** The worldsheet action, its endpoint couplings and physical-state conditions determine a response that a generic effective charged field must supply or match. Both calculations share the field, preparation, charge convention and units. The microscopic description additionally specifies extended degrees of freedom, α′, endpoint representations and a stable sector. Ordinary string theory with these same inputs gives the identical explanation. Explanatory superiority over that baseline is unsupported. Reopening the clock claim requires a premise fixing an internal, readable level response beyond the known orbital law.
