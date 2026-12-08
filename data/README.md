@@ -166,3 +166,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Controlled aluminum clocks.** The [record of Fig. 2 coordinates and Fig. 3 height comparison](chou-clock-controls.json) pins the NIST-hosted original and extracted image. Only project-derived graphical coordinates and published numerical facts are included. [Chou et al.](https://doi.org/10.1126/science.1192720)
 
 **Strontium RF shifts.** The [two original files and optical source manifest](lindvall/README.md) distinguish the 24 frequency comparisons, seven associated fits and the independent PTB optical calibration.
+
+**Finite-time continuation.** The [dimensionless continuation replay](../experiments/continuation.py) uses no observational data. Its inputs are explicit synthetic bounds on energy, time and probability.

@@ -330,3 +330,7 @@ Astra 6.2 high independently checked the same-species attribution, effective gra
 ## Strontium RF cancellation and optical power · 8 December 2026
 
 Astra 6.2 high independently derived the scale invariance, located the VTT numerical release and the PTB direct optical measurement, traced the reported RF fields to the shift slopes and flagged conventional thermal corrections. Sol 6.2 high checked the detector calibration and optical dispersion prior, uncovered a reverse-beam conversion discrepancy and identified circular ytterbium transfers to exclude. The lead replayed the full inverse-square fit on all 24 rows and checked the thesis against PTB bytes. Accept C30 as an observable and calibration comparison. The independent intensity normalization is real, but its disagreement with the RF method has no established cause.
+
+## Finite-error continuation · 8 December 2026
+
+Astra 6.2 high independently bounded the strip extension, supplied a harmonic barrier, then checked every mixed boundary and normalization of the lead’s elliptic formula. It constructed the common-generator binomial example and checked that the qualitative critical modulus survives. The lead verified the interval maximum, energy prior, independence from n of the receiver, grid corollary and 56 high-precision numerical values. Accept B20 as written mathematics under a calibrated common budget. No assertion of optimality for physical quantum contrasts.
