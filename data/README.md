@@ -118,3 +118,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Joint path geometry.** The [three-window replay](../experiments/joint_paths.py) uses exact rational scale-factor endpoints, computes the rational discrepancy and verifies the limiting bin integrals numerically. The [figure](../research/joint-paths.png) uses synthetic endpoints.
 
 **PTB orbit sampling.** The [JPL range manifest](ptb-solar-ranges.json) retains the eleven original RG numbers in au, query settings, returned solution version, UTC conversion, full-response digest and data-use terms. Public-domain JPL planetary ephemerides are attributed to NASA/JPL Solar System Dynamics. The separate PTB release is CC BY 4.0.
+
+The [seasonal calibration](../experiments/seasonal_slope.py) reuses only the eleven DE441 ranges and campaign dates. Its example coupling and error budgets are design parameters.

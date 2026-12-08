@@ -60,3 +60,5 @@ The [restricted-channel test](../research/52-hidden-channel.md) relates the redu
 The [finite-window criterion](../research/53-joint-path-windows.md) uses the linear image of a cone’s relative interior and constructs smooth strictly decreasing profiles with prescribed bin means. [Bertsekas](https://ocw.mit.edu/courses/6-253-convex-analysis-and-optimization-spring-2012/db7bde2cd43e8dbaba11f6911311b87c_MIT6_253S12_summary.pdf)
 
 The [geocentric clock test](../research/54-orbital-clock.md) reuses eleven optical campaigns from Lange et al. with JPL DE441 geometric ranges. [Lange et al. v2](https://arxiv.org/abs/2010.06620v2) · [Horizons geometric vector parameters](https://ssd-api.jpl.nasa.gov/doc/horizons.html)
+
+The [sharp seasonal threshold](../research/55-seasonal-slope.md) uses scalar Lipschitz extension on a circle and a finite minimax certificate. [McShane, Extension of range of functions (1934)](https://doi.org/10.1090/S0002-9904-1934-05978-0)

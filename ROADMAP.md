@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** What maximum rate of repeatable seasonal instrument variation is sufficient to hide the geocentric solar signal on these dates, including a free drift? Find a sharp calibration threshold and distinguish single-history absorption from two-history ambiguity.
+**Next bounded question.** On a stationary clock ring, can noisy readings on a finite grid identify a fast reference well enough to preserve the extremal-clock curvature resolution? Compare uniform calibration error and spatial spacing, and supply a lower-bound example or a counterexample to recovery.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

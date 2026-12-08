@@ -232,3 +232,7 @@ Astra 6.2 high checked all three pair thresholds and the signed separator, found
 ## Solar ephemeris and seasonal clocks · 8 December 2026
 
 Astra 6.2 high independently derived the ideal-orbit harmonic leakage and reproduced the eleven-date fits by SVD. It challenged attribution against arbitrary smooth seasonal functions. Luna 6 xhigh retrieved the 11 geometric DE441 ranges and audited their time conversion, terms and response digest. Sol 6.2 high independently read the raw JPL response and original PTB archive, verified the geocentric statistics by QR, identified the sign-changing campaign and confirmed that the published optical table omits exposure weights. The lead replayed both templates. Accept C22 for the specified finite observations and independent-error benchmark.
+
+## Finite seasonal calibration · 8 December 2026
+
+Astra 6.2 high derived the all-pair drift requirement, obtained the annual-sinusoid optimum independently and identified the signed dual weights. It challenged the factor of two for competing nuisance histories and the fixed common period. Sol 6.2 high supplied the signed-measure condition for general exposures. The lead verified the primal arc constraints, dual cancellation, repeated-phase controls and dimensional conversion. Accept C23 as a conditional design theorem. No laboratory seasonal derivative was measured.
