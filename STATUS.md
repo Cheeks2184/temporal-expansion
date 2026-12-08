@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Distinguishing two local quantum pulses.** A receiver sees identical probabilities from opposite finite-energy pulses until their front arrives. After contact the best probability contrast scales as the square root of the overlap over tunable preparations and receivers. A single fixed smooth pulse is much harder to detect at its edge. [Receiver noise, energy and causal timing](research/72-local-current.md)
+
 **Coordinated light returns.** With two known winding paths and exact local clock calibrations, N deliberately placed timed pulses resolve acceleration at coasting to order 1/N. Even adaptive launch placement admits an indistinguishable history at that order. [Schedule and sharp lower limit](research/71-coordinated-returns.md)
 
 **Solar response across real clock windows.** On the 94 PTB E3/Sr exposures, the solar potential remains distinguishable from a free annual sinusoid. Even the most favorable allowed exposure gives a conditional coupling error above 1.35×10⁻⁷, over thirteen times the 10⁻⁸ benchmark. [JPL ephemeris and exposure bounds](research/70-exposure-orbit.md)

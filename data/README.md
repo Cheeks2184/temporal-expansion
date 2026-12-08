@@ -152,3 +152,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **E3/Sr orbital template.** The [solar manifest](e3-sr-solar-ranges.json) records kernel provenance, the separate Horizons DE441 check and all queried center ranges. The [compressed four-day blocks](e3-sr-range-blocks.json.gz) contain the project-derived squared heliocentric range coefficients from DE440s. No satellite navigation or local laboratory redshift measurement enters this model.
 
 **Coordinated winding pulses.** The [146-pulse synthetic control](../experiments/coordinated_returns.py) generates two known dimensionless path lengths, coasting launch dates and alternative histories offline. No sky measurements enter the schedule.
+
+**Local current receiver.** The [offline calculation](../experiments/local_current.py) uses synthetic compact tent profiles, analytic mean-energy normalization, and independent Fourier quadrature. Its probabilities are ideal predictions.

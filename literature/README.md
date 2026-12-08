@@ -94,3 +94,5 @@ The [annual exposure analysis](../research/69-clock-exposures.md) uses the relea
 The [solar-exposure test](../research/70-exposure-orbit.md) uses two JPL ephemeris solutions and the differential E3/Sr alpha sensitivities. [Park et al.](https://doi.org/10.3847/1538-3881/abd414) · [Sherrill et al., Table 1](https://doi.org/10.1088/1367-2630/aceff6)
 
 The [coordinated winding design](../research/71-coordinated-returns.md) uses bounded-type rotation spacing and covering. [Slater (1967)](https://doi.org/10.1017/S0305004100042195) treats the gap and step problem. The operational count limit concerns locally calibrated primitive clock returns.
+
+The [local pulse calculation](../research/72-local-current.md) uses the derivative field and the published vacuum relative entropy for a bounded interval. [Bostelmann, Cadamuro and Del Vecchio v3](https://arxiv.org/abs/2012.14401v3) · [Garbarz and Palau v1](https://arxiv.org/abs/2209.00035v1) · [Giovannetti, Lloyd and Maccone](https://doi.org/10.1103/PhysRevA.67.052109)

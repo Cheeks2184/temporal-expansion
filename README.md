@@ -32,6 +32,7 @@ python3 -m experiments.hidden_channel
 python3 -m experiments.rhombic_cage
 python3 -m experiments.driven_front
 python3 -m experiments.positive_click
+python3 -m experiments.local_current
 python3 -m experiments.front_leakage
 python3 -m experiments.waveguide_counts
 python3 -m experiments.lattice_energy
