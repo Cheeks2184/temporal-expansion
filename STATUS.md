@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Solar response across real clock windows.** On the 94 PTB E3/Sr exposures, the solar potential remains distinguishable from a free annual sinusoid. Even the most favorable allowed exposure gives a conditional coupling error above 1.35×10⁻⁷, over thirteen times the 10⁻⁸ benchmark. [JPL ephemeris and exposure bounds](research/70-exposure-orbit.md)
+
 **Annual sensitivity on measured clock windows.** Ninety-four PTB Yb⁺/Sr comparisons retain both annual quadratures for every exposure consistent with their published times. On the longest window, the sharp error from using the rounded center is 1.633% of the input annual amplitude. Year-specific baselines cost much more sensitivity than the unknown exposure weights. [Measured schedule and sharp single-window construction](research/69-clock-exposures.md)
 
 **An autonomous detector before arrival.** A fixed detector with a later positive click probability has a nonzero earlier probability on every interval if the full Hamiltonian has a lower energy bound. Mean energy gives a quantitative floor. Two preparations can nevertheless give identical earlier counts and opposite later outcomes. [Energy bound and delayed contrast](research/68-positive-click.md)

@@ -16,6 +16,7 @@ python3 -m experiments.orbital_clock
 python3 -m experiments.seasonal_slope
 python3 -m experiments.seasonal_contrasts
 python3 -m experiments.clock_exposures
+python3 -m experiments.exposure_orbit
 python3 -m experiments.clock_transfer
 python3 -m experiments.boulder_ratios
 python3 -m experiments.external_clock_ratios
@@ -129,3 +130,5 @@ Regenerate the [three-source window figure](research/joint-paths.png) with the s
 Regenerate the [radio delay-set figure](research/lens-delay-set.png) with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.lens_delay_figure`.
 
 Regenerate the [radio product comparison](research/bc214-products.png) using the bc214_figure module with Matplotlib 3.10.7.
+
+To re-extract the selected DE440 records from the kernel pinned in the [solar manifest](data/e3-sr-solar-ranges.json), run the experiments.solar_blocks_build module with jplephem 2.23 and the downloaded kernel path as its argument. The standard replay uses the included squared-range coefficients.
