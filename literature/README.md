@@ -126,3 +126,5 @@ The [local energy-tail comparison](../research/82-local-energy-tail.md) uses the
 **DES time dilation.** The analysis authors distinguish a direct flux-dispersion scan from their scaled-reference width fit. The [matched-release audit](../research/86-des-reference-clocks.md) traces both reductions. [White et al.](https://arxiv.org/abs/2406.05050v2)
 
 White et al. distinguish the fitted peak normalization from the normalized flux scatter. The [whole-event prediction check](../research/92-des-held-out.md) conditions on both fitted peak quantities and retains one stack. [Original methods](https://arxiv.org/html/2406.05050v2#S4)
+
+The [finite-slope optimization](../research/93-finite-slope.md) uses the positive canonical potential and the local disformal characteristics from notes 90–91. [Background coupling](https://arxiv.org/abs/1205.3167v2) · [Exponential potentials](https://arxiv.org/abs/gr-qc/9711068v2)

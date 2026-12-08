@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Finite slope and the speed of material light.** The negative-coupling stiff fluid gives the exact smallest possible spread at any finite potential slope for 0<m≤2, including when either coupling sign is allowed. At m=2 the spread in squared speeds shrinks as the inverse square root of the slope. [Proof and limiting backgrounds](research/93-finite-slope.md)
+
 **Held-out supernovae.** Applying the usual phase correction lowers the mean absolute flux error from 0.10968 to 0.09492 on 1,271 epochs of 121 held-out supernovae in one reference stack. Replacing each redshift with its observer band’s training median retains 99% of the gain on common support. [Fold design and band control](research/92-des-held-out.md)
 
 **Positive potentials with a conventional slope bound.** For fixed Einstein deceleration margin 0<m<2 and logarithmic slope ceiling λ, the least squared-speed spread R²−1 needed for material acceleration tends to m√(1+m)/[(2−m)λ] in ratio as λ grows. The result covers either sign of the coupling and includes fluid sound. [Uniform bound and realizing backgrounds](research/91-log-slope-gap.md)

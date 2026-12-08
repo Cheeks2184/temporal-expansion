@@ -392,3 +392,7 @@ The lead bounded the force through Friedmann enthalpy, then derived a tight smal
 ## Held-out supernova predictions · 8 December 2026
 
 Astra 6.2 high independently implemented the five folds, confirmed the support counts and both weighting rules, and obtained the same sign with balanced bin sizes. It identified per-event SALT3 normalization, proposed the band-median proxy and reproduced its scores. The lead replayed the proxy using training CIDs only and checked identical eligibility and predictions for a common redshift. Accept D35 for this one reference stack. The reduction is conditional on the fitted source quantities. The resampling supplies no independent survey estimate.
+
+## Finite scalar slope and endpoint · 8 December 2026
+
+One Astra 6.2 high cell identified the endpoint pressure obstruction, sharp coefficient and exact endpoint crossing. A second Astra 6.2 high cell independently derived the endpoint optimum, extended the force optimization to 0<m<2, and compared the opposite sign. The lead checked the sign transformations, derivatives, regularity, strict threshold and 195 off-corner Friedmann states. The zero-slope crossing uses its analytic value to avoid floating-point endpoint rounding. Accept D36 for the specified fluid and potential class. A mandatory positive coupling has a distinct optimization problem.
