@@ -15,6 +15,7 @@ python3 -m experiments.clock_transfer
 python3 -m experiments.propagation
 python3 -m experiments.optical_microwave
 python3 -m experiments.molecular_clock
+python3 -m experiments.proton_clocks
 python3 -m experiments.supernova_aging
 python3 -m experiments.absorber
 python3 -m experiments.yukawa

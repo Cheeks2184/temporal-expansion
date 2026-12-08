@@ -41,3 +41,5 @@ The [UVES blue-pair test](research/13-blue-iron.md) established the sign of the 
 **Disposition of the 1611 target.** The four-epoch [fixed-area calculation](research/14-shift-information.md) gives a conditional precision floor. The empirical line profile, total area and local differential calibration remain open. Move to laboratory clocks with a distinct nuclear response, and to the scalar characteristics of the gravitating-dust branch.
 
 The [three-speed bound](research/15-scalar-cone.md) closes the pointwise common-cone loophole for the constant-disformal dust branch. A next dynamical test is an isentropic fluid with pressure. Derive the fluid and scalar principal block together, including matter-density perturbations, before extending the sharp constant or using the background timing test.
+
+The [laboratory proton comparison](research/16-proton-clocks.md) supplies two H₂⁺ frequencies on the same line and a precision target for dated measurements. For clock behavior in motion, test a two-speed massive dispersion against simultaneous counterpropagating absorption in stored lithium ions, including how the reference frequencies were calibrated.

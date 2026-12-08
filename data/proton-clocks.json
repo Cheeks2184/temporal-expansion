@@ -1,0 +1,31 @@
+{
+  "provenance": "Factual summary transcription. No article text, figures or underlying scans redistributed. Fractional rates per year. PTB inputs from ptb-secular.json.",
+  "hydrogen": {
+    "paper": "https://arxiv.org/pdf/physics/0312086v2",
+    "sha256": "a7edaad784845aa249b2cc25757c89144bf0b8e74796849d1b2df4c04d986768",
+    "transition": "1S(F=1) to 2S(F=1), |m_F|=1; 1999 and 2003; 44 months; hydrogen / Cs FOM (inverse of published Cs/H slope)",
+    "rate": -3.2e-15, "error": 6.3e-15, "delta_hz": -29, "delta_error_hz": 57,
+    "proton_electron_mass_ratio_rounded": 1836.15267,
+    "triplet_minus_centroid_hz": -310712229.4,
+    "hyperfine_source": "https://arxiv.org/abs/1107.3101v1"
+  },
+  "krb": {
+    "paper": "https://arxiv.org/pdf/1908.08722v1",
+    "sha256": "2bd24fddd86b6096b7e3ef26d79fec26f9faf3d4987d6cc1e2ee4932561ef59f",
+    "transition": "41K87Rb singlet v=86 to triplet v=16, 634.96 MHz, GPS-disciplined Rb transfer, Cs as reference",
+    "selection": "Published secular fit to seven intermittent plotted points over 16 months; no raw scan re-fit",
+    "rate": -4.4e-11, "stat_error": 1.47e-10, "systematic_error": 2.4e-11,
+    "mass_sensitivity_electron_over_proton": -14890, "mass_sensitivity_error": 60
+  },
+  "h2plus": {
+    "transition": "spin-averaged (v,N)=(1,0) to (3,2)",
+    "earlier": "https://doi.org/10.1038/s41567-023-02320-z",
+    "earlier_author_pdf_sha256": "daa66de8f08812fbe3e9cbe8f5954b18a106530a406a7ee6ef7994880e333b99",
+    "earlier_mhz": 124487032.7, "earlier_error_mhz": 1.5,
+    "later": "https://doi.org/10.1038/s41586-025-09306-2",
+    "later_publisher_pdf_sha256": "864ee371f913320a9676439e81ef5a654416b2596ab45c434fc0558d80162f62",
+    "later_khz": 124487032442.73, "later_error_khz": 0.95,
+    "mass_sensitivity_proton_over_electron": -0.43976,
+    "shared_error": "Cross-campaign covariance and weighted acquisition epochs unavailable in the inspected source data."
+  }
+}

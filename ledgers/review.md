@@ -72,3 +72,9 @@ Luna 6, xhigh (priority requested), extracted the pinned four-epoch spectra, mas
 ## Three propagating cones · 8 December 2026
 
 Astra 6.2, high derived the quadratic particle action in material labels, recovered the published principal tensor independently and gave a material-luminal scalar family through the threshold. A separate Astra 6.2, high challenged the fastest-to-slowest bound and independently proved it by monotonicity of deceleration in K at fixed squared tensor ratio. It verified that the sharpness sequence has positive dust density and admissible initial charge. The lead's nonnegative polynomial decomposition provides a separate Lean certificate. Accept D10 as a local theorem and D10a for the algebraic sign. The presence of a detector, an effective-theory frequency window near K=0, and nonlinear stability remain open.
+
+Luna 6, xhigh independently built and kernel-checked D10a from a clean source copy on Lean 4.32.1, SHA-256 `f99ef23194733a41af30b53bec0f466dabde185c6159cc392c08c297a12e81c3`. The guarded axiom report lists propext, Classical.choice and Quot.sound.
+
+## Proton clocks · 8 December 2026
+
+Sol 6.2, high independently traced the KRb sensitivity sign and verified the seven-point fit graphically. It identified the hydrogen hyperfine component and its weak reduced-mass response. Astra 6.2, high independently derived the surviving nuisance direction, confirmed the hydrogen worst-correlation interval, and found the earlier measurement of the identical H₂⁺ line. It inspected publisher scan attachments for both campaigns and found no acquisition timestamps adequate for a rate comparison. The corrected account includes both frequency measurements and their difference. Accept the conditional response and design results. The assumed affine histories, fixed numerator responses and unmeasured cross-campaign covariance limit their scope.

@@ -17,6 +17,7 @@ jobs:
       - run: python -m experiments.propagation
       - run: python -m experiments.supernova_aging
       - run: python -m experiments.molecular_clock
+      - run: python -m experiments.proton_clocks
       - run: python -m experiments.absorber
       - run: python -m experiments.disformal
       - run: python -m experiments.disformal_dust
