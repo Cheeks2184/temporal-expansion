@@ -25,6 +25,7 @@ python3 -m experiments.shift_information
 python3 -m experiments.disformal
 python3 -m experiments.disformal_dust
 python3 -m experiments.winding_clocks
+python3 -m experiments.winding_stability
 ```
 
 The first clock experiment fits all 11 frequency-ratio campaigns, checks sensitivity to a correlated calibration error and measures the influence of each campaign. The second compares the inferred constant alpha drift with an earlier experiment at a different laboratory. The propagation command reproduces the nearby-source gravitational-wave timing calculation and checks the leading lattice response. To re-download PTB's release into memory and compare its SHA-256 digest, run `python3 -m experiments.ptb_clock --verify-upstream`.
@@ -61,3 +62,5 @@ The [dust proof](formalization/Dust.lean) verifies strict sign persistence on th
 The same Dust module verifies the polynomial inequality behind the sharp lower bound on the spread of the three propagating speeds during material acceleration. [Characteristics and physical scope](research/15-scalar-cone.md)
 
 Regenerate the lithium calibration comparison with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.beam_clock_figure`. Its calibration choices use the same stored-ion beam frequencies.
+
+Regenerate the winding-clock stability figure with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.winding_figure`.

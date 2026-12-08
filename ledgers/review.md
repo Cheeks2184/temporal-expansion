@@ -86,3 +86,9 @@ Astra 6.2, high derived the exact recoil equation and exposed the low-boost geom
 ## Global clocks and winding returns · 8 December 2026
 
 Astra 6.2, high independently derived the two flat-cylinder proper times, exhibited the global diagonalizing boost and checked the null and timelike boundary cases. It traced the precise Harris and Bansal prior art. A second Astra 6.2, high independently verified the translation freedom, endpoint redshift, positive-density expanding counterexample, sign-changing acceleration and dominant energy condition. It supplied the sufficient finite continuous coverage criterion and pointed out that diagonal windings can resolve degeneracy even on a square torus. Accept A3/A4 as scoped geometry and mathematical identifiability. The thought experiments have no claimed astronomical detection and no common microphysical fluid law.
+
+## Winding-data stability · 8 December 2026
+
+Astra 6.2, high independently checked the two-harmonic conformal primitive, reception map, redshift bound, strict dominant energy condition and single-valued canonical-scalar reconstruction. It challenged the time origin and local ruler normalization. The final construction fixes both the local ruler and Hubble rate, bounds elapsed intervals directly, and distinguishes the curvatures at that same event. The numerical regression independently inverts the conformal primitive by bisection. Accept A5 for the specified data topology. The interval is ideal, the potentials can differ, and no unbounded absolute timing-error claim is made.
+
+A separate Astra 6.2, high derived the constant-q control, verified the de Sitter limit and the signed error coefficients at R=2. Its two feasible single-return models at R=2 use q=−1 and q=1 with different Hubble calibrations and loop lengths. The control is identifiable only with the specified independent scale or equivalent information.
