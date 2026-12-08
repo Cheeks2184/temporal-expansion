@@ -1,0 +1,25 @@
+{
+  "target": "HE 0515−4414, right fitting region, Fe II",
+  "release": "https://doi.org/10.5281/zenodo.5512490",
+  "tree": "https://github.com/MTMurphy77/ESPRESSO_HE0515-4414/tree/6126b2793d291accf924fc533c45ae31789e204f",
+  "release_license": "CC BY 4.0 in LICENSE.txt. M. T. Murphy et al.; derived subset.",
+  "source_sha256": {
+    "Fitting_results/fit_r_iso.f13": "139b4b0ead5bdd19bc06da2b2b9f93b927c264427c424dbacb6aba5d3e4511a5",
+    "Fitting_results/MM_VPFIT_2013-11-10_noiso.dat": "28c6bc93b1bfa1ab58b06f534d32489de2cc8a935a3f9f74396d15a6f0c18390",
+    "Fitting_results/MM_VPFIT_2013-11-10.dat": "0bbf88665e1e6d108fc9390d7854ccb1fdb97e993cb9ca80183b65b27b52983a",
+    "https://arxiv.org/pdf/2112.05819v1": "ec58e11ea3b0970ba8c2fbb8c421190610ead70a9380e502e560b5c8d496ff76"
+  },
+  "atomic_q_halfwidth_per_cm": [150, 300, 100, 100, 100, 100],
+  "atomic_q_source": "https://academic.oup.com/view-large/92771088 (Murphy & Berengut Table 9; same order as lines, individual theory ranges)",
+  "selection": "All six active FeII region comments in fit_r_iso.f13. Use the matching FeII CMP or ALL vacuum wavelength and q in the noiso atomic file. The isotope-specific entries in the fiducial atomic file share each transition's q.",
+  "uncertainties": "Murphy et al. Fig. 10, arXiv v1 p. 16. Run pdftocairo -f 16 -l 16 -svg study.pdf fig.svg. In figure coordinates adjacent 50 m/s ticks are 27.98 units apart. Take half the blue vertical segment length for columns 5,6,7,8,12,14 counting from 1 and multiply by 50/27.98. Round to 0.1 m/s. Only factual values transcribed. The shifts were fitted at fixed delta alpha=0 relative to MgI2852. Joint covariance unavailable here.",
+  "columns": ["vacuum_angstrom", "q_per_cm", "marginal_shift_sigma_m_per_s"],
+  "lines": [
+    [2260.7791080,1435,150.0],
+    [2344.2127470,1375,40.2],
+    [2374.4600640,1625,39.9],
+    [2382.7639950,1505,43.6],
+    [2586.6493120,1515,38.4],
+    [2600.1721140,1370,42.7]
+  ]
+}
