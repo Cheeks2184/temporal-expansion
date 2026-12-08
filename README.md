@@ -208,3 +208,5 @@ For the [D39 relative-calibration test](research/124-lowz-calibration.md), run `
 Use `python -m experiments.lowz_width /path/to/Dovekie-cache` for the [finite magnitude allowance](research/125-finite-calibration.md).
 
 For the [released calibration budget](research/126-calibration-budget.md), use `OPENBLAS_NUM_THREADS=1 python -m experiments.lowz_budget /path/to/Dovekie-cache --fetch`. The three additional hash-checked products occupy about 12.5 MB. Omit `--fetch` to replay offline.
+
+To redraw the calibration-width figure, add `--figure research/lowz-calibration.png` to the `experiments.lowz_width` command with Matplotlib 3.11.2 installed.

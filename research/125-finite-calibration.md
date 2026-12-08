@@ -2,6 +2,10 @@
 
 **D39. A Gaussian relative magnitude allowance of about 6.4 millimagnitudes is enough to bring the lapse-fluid gain down to six.** This is additional freedom on top of DES-Dovekie's released errors. With 5 mmag of extra uncertainty the refitted gain is 6.543. With 10 mmag it is 4.580. All 1,820 events are present and DESI's one acoustic scale is reoptimized in every model. A magnitude difference of 0.0064 corresponds to about 0.30% in relative luminosity distance. [Registered grid and crossing](../predictions/dovekie-offset-width.md) · [Independent fits, quadrature and bounds](../reviews/2026-12-08-primary-fit/finite-offset.md)
 
+![Refitted gains for lapse and CPL versus extra calibration uncertainty, with the six-unit threshold marked](lowz-calibration.png)
+
+Points mark numerical refits, with lines connecting the tested widths.
+
 | Extra low-z uncertainty (mmag) | Vacuum minus lapse χ² | Vacuum minus CPL χ² |
 |---:|---:|---:|
 | 0 | 7.604 | 7.158 |
