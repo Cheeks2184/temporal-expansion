@@ -1,0 +1,19 @@
+# 151. Does the lapse gain survive a second Planck high-multipole reduction?
+
+**D40.** With a common calibrated supernova magnitude, the refined joint search gives a vacuum-minus-lapse gain of 6.7895 in one family and 6.7769 in the other. Each exceeds the six-unit threshold registered before fitting the PR4 spectra. Replacing the PR3 high-multipole block changes the reduction of the same microwave sky. These results measure sensitivity to that substitution. [Registration](../predictions/primary-npipe.md) · [PR3 fit](127-primary-fit.md) · [Measured PR4 release](https://github.com/CobayaSampler/planck_native_data/releases/tag/v1)
+
+**Inputs.** Keep native PR3 Commander and SimAll, the 13 DESI DR2 distances, all 1,820 DES-Dovekie supernovae, the shared magnitude and the original physical parameter boxes. Use the corrected CLASS binary with the same HMcode prescription for each cosmology. Replace Plik_lite with the full 9,915-element PR4 CamSpec temperature and polarization likelihood. Refit three bounded TT amplitudes, three foreground slopes, two polarization calibration factors and one shared absolute gain. Count the calibration priors once. The CamSpec calibration test reproduces the native likelihood on fixed spectra and at a constrained foreground optimum. [Instrument regression](145-pr4-foregrounds.md) · [Block order, coordinates and scores](../data/pr4-joint-fits.json)
+
+| Refined score at the lead joint optimum | Flat ΛCDM | Lapse | Vacuum minus lapse |
+|---|---:|---:|---:|
+| PR4 CamSpec | 10546.5913 | 10548.0885 | −1.4972 |
+| PR3 Commander TT | 22.6761 | 22.5148 | +0.1613 |
+| PR3 SimAll EE | 395.9447 | 396.0092 | −0.0645 |
+| DESI DR2 | 13.1253 | 11.3441 | +1.7813 |
+| DES-Dovekie | 1634.6109 | 1628.2006 | +6.4104 |
+| Three gain priors | 0.1282 | 0.1299 | −0.0017 |
+| **Joint** | **12613.0765** | **12606.2870** | **+6.7895** |
+
+**Numerical checks.** The nominal vacuum starts miss the registered 0.1 convergence tolerance by ending 0.393 apart. At the nominal lead endpoints the apparent gain changes from 6.9120 to 6.2042 on replay in physical Hubble coordinates. A [fixed-point precision test](148-pr4-precision.md) isolated a dependence on multipole sampling. The searches were then repeated at finer precision, each from its own start family. The two refined vacuum scores differ by 0.0106 and the lapse scores by 0.0020. Replaying the lead endpoints at refined physical h gives a gain of 6.7881. Further tightening the multipole sampling at those fixed physical points gives 6.7858. The independent physical-coordinate replay gives 6.7816. The refined CPL scores are 12600.92783 and 12600.96451, a spread of 0.03668. CPL gains 12.1487 over vacuum in the lead search. All three refined start comparisons satisfy 0.1. These are finite, local checks. In particular an absolute likelihood normalization shift under refinement need not have the same size as the change in a model contrast.
+
+**Judgments.** The joint six-unit screen survives for lapse at refined precision with a shared supernova magnitude. The lead CamSpec scores correspond to about 4.5 nominal scatter units above the 9,915-element vector length in both vacuum and lapse, comparable to the collaboration’s published 4.46. The temperature-frequency residual exceeds its registered absolute-scatter threshold throughout the allowed foreground range. The PR4 high-multipole block itself favors vacuum at the joint endpoints, and almost all the net lapse gain comes from the supernova block. In the separate PR3 refit, freeing the nearby magnitude removed the six-unit advantage. That calibration question remains material here. This comparison gives no held-out prediction and derives no new dynamical law or density scale. [Absolute frequency residual](147-pr4-temperature-null.md) · [Two-magnitude PR3 fit](128-primary-lowz.md) · [Independent search, numerical challenges and native validation](../reviews/2026-12-08-primary-fit/npipe-independent-fit.md)

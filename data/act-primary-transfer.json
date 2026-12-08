@@ -1,0 +1,107 @@
+{
+  "fits_sha256": "c887dc9178d81f5e5e0ce76eca0cd3c9f089056630ab78a1cc4bb28ff8751c29",
+  "bands": 135,
+  "results": {
+    "nominal": {
+      "vacuum": {
+        "unit": 166.6620798896013,
+        "profiled": 164.8295286456386,
+        "A": 0.9989647397996233,
+        "P": 1.0033512463993914,
+        "scatter": 1.9515936169904644
+      },
+      "lapse": {
+        "unit": 167.12262456752188,
+        "profiled": 165.37163430324208,
+        "A": 0.999131034874061,
+        "P": 1.003323968734806,
+        "scatter": 1.9848322474738709
+      },
+      "cpl": {
+        "unit": 164.64195965005536,
+        "profiled": 162.69162230973464,
+        "A": 0.9986311961597546,
+        "P": 1.0032683779430303,
+        "scatter": 1.8205101691227774
+      }
+    },
+    "refined": {
+      "vacuum": {
+        "unit": 166.56316169817947,
+        "profiled": 164.75276592632878,
+        "A": 0.9990049486751286,
+        "P": 1.0033447020845632,
+        "scatter": 1.9468869926889956
+      },
+      "lapse": {
+        "unit": 167.07354413379764,
+        "profiled": 165.3389080727689,
+        "A": 0.999172505550481,
+        "P": 1.0033172736229785,
+        "scatter": 1.9828256735402554
+      },
+      "cpl": {
+        "unit": 164.34998304865783,
+        "profiled": 162.43489228441737,
+        "A": 0.9986711745831268,
+        "P": 1.0032617260316965,
+        "scatter": 1.8047690413078785
+      }
+    }
+  },
+  "nominal_at_lmax6500": {
+    "vacuum": {
+      "unit": 166.1017907307309,
+      "profiled": 164.28772949236588,
+      "A": 0.9989939318402746,
+      "P": 1.0033440599587122,
+      "scatter": 1.9183737794933504
+    },
+    "lapse": {
+      "unit": 166.57788303964912,
+      "profiled": 164.84093928312893,
+      "A": 0.999160269749918,
+      "P": 1.0033167728562324,
+      "scatter": 1.9522932480638575
+    },
+    "cpl": {
+      "unit": 164.03086436458693,
+      "profiled": 162.10943822070564,
+      "A": 0.998661593211921,
+      "P": 1.0032609551788596,
+      "scatter": 1.7848141723421875
+    }
+  },
+  "registration": "772910c",
+  "training": "data/primary-fits.json at 610fa1a, nominal physical coordinates",
+  "solver_sha256": "40ac1cb0def17c654fb30c7e77ae0b350c5d6fa3635727569ad00e0d7514b61b",
+  "sacc_release": "ACT DR6.02 v1.0",
+  "archive_sha256": "3f057c2569211ada03759530b74848b322edc3d68d66b6b8c2db0679547dbbd8",
+  "source": "https://lambda.gsfc.nasa.gov/product/act/act_dr6.02/act_dr6.02_pspipe_sacc_get.html",
+  "multipoles": {
+    "nonzero_windows": [
+      576,
+      6325
+    ],
+    "nominal_lmax": 9001,
+    "refined_lmax": 6500,
+    "nominal_control_lmax": 6500
+  },
+  "bands_per_spectrum": [
+    45,
+    45,
+    45
+  ],
+  "nominal_dof": 133,
+  "spectra_sha256": {
+    "nominal-cpl.npz": "e968e7e704e1a2bf7069e5934418648f00b68fcfd79f46781e9f6d1530b9eaa4",
+    "nominal-lapse.npz": "2b43408668567195349e9118bbc06cd7c42b48e36cdecdd4ab23521e8b27bd07",
+    "nominal-vacuum.npz": "d7ae5968e0a64dcb0edd1c5715fa00b9d403b464d382969329384bfae8863476",
+    "refined-cpl.npz": "0e465fac5394f585ba47158bdbcfcbf4bf1ec9b1a7bf28b6d11deec1791c4dfc",
+    "refined-lapse.npz": "ff55aa399cc5a23b50f25aafd0d4df09fef58f07988bac310e041b677debba6d",
+    "refined-vacuum.npz": "2a0400876a36a2f1ecca2953b9302a89724b18c0949ada1e0cbcfbc67c2f1d2d",
+    "range6500/nominal-cpl.npz": "07474228d0db68a2443bb616ffd495d0237acd2d8c56805db61fd96d13cbcac8",
+    "range6500/nominal-lapse.npz": "b302e63091d790da12c05be41b845abcce34e0d79ec50ccdb7fbc3daf193da38",
+    "range6500/nominal-vacuum.npz": "070a99d64b4028c7ab4c9a93bdd14203227fe0bc68bf307ab546636371cb803c"
+  }
+}

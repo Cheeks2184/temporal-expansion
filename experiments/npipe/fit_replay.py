@@ -20,8 +20,11 @@ def replay(binary, planck, supernova, npipe):
     settings = {"nominal": {}, "ell": precision_group("ell"), "refined": REFINED,
                 "refined theta": REFINED, "refined h": REFINED,
                 "denser ell h": {**REFINED, "l_linstep": 15, "l_logstep": 1.015}}
-    for family in ("nominal", "refined"):
-        for model, run in archive[family].items():
+    families = {"nominal": archive["nominal"], "refined": archive["refined"]}
+    if "independent" in archive:
+        families["independent refined"] = archive["independent"]["refined"]
+    for family, models in families.items():
+        for model, run in models.items():
             endpoint = run.get("endpoint", run)
             for label, expected in run["replays"].items():
                 point = np.array(endpoint["params"])
