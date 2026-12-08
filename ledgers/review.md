@@ -416,3 +416,23 @@ An Astra 6.2 high cell independently derived the sourced momentum equation, chec
 ## Common cone at photon reception · 8 December 2026
 
 The lead derived the two integral bounds, the coasting extremizer and a redshift-dependent source-lag threshold. Independent Astra 6.2 high recovered both inequalities and showed that moving the common-cone epoch to tensor reception can destroy even the positive floor at fixed redshift. The lead checked the small-distance sign, saturated kernels, input epochs and both high-precision inversions. Accept D38 for flat common-scale kinematics. A marginal event bound does not by itself impose sustained acceleration, source-lag transfer or the local cone calibration.
+## Independent scientific review · 8 December 2026
+
+This entry records a review from outside the research loop, requested by the project owner. The lead for this entry was Claude Fable 5.2. It did not contribute to notes 01–84.
+
+| Cell | Assignment | Evidence returned and disposition |
+| --- | --- | --- |
+| Lead, Claude Fable 5.2 | Read status, roadmap, both ledgers, the literature map and notes 01–04, 06, 10–12, 15, 48. Replay everything. Synthesise. | 65 unit tests, 80 documented offline experiments and four Lean kernel checks pass on 7f86afd. Derived the lapse–volume lemma and the expansion-history bound, and wrote the [seed calculation](../experiments/lapse_volume.py). |
+| Claude Haiku 5.5, xhigh effort | Fetch 20 cited sources and compare title, authors and quoted numbers. Read-only. | All exist. The PRL record and arXiv:2512.21428 are one paper. Four descriptions are loose. Accepted. Quoted numbers were read from fetched summaries, not from pinned files. |
+| Claude Haiku 5.5, xhigh effort | Code all 84 notes for data type, target, and whether the note changes a candidate mechanism, with verbatim quotes. Read-only. | 15 measured, 20 transcribed, 49 synthetic. 18 notes change a candidate, by a generous reading. Accepted as supporting evidence. The lead grouped the rows by line of work. |
+| Claude Fable 5.2 | Referee notes 11, 12, 15, 21, 27, 48 from the Lagrangian and search for counterexamples. Assess the Cherenkov and conformal questions. Read-only. | No algebraic or numerical error. Objections: no decelerated era in any accelerating branch, the scalar equation is ill-posed inside matter, published solar-system and $\dot G$ bounds already exclude the regime, the conclusion is prior art, and the conformal coupling is unexamined. All five incorporated in the review. Only the first was rederived by the lead. |
+| Claude Fable 5.2 | Referee notes 18, 19, 36, 51, 59, 68, 74, 84 and rate novelty against classical theorems. Read-only. | 8 of 8 correct, one moderately new (B24, a sketch), six routine corollaries, one textbook. Objections: the B17 bound is valid but about 14 orders loose on the note's own example, and the B24 replay does not sample the supremum it reports. Both recorded. Neither changes a classification. |
+| Claude Fable 5.2 | Literature search on ten mechanisms and bounds absent from the project. No file access. | Returned sourced statements for generalized unimodular gravity, projectable and mimetic dust, everpresent Λ, the DESI results through July 2026, bounds on $\dot G$ and on species speed differences, emergent Lorentz symmetry, kinematic groups, screening no-go theorems and the 2017 disformal prior art. Accepted as a map. Items it marked unverified stay unverified. |
+
+The cell reports are stored in full under [reviews/2026-12-08-cells](../reviews/2026-12-08-cells/disformal-referee.md), with the referees' scripts.
+
+**Disposition.** The review does not change any existing classification. It adds candidates R1–R6 to the [claim ledger](claims.md), freezes six lines of work in the [roadmap](../ROADMAP.md) and sets a new next bounded question. The referees are one model family and did not see the review's conclusions. The review's own algebra (R3) had no second reviewer and is entered as conjectural.
+
+**Unresolved.** The DESI comparison in R2 needs a pinned primary release. R4 and R5 need a research pass. Notes 85–98 reached main during the review and were not audited.
+
+**Charter.** The project owner approved the review's six charter changes and the merge to main on 8 December 2026. They are written into `AGENTS.md`: a named ledger row for each pass, the cheapest decisive test first, relevance and novelty on each row, reviews that may decline a correct result and are stored in full, a synthesis pass after every eight notes, and registered predictions.
