@@ -185,10 +185,10 @@ Run `python -m experiments.timescape_bao` in the BAO fit environment for the ind
 
 The [primordial growth calculation](research/111-primordial-growth.md) requires the [pinned CLASS source and build instructions](data/class-growth.json). The unmodified vacuum control and both lapse gauges share the same linear power-spectrum integration.
 
-In the pinned CAMB environment, run the experiments.lrg1_resolution module for the one-bin [DESI growth sensitivity](research/112-lrg1-resolution.md).
+In the pinned CAMB environment, run `python -m experiments.lrg1_resolution` for the one-bin [DESI growth sensitivity](research/112-lrg1-resolution.md).
 
-Use the same binary with experiments.early_transfer_weight for the [early scalar validity test](research/113-early-scalar-window.md). The [optional second patch and replay](data/class-growth.json) add the [finite matching surfaces](research/114-finite-epoch-matching.md).
+Run `python3 -m experiments.early_transfer_weight /absolute/path/to/class` with the patched CLASS binary for the [early scalar validity test](research/113-early-scalar-window.md). The [optional second patch and replay](data/class-growth.json) add the [finite matching surfaces](research/114-finite-epoch-matching.md).
 
-Use the patched CLASS binary with experiments.lensing_transfer for the [registered convergence-power comparison](research/115-cmb-lensing.md).
+Run `python3 -m experiments.lensing_transfer /absolute/path/to/class` with the same binary for the [registered convergence-power comparison](research/115-cmb-lensing.md).
 
-For the [ACT expected-separation test](research/116-act-lensing-reach.md), extract the two members listed in the [ACT manifest](data/act-lensing-resolution.json). With NumPy installed, run the experiments.act_resolution module with the CLASS binary and the directory containing those two files.
+For the [ACT expected-separation test](research/116-act-lensing-reach.md), extract the two members listed in the [ACT manifest](data/act-lensing-resolution.json). In the pinned NumPy environment, run `python -m experiments.act_resolution /absolute/path/to/class /path/to/v1.2`, pointing the last argument at the directory containing both files.
