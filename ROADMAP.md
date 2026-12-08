@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-## 1. Clock response beyond a drifting alpha
+## 1. Separate mass and nuclear responses
+
+A retrospective optical–microwave projection now resolves a mass-to-nuclear-factor combination under constant drift. The next empirical target is a molecular or nuclear-clock transition with a calculable third response vector. Check its conditioning, exposure and covariance, including shared references, before using its measured rate. [Completed projection and window bound](research/05-optical-microwave.md)
 
 The scalar gauge-kinetic model has already failed the distinguishing rank test. Seek an explicit additional material coupling (for example, to a dimensionless mass ratio), calculate two independent atomic response vectors, and determine the rank **before** inspecting residuals. With two simultaneously sampled ratios, project out the alpha response. The variance of the projected statistic must include shared clocks and theoretical sensitivity uncertainty. For asynchronous data, equalize the observing kernels or explicitly restrict the signal history. Stop if the response is zero, collinear, or the nonzero component is unconstrained at useful precision. A new free coefficient per clock has no transfer prediction.
 

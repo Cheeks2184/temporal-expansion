@@ -22,11 +22,15 @@ def check_archive(raw):
         raise ValueError("archive differs from the PTB release")
 
 
-def campaigns():
+def archive_lines(member):
     raw = (DATA / MANIFEST["local_file"]).read_bytes()
     check_archive(raw)
     with ZipFile(io.BytesIO(raw)) as archive:
-        lines = archive.read(MANIFEST["member"]).decode("ascii").splitlines()
+        return archive.read(member).decode("ascii").splitlines()
+
+
+def campaigns():
+    lines = archive_lines(MANIFEST["member"])
     return [tuple(map(float, line.split())) for line in lines[1:]]
 
 

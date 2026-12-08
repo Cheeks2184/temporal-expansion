@@ -1,0 +1,13 @@
+{
+  "article": "10.1103/PhysRevLett.126.011102",
+  "version": "Lange et al., Phys. Rev. Lett. 126, 011102 (2021), Table II, secular column; arXiv:2010.06620v2",
+  "units": "fractional rate per Julian year, standard uncertainties",
+  "optical_ratio": {"name": "171Yb+ E3/E2", "rate": -6.8e-18, "standard_error": 7.5e-18, "alpha_sensitivity": -6.95},
+  "mixed_ratio": {"name": "171Yb+ E3/133Cs hyperfine", "rate": -31e-18, "standard_error": 34e-18, "E3_alpha_sensitivity": -5.95, "Cs_alpha_sensitivity": 2.83},
+  "sensitivity_source": "Godun et al., Phys. Rev. Lett. 113, 210801 (2014), p. 4, for E3 and Cs; use Lange's stated differential value for E3/E2",
+  "covariance": "No joint cross-slope covariance or coefficient error distribution in Table II. Both ratios use E3. Calculations condition on the fixed coefficients and published marginal errors.",
+  "provenance": "Factual transcriptions. Dates and point weights for the separate sampling diagnostic are in the CC BY 4.0 PTB archive identified by ptb-2021.json.",
+  "microwave_member": "Data/E3_frequency_measurement.txt",
+  "diagnostic_columns": ["MJD (day)", "fractional frequency offset (1e-15)", "statistical standard error (1e-15)", "reference fountain"],
+  "preprocessing": "Use all rows, including earlier campaigns; retain duplicate dates contributed by distinct fountains. For the sampling diagnostic use microwave statistical-only inverse variances and one common intercept. No per-campaign joint covariance or exposure histories are reconstructed."
+}

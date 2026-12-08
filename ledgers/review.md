@@ -15,3 +15,10 @@ The project lead integrated the results and ran the calculations from source. Th
 ## Decision
 
 Accept the scoped mathematical equivalences and the numerical replays under their recorded assumptions. The theoretical calculations have written proofs and independent scientific review. No formal proof has been claimed. The empirical material includes an original-data reproduction and a retrospective comparison across laboratories. No independent evidence establishes a new physical degree of freedom. Time-dependent systematics, cross-epoch extrapolation and source emission are material limitations. See [claims and reopening conditions](claims.md).
+
+## Optical–microwave projection and sampling · 8 December 2026
+
+- Luna 6, xhigh, inspected the official release and Fig. 3. It counted 82 fountain rows with 25 shared center dates and found that a statistical-only diagonal fit reproduces the rounded published slope. The release cannot establish the full joint error model.
+- Astra 6.2, high, independently derived the rank-two response matrix, blind direction and worst-correlation interval. It identified the distinction between the Cs magnetic moment and its effective nuclear factor, and the neglected optical field-shift response. The reported quantity uses the effective factor and explicitly states the atomic approximation.
+- Sol 6.2, high, independently integrated the slope windows and checked them by a mixture of pairwise secant slopes. The result, 1.82363264123024 years, agrees with the implemented CDF integral. Its equal-mean, unequal-window counterexample is now a regression test.
+- Decision: accept the conditional response and mathematical bound. The unpublished covariance, exposure windows and coefficient errors remain outside the numerical coverage claim. No detection or new underlying mechanism has been established.

@@ -15,3 +15,4 @@ jobs:
       - run: python -m experiments.ptb_clock
       - run: python -m experiments.clock_transfer
       - run: python -m experiments.propagation
+      - run: python -m experiments.optical_microwave

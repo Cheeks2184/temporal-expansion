@@ -17,3 +17,7 @@ Update the derivation, evidence manifest, ledgers, status and next bounded quest
 ## Classifications
 
 Use established for established theory or published evidence, proved-math for a derivation under stated hypotheses, proved-formal only for a replayable formal proof, and computed for a reproducible calculation. Empirical labels (consistent, disfavored, excluded) require a named observation, model, statistic and domain. Conditional, conjectural, rejected and open track scope and decisions. More than one label can apply. Record independent validation and explanatory value separately.
+
+## Persistent operation
+
+A verified checkpoint hands the frontier to the next pass. Continue across independent theoretical, empirical and formalization directions while existing information permits progress. A project-wide stopping decision requires an independent adversarial audit of live alternatives, attainable measurements, mathematical obstructions and conditions for reopening. A scheduled fresh session resumes from the repository and integrates only once if a previous session is still active.

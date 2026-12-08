@@ -15,6 +15,6 @@
   "member": "Data/E3_E2_frequency_ratio_measurement.txt",
   "columns": ["MJD (days)", "E3/E2 minus 0.932829404530965 (dimensionless)", "statistical uncertainty (absolute ratio)", "reproducibility (absolute ratio)", "combined standard uncertainty (absolute ratio)"],
   "ratio_reference": "0.932829404530965",
-  "uncertainty_model": "Baseline uses the tabulated combined errors and independent campaigns. The archive supplies no cross-campaign covariance matrix. A time-constant common offset is absorbed by the intercept. The separate absolute frequency table uses Cs references and is unused.",
+  "uncertainty_model": "Baseline uses the tabulated combined errors and independent campaigns. The archive supplies no cross-campaign covariance matrix. A time-constant common offset is absorbed by the intercept. The separate absolute frequency table uses Cs references and is used for the separate optical–microwave sampling diagnostic.",
   "preprocessing": "Read the original ASCII ratio table directly from the unmodified ZIP. Retain every campaign, work with ratio offsets to preserve precision, center MJD, use 365.25 days per Julian year, and divide offsets and errors by the reference ratio."
 }
