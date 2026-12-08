@@ -78,3 +78,5 @@ The [interimage timing comparison](../research/61-lensed-delays.md) credits lens
 The [seasonal-bias comparison](../research/62-seasonal-contrasts.md) uses the circular transport norm and symmetric Gaussian bias-aware intervals. [Delon, Rabin and Gousseau v3](https://arxiv.org/abs/0906.5499v3) · [Armstrong and Kolesár](https://doi.org/10.3982/QE1199)
 
 The [coeval flux test](../research/63-lensed-flux.md) uses the resolved 22 GHz observations during the high-energy campaign and profiles a free common flux calibration at each epoch. [Spingola et al., v1, Table 1](https://arxiv.org/abs/1601.03591v1)
+
+The [complete feasible delay set](../research/64-lens-delay-set.md) extends the coeval VLBA analysis by finite difference constraints and order-preserving interpolation. The three components are a retrospective project inference. [Spingola et al., data source](https://arxiv.org/abs/1601.03591v1)

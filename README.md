@@ -47,6 +47,7 @@ python3 -m experiments.disformal_dust
 python3 -m experiments.joint_paths
 python3 -m experiments.lensed_delays
 python3 -m experiments.lensed_flux
+python3 -m experiments.lens_delay_set
 python3 -m experiments.unequal_epochs
 python3 -m experiments.two_cone_paths
 python3 -m experiments.kinetic_cones
@@ -119,3 +120,5 @@ The [European sampling test](research/33-european-tide.md) runs offline. Supply 
 [The burst-window proof](formalization/Burst.lean) checks the finite-interval intersection test and its ordered-pair rearrangement. The photon and neutrino propagation models, event calibration and numerical inputs are separate.
 
 Regenerate the [three-source window figure](research/joint-paths.png) with the same pinned Matplotlib environment as the other figures, running the experiments.joint_paths_figure module.
+
+Regenerate the [radio delay-set figure](research/lens-delay-set.png) with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.lens_delay_figure`.

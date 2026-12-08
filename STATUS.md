@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Three disjoint delay ranges.** At the minimum source-variation rate, the sixteen central radio flux ratios of B0218+357 admit three intervals of image delays. Both published delays lie in the middle interval. Separate quoted flux errors admit every delay. [Exact boundaries and full feasible set](research/64-lens-delay-set.md)
+
 **Radio flux during the gamma-ray campaign.** All sixteen resolved 22 GHz flux pairs require the same minimum source log-flux rate, 0.03286 per observer day, throughout the 11.30–11.46 day delay interval. A constant ratio fits within the separate quoted flux errors. [Table replay and exact rational certificates](research/63-lensed-flux.md)
 
 **The price of seasonal protection.** On eleven PTB clock dates, the contrast with the smallest worst-case seasonal bias reduces that bias by 29.6% and increases stochastic variance 5.09-fold under independent campaign errors. [Sharp bias and interval widths](research/62-seasonal-contrasts.md)

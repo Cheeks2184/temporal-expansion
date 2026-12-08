@@ -13,13 +13,19 @@ def feasible(days, ratios, lag, rate_base):
     power = 400 // unit
     now = [100 * t // unit for t in days]
     past = [t - lag // unit for t in now]
+    return check_encoded_knots([rate_base ** k for k in now],
+                               [rate_base ** k for k in past],
+                               [(r / Fraction(18, 5)) ** power for r in ratios])
+
+
+def check_encoded_knots(now, past, image_scales):
+    """Knots encode exp(power*L*t); labels encode exp(power*f(t))."""
     knots = sorted(set(now + past))
     edges = []
     for u, v in zip(knots, knots[1:]):
-        scale = rate_base ** (v-u)
+        scale = v / u
         edges.extend([(u, v, scale), (v, u, scale)])
-    for u, v, r in zip(past, now, ratios, strict=True):
-        scale = (r / Fraction(18, 5)) ** power
+    for u, v, scale in zip(past, now, image_scales, strict=True):
         edges.extend([(u, v, scale), (v, u, 1/scale)])
 
     # A product below one around a cycle would contradict positivity. Start

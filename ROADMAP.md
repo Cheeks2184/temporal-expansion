@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** For the 16 central radio pairs, is the entire set of positive delays compatible with the sharp rate one interval? A preliminary floating-point projection, performed retrospectively, found gaps near 9 and 37 days. Seek analytic contrasts excluding each whole gap, exact witnesses for the remaining intervals and the infinite-delay tail. Treat this as a geometric property of the specified source model. [Two-delay evidence](research/63-lensed-flux.md)
+**Next bounded question.** Can a finite observing window retain the primitive two-length acceleration exponents of the [winding precision theorem](research/59-winding-precision.md)? Set paired log-time and redshift errors on observed returns, fix the available emission and reception slab and local reference calibrations, and test whether balanced sequences of forward and backward translations stay in the slab. Specify what anchors the frequency-only timing integral and seek an exact sparse-data counterexample. The [full radio delay set](research/64-lens-delay-set.md) leaves a differential flux covariance and a physical source-rate calibration open.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

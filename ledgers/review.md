@@ -270,3 +270,7 @@ Astra 6.2 high independently whitened the PTB data by SVD and enumerated all 330
 ## Coeval fluxes and delay ambiguity · 8 December 2026
 
 Astra 6.2 high independently extracted the 32 flux values and errors from the source archive, derived the chain construction and matching two-date lower bound, and solved both LPs by interval slopes. It challenged the point-date approximation and treating absolute calibration as differential error. The lead independently extracted the same table, solved both LPs with HiGHS, then checked rational feasibility at a shared magnification ratio and interpolated knot values over the whole interval. Accept D26 under its stated calibration model. The 603ec54 clean archive passed 58 modules and 65 tests.
+
+## Complete nominal radio delay set · 8 December 2026
+
+After a retrospective HiGHS projection suggested gaps, Astra 6.2 high independently derived both four-date inequalities and certified 60 rational witnesses on a redundant integer-day grid. Sol 6.2 high checked interpolation at coincident knots, the inequality direction and the tail, and found an additional gap if magnification is fixed at 3.6. The lead independently checked all 49 necessary order-cell endpoints and boundaries for freely fitted magnification, including the different witness at seven days. Accept D27 in the Lipschitz class. The proof combines analysis with exact rational regression checks, outside a formal kernel. Clean 20c1aae passed 59 offline modules and 65 unit tests.
