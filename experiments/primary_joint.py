@@ -59,7 +59,8 @@ class JointLikelihood:
         first = [(0.5,1.8)] if self.acoustic else BOX[:1]
         return first+BOX[1:]+MODELS[model][1:]
 
-    def theory(self, model, params):
+    def observables(self, model, params):
+        """Return full lensed D_ell and distance residuals before instrument compression."""
         h, ob, oc, loga, ns, tau, *shape = params
         if len(params) != len(BOX)+len(MODELS[model])-1 or any(
             not lo <= x <= hi for x,(lo,hi) in zip(params, self.parameter_box(model))
@@ -124,9 +125,13 @@ class JointLikelihood:
         sn = self.sn_whiten@sn
         if self.lowz_direction is not None:
             sn -= self.lowz_direction*(self.lowz_direction@sn)
+        return (tt, te, ee, bao, sn), (drag,zstar,om[0],q0,early,physical_h,theta)
+
+    def theory(self, model, params):
+        (tt, te, ee, bao, sn), info = self.observables(model, params)
         prediction = np.r_[self.cmb.whiten_bands(self.cmb.bandpowers(tt,te,ee)),
                            tt[2:30],ee[2:30],bao,sn]
-        return prediction, (drag,zstar,om[0],q0,early,physical_h,theta)
+        return prediction, info
 
     def scores(self, prediction, gain, *, smooth=False):
         high, tt, ee, bao, sn = np.split(prediction,[613,641,669,682])

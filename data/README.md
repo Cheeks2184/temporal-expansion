@@ -216,3 +216,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Planck PR3 primary spectra.** The [three externally cached native archives](primary-planck.json) provide foreground-marginalized joint high-ℓ TTTEEE, Commander TT and SimAll EE. Only the version, checksums and project calculation are stored here.
 
 **Determinant tension.** The [apparatus and cosmology manifest](determinant-tension.json) transcribes the applied fields in two independent laboratories and the published flat ΛCDM central parameters. The stress settings and cosmological upper envelope are project choices. External fields, gaps and voltage are distinct from molecular effective fields, EDMs and polarizabilities. No joint likelihood is used. [Decision and field coverage](../research/142-one-tension.md)
+
+**PR4 CamSpec.** The [release and cache manifest](../reviews/2026-12-08-primary-fit/npipe-foreground-profile.md) records the archive, fixture, reference spectra and derived inverse hashes, likelihood version, nuisance settings and native scores. Raw collaboration products are obtained from the linked upstream release. The project distributes its calculations.
