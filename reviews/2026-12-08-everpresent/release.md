@@ -1,8 +1,11 @@
 # Everpresent Lambda release audit
 
-**Reviewed revision:** `4629d45b68e81761eaac07326e1d597ff0ba4406`  
-**Role:** independent release and implementation reviewer (`/root/release`)  
-**Ledger row opened:** D3-A. The bounded observation was whether the released winning-seed inputs, passed through the production integrator, reproduce the archived endpoint (h). That check passes; it does not change D3-A's open classification because no model-vs-data test was in scope. D3-J is tangential here: Model 1 supplies no clock-sector prediction.  
+**Reviewed revision:** `4629d45b68e81761eaac07326e1d597ff0ba4406`
+
+**Role:** independent release and implementation reviewer (`/root/release`)
+
+**Ledger row opened:** D3-A. The bounded observation was whether the released winning-seed inputs, passed through the production integrator, reproduce the archived endpoint (h). That check passes; it does not change D3-A's open classification because no model-vs-data test was in scope. D3-J is tangential here: Model 1 supplies no clock-sector prediction.
+
 **Relevance verdict:** supporting for D3-A, tangential for D3-J; this is a software/reproducibility check, not new physics. The result is a corollary of the published stochastic Model 1 and its authors' seed-based implementation.
 
 ## Artifact and provenance
