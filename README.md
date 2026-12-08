@@ -29,6 +29,7 @@ python3 -m experiments.disformal_dust
 python3 -m experiments.fluid_cones
 python3 -m experiments.material_past
 python3 -m experiments.lattice_beat
+python3 -m experiments.packet_clock
 python3 -m experiments.rotating_cavities
 python3 -m experiments.calcium_projection
 python3 -m experiments.winding_clocks

@@ -1,10 +1,10 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can two finite-bandwidth lattice clocks with equal rest beats stay distinguishable over one actual grid of site crossings? Bound overlap, phase winding and rest calibration for both packets, then give a concrete window or a counterexample. [Carrier baseline](research/25-lattice-beat-clock.md)
+**Next bounded question.** Does the Wuhan–Shanghai published tidal response constrain an anomalous clock coupling once the two station potentials, geopotential convention, fiber transfer, temporal filtering and clock-specific systematics are distinguished? Write the signed two-station response before using the fitted tidal amplitude. Check which templates and covariance are actually available. Treat this as a separate use of the same clock observations, with no joint fit to their mean. [Versioned paper](https://arxiv.org/pdf/2610.34250v2)
 
 The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. At and above the threshold, a bounded principal-axis Ricci contraction leaves open the extension of the metric.
 
-The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. A finite-bandwidth measurement still needs a common observation window with demonstrable overlap, phase unwrapping and sufficiently small dispersion bias.
+The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. The [finite-packet comparison](research/30-finite-packet-clock.md) supplies common-window overlap and error bounds. A self-contained detector and its calibration remain open.
 
 The [calibrated circumference](research/24-calibrated-circumference.md) distinguishes causal barotropic stress from some canonical scalars for exact coasting returns. A real transfer requires an identified path, independent ruler, expansion calibration and joint errors.
 
