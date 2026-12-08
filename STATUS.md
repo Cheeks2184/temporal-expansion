@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Released clock ratios.** The March 2023 NPL–PTB series gives a joint lunar-harmonic p-value of 0.61 with the published offset-drift scale and 0.030 with white noise alone. [Signed fit and covariance](research/37-released-lunar-harmonic.md)
+
 **Lattice precursors.** Every site responds during the same early interval. A threshold at one millionth of the initial displacement registers only nine sites at its endpoint. Lean checks the signed Pascal coefficient at every site and order. [Proof and detector calculation](research/36-simultaneous-precursor.md)
 
 **Stationary clock rings.** Two geometries give identical redshifts and oriented laps at every clock while differing in curvature at the fastest clock. Exact echoes on shrinking, identified arcs recover the intrinsic metric. Timing errors can tend uniformly to zero while the curvature discrepancy stays fixed. [Counterexample and inverse](research/35-stationary-clock-ring.md)

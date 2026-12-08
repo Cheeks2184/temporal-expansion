@@ -1,12 +1,12 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can the overlapping European one-second ratios resolve a lunar signal after an arbitrary solar semidiurnal disturbance is removed? Verify the sign, time-dependent corrections, exact selected clocks and effect of slow offset drift before fitting. Use a fixed physical template or report an unconstrained harmonic coefficient with its noise assumptions.
+**Next bounded question.** Determine whether a logarithmic approach to the high-density shear threshold from above or below preserves a twice differentiable material null boundary.
 
 The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. A detector with its own response time and calibrated noise remains a distinct test.
 
 [Stationary clock rings](research/35-stationary-clock-ring.md) identify the optical period and synchronization offset. Exact short echoes recover the metric, but a uniform timing tolerance alone cannot control curvature.
 
-The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. Check the sign and applied tide corrections in the released NPL/PTB ratio before fitting a physical amplitude.
+The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. The [released harmonic fit](research/37-released-lunar-harmonic.md) resolves the sign and tests stochastic drift. Exact daily repeat-time contrasts remain available to remove a general periodic solar disturbance. A physical amplitude needs the time-dependent correction record and station template.
 
 The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. [Finite charge](research/34-charged-shear.md) preserves the threshold on both regular roots. A high-density equation of state approaching the threshold with logarithmic corrections remains open.
 

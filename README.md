@@ -16,6 +16,7 @@ python3 -m experiments.boulder_ratios
 python3 -m experiments.external_clock_ratios
 python3 -m experiments.tidal_response
 python3 -m experiments.european_tide
+python3 -m experiments.european_harmonic
 python3 -m experiments.propagation
 python3 -m experiments.chain_precursor
 python3 -m experiments.optical_microwave

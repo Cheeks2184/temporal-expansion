@@ -160,3 +160,7 @@ Astra 6.2 high verified the periodic time coordinate, causal threshold and rotat
 ## Simultaneous lattice precursors · 8 December 2026
 
 Astra 6.2 high independently derived the alternating ratio, challenged the origin at Ωt=1 where the first terms cancel, and required a uniform horizon bound without assuming late-time monotonicity. The lead checked early monotonicity only off origin, implemented exact rational threshold enclosures, and kernel-checked the signed Pascal coefficients on the integer line. Accept B9. The infinite series and detector argument remain written mathematics. The Bessel solution predates this investigation.
+
+## Released lunar harmonic · 8 December 2026
+
+Luna 6 xhigh audited the Pizzocaro v1 release. An independent correction audit traced B–A, the static correction, and the mismatch between the public 2025 writer and the 2023 campaign. Astra 6.2 high challenged serial independence, overlapping astronomical templates and a general daily disturbance. These restrict C19 to the released series and the named stochastic model. Sol 6.2 high reconstructed the dense bin covariance from the exact average of min(t,u) at valid seconds, reproducing all ten fits within 3 × 10⁻¹⁰ in Δχ². Its residual goodness-of-fit objection is recorded in the result. The lead checked the six raw hash-matched files, propagated drift across downtime and tested signed injections with solar and daily nuisances. Accept C19 as a conditional computation.
