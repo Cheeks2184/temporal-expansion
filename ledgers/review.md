@@ -266,3 +266,7 @@ Astra 6.2 high independently derived the lag cancellation, point-mass coefficien
 ## Seasonal bias and random uncertainty · 8 December 2026
 
 Astra 6.2 high independently whitened the PTB data by SVD and enumerated all 330 four-arc supports. It checked the weighted-median extremizer, the variance ratio, both signed estimates and exact folded-normal coverage, and challenged treating the benchmark rate as measured. The lead used the existing dual certificate, checked all four null columns and the orbital normalization, and reproduced the intervals. Accept C24 for the stated point dates and conditional noise model. Clean 0fcf0fc passed 57 modules and 65 tests.
+
+## Coeval fluxes and delay ambiguity · 8 December 2026
+
+Astra 6.2 high independently extracted the 32 flux values and errors from the source archive, derived the chain construction and matching two-date lower bound, and solved both LPs by interval slopes. It challenged the point-date approximation and treating absolute calibration as differential error. The lead independently extracted the same table, solved both LPs with HiGHS, then checked rational feasibility at a shared magnification ratio and interpolated knot values over the whole interval. Accept D26 under its stated calibration model. The 603ec54 clean archive passed 58 modules and 65 tests.

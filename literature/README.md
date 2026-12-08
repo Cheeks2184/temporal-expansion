@@ -76,3 +76,5 @@ The [detector-coordinate audit](../research/60-waveguide-counts.md) uses the pub
 The [interimage timing comparison](../research/61-lensed-delays.md) credits lensed transient timing as an emission-lag-free test and separates its interpretation under two Fermat coefficients. [Collett and Bacon v2](https://arxiv.org/abs/1602.05882v2) · [Minazzoli v2](https://arxiv.org/abs/1912.06891v2)
 
 The [seasonal-bias comparison](../research/62-seasonal-contrasts.md) uses the circular transport norm and symmetric Gaussian bias-aware intervals. [Delon, Rabin and Gousseau v3](https://arxiv.org/abs/0906.5499v3) · [Armstrong and Kolesár](https://doi.org/10.3982/QE1199)
+
+The [coeval flux test](../research/63-lensed-flux.md) uses the resolved 22 GHz observations during the high-energy campaign and profiles a free common flux calibration at each epoch. [Spingola et al., v1, Table 1](https://arxiv.org/abs/1601.03591v1)

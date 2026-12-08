@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Use all 16 coeval resolved 22 GHz VLBA pairs in Spingola et al. Table 1 to test the two prior B0218+357 delay values, 11.30 and 11.46 days. With a free common gain at each date and one magnification ratio, determine the minimum source log-flux rate that can explain each set of central values. Also check differential error boxes and whether an arbitrary smooth source can fit both delays. The [clock contrast calculation](research/62-seasonal-contrasts.md) quantifies bias versus noise on real dates.
+**Next bounded question.** For the 16 central radio pairs, is the entire set of positive delays compatible with the sharp rate one interval? A preliminary floating-point projection, performed retrospectively, found gaps near 9 and 37 days. Seek analytic contrasts excluding each whole gap, exact witnesses for the remaining intervals and the infinite-delay tail. Treat this as a geometric property of the specified source model. [Two-delay evidence](research/63-lensed-flux.md)
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

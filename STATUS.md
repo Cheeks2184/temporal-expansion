@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Radio flux during the gamma-ray campaign.** All sixteen resolved 22 GHz flux pairs require the same minimum source log-flux rate, 0.03286 per observer day, throughout the 11.30–11.46 day delay interval. A constant ratio fits within the separate quoted flux errors. [Table replay and exact rational certificates](research/63-lensed-flux.md)
+
 **The price of seasonal protection.** On eleven PTB clock dates, the contrast with the smallest worst-case seasonal bias reduces that bias by 29.6% and increases stochastic variance 5.09-fold under independent campaign errors. [Sharp bias and interval widths](research/62-seasonal-contrasts.md)
 
 **Two images of one source.** A repeated transient removes an unknown emission lag from a delay comparison. Even exact equality of the image delays leaves different geometric and gravitational responses possible. The revised B0218+357 gamma/radio delay ratio is 1.014, with a conditional 95% interval of 0.971–1.060. [Lens counterexamples and measured delays](research/61-lensed-delays.md)
