@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does the Wuhan–Shanghai published tidal response constrain an anomalous clock coupling once the two station potentials, geopotential convention, fiber transfer, temporal filtering and clock-specific systematics are distinguished? Write the signed two-station response before using the fitted tidal amplitude. Check which templates and covariance are actually available. Treat this as a separate use of the same clock observations, with no joint fit to their mean. [Versioned paper](https://arxiv.org/pdf/2610.34250v2)
+**Next bounded question.** Is the radiation shear counterexample sharp in the zero-charge constant-w family? Test local C² continuation for w ≥ 2/3 along general null directions by constructing a ray-based chart, retaining the angular metric and the threshold case. [Baseline](research/29-material-past.md)
+
+The [tidal waveform test](research/31-tidal-clock-response.md) calls for an independently calibrated same-species baseline. The [European network](https://arxiv.org/abs/2610.39635v1) supplies a candidate. Check the selected response, common PTB clock, null geometry and time overlap before comparing to Wuhan–Shanghai.
 
 The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. At and above the threshold, a bounded principal-axis Ricci contraction leaves open the extension of the metric.
 

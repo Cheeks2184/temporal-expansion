@@ -1,0 +1,15 @@
+{
+  "columns": ["segment", "amplitude", "slope_standard_error"],
+  "units": "Dimensionless beat response to a fixed tidal template",
+  "source": "Hou et al., arXiv:2610.34250v2, Supplement Table V",
+  "pdf": "https://arxiv.org/pdf/2610.34250v2",
+  "sha256": "ce38ede44f627edd77a6f09b015a7fa82aa2cd137390c80ce8f5bec71a076ed7",
+  "related": ["Hou et al. longer overlapping campaign", "https://arxiv.org/pdf/2611.14293v2", "c9c51a7145e51cfcbd7a0359ed5a6b0555280f7c38698439307625413c189492"],
+  "rights": "Numerical facts from arXiv author manuscripts. No raw data, figures or tide atlas redistributed.",
+  "rows": [
+    [1,1.61,0.52], [2,1.67,0.67], [3,1.99,0.54], [4,0.44,0.53],
+    [5,2.19,1.33], [6,-0.97,0.60], [7,-0.16,0.84], [8,-0.18,1.45],
+    [9,1.05,0.73], [10,0.34,1.96], [11,0.93,0.87], [12,0.15,0.39],
+    [13,1.48,0.32], [14,-0.57,1.16], [15,0.07,0.69], [16,1.35,0.63]
+  ]
+}

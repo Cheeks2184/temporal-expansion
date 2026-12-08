@@ -136,3 +136,7 @@ Astra 6.2, high derived the isotropic Hubble limit during the fluid-history revi
 ## Finite-band lattice clock · 8 December 2026
 
 Astra 6.2, high independently bounded the full dispersion curvature, constructed a window shared by all four rest/motion comparisons, checked nearest-increment unwrapping and identified initial destructive interference as a counterexample to bandwidth alone. It derived both measured interval endpoints including a 0.1 rad per-sample phase budget. The lead replayed the intervals, checked positivity of the denominator and the sector bound over the entire observation window. Accept B8 for this externally read lattice model. No real phase stability or coherence time was measured.
+
+## Differential tidal waveform · 8 December 2026
+
+Astra 6.2, high independently replayed Table V, identified the large residual sum and maximum covariance-compatible error, derived the mean-site projection, and challenged using reduced electronic sensitivities across two sites without a common frequency-scale response. It found 814 plotted window means in the public vector supplement, correcting the initial impression that all window-level checks required the raw data. The lead independently implemented and ran the source-hashed figure replay and identified the summer data reuse in the later long-baseline analysis. Accept C17 as a calibrated waveform comparison. The figures retain only a differential template, and no new species-specific coupling limit follows.

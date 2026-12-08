@@ -16,6 +16,7 @@ jobs:
       - run: python -m experiments.clock_transfer
       - run: python -m experiments.boulder_ratios
       - run: python -m experiments.external_clock_ratios
+      - run: python -m experiments.tidal_response
       - run: python -m experiments.propagation
       - run: python -m experiments.supernova_aging
       - run: python -m experiments.molecular_clock
