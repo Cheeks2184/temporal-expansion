@@ -158,3 +158,5 @@ The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compar
 [ACT conditional lensing reach](../research/116-act-lensing-reach.md) uses the Qu et al. DR6 band windows and marginal response covariance, with the likelihood-wrapper precision convention. [Reconstruction](https://arxiv.org/abs/2304.05202) · [Cosmological likelihood](https://arxiv.org/abs/2304.05203)
 
 [Matter variation and the fixed-action rank test](../research/129-spectator-family.md) use [Barvinsky, Kolganov and Vikman, §§5–6](https://arxiv.org/abs/2011.06521) for the environment dependence of the reconstructed clock coupling, [Arroja and Sasaki](https://doi.org/10.1103/PhysRevD.81.107301) for the barotropic scalar criterion and [Creminelli et al.](https://arxiv.org/abs/0811.0827) for independently variable perturbation operators.
+
+[The finite-cell charge comparison](../research/130-covariant-family.md) uses Barvinsky, Kolganov and Vikman, [arXiv:2011.06521v1](https://arxiv.org/pdf/2011.06521v1), equations 4.1–4.23 and 5.1–5.10. The paper supplies the primary constrained action, currents and reconstruction. This pass uses no new measurement product.
