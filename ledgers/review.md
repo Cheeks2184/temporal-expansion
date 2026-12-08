@@ -180,3 +180,7 @@ Astra 6.2 high independently reproduced the extension coefficients and infinite-
 ## Curvature precision at a marked clock · 8 December 2026
 
 Astra 6.2 high independently checked the warp lower bound and highlighted three qualifications: arbitrary timing reports can skip a target coordinate, the circumference bounds attainable slopes, and independent exact remote lap times would reveal the lapse in the vertical-error construction. Incorporated all three. The lead checked the forward warp derivatives and optimized the central difference spacing, then bounded the explicit periodic witness derivatives numerically at three budgets. Accept A9 as a conditional written argument. Known extrema and discrete mirror coverage require different tests.
+
+## Curvature at an extremal clock · 8 December 2026
+
+Astra 6.2 high independently derived both exponents, the circular derivative bound and the localized warp. It flagged failure of a global harmonic warp away from the extremum and asked whether the same unique extremum survives in both rings. The lead used a single fundamental base maximum and two perturbations preserving it, checked the chain rule and replayed the shared records. Accept A10 for fixed regularity budgets. No optimal prefactor, empirical measurement or formal proof is claimed.

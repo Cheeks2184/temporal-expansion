@@ -34,3 +34,5 @@ See the [observational catalog](../data/README.md) for what the measurements con
 **Stationary return times.** [Harris](https://arxiv.org/abs/1412.7742v3) derives the loop time and causal criterion from the stationary drift form. [Perlick](https://arxiv.org/abs/0708.0170v1) treats radar observations. The [labelled ring test](../research/35-stationary-clock-ring.md) asks which spatial information survives in a network of such measurements.
 
 **Lattice impulse.** [Schrödinger (1914)](https://doi.org/10.1002/andp.19143491405) obtained the Bessel-function solution for the discrete chain. The [project calculation](../research/36-simultaneous-precursor.md) adds an explicit common positivity interval, a threshold example and a kernel-checked coefficient recurrence.
+
+Ramm and Smirnova study deterministic differentiation with noisy function values. The [extremal clock calculation](../research/42-extremal-clock.md) also permits unknown errors in the optical coordinates. [Primary paper](https://math.k-state.edu/~ramm/papers/441.pdf)

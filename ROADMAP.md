@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** When the reference clock is independently known to have extremal lapse, determine the best curvature precision from noisy echoes and redshifts. The existing nonzero-slope timing counterexample does not apply.
+**Next bounded question.** For near-critical matter, does cancellation of Ricci focusing along an individual incoming ray permit its continuation in an open material spacetime? Compare the full transverse tide with the behavior of nearby ray directions.
+
+[Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 
 The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. The [reciprocal detector](research/40-reciprocal-detector.md) tests a finite-inertia local spring gauge at fixed time with bounded error. A finite-integration or energy-triggered readout remains open.
 

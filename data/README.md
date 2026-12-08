@@ -92,3 +92,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Reciprocal lattice detector.** The [rational enclosure](../experiments/resonant_detector.py) uses a synthetic finite-energy release, fixed dimensionless horizon and bounded length-gauge error. Prior art for the mass-in-mass dynamics is [Huang and Sun](https://doi.org/10.1088/1367-2630/11/1/013003).
 
 **Ring precision.** [Periodic witness pairs](../experiments/ring_precision.py) use a synthetic 2π-second optical period and normalized derivative budgets. No observation is fitted.
+
+**Extremal reference clock.** The [synthetic replay](../experiments/extremal_clock.py) evaluates the periodic shared-label constructions at a 2π-second period and three predetermined budgets. The derivative bounds follow from the written argument. No observational data enter.

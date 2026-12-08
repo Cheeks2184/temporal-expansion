@@ -43,6 +43,7 @@ python3 -m experiments.rotating_cavities
 python3 -m experiments.calcium_projection
 python3 -m experiments.winding_clocks
 python3 -m experiments.stationary_ring
+python3 -m experiments.extremal_clock
 python3 -m experiments.ring_precision
 python3 -m experiments.winding_stability
 python3 -m experiments.return_interval
