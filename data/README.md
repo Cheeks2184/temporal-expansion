@@ -114,3 +114,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Caged lattice.** The [exact hopping check](../experiments/rhombic_cage.py) uses a synthetic half-flux rhombic Hamiltonian and an illustrative 1/20 bond imbalance. The published photonic images are qualitative prior evidence for the mechanism and are not used to set numerical thresholds.
 
 **Restricted lattice readout.** The [synthetic controls](../experiments/hidden_channel.py) use exact integer hopping coefficients, an illustrative detector imbalance of 1/1000 and cell sizes 1, 2, 3 and 5. No photonic intensity data enter the calculation.
+
+**Joint path geometry.** The [three-window replay](../experiments/joint_paths.py) uses exact rational scale-factor endpoints, computes the rational discrepancy and verifies the limiting bin integrals numerically. The [figure](../research/joint-paths.png) uses synthetic endpoints.

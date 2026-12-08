@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Joint source histories.** Every pair of three synthetic propagation paths admits an exact fit, yet no single accelerating material clock history fits all three. At least one fractional path discrepancy exceeds 0.72996%. [Proof and illustrated example](research/53-joint-path-windows.md)
+
 **A hidden lattice mode.** A connected medium can transport a signal while a tuned local readout stays perfectly confined. With a known n-channel model, 2n complete spatial derivative records decide the exact case. [Sharp count and calibration ambiguity](research/52-hidden-channel.md)
 
 **Exact lattice fronts.** For an autonomous finite-range linear lattice with finitely many channels per cell, exact confinement to any finite-speed cone implies confinement to a fixed neighborhood forever. Interference can realize that case in a connected lattice. [Classification and perturbation](research/51-caged-lattices.md)

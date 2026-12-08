@@ -224,3 +224,7 @@ Astra 6.2 high independently proved both directions including changing Jordan ra
 ## Restricted lattice readout · 8 December 2026
 
 Astra 6.2 high independently derived the interpolation necessity, reduced-denominator recurrence and sharp 2n-moment criterion. It supplied a Hermitian indistinguishable-moments example and challenged checking individual wave numbers at a pole degeneracy. The lead verified the rational transfer, checked the spatial derivatives in two independent graph examples and bounded every cell’s response to detector imbalance at all times. Accept B13 for exact moments; finite resolution cannot certify absence of an arbitrarily weak observable mode.
+
+## Joint path feasibility · 8 December 2026
+
+Astra 6.2 high checked all three pair thresholds and the signed separator, found the same sharp relative error and limiting means, and stressed that closure contact does not suffice for strict acceleration. The lead verified the smooth reconstruction, exact rational discrepancy and rendered illustration. Accept D24 for fixed windows. Endpoint covariance and source lag remain necessary for a physical application. Luna 6 xhigh separately replayed checkpoint 8cfc118 from a clean source archive: 65 tests, 48 offline experiments, all four Lean targets and kernel checks, and the pinned symbolic pressure certificate passed.

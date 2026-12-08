@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** For a finite set of photon–tensor paths with different endpoint epochs, determine whether pair-by-pair feasibility suffices for one accelerating material clock history. Seek a counterexample or a finite joint test before transferring it to any observations.
+**Next bounded question.** Does the non-sinusoidal solar potential retain measurable information in the eleven PTB E3/E2 campaigns after fitting an arbitrary annual sinusoid? Compare a geocentric ephemeris with the ideal orbit and distinguish a sinusoid from an arbitrary annual waveform.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

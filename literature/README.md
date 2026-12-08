@@ -56,3 +56,5 @@ The [second-path audit](../research/50-unequal-receptions.md) compares GW231109_
 [Vidal et al.](https://arxiv.org/abs/cond-mat/9806068v1) introduced Aharonov–Bohm cages. [Mukherjee et al.](https://arxiv.org/abs/1805.03564v2) observed caging in optical waveguides. [Zhang and Jin](https://arxiv.org/abs/2005.01044v1) treat non-Hermitian examples. The [continuous-time test](../research/51-caged-lattices.md) permits all finite-range matrix generators under its stated hypotheses.
 
 The [restricted-channel test](../research/52-hidden-channel.md) relates the reduced scalar transfer to caging, using established state-space realization ideas and a connected rhombic control. [Ho and Kalman](https://doi.org/10.1524/auto.1966.14.112.545) · [Photonic flat-band mode experiment](https://arxiv.org/abs/1509.08445v2)
+
+The [finite-window criterion](../research/53-joint-path-windows.md) uses the linear image of a cone’s relative interior and constructs smooth strictly decreasing profiles with prescribed bin means. [Bertsekas](https://ocw.mit.edu/courses/6-253-convex-analysis-and-optimization-spring-2012/db7bde2cd43e8dbaba11f6911311b87c_MIT6_253S12_summary.pdf)

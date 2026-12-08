@@ -38,6 +38,7 @@ python3 -m experiments.uves_blue
 python3 -m experiments.shift_information
 python3 -m experiments.disformal
 python3 -m experiments.disformal_dust
+python3 -m experiments.joint_paths
 python3 -m experiments.unequal_epochs
 python3 -m experiments.two_cone_paths
 python3 -m experiments.kinetic_cones
@@ -106,3 +107,5 @@ For the optional optical tide figure check, take `figs/figS2_fit_grid_page1.pdf`
 The [European sampling test](research/33-european-tide.md) runs offline. Supply `--verify-zip PATH` to rederive the mask from the Pizzocaro ZIP.
 
 [The burst-window proof](formalization/Burst.lean) checks the finite-interval intersection test and its ordered-pair rearrangement. The photon and neutrino propagation models, event calibration and numerical inputs are separate.
+
+Regenerate the [three-source window figure](research/joint-paths.png) with the same pinned Matplotlib environment as the other figures, running the experiments.joint_paths_figure module.
