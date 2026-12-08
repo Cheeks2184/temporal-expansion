@@ -21,3 +21,5 @@ The initial investigation established two obstructions and tested two ways of in
 **Active frontier.** The remaining clock ambiguity calls for independently calibrated nuclear sensitivities and well-matched observing epochs. The causality direction now needs a mechanism relating inequivalent matter and signal sectors and the clocks used to compare them. See the [roadmap](ROADMAP.md), [claim ledger](ledgers/claims.md) and [review record](ledgers/review.md).
 
 **Distant material standards.** Six Fe II transitions retain a differential alpha response at nominal atomic coefficients even after a shared velocity and a linear calibration slope are removed. An explicit assignment inside the six individual theory ranges erases the response exactly. The figure-based weighting characterizes the design only. [Absorber analysis](research/09-absorber.md)
+
+**Interacting speeds.** A scalar–fermion Yukawa interaction shrinks a small speed split. For one illustrative weak coupling, 16 decades of running leave 49% of the initial split. Adding a second equal-strength fermion creates a slower relative mode. [Transfer, assumptions and spectrum](research/10-interacting-speeds.md)

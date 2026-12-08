@@ -17,6 +17,7 @@ python3 -m experiments.optical_microwave
 python3 -m experiments.molecular_clock
 python3 -m experiments.supernova_aging
 python3 -m experiments.absorber
+python3 -m experiments.yukawa
 ```
 
 The first clock experiment fits all 11 frequency-ratio campaigns, checks sensitivity to a correlated calibration error and measures the influence of each campaign. The second compares the inferred constant alpha drift with an earlier experiment at a different laboratory. The propagation command reproduces the nearby-source gravitational-wave timing calculation and checks the leading lattice response. To re-download PTB's release into memory and compare its SHA-256 digest, run `python3 -m experiments.ptb_clock --verify-upstream`.

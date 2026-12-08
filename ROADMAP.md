@@ -26,4 +26,6 @@ The 13-supernova spectral-aging analysis has established where the nearby templa
 
 The [right-region Fe II test](research/09-absorber.md) found a nominal contrast and a counterexample within the separate atomic sensitivity ranges. For an empirical follow-up seek UVES 1608 plus red transitions in the same material, including calibration across the arms, velocity ties and joint uncertainty. A separate re-fit of the same ESPRESSO pixels cannot serve as independent confirmation.
 
-**Next bounded target.** Evaluate weak-coupling convergence of limiting speeds for an interacting scalar and fermion. Derive the finite-scale transfer of the speed ratio including the running coupling and a decoupling threshold. Test the zero-coupling limit and distinguish the energy scale from elapsed time. [Anber & Donoghue](https://arxiv.org/abs/1102.0789v2)
+The [two-sector running and many-species counterexample](research/10-interacting-speeds.md) resolve the finite-scale transfer at weak coupling. A mechanism for material clocks and gravity remains open.
+
+**Next bounded target.** Derive the redshift-dependent tensor/photon propagation delay for a homogeneous canonical scalar with constant disformal test-matter coupling. Check its exact material acceleration against the same candidate's cone ratio. Any timing test must specify source lag, distance calibration and the domain of the weak-split expansion.
