@@ -192,3 +192,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Rolling-potential backgrounds.** The [dimensionless replay](../experiments/potential_cones.py) evaluates specified initial data derived in [note 90](../research/90-rolling-potential.md). It uses the existing fluid characteristic implementation. No sky data, fitted parameters or external downloads enter this calculation.
 
 **Logarithmic potential slope.** The [bracket calculation](../experiments/log_slope_gap.py) evaluates necessary and example-based thresholds for the dimensionless initial data in [note 91](../research/91-log-slope-gap.md), with no external input.
+
+**DES event holdout.** The [replay](../experiments/des_held_out.py) consumes only the i reference subset above, SHA-256 `62988d22605f7686b3af6345cd566e4e2a5af58abbe2cf4e7ff24525964a13c4`. Fold assignments use the recorded event IDs. No new survey release or independent photometry enters this comparison.

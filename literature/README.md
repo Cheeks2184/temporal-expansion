@@ -124,3 +124,5 @@ The [local energy-tail comparison](../research/82-local-energy-tail.md) uses the
 **Two frequencies without receipt anchors.** Finite-interval periodicity and commuting return equations supply prior mathematical context for the [common-window proof](../research/85-unanchored-returns.md). [Fine and Wilf](https://doi.org/10.1090/S0002-9939-1965-0174934-9) · [Jarczyk, Łoskot and Zdun](https://doi.org/10.4064/ap-60-2-119-135)
 
 **DES time dilation.** The analysis authors distinguish a direct flux-dispersion scan from their scaled-reference width fit. The [matched-release audit](../research/86-des-reference-clocks.md) traces both reductions. [White et al.](https://arxiv.org/abs/2406.05050v2)
+
+White et al. distinguish the fitted peak normalization from the normalized flux scatter. The [whole-event prediction check](../research/92-des-held-out.md) conditions on both fitted peak quantities and retains one stack. [Original methods](https://arxiv.org/html/2406.05050v2#S4)

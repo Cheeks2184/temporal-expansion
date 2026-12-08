@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Held-out supernovae.** Applying the usual phase correction lowers the mean absolute flux error from 0.10968 to 0.09492 on 1,271 epochs of 121 held-out supernovae in one reference stack. Replacing each redshift with its observer band’s training median retains 99% of the gain on common support. [Fold design and band control](research/92-des-held-out.md)
+
 **Positive potentials with a conventional slope bound.** For fixed Einstein deceleration margin 0<m<2 and logarithmic slope ceiling λ, the least squared-speed spread R²−1 needed for material acceleration tends to m√(1+m)/[(2−m)λ] in ratio as λ grows. The result covers either sign of the coupling and includes fluid sound. [Uniform bound and realizing backgrounds](research/91-log-slope-gap.md)
 
 **Rolling scalar potential.** A bound on the potential force relative to Hubble damping gives a sharp minimum spread among the tensor, photon and scalar speeds during material acceleration with Einstein deceleration. Removing that force bound permits the speeds to approach coincidence at an instant. Sustaining the acceleration for a fixed number of e-folds forces a metric speed gap at one endpoint. [Derivation and two limiting families](research/90-rolling-potential.md)
