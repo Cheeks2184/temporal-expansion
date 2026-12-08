@@ -182,3 +182,5 @@ Replay the three-block geometry fit with `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS
 The native-chain comparison uses the same CAMB environment. Run `python -m experiments.native_planck /tmp/temporal-dovekie-c9a4` for the fit. To reconstruct the covariance from the four original chains add `--verify-archive /path/to/COM_CosmoParams_base-plikHM-TTTEEE-lowl-lowE_R3.00.zip`. The [manifest](data/planck-native.json) gives the direct NASA/IPAC IRSA download and hash.
 
 Run `python -m experiments.timescape_bao` in the BAO fit environment for the independently checked wall-observer tracker comparison. [Source-observable audit](research/107-timescape-tracker.md)
+
+The [primordial growth calculation](research/111-primordial-growth.md) requires the [pinned CLASS source and build instructions](data/class-growth.json). The unmodified vacuum control and both lapse gauges share the same linear power-spectrum integration.

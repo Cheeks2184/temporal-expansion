@@ -146,3 +146,5 @@ The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compar
 [Finite-wavelength growth](../research/109-finite-growth.md) applies the Einstein and fluid equations of [Ma and Bertschinger](https://arxiv.org/abs/astro-ph/9506072) and the rest-pressure prescription examined by [Ballesteros and Lesgourgues](https://arxiv.org/abs/1004.5509) to the independently fitted logistic history. No new measurements enter.
 
 [Preferred shift and charge](../research/110-preferred-shift.md) compares the 2019 canonical constraints, the 2020 covariant reconstruction and the more restrictive June 2026 comoving ansatz.
+
+[Primordial growth](../research/111-primordial-growth.md) uses the versioned CLASS Einstein–Boltzmann integrator and an independent CAMB vacuum calculation. The numerical amplitudes assume a common curvature spectrum.

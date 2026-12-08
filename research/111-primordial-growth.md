@@ -1,0 +1,16 @@
+# How much growth contrast survives a change of amplitude calibration?
+
+**D42.** At z=0.51, evolving both distance-fitted cosmologies from the same primordial spectrum gives a 2.32% smaller derivative of the cold-dark-matter-plus-baryon rms in the lapse model. Matching the two models to the same present rms gives a 0.386% smaller derivative. The first contrast clears the registered 0.5% threshold for a numerically resolved prediction. The second lies below it. The calibration choice is consequential for any survey test. [Registration](../predictions/primordial-growth.md) · [Independent control and objections](../reviews/2026-12-08-research-cells/primordial-growth.md)
+
+The comparison uses the separately distance-fitted physical densities, a flat background, photons, baryons, CDM, massless neutrinos and one 0.06 eV neutrino. Set YHe=0.245 and use RECFAST in both codes. Specify a regular adiabatic mode with Aₛ=2.1×10⁻⁹ at 0.05 Mpc⁻¹ and nₛ=0.965. Those are inputs, independent of the project’s distance statistic. The Boltzmann hierarchy evolves radiation and neutrino shear. Include the lapse stress in the Einstein equations using the [fixed-action pressure law](108-mixed-modes.md). [CLASS](https://arxiv.org/abs/1104.2932) · [Radiation initial conditions and nonadiabatic pressure](https://arxiv.org/abs/1004.5509)
+
+Use the gauge-invariant cb-comoving density returned by CLASS. In each cosmology σ² integrates k³P_cb(k)W²(kR)/(2π²) over d ln k, with W(x)=3(sin x−x cos x)/x³ and R=8 h⁻¹ Mpc. A centered derivative in ln a gives G=dσ_cb/d ln a. If growth depends on k then G weights the density derivative over the whole filter. A measured redshift-space velocity compression has its own transfer. The h-dependent radii also differ in physical Mpc between the models. [Reproducible integrator](../experiments/primordial_growth.py)
+
+| Fine synchronous evolution | σ_cb(0) | σ_cb(0.51) | G(0.51) | G(0.51)/σ_cb(0) |
+|---|---:|---:|---:|---:|
+| Distance-fitted vacuum | 0.806758 | 0.620609 | 0.466806 | 0.578620 |
+| Distance-fitted lapse | 0.791092 | 0.608995 | 0.455974 | 0.576386 |
+
+The CLASS modification evolves S=δₓ/(1+w) and θₓ. It evaluates 1+w directly from the logistic tail and feeds δρ, (ρ+p)θ and the transformed δp to Einstein’s equations. In radiation domination the growing synchronous solution obeys D_b∝a². With V=ℋθₓ/k², (4−3cₛ²)V=cₛ²S and (2+3b)S+9bV=2D_b, where b=cₛ²−cₐ². This selects bounded normalized fields in the past. Independent entropy data would require another transfer. The calculation assumes the classical linear extrapolation of the scalar through that era. Its nonlinear validity is a separate question.
+
+Nominal and fine runs change the derivative step from 0.01 to 0.005, double the maximum wavenumber from 5 to 10 h/Mpc and increase power-spectrum sampling. The independent-gauge shifts in the absolute derivatives are below 0.035%, and nearly cancel in the ratios. CAMB independently gives 0.466965 for the vacuum derivative. A CAMB run with the exact homogeneous lapse history and its approximate PPF closure gives 0.456130. Only the patched CLASS runs implement the specified lapse stress. The remaining uncertainty is chiefly physical transfer and amplitude calibration for this use. [Model patch](../experiments/class-v3.3.4-lapse.patch) · [Source fingerprint and replay](../data/class-growth.json)

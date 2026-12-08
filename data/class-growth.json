@@ -1,0 +1,10 @@
+{
+  "source": "CLASS public v3.3.4, Lesgourgues and collaborators",
+  "commit": "e85808324f51fc694d12e3ed7439552a3c3f9540",
+  "archive": "https://codeload.github.com/lesgourg/class_public/tar.gz/refs/tags/v3.3.4",
+  "sha256": "35f2599f0eaa680d2f8198ddb7f70099df7c00a6c04f239c142cd8f3c420545c",
+  "local_modification": "experiments/class-v3.3.4-lapse.patch",
+  "reviewed_patch_sha256": "3f8904922b8a79d0693f120c98900399efaadccb7b66f2c501d3416b90bd1fce",
+  "source_handling": "User retrieves the upstream source. This repository supplies a change set for the registered linear calculation, uses no collaboration growth data and redistributes no CLASS binary or full source archive.",
+  "replay": "Extract the verified source archive outside the repository. In the extracted directory run patch -p1 < /absolute/path/to/experiments/class-v3.3.4-lapse.patch and make -j4 class. From the project run python3 -m experiments.primordial_growth /absolute/path/to/class."
+}
