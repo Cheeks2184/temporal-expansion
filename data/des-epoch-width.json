@@ -1,0 +1,36 @@
+{
+  "survey": "https://github.com/des-science/DES-SN5YR/tree/95cf14c8e057ef3c2d6bf72ae22cf0d5ee796e1c",
+  "archive": "https://doi.org/10.5281/zenodo.12720778",
+  "credit": "Dark Energy Survey Supernova Program, DES Supernova 5YR Data Release v1.2, CC BY 4.0. Project-derived normalized fluxes, relative epochs and selected subset. The two git blobs are identical in v1.0 and v1.2.",
+  "inputs": {
+    "DES-SN5YR_HD+MetaData.csv": "80e081d13145a7ee66730b59826ed83e6414087fd1e26a5a206a196f650f02c5",
+    "DES5YR_SALT3_LCFIT.LCPLOT.gz": "9167662582c406d9cd3ac34c6cceb3a167c8b057dd011288b742f1a87972450a",
+    "reference_pops_gband": "3d2a52ff4d01b18134c9d17ca0aedeb5370f98fca8c7317a8f93162eddedb26f"
+  },
+  "roster_source": "https://github.com/ryanwhite1/DES-Time-Dilation/blob/8ebec41f9a4c82dbccd0eaea700ac4ba91e5baca/reference_pops_gband",
+  "cases": [
+    {
+      "cid": 1303317,
+      "band": "i",
+      "subset": "des-1303317-i.json.gz",
+      "trial_widths": [
+        1.47545,
+        1.4904350390625,
+        1.4961985156249997,
+        1.496093750000001,
+        1.4925000000000002
+      ]
+    },
+    {
+      "cid": 1282736,
+      "band": "g",
+      "subset": "des-1282736-g.json.gz",
+      "trial_widths": [
+        1.37908,
+        1.3984733125000002,
+        1.3996093750000012,
+        1.4000000000000004
+      ]
+    }
+  ]
+}

@@ -366,3 +366,7 @@ Astra 6.2 high derived the exact width threshold and common affine offset, and p
 ## Supernova reference-clock dependence · 8 December 2026
 
 Sol 6.2 high independently derived the fixed-filter degeneracy, reproduced the nominal published width fit and the four band dispersion minima, and found the difference between the paper and driver binning. Astra 6.2 high independently matched all eight width files, confirmed the signed slopes, object counts and g-band redshift range and challenged any one-setting-only attribution to the labeled products. The lead pinned and read twelve arrays, verified their numerical layouts, matched redshifts and regenerated the per-row two-point dispersion counts. Accept D30 as a descriptive archive comparison. Shared references and selection preclude independent confidence intervals.
+
+## Starting point of the DES width optimizer · 8 December 2026
+
+Astra 6.2 high independently derived the piecewise constant criterion, audited eight products and supplied the retrospective g case, including an independently reproduced reference count and lower score at fixed coverage. Sol 6.2 high independently reconstructed the preselected i case, tested fourteen starts, and found that the published initialization reached the best plateau on the stated domain. The lead rebuilt both from three hashed files, enumerated all open cells, and replayed three starts with SciPy 1.16.3. Accept D31 with the two selection rules explicit. The other fits and the population exponent have not undergone this search.

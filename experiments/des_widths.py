@@ -2,7 +2,7 @@
 import argparse
 import hashlib
 import json
-from math import fsum, isfinite, log, log1p
+from math import fsum, isfinite, log, log1p, ulp
 from pathlib import Path
 from pickletools import genops
 from statistics import median
@@ -33,6 +33,12 @@ def width_rows(blocks):
             if all(map(isfinite, (z, w, e))) and 0 < e < w}
 
 
+def vertex_counts(rows):
+    # Count acceptances independently in each arm before the paired join.
+    return [sum(abs(width - pivot*(1+z)) <= 32*ulp(pivot*(1+z)) for z,width in rows.values())
+            for pivot in (.95, 1., 1.05)]
+
+
 def cross_products(x, a, b):
     mx, ma, mb = (fsum(v)/len(v) for v in (x, a, b))
     return [fsum((t-mx)**2 for t in x),
@@ -60,7 +66,8 @@ def reductions(directory, sources):
         # available columns within each stack; one physical SN can recur.
         pairs = [(x, y) for x, y in zip(values[10::30], values[19::30])
                  if x > 0 and y > 0 and isfinite(x) and isfinite(y)]
-        result[band] = dict(near_one_lower=sum(y < x for x,y in pairs),
+        result[band] = dict(vertex_counts=[vertex_counts(scaled), vertex_counts(raw)],
+                            near_one_lower=sum(y < x for x,y in pairs),
                             near_one_equal=sum(y == x for x,y in pairs), valid_pairs=len(pairs),paired=len(ids), accepted=[len(scaled),len(raw)],
                             redshift_range=[min(redshifts),max(redshifts)], cross_products=moments,
                             dispersion_rows=len(values)//30,

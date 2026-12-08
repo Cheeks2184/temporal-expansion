@@ -53,6 +53,7 @@ python3 -m experiments.molecular_clock
 python3 -m experiments.proton_clocks
 python3 -m experiments.supernova_aging
 python3 -m experiments.des_widths
+python3 -m experiments.des_epoch_width
 python3 -m experiments.absorber
 python3 -m experiments.yukawa
 python3 -m experiments.beam_clock
@@ -148,3 +149,5 @@ Regenerate the [radio delay-set figure](research/lens-delay-set.png) with `uv ru
 Regenerate the [radio product comparison](research/bc214-products.png) using the bc214_figure module with Matplotlib 3.10.7.
 
 To re-extract the selected DE440 records from the kernel pinned in the [solar manifest](data/e3-sr-solar-ranges.json), run the experiments.solar_blocks_build module with jplephem 2.23 and the downloaded kernel path as its argument. The standard replay uses the included squared-range coefficients.
+
+For the two [DES width reconstructions](research/87-des-width-plateaus.md), the standard command replays the measured score and scans every open cell in the stated search range. Add --verify-dir DIR with the three files named in the manifest to rebuild the compressed subsets. To reproduce the local optimization as well, run uv run --no-project --with scipy==1.16.3 python -m experiments.des_epoch_width --optimizer.

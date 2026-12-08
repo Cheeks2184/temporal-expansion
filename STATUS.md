@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Two measured supernova width fits.** The published starting convention reaches the best full-coverage plateau for the preselected DES example. On a second, retrospectively selected event it misses a lower residual with all six target epochs retained. [Observed epochs and two optimizer starts](research/87-des-width-plateaus.md)
+
 **DES supernova clocks.** Changing the reference time convention shifts the free-intercept width slope by −0.845 to +0.498 across the four passbands. A separate flux-scatter scan of the same photometry has its r/i/z minimum near the usual time-dilation exponent. [Paired widths and dispersion curves](research/86-des-reference-clocks.md)
 
 **No timed anchor for complete light-return records.** Two incommensurate paths identify zero acceleration at exact coasting redshifts when the common conformal launch window spans the longer path. Shorter windows can hide acceleration. [Sharp threshold and continuous noise law](research/85-unanchored-returns.md)
