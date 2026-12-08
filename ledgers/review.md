@@ -396,3 +396,7 @@ Astra 6.2 high independently implemented the five folds, confirmed the support c
 ## Finite scalar slope and endpoint · 8 December 2026
 
 One Astra 6.2 high cell identified the endpoint pressure obstruction, sharp coefficient and exact endpoint crossing. A second Astra 6.2 high cell independently derived the endpoint optimum, extended the force optimization to 0<m<2, and compared the opposite sign. The lead checked the sign transformations, derivatives, regularity, strict threshold and 195 off-corner Friedmann states. The zero-slope crossing uses its analytic value to avoid floating-point endpoint rounding. Accept D36 for the specified fluid and potential class. A mandatory positive coupling has a distinct optimization problem.
+
+## Critical launch width · 8 December 2026
+
+The lead considered extrapolating residuals across the unknown launch boundary. An independent Astra 6.2 high cell gave a translation of the whole comparison orbit inside the actual domain and imposed a virtual edge in the lower construction. The lead checked the telescoping signs, projected interval, derivative loss, signed ripple and event clearance, and replayed both boundary controls. Accept A19 under the integral prior. The separate one-sided pointwise bound lacks the slack used for the lower examples. Luna 6 xhigh independently verified 87 baseline experiments at 8bd5649, 65 tests, four Lean kernels, the pressure certificate and the pinned optional optimizer.
