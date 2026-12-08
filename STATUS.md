@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Which fastest clock?** Two stationary rings can give exactly the same readings on arbitrarily fine grids and have different curvature at their respective unique fastest points. A quantified isolation margin restores convergence at the true maximum. [Counterexample and recovery rates](research/56-competing-clocks.md)
+
 **Seasonal calibration.** After allowing a free annual sinusoid and drift, a residual ratio change limited to 5.56×10⁻²¹ per day can exactly mimic a solar coupling of 10⁻⁸ on the eleven clock dates. Two individually bounded instrument histories need only half that rate to give identical readings. [Sharp design threshold](research/55-seasonal-slope.md)
 
 **Solar potential and laboratory seasons.** The eleven PTB optical campaigns retain 0.01454% of the geocentric solar-template information after fitting an annual laboratory sinusoid and a secular drift. Dropping one date reverses the fitted coupling. [Clock data and JPL geometry](research/54-orbital-clock.md)

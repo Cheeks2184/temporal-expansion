@@ -62,3 +62,5 @@ The [finite-window criterion](../research/53-joint-path-windows.md) uses the lin
 The [geocentric clock test](../research/54-orbital-clock.md) reuses eleven optical campaigns from Lange et al. with JPL DE441 geometric ranges. [Lange et al. v2](https://arxiv.org/abs/2010.06620v2) · [Horizons geometric vector parameters](https://ssd-api.jpl.nasa.gov/doc/horizons.html)
 
 The [sharp seasonal threshold](../research/55-seasonal-slope.md) uses scalar Lipschitz extension on a circle and a finite minimax certificate. [McShane, Extension of range of functions (1934)](https://doi.org/10.1090/S0002-9904-1934-05978-0)
+
+The [finite-grid clock result](../research/56-competing-clocks.md) combines separated maximizers and stable numerical differentiation in the calibrated optical coordinate. [van der Vaart, ch. 5](https://doi.org/10.1017/CBO9780511802256)

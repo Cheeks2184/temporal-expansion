@@ -120,3 +120,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **PTB orbit sampling.** The [JPL range manifest](ptb-solar-ranges.json) retains the eleven original RG numbers in au, query settings, returned solution version, UTC conversion, full-response digest and data-use terms. Public-domain JPL planetary ephemerides are attributed to NASA/JPL Solar System Dynamics. The separate PTB release is CC BY 4.0.
 
 The [seasonal calibration](../experiments/seasonal_slope.py) reuses only the eleven DE441 ranges and campaign dates. Its example coupling and error budgets are design parameters.
+
+The [competing-clock replay](../experiments/competing_clocks.py) uses two synthetic metrics and regular finite station grids. No astronomical clock location or station calibration is assumed.

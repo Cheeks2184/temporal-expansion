@@ -236,3 +236,7 @@ Astra 6.2 high independently derived the ideal-orbit harmonic leakage and reprod
 ## Finite seasonal calibration · 8 December 2026
 
 Astra 6.2 high derived the all-pair drift requirement, obtained the annual-sinusoid optimum independently and identified the signed dual weights. It challenged the factor of two for competing nuisance histories and the fixed common period. Sol 6.2 high supplied the signed-measure condition for general exposures. The lead verified the primal arc constraints, dual cancellation, repeated-phase controls and dimensional conversion. Accept C23 as a conditional design theorem. No laboratory seasonal derivative was measured.
+
+## Selecting the fastest clock · 8 December 2026
+
+Astra 6.2 high constructed the two-peak ambiguity for both continuum redshift noise and an exact finite grid, and independently checked the nonlinear curvature factor for a fixed marked clock. It challenged using a nominal symmetric spacing or treating the observed winner as the true winner. The lead checked the competing-peak third derivatives, the local gradient and interpolation bounds, and the spacing obstruction within an isolated family. Accept the finite-grid result as a written conditional theorem with numerical controls.

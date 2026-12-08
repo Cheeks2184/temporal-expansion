@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** On a stationary clock ring, can noisy readings on a finite grid identify a fast reference well enough to preserve the extremal-clock curvature resolution? Compare uniform calibration error and spatial spacing, and supply a lower-bound example or a counterexample to recovery.
+**Next bounded question.** Can a continuously driven finite-range lattice support an exact moving signal front? Compare a periodic nearest-neighbor swap drive with the autonomous fixed-cage theorem, specify continuous-time and stroboscopic support separately, and test stability to incomplete swaps.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 
