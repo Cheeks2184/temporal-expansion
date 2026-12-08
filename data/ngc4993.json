@@ -12,6 +12,8 @@
     "sbf_random_error_mpc": 1.4,
     "sbf_systematic_error_mpc": 1.9,
     "host_heliocentric_redshift": 0.009783,
+    "host_flow_corrected_redshift": 0.00980,
+    "flow_redshift_uncertainty": 0.00079,
     "redshift_error": 0.000023
   },
   "provenance": "Factual summaries only. The SBF estimate uses the HST image spatial power spectrum, a color-dependent absolute fluctuation luminosity, and a Cepheid-tied zero point. No galaxy redshift or GW distance is needed for its distance modulus. Same-host F160W and recalibrations share data and systematics. No joint covariance used. The transfer to angular distance assumes metric photon transport, modest peculiar motions, and low host redshift at the imaging epochs. The 10 s lag is an illustrative source-frame prior, not a measured source interval. No source PDFs or images redistributed."

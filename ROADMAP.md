@@ -30,4 +30,6 @@ The [two-sector running and many-species counterexample](research/10-interacting
 
 The [covariant test-matter model](research/11-disformal-timing.md) fixes the redshift kernel. For the flat pure kinetic scalar it also gives an exact, conditional late-time acceleration exclusion.
 
-**Next bounded target.** Include gravitating, comoving pressureless matter in the constant-disformal action before fixing the lapse. Test whether the scalar-only acceleration identity survives, and whether sustained acceleration across the measured host redshift can evade arrival ordering even if an instantaneous speed split is arbitrarily small. Require an independent check of regularity and of the exact finite-interval bound.
+The [dust extension](research/12-gravitating-dust.md) supplies a rolling counterexample at one epoch and a finite-redshift exclusion for this same model. Its all-charge past-acceleration criterion has a short polynomial sign proof.
+
+**Next bounded target.** Kernel-check the polynomial sign-persistence step using the pinned Lean standard library and a generic ordered ring. Keep the FLRW differential equations, photon propagation and astronomical calibration at their separate evidence levels. Follow with a field-dependent disformal coupling only if a specified functional form yields a prediction after the source lag and background scale are profiled.

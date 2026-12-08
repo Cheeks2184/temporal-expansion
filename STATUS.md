@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Latest result.** Gravitating dust permits material acceleration with the two signal speeds arbitrarily close at one instant. On the flat, constant-disformal, potential-free solutions, acceleration at reception forces an accelerating past. For GW170817 and its host, the predicted upper angular distance conflicts with the electromagnetic distance under the stated source-lag, redshift and stellar-calibration assumptions. [Dust dynamics and exact distance test](research/12-gravitating-dust.md)
+
 | Question | Result and scope |
 | --- | --- |
 | Can a homogeneous lapse supply a second expansion rate? | **No under A1.** A proper-time reparameterization removes a smooth positive lapse over its regular interval. Scale-factor evolution in proper time and elapsed time between fixed physical events survive. [Derivation](research/01-lapse.md) |
