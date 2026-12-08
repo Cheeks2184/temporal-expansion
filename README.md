@@ -190,3 +190,5 @@ In the pinned CAMB environment, run the experiments.lrg1_resolution module for t
 Use the same binary with experiments.early_transfer_weight for the [early scalar validity test](research/113-early-scalar-window.md). The [optional second patch and replay](data/class-growth.json) add the [finite matching surfaces](research/114-finite-epoch-matching.md).
 
 Use the patched CLASS binary with experiments.lensing_transfer for the [registered convergence-power comparison](research/115-cmb-lensing.md).
+
+For the [ACT expected-separation test](research/116-act-lensing-reach.md), extract the two members listed in the [ACT manifest](data/act-lensing-resolution.json). With NumPy installed, run the experiments.act_resolution module with the CLASS binary and the directory containing those two files.

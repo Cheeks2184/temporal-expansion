@@ -1,0 +1,14 @@
+{
+  "credit": "ACT Collaboration DR6 lensing reconstruction; Qu et al. and Madhavacheril et al.",
+  "archive": "https://lambda.gsfc.nasa.gov/data/suborbital/ACT/ACT_dr6/likelihood/data/ACT_dr6_likelihood_v1.2.tgz",
+  "bytes": 361306879,
+  "sha256": "bbcde3bcacd7c9a97138c4873c8a1217635a18504d15c4f86b1fba39d3601085",
+  "members": {
+    "v1.2/binning_matrix_act.txt": "a88fa3dc1ac5289e0580d8d0c1c3e9ee149f06cf62dad328cb5a248fd9985084",
+    "v1.2/covmat_act_cmbmarg.txt": "18ce4a7c542b7e23ecc17d492a8dbf748bf84a3bc30dc337a8999d9f4925c294"
+  },
+  "code": "https://github.com/ACTCollaboration/act_dr6_lenslike/tree/b386ddbb5821c1216c709f051c9289292f174d30",
+  "rights": "The likelihood code is BSD-2-Clause. NASA LAMBDA and the archive README specify acknowledgments; no separate data redistribution license was identified. Only project-derived scores are included in this repository. Retrieve the two named members from NASA to replay.",
+  "baseline": "ACT only, lens_only, covariance marginalized over primary-CMB response. Both windows and covariance use rows [2:-6], 10 bands with inclusive endpoints from L=40 through 763. Inverse covariance scale 780/791 (792 simulations).",
+  "scope": "Fixed-model forecast. No observed bandpower inputs were used."
+}
