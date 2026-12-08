@@ -39,3 +39,5 @@ The initial investigation established two obstructions and tested two ways of in
 **Moving lithium clocks.** Later hyperfine data shift the reconstructed ESR time-dilation residual by about 5 parts per billion on the same stored-beam spectra. A separate two-speed measurement at Heidelberg cancels the absolute optical reference but has less sensitivity to a cone split. [Clock model and calibration test](research/17-beam-clock.md)
 
 Zhou et al. had already reanalyzed the ESR data with a new optical Ramsey calibration. The independent replay gives −3.35 ppb and reproduces their published high-boost result after the same normalization. [Primary reanalysis](https://doi.org/10.1364/PRJ.538659)
+
+**Light returning around compact space.** Two expanding solutions of flat GR give the same return times and redshifts for every emission along one compact direction. One coasts and the other alternates between acceleration and deceleration. Both satisfy the dominant energy condition. Two known incommensurate winding lengths restore ideal uniqueness for the stated complete observations. [Counterexample and inverse problem](research/18-winding-clocks.md)
