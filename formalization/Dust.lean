@@ -155,9 +155,23 @@ theorem cone_square {s k : R} (hs : 3 ≤ 4*s) (hs1 : s ≤ 1)
     grind
   grind
 
+/-- With v=K/G and h=G-1, the strictly positive pressure term raises
+the cleared acceleration numerator throughout the same speed square. -/
+theorem fluid_square {s v h : R} (hs : 3 ≤ 4*s) (hs1 : s ≤ 1)
+    (hv : 3 ≤ 4*v) (hv1 : v ≤ 1) (hp : 0 < h) :
+    0 < v*(2*(1-s)+(1-v-v*h)+3*h) -
+        3*(1-s)*((1-s)+2*(1-v-v*h)) := by
+  have hd := cone_square hs hs1 hv hv1
+  have vh := OrderedRing.mul_pos (show 0 < v by grind) hp
+  have extra := OrderedRing.mul_pos vh (show 0 < 3-v+6*(1-s) by grind)
+  grind
+
 end ConeSpread
 
 /-- info: 'DisformalDust.cone_square' depends on axioms: [propext, Classical.choice, Quot.sound] -/
 #guard_msgs in
 #print axioms cone_square
+/-- info: 'DisformalDust.fluid_square' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms fluid_square
 end DisformalDust

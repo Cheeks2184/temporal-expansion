@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does a positive-pressure, isentropic perfect fluid sharing the constant disformal matter metric preserve the dust model’s local obstruction to one wave speed during acceleration? Start with a material-frame equation of state and conserved particle current. Derive the background and the coupled fluid and scalar characteristics, check the dust and uncoupled limits, then seek a regular accelerating counterexample before using any timing data. [Dust calibration point](research/15-scalar-cone.md)
+**Next bounded question.** Can two dissimilar rotating resonators separate the same spatial photon and electron anisotropy component after accounting for material response and shared uncertainties? Use the Berlin and Perth XY estimates of Müller et al., check the frequency response and sector convention, and replay their two-input inversion. A singular response or missing independent inputs blocks an empirical reconstruction. [Primary experiment](https://doi.org/10.1103/PhysRevLett.99.050401)
+
+The [positive-pressure calculation](research/21-fluid-cones.md) establishes the local speed gap, including a fixed-fluid four-mode sharpness family. Whether acceleration at one epoch persists over a finite-redshift path in a pressureful fluid remains open.
 
 ## 1. Separate mass and nuclear responses
 

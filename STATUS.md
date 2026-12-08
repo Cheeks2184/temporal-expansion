@@ -2,7 +2,9 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
-**Latest result.** A single clock’s calibrated return time and redshift constrain expansion only with additional information about its history. Under a specified bound on the change of deceleration, an exact coasting example admits emission deceleration from −0.1222 to +0.1216. Both acceleration signs survive. [Sharp interval](research/20-return-interval.md) · [What happens without the smoothness bound](research/19-winding-stability.md)
+**Latest result.** Positive fluid pressure preserves the disformal dust model’s speed gap. Whenever material clocks report acceleration, the fastest of the tensor, photon and scalar waves exceeds the slowest by more than 15.47%. One fixed fluid equation of state approaches the threshold even with its sound wave included. This concerns local propagation on regular expanding backgrounds. [Derivation and sharpness test](research/21-fluid-cones.md)
+
+**Returning light.** A single clock’s calibrated return time and redshift constrain expansion only with additional information about its history. Under a specified bound on the change of deceleration, an exact coasting example admits emission deceleration from −0.1222 to +0.1216. Both acceleration signs survive. [Sharp interval](research/20-return-interval.md) · [What happens without the smoothness bound](research/19-winding-stability.md)
 
 **Three propagating speeds.** In the flat, potential-free, constant-disformal dust model, material acceleration at even one instant forces the fastest of the scalar, tensor and photon waves to exceed the slowest by a factor greater than 2/√3 (about 1.155). The limit is sharp. The statement concerns local characteristics and uses no scalar arrival-time measurement. [Derivation](research/15-scalar-cone.md)
 
