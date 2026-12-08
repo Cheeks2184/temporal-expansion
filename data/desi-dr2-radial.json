@@ -1,0 +1,39 @@
+{
+  "credit": "DESI Collaboration, DR2 Results II (2025), public Gaussian BAO likelihood, all galaxy and Ly-alpha tracers combined.",
+  "article": "https://doi.org/10.1103/tr6y-kpc6",
+  "directory": "https://github.com/CobayaSampler/bao_data/tree/b7b8a36e9bccb063081f811f323cada21ab5fbdd/desi_bao_dr2",
+  "rights": "DESI data are provided under CC BY 4.0. Project extraction of two numerical rows and the corresponding covariance from the public likelihood. https://data.desi.lbl.gov/doc/acknowledgments/",
+  "inputs": {
+    "desi_gaussian_bao_ALL_GCcomb_mean.txt": [
+      "9ac154ab583ce759c0f7eef3c978c7c70a6ead2d18774caceadf1a350a640585",
+      472
+    ],
+    "desi_gaussian_bao_ALL_GCcomb_cov.txt": [
+      "252a143274c8a07c78694c119617d36594f6d7965d00319ca611c6ffb886e509",
+      2547
+    ]
+  },
+  "rows_zero_based": [
+    2,
+    11
+  ],
+  "observable": "DH_over_rs",
+  "redshifts": [
+    0.51,
+    2.33
+  ],
+  "means": [
+    21.86294686,
+    8.631545674846294
+  ],
+  "covariance": [
+    [
+      0.18392804,
+      0
+    ],
+    [
+      0,
+      0.0102136194
+    ]
+  ]
+}
