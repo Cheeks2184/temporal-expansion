@@ -1,0 +1,9 @@
+{
+  "frozen_utc_date": "2026-12-08",
+  "parameter_order": ["h", "omega_b", "omega_c", "dark_shape"],
+  "vacuum": [0.68314947, 0.0225183777, 0.117797179, []],
+  "lapse": [0.66819443, 0.0225563065, 0.117347759, [0.61717128, 6.0]],
+  "cpl": [0.67408952, 0.0224319704, 0.119040011, [-0.81946115, -0.64503869]],
+  "illustrative_redshifts": [0.295, 0.51, 0.706, 0.934, 1.321, 1.484, 2.33],
+  "scope": "Frozen dimensionless BAO predictions on 0 < z <= 2.5, flat cosmologies, CAMB 2.0.5 and physical baryon drag ruler. Evaluate at released effective redshifts or apply released window operators."
+}

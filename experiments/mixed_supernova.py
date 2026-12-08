@@ -43,6 +43,7 @@ class SupernovaFit:
             precision[np.triu_indices(n)] = packed["cov"]
         precision += np.triu(precision, 1).T
         cholesky(precision)  # Check positivity once while retaining the precision for evaluation.
+        self.z = z
         self.precision = precision
         self.precision_sum = precision.sum(axis=0)
         self.constant = 5 * np.log10((1 + helio) * z) - mu
@@ -51,7 +52,11 @@ class SupernovaFit:
         self.weights = weights / 2
 
     def evaluate(self, model, params):
-        residual = self.constant + 5 * np.log10(hubble_distance(self.nodes, model, params) @ self.weights)
+        distance_over_z = hubble_distance(self.nodes, model, params) @ self.weights
+        return self.distance_chi2(distance_over_z)
+
+    def distance_chi2(self, distance_over_z):
+        residual = self.constant + 5 * np.log10(distance_over_z)
         # Center first so the large arbitrary zero point never enters the quadratic form.
         residual -= np.dot(self.precision_sum, residual) / self.precision_sum.sum()
         return residual @ (self.precision @ residual)

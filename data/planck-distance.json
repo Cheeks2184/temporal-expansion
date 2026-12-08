@@ -1,0 +1,13 @@
+{
+  "source": "Chen, Huang and Wang, arXiv:1808.05724v1, Table I base flat LCDM; Appendix A for higher-precision sensitivity",
+  "url": "https://arxiv.org/pdf/1808.05724v1",
+  "sha256_pdf": "09effe1d0d8caa0173bf8c826a621fb3606ab884a4d2931b198212a4f47310b5",
+  "order": ["R", "l_A", "omega_b"],
+  "mean": [1.7502, 301.471, 0.02236],
+  "sigma": [0.0046, 0.0895, 0.00015],
+  "correlation": [[1,0.46,-0.66],[0.46,1,-0.33],[-0.66,-0.33,1]],
+  "appendix_mean": [1.750235, 301.4707, 0.02235976],
+  "appendix_precision": [[94392.3971,-1360.4913,1664517.2916],[-1360.4913,161.4349,3671.6180],[1664517.2916,3671.6180,79719182.5162]],
+  "rights": "Project transcription of factual numerical summaries. Paper, chain and maps not redistributed.",
+  "convention": "Table I asymmetrical acoustic errors +0.089/-0.090 symmetrized. Correlations from marginalized submatrix. Approximate distance integrals are calibrated at the numerical decoupling redshift. BAO uses physical drag-epoch horizon. Primary Planck spectra include lensing smoothing, no separate reconstruction."
+}
