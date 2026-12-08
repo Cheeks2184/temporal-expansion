@@ -3,8 +3,7 @@ import json
 import numpy as np
 from scipy.optimize import minimize, minimize_scalar
 
-from experiments.mixed_bao import MODELS
-from experiments.primary_joint import arguments, BOX, JointLikelihood, OutsideDomain, START, start
+from experiments.primary_joint import arguments, JointLikelihood, OutsideDomain, START, start
 
 
 def calibration_profile(fit, prediction, seed):
@@ -37,18 +36,20 @@ def calibration_profile(fit, prediction, seed):
     return best
 
 
-def search(fit, model, initial, iterations, radius, profile_gain=True):
+def search(fit, model, initial, iterations, radius, profile_gain=True, centered=False):
     point = np.array(initial)
     scales = np.array([.006,.00015,.0013,.014,.005,.008]
                       + {"vacuum":[],"lapse":[.08,.8],"cpl":[.12,.4]}[model]+[.0025])
-    bounds = np.array(BOX+MODELS[model][1:]+[(.97,1.03)])
+    if fit.acoustic:
+        scales[0] = .00035
+    bounds = np.array(fit.parameter_box(model)+[(.97,1.03)])
     vector, info = fit.theory(model, point[:-1])
     if profile_gain:
         point[-1] = calibration_profile(fit,vector,point[-1])
     blocks = fit.scores(vector,point[-1])
 
     def record(iteration):
-        print(json.dumps(dict(model=model,iteration=iteration,params=point.tolist(),
+        print(json.dumps(dict(model=model,iteration=iteration,params=[info[5],*point[1:]],
                               blocks=blocks.tolist(),total=float(blocks.sum()),radius=radius,
                               derived=list(map(float,info)))),flush=True)
     record(0)
@@ -59,6 +60,7 @@ def search(fit, model, initial, iterations, radius, profile_gain=True):
         slopes = []
         for axis in range(len(point)-1):
             step = .18 if hi[axis] >= .18 else -.18
+            axis_slopes = []
             for factor in (1.,-1.,.25,-.25):
                 trial = point.copy()
                 trial[axis] += step*factor*scales[axis]
@@ -66,10 +68,14 @@ def search(fit, model, initial, iterations, radius, profile_gain=True):
                     shifted,_ = fit.theory(model,trial[:-1])
                 except OutsideDomain:
                     continue
-                slopes.append((shifted-vector)/(step*factor))
-                break
-            else:
+                axis_slopes.append((shifted-vector)/(step*factor))
+                if not centered or abs(factor) < 1 or len(axis_slopes) == 2:
+                    break
+                if not lo[axis] <= -step*factor <= hi[axis]:
+                    break
+            if not axis_slopes:
                 raise RuntimeError(f"Cannot form feasible response for axis {axis}")
+            slopes.append(np.mean(axis_slopes,axis=0))
         jac = np.array(slopes)
         limits = list(zip(np.maximum(-radius,lo),np.minimum(radius,hi)))
 
@@ -88,7 +94,10 @@ def search(fit, model, initial, iterations, radius, profile_gain=True):
         direct = minimize(lambda d: predicted(d,False),result.x,bounds=limits,method="Powell",
                           options={"maxiter":5,"xtol":.001,"ftol":1e-6})
         best = (blocks.sum(), point, vector, info, blocks)
-        for delta in (result.x,direct.x,.5*result.x):
+        directions = [result.x,direct.x,.5*result.x]
+        if centered:
+            directions.extend([.25*result.x, .125*result.x])
+        for delta in directions:
             candidate = np.clip(point+scales*delta,*bounds.T)
             try:
                 actual, derived = fit.theory(model,candidate[:-1])
@@ -110,9 +119,11 @@ def direct_search(fit, model, initial, evaluations):
     """Derivative-free cross-check of a local fit using actual spectra at every point."""
     initial = np.array(initial,dtype=float)
     best = [np.inf]
-    intervals = np.array(BOX+MODELS[model][1:])
+    intervals = np.array(fit.parameter_box(model))
     scale = np.array([.004,.00012,.0008,.012,.004,.006]
                      + {"vacuum":[],"lapse":[.04,.5],"cpl":[.06,.22]}[model])
+    if fit.acoustic:
+        scale[0] = .00035
     bounds = (intervals-initial[:-1,None])/scale[:,None]
     def objective(delta):
         pars = np.clip(initial[:-1]+delta*scale,*intervals.T)
@@ -125,7 +136,7 @@ def direct_search(fit, model, initial, evaluations):
         total = float(blocks.sum())
         if total < best[0]:
             best[0] = total
-            print(json.dumps(dict(model=model,total=total,params=[*pars,gain],
+            print(json.dumps(dict(model=model,total=total,params=[info[5],*pars[1:],gain],
                                   blocks=list(blocks),derived=list(info))),flush=True)
         return total
     result = minimize(objective,np.zeros(len(scale)),method="COBYQA",bounds=bounds,
@@ -141,12 +152,20 @@ if __name__ == "__main__":
     parser.add_argument("--radius",type=float,default=2.)
     parser.add_argument("--initial",type=float,nargs="+")
     parser.add_argument("--direct-evaluations",type=int,default=0)
+    parser.add_argument("--acoustic",action="store_true",help="shoot for the peak scale instead of varying h directly")
+    parser.add_argument("--centered",action="store_true",help="use paired spectral derivatives inside the box")
     parser.add_argument("--joint-gain",action="store_true",
                         help="replay the initial simultaneous gain proposals without a step scan")
     args = parser.parse_args()
     fit = JointLikelihood(args.binary,args.planck,args.supernova,refined=args.refined,linear=args.linear,free_lowz=args.free_lowz)
     initial = args.initial if args.initial else [*start(args.model),1.]
+    if args.acoustic:
+        # The CLI and the archived checkpoints always use physical h. Change
+        # coordinates only inside the optimizer, keeping the same likelihood.
+        _, info = fit.theory(args.model,initial[:-1])
+        initial[0] = info[-1]
+        fit.acoustic = True
     if args.direct_evaluations:
         direct_search(fit,args.model,initial,args.direct_evaluations)
     else:
-        search(fit,args.model,initial,args.iterations,args.radius,not args.joint_gain)
+        search(fit,args.model,initial,args.iterations,args.radius,not args.joint_gain,args.centered)

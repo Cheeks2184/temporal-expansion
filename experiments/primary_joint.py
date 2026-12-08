@@ -35,6 +35,7 @@ class OutsideDomain(ValueError):
 
 class JointLikelihood:
     def __init__(self, binary, planck_dir, sn_dir, *, refined=False, linear=False, free_lowz=False):
+        self.acoustic = False
         self.binary = binary.resolve()
         self.cmb = PrimaryPlanck(archives(planck_dir))
         self.sky_data = self.cmb.whiten_bands(self.cmb.high_data)
@@ -52,10 +53,16 @@ class JointLikelihood:
         self.refined = refined
         self.linear = linear
 
+    def parameter_box(self, model):
+        # The angular coordinate is used for local minimization only. The physical
+        # h prior is enforced after shooting the CLASS background in every run.
+        first = [(0.5,1.8)] if self.acoustic else BOX[:1]
+        return first+BOX[1:]+MODELS[model][1:]
+
     def theory(self, model, params):
         h, ob, oc, loga, ns, tau, *shape = params
         if len(params) != len(BOX)+len(MODELS[model])-1 or any(
-            not lo <= x <= hi for x,(lo,hi) in zip(params, BOX+MODELS[model][1:])
+            not lo <= x <= hi for x,(lo,hi) in zip(params, self.parameter_box(model))
         ):
             raise OutsideDomain("Parameter box")
         if model == "cpl" and sum(shape) >= 0:
@@ -67,6 +74,9 @@ class JointLikelihood:
                       tau_reio=tau, YHe=self.helium.Y_He(ob, .002), helium_fullreio_width=.4,
                       output="tCl,pCl,lCl", lensing="yes", format="camb", l_max_scalars=2508,
                       thermodynamics_verbose=1)
+        if self.acoustic:
+            inputs.pop("h")
+            inputs["theta_s_100"] = params[0]
         if model == "lapse":
             inputs.update(lapse_y0=shape[0], lapse_kappa=shape[1])
         elif model == "cpl":
@@ -82,6 +92,7 @@ class JointLikelihood:
             inputs.update({"root": directory/"theory_", "write background": "yes"})
             log = run_class(self.binary, directory, inputs)
             drag = float(re.search(r"sound horizon rs = ([\d.]+) Mpc", log)[1])
+            theta = float(re.search(r"sound horizon angle 100\*theta_s = ([\d.]+)", log)[1])
             zstar = float(re.search(r"optical depth crosses one at z_\* = ([\d.]+)", log)[1])
             tt, te, ee = read_spectra(directory)
             bg, = directory.glob("*background.dat")
@@ -94,6 +105,9 @@ class JointLikelihood:
                     stream, usecols=[names.index(key) for key in keys]).T[:,::-1]
         q0 = .5*(1+3*pressure[0]/rho[0])
         early = np.interp(np.geomspace(100,zstar,33), z, dark/rho).max()
+        physical_h = hubble[0]*299792.458/100
+        if not .5-1e-10 <= physical_h <= .9+1e-10:
+            raise OutsideDomain("Physical Hubble prior")
         if not .05 <= om[0] <= .6 or q0 > 1e-7 or early >= .001:
             raise OutsideDomain(f"matter={om[0]}, q0={q0}, early dark fraction={early}")
         # CLASS exports H/c and the flat comoving distance in Mpc.
@@ -112,7 +126,7 @@ class JointLikelihood:
             sn -= self.lowz_direction*(self.lowz_direction@sn)
         prediction = np.r_[self.cmb.whiten_bands(self.cmb.bandpowers(tt,te,ee)),
                            tt[2:30],ee[2:30],bao,sn]
-        return prediction, (drag,zstar,om[0],q0,early)
+        return prediction, (drag,zstar,om[0],q0,early,physical_h,theta)
 
     def scores(self, prediction, gain, *, smooth=False):
         high, tt, ee, bao, sn = np.split(prediction,[613,641,669,682])
