@@ -188,3 +188,7 @@ Astra 6.2 high independently derived both exponents, the circular derivative bou
 ## Individual shear rays · 8 December 2026
 
 Astra 6.2 high independently derived the screen tensor, classified its zero directions, computed the two next-order coefficients and challenged a possible inference of extension just from their decay. Its geodesic-flow argument relies on continuity of the affine endpoint time as initial momentum varies. The lead derived the restricted Gauss tensor, checked the differentiated Friedmann coefficient and independently integrated the anisotropy. Accept D18 for an open extension of the full interior. No claim about an excised narrowing ray tube.
+
+## Integrated and dissipative detectors · 8 December 2026
+
+Two independent Astra 6.2 high cells checked the conservative integral and the loaded dashpot, respectively. The first used an independent polynomial integration and identified that a source-off error alone gives no bound with the source present. The second used Fourier modes and quadrature, independently checked an infinite-chain rational recurrence, and flagged the initial energy on the neighboring bonds and the need to retain locally converted work. Its total heat at x=1 was 0.216815 in initial-energy units. The lead checked the mechanical balance, Bloch polynomial, earliest paths and source-minus-control uncertainty, and integrated the exact polynomials. Accept B11 for the specified synthetic instruments.

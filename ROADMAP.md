@@ -1,10 +1,10 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does a local energy readout of the loaded lattice retain any finite detectable range outside its acoustic radius? Separate integrated stored spring energy from work dissipated in an actual load.
+**Next bounded question.** Does a fixed annual solar-potential coupling trained on Yb⁺ transfer with the predicted sign and magnitude to independent Al/Hg and dysprosium measurements? Verify potential conventions, comparison epochs and available covariance.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 
-The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. The [reciprocal detector](research/40-reciprocal-detector.md) tests a finite-inertia local spring gauge at fixed time with bounded error. A finite-integration or energy-triggered readout remains open.
+The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. The [reciprocal detector](research/40-reciprocal-detector.md) tests a finite-inertia local spring gauge at fixed time with bounded error. The [energy measurements](research/44-lattice-energy.md) resolve the integrated spring and dissipated-work readouts. A finite thermal relaxation or an independently characterized physical device would change the threshold prediction.
 
 [Stationary clock rings](research/35-stationary-clock-ring.md) identify the optical period and synchronization offset. Exact short echoes recover the metric, but a uniform timing tolerance alone cannot control curvature.
 

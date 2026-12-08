@@ -38,3 +38,5 @@ See the [observational catalog](../data/README.md) for what the measurements con
 Ramm and Smirnova study deterministic differentiation with noisy function values. The [extremal clock calculation](../research/42-extremal-clock.md) also permits unknown errors in the optical coordinates. [Primary paper](https://math.k-state.edu/~ramm/papers/441.pdf)
 
 Fleury, Pitrou and Uzan solve the Sachs optics for homogeneous Bianchi I. The [exceptional-ray test](../research/43-exceptional-rays.md) uses the transverse tide in a high-density disformal model and continuity of affine arrival time. [Primary optics paper v3](https://arxiv.org/abs/1410.8473v3)
+
+Frazier and Hussein analyze damped mass-in-mass dispersion. The [loaded energy calculation](../research/44-lattice-energy.md) integrates the locally absorbed mechanical work after a finite release. [Primary paper v1](https://arxiv.org/abs/1601.00683v1)

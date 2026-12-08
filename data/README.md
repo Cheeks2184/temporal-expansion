@@ -96,3 +96,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Extremal reference clock.** The [synthetic replay](../experiments/extremal_clock.py) evaluates the periodic shared-label constructions at a 2π-second period and three predetermined budgets. The derivative bounds follow from the written argument. No observational data enter.
 
 **Exceptional material rays.** The [dimensionless replay](../experiments/exceptional_ray.py) uses the synthetic oscillatory law of D17 with zero charge, ε=0.3 and shear eigenvalues ±0.7,0. Its finite quadrature checks the analytic coefficients. No observed density or tidal data enter.
+
+**Local energy measurements.** The [energy replay](../experiments/lattice_energy.py) uses synthetic dimensionless initial conditions, index-space integer recurrences and rational time integrals. Absolute thresholds are design choices. No observed heat data enter.
