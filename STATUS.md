@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Gravity and motion in Galileo clock tests.** In stationary conservative gravity, fitting a free clock rate makes the potential and kinetic anomalies exactly degenerate. On a real day of eccentric Galileo orbits the calculated separating component is about two parts in 100,000 of the potential signal; using terrestrial speed spuriously raises it to roughly one quarter. [Orbital rank and frame check](research/75-orbital-clock-rank.md)
+
 **When equal early click rates fix the later signal.** If the total-energy distribution has a finite moment weighted by exp[aX/log(e+X)], two preparations with identical early click probabilities have identical probabilities forever under a fixed detector and autonomous evolution. Slightly weaker logarithmic weights admit strictly local counterexamples. [Threshold and finite-precision control](research/74-energy-tail.md)
 
 **A heralded photon gate.** The neighboring-pulse contrast is concentrated after the heralded peak. Two calibration files labeled electrical drive and optical response contain identical values in all five million samples, preventing an independent transfer-delay estimate from the archive. [Photon counts and channel audit](research/73-heralded-gate.md)

@@ -100,3 +100,5 @@ The [local pulse calculation](../research/72-local-current.md) uses the derivati
 The [photon-gate audit](../research/73-heralded-gate.md) distinguishes normalized supplemental histograms, integrated main-figure counts and separate scope calibrations. [Thiele et al., Optica](https://doi.org/10.1364/OPTICA.551287) · [Fig. S9](https://doi.org/10.6084/m9.figshare.28789199) · [Raw data](https://doi.org/10.5281/zenodo.15148487)
 
 The [total-energy uniqueness boundary](../research/74-energy-tail.md) transfers Denjoy–Carleman and Ingham estimates to two-state probabilities and compound Poisson field energies. [Ingham](https://doi.org/10.1112/jlms/s1-9.1.29) · [Bhowmik, Ray and Sen v1](https://arxiv.org/abs/1605.09616v1)
+
+The [orbital clock rank test](../research/75-orbital-clock-rank.md) compares two scalar anomaly conventions on overlapping ESA data and the orbital Jacobi integral. [Delva et al.](https://doi.org/10.1103/PhysRevLett.121.231101) · [Herrmann et al.](https://doi.org/10.1103/PhysRevLett.121.231102) · [Wang et al., Appendix A](https://doi.org/10.1111/j.1365-246X.2012.05578.x)
