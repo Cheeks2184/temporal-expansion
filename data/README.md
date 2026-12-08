@@ -104,3 +104,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **SN1987A dispersion.** The [1987 Kamiokande and inverse-beta records](sn1987a-kamiokande.json) retain separate lepton readings and inferred incident energies. Source versions, rights, column units and archival hashes accompany the event list. Event 6 is retained for audit and excluded by the published hit cut.
 
 **IMB clock comparison.** The [two-version manifest](sn1987a-imb.json) gives event triggers, time tags, assumed-IBD energies and uncertainties with original table references. The older reconstructed values use the same hash-identified Fermilab paper as Kamiokande. Bratton Table I is separately reproduced by collaboration author Svoboda on slide 20 (29,067,131-byte PDF, SHA-256 00680494ba9718036f6a5ae9c333665a705753f6faac8c70f7a6ab015c709c6a). Only factual numbers are retained.
+
+**Kinetic scalar cones.** The [vacuum and convex-action replay](../experiments/kinetic_cones.py) uses normalized synthetic kinetic densities. The matched vacuum and varying-action family are analytical controls; no population or clock measurements enter.

@@ -60,3 +60,5 @@ jobs:
         working-directory: formalization
       - run: lake env leanchecker Burst
         working-directory: formalization
+      - run: lake env leanchecker Kinetic
+        working-directory: formalization

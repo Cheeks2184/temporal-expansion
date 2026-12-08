@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Nonlinear kinetic scalars.** With constant disformal matter coupling and nonnegative total pressure, material acceleration requires at least an 8.01% spread in propagation speeds. A family of convex actions approaches the bound. [Derivation, sharp family and formal inequality](research/48-kinetic-cones.md)
+
 **Two supernova detectors.** IMB adds no precision to the one-error Kamiokande calculation with the recorded clock uncertainties. With wider energy allowances the revised IMB energies can restore a finite ceiling. [Two-clock comparison](research/47-two-burst-clocks.md)
 
 **SN1987A dispersion.** With an assumed 13-second emission interval, allowing each reconstructed energy to move by one quoted error increases the compatible dispersion ceiling sixfold. Without a source-duration bound every finite coefficient fits. [Original events and exact feasible sets](research/46-burst-window.md)

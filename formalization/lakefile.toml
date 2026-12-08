@@ -1,6 +1,6 @@
 name = "TemporalExpansion"
 version = "0.1.0"
-defaultTargets = ["Lattice", "Dust", "Burst"]
+defaultTargets = ["Lattice", "Dust", "Burst", "Kinetic"]
 leanOptions = { warningAsError = true }
 
 [[lean_lib]]
@@ -11,3 +11,6 @@ name = "Dust"
 
 [[lean_lib]]
 name = "Burst"
+
+[[lean_lib]]
+name = "Kinetic"

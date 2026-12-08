@@ -36,6 +36,7 @@ python3 -m experiments.uves_blue
 python3 -m experiments.shift_information
 python3 -m experiments.disformal
 python3 -m experiments.disformal_dust
+python3 -m experiments.kinetic_cones
 python3 -m experiments.fluid_cones
 python3 -m experiments.material_past
 python3 -m experiments.shear_chart
@@ -79,7 +80,7 @@ The [clock covariance figure](research/clock-drift.png) uses the same measuremen
 With Elan installed, run the following from the repository root. The package pins Lean 4.32.1, uses its standard library and has no external Lake dependencies. The first run needs the pinned toolchain if it is not installed.
 
 ```sh
-(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust && lake env leanchecker Burst)
+(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust && lake env leanchecker Burst && lake env leanchecker Kinetic)
 ```
 
 [The Lean theorems](formalization/Lattice.lean) verify the signed Pascal coefficients, support and edge coefficients of all iterates on the infinite lattice. The analytic step to early-time response and the [two-sector speed calculation](research/06-common-acoustic-cone.md) are written mathematical arguments.

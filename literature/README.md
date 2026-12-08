@@ -46,3 +46,5 @@ The [annual clock transfer](../research/45-annual-clock-transfer.md) uses the or
 [Arnett and Rosner](https://doi.org/10.1103/PhysRevLett.58.1906) already tested a four-second source duration on the eight prompt Kamiokande events. [Kolb, Stebbins and Turner](https://doi.org/10.1103/PhysRevD.35.3598) examined the energy, reaction-channel and source assumptions. The [interval replay](../research/46-burst-window.md) computes an exact set conditional on hard bounds.
 
 Bionta et al. published the first IMB timing and energy estimates. Bratton et al. revised the response and angular reconstruction. The [two-clock analysis](../research/47-two-burst-clocks.md) uses both versions separately. [Original](https://doi.org/10.1103/PhysRevLett.58.1494) · [Reconstruction](https://doi.org/10.1103/PhysRevD.37.3361)
+
+Magueijo identifies the constant-disformal DBI scalar by matching the scalar and matter characteristics. The [class speed bound](../research/48-kinetic-cones.md) allows arbitrary normalized kinetic actions and a finite-enthalpy medium. [Primary derivation, v2](https://arxiv.org/abs/0807.1689v2)

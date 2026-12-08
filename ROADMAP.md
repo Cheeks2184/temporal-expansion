@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can the scalar and material photon cones coincide throughout a kinetically driven cosmology? Vary the scalar kinetic action, retain a constant disformal matter metric and test acceleration, finite matter stress and the tensor cone.
+**Next bounded question.** If the disformal coupling varies along a canonical free scalar trajectory, can simultaneous two-messenger emissions from two different distances both give coincident receptions during sustained material acceleration? Profile the overall lapse normalization and distinguish path residual from observed lag.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 
