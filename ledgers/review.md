@@ -208,3 +208,7 @@ Astra 6.2 high independently verified both IMB energy versions, the measured-ene
 ## Kinetic scalar generalization · 8 December 2026
 
 Two Astra 6.2 high cells independently derived the class floor. The first located Magueijo’s earlier vacuum identification, checked the matched acceleration threshold, duration and finite-enthalpy split. The second challenged the fixed-action versus varying-action statement and independently checked the lead’s convex polynomials with all three material speeds matched. A locally stable example separated from its normalized vacuum by unstable field values was unnecessary for the sharp class result. The lead checked the charge and principal block, derived the fixed-action obstruction with a healthy vacuum connection and nonnegative component pressures, and kernel-checked the cleared speed inequality. Accept D21 only for the stated pressure, constant coupling and homogeneous background.
+
+## Two variable-coupling paths · 8 December 2026
+
+Astra 6.2 high independently derived the ordered logarithmic averages, supplied the sharp material-clock calibration and challenged extrapolating an instantaneous acceleration to a whole path. Its compactly supported counterexample hides even local cone equality. The lead checked the charge reconstruction, optimized normalizations, signed photon source and reception intervals, and numerically approached each bound. Accept D22 as a conditional written result with synthetic controls. No empirical exclusion follows from the design example.

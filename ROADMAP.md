@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** If the disformal coupling varies along a canonical free scalar trajectory, can simultaneous two-messenger emissions from two different distances both give coincident receptions during sustained material acceleration? Profile the overall lapse normalization and distinguish path residual from observed lag.
+**Next bounded question.** Determine exactly when distinct reception dates can destroy the two-path obstruction. Test the dependence on the assumed Einstein expansion history and inspect primary candidate counterpart data for a usable second path.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

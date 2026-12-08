@@ -106,3 +106,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **IMB clock comparison.** The [two-version manifest](sn1987a-imb.json) gives event triggers, time tags, assumed-IBD energies and uncertainties with original table references. The older reconstructed values use the same hash-identified Fermilab paper as Kamiokande. Bratton Table I is separately reproduced by collaboration author Svoboda on slide 20 (29,067,131-byte PDF, SHA-256 00680494ba9718036f6a5ae9c333665a705753f6faac8c70f7a6ab015c709c6a). Only factual numbers are retained.
 
 **Kinetic scalar cones.** The [vacuum and convex-action replay](../experiments/kinetic_cones.py) uses normalized synthetic kinetic densities. The matched vacuum and varying-action family are analytical controls; no population or clock measurements enter.
+
+**Two variable-cone paths.** The [dimensionless path replay](../experiments/two_cone_paths.py) fixes two synthetic emission scale factors and approaches the exact bounds at three constant negative decelerations. No observed event is assigned either scale factor.

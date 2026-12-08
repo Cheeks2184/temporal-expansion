@@ -48,3 +48,5 @@ The [annual clock transfer](../research/45-annual-clock-transfer.md) uses the or
 Bionta et al. published the first IMB timing and energy estimates. Bratton et al. revised the response and angular reconstruction. The [two-clock analysis](../research/47-two-burst-clocks.md) uses both versions separately. [Original](https://doi.org/10.1103/PhysRevLett.58.1494) · [Reconstruction](https://doi.org/10.1103/PhysRevD.37.3361)
 
 Magueijo identifies the constant-disformal DBI scalar by matching the scalar and matter characteristics. The [class speed bound](../research/48-kinetic-cones.md) allows arbitrary normalized kinetic actions and a finite-enthalpy medium. [Primary derivation, v2](https://arxiv.org/abs/0807.1689v2)
+
+The [variable-coupling test](../research/49-two-cone-paths.md) compares integrated tensor and photon distances with unknown normalization. [Time-dependent cone propagation](https://arxiv.org/abs/2309.10903v4) · [Multiple sources and intrinsic lags](https://arxiv.org/abs/1601.01072v2)
