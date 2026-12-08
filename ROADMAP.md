@@ -4,7 +4,7 @@
 
 **Next bounded question · D40.** Replace the Planck distance summary with the joint angular-spectrum likelihood. The [high-ℓ TTTEEE, low TT and low EE controls](research/120-primary-calibration.md) pass. The [pre-decoupling scalar matching test](research/121-primary-entropy.md) passes on the fitted finite band with fixed ordinary initial data. The [vacuum score-transfer check](research/122-primary-transfer.md) fails. The [halo growth correction](research/123-halo-history.md) is verified at the frozen lapse point. Reoptimize the three cosmologies jointly under a common implementation, then repeat with refined spectra and quantify the impact on the differences. Report joint and separate-block changes, cosmological and calibration degeneracies, convergence, and sensitivity of the decision to the tested perturbation and foreground prescriptions. [Signed protocol](predictions/primary-planck.md) · [Release and calibration audit](reviews/2026-12-08-everpresent/cmb-frontier.md)
 
-The [nearby-supernova calibration result](research/124-lowz-calibration.md) calls for a quantitative external relative-calibration target and a primary-CMB refit with the extra magnitude freedom.
+The [nearby-supernova calibration result](research/124-lowz-calibration.md) sets a [6.4 mmag additional calibration target](research/125-finite-calibration.md). Compare the released calibration variance along this contrast, then refit primary CMB with the extra magnitude freedom.
 
 ## Queue after that question
 

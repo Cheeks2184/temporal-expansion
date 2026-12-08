@@ -11,8 +11,11 @@ from experiments.mixed_supernova import SupernovaFit, fit_joint, verify_inputs
 
 
 class TwoIntercepts:
-    def __init__(self, sn, low):
+    def __init__(self, sn, low, width=np.inf):
         self.sn = sn
+        if np.isnan(width) or width < 0:
+            raise ValueError("Magnitude prior width must be nonnegative")
+        self.width = width
         # Project the indicator away from the same global intercept used in note 104.
         centered = low - sn.precision_sum@low/sn.precision_sum.sum()
         self.weight = sn.precision@centered
@@ -23,9 +26,11 @@ class TwoIntercepts:
         residual = self.sn.constant+5*np.log10(distance)
         residual -= self.sn.precision_sum@residual/self.sn.precision_sum.sum()
         # Offset is added to the low-z MODEL modulus. Positive means a fainter prediction.
-        offset = -(self.weight@residual)/self.information
+        shrink = 0. if self.width == 0 else 1/(1+(1/self.width)**2/self.information)
+        contrast = self.weight@residual
+        offset = -shrink*contrast/self.information
         one = residual@(self.sn.precision@residual)
-        return one-self.information*offset**2, offset
+        return one+contrast*offset, offset
 
     def evaluate(self, model, params):
         return self.values(model,params)[0]
