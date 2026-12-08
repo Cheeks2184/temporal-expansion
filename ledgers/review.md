@@ -176,3 +176,7 @@ Astra 6.2 high supplied the cycle-space rank criterion, counted consecutive trip
 ## Reciprocal local detector · 8 December 2026
 
 Astra 6.2 high independently reproduced the extension coefficients and infinite-chain rational error bound, checked the loaded acoustic radius and flagged the importance of a magnitude threshold. The lead checked energy, calibration, unique shortest paths and the complete endpoint classification against the source-off case. Accept B10 within its synthetic sampling and noise assumptions. No universal propagation limit follows.
+
+## Curvature precision at a marked clock · 8 December 2026
+
+Astra 6.2 high independently checked the warp lower bound and highlighted three qualifications: arbitrary timing reports can skip a target coordinate, the circumference bounds attainable slopes, and independent exact remote lap times would reveal the lapse in the vertical-error construction. Incorporated all three. The lead checked the forward warp derivatives and optimized the central difference spacing, then bounded the explicit periodic witness derivatives numerically at three budgets. Accept A9 as a conditional written argument. Known extrema and discrete mirror coverage require different tests.

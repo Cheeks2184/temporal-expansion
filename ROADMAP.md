@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** On the stationary ring, can a physically stated bound on spatial lapse derivatives turn uniform timing and redshift errors into an upper bound on local curvature error? Specify which arc coordinates and emitter labels are calibrated and seek matching counterexamples.
+**Next bounded question.** When the reference clock is independently known to have extremal lapse, determine the best curvature precision from noisy echoes and redshifts. The existing nonzero-slope timing counterexample does not apply.
 
 The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. The [reciprocal detector](research/40-reciprocal-detector.md) tests a finite-inertia local spring gauge at fixed time with bounded error. A finite-integration or energy-triggered readout remains open.
 
