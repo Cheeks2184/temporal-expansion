@@ -1,0 +1,73 @@
+{
+  "credit": "ESA/Planck and the Planck Collaboration, Planck 2018 results VI, official PR3 baseline Markov chains hosted at NASA/IPAC IRSA",
+  "paper": "https://doi.org/10.1051/0004-6361/201833910",
+  "url": "https://irsa.ipac.caltech.edu/data/Planck/release_3/ancillary-data/cosmoparams/COM_CosmoParams_base-plikHM-TTTEEE-lowl-lowE_R3.00.zip",
+  "size_bytes": 65362284,
+  "sha256": "52cf6793f14e250ffc1436ce7f6fe6d92f6a066c433ec9efc66e4178f3d45a1f",
+  "member_prefix": "base/plikHM_TTTEEE_lowl_lowE/base_plikHM_TTTEEE_lowl_lowE",
+  "members": "Ordinary chains _1.txt to _4.txt, matching .paramnames and .properties.ini only. burn_removed=T. Archive also contains distinct posterior-reweighted products and separate lensing chains.",
+  "rights": "Original Planck archive is retrieved from the public release. Only project-derived numerical moments are redistributed here. Acknowledge ESA/Planck, the Planck Collaboration and NASA/IPAC IRSA.",
+  "summary_order": [
+    "R",
+    "l_A",
+    "omega_b"
+  ],
+  "shift_order": [
+    "first half of each chain",
+    "second half of each chain",
+    "drop first 30% of each chain by row"
+  ],
+  "summary": {
+    "rows": [
+      6125,
+      6163,
+      6118,
+      6091
+    ],
+    "total_weight": 55091.0,
+    "mean": [
+      1.7506384588674202,
+      301.76070062852654,
+      0.02235975023942218
+    ],
+    "covariance": [
+      [
+        2.0910751499065794e-05,
+        0.0001784199735703142,
+        -4.462831737743293e-07
+      ],
+      [
+        0.0001784199735703142,
+        0.007812497498940395,
+        -4.248347720615393e-06
+      ],
+      [
+        -4.462831737743293e-07,
+        -4.248347720615393e-06,
+        2.2140218851129025e-08
+      ]
+    ],
+    "theta100_mean": 1.0410874963424197,
+    "theta100_sd": 0.0003049374224429067,
+    "center_shifts_sd": [
+      [
+        0.036807727224748246,
+        0.016105976153346673,
+        -0.03067003059702926,
+        -0.01611837464887002
+      ],
+      [
+        -0.03641563248372946,
+        -0.015934407008230598,
+        0.030343317742291875,
+        0.01594667341234478
+      ],
+      [
+        -0.03538712634134466,
+        -0.021809401754240294,
+        0.038709245229438034,
+        0.021811873794382052
+      ]
+    ]
+  }
+}

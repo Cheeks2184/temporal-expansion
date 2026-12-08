@@ -39,9 +39,10 @@ def background_params(model, h, ob, oc, shape, a_nodes):
 
 
 class GeometryFit:
-    def __init__(self, directory, refined=False):
+    def __init__(self, directory, refined=False, native_summary=None):
         self.bao = DistanceFit()
         self.sn = SupernovaFit(directory)
+        self.native_summary = native_summary
         self.table = json.loads((DATA / "planck-distance.json").read_text())
         errors = np.array(self.table["sigma"])
         self.precision = np.linalg.inv(np.outer(errors, errors) * self.table["correlation"])
@@ -94,9 +95,18 @@ class GeometryFit:
         q0 = 1 - (derivative + (1-3*w0)*dens["de"][0])/(2*dens["tot"][0])
         if q0 > 1e-7:
             return None
-        target = self.matched(zstar, h, ob, p.omegam, model, shape)
-        mean = self.table["appendix_mean"] if appendix else self.table["mean"]
-        precision = self.table["appendix_precision"] if appendix else self.precision
+        exact_dm = background.comoving_radial_distance(zstar)
+        exact_la = np.pi * exact_dm/rstar
+        assert drag > rstar and abs(exact_la / (100*np.pi/derived["thetastar"]) - 1) < 1e-5
+        if self.native_summary is None:
+            target = self.matched(zstar, h, ob, p.omegam, model, shape)
+            mean = self.table["appendix_mean"] if appendix else self.table["mean"]
+            precision = self.table["appendix_precision"] if appendix else self.precision
+        else:
+            if appendix:
+                raise ValueError("Appendix precision only applies to the Chen compression")
+            target = np.array([np.sqrt(p.omegam)*100*h*exact_dm/C, exact_la, ob])
+            mean, precision = self.native_summary
         diff = target - mean
         cmb = diff @ precision @ diff
         z = self.bao.z
@@ -109,9 +119,6 @@ class GeometryFit:
         dm_grid = background.comoving_radial_distance(self.redshifts)
         dm_sn = CubicSpline(self.redshifts,dm_grid)(self.sn.z)
         sn = self.sn.distance_chi2(dm_sn/self.sn.z)
-        exact_dm = background.comoving_radial_distance(zstar)
-        exact_la = np.pi * exact_dm/rstar
-        assert drag > rstar and abs(exact_la / (100*np.pi/derived["thetastar"]) - 1) < 1e-5
         return np.array([cmb,bao,sn]), (p.omegam,q0,drag,zstar,target,exact_la)
 
     def fit(self, model, appendix=False, seed=None):
