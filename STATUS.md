@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Annual sensitivity on measured clock windows.** Ninety-four PTB Yb⁺/Sr comparisons retain both annual quadratures for every exposure consistent with their published times. On the longest window, the sharp error from using the rounded center is 1.633% of the input annual amplitude. Year-specific baselines cost much more sensitivity than the unknown exposure weights. [Measured schedule and sharp single-window construction](research/69-clock-exposures.md)
+
 **An autonomous detector before arrival.** A fixed detector with a later positive click probability has a nonzero earlier probability on every interval if the full Hamiltonian has a lower energy bound. Mean energy gives a quantitative floor. Two preparations can nevertheless give identical earlier counts and opposite later outcomes. [Energy bound and delayed contrast](research/68-positive-click.md)
 
 **Two published radio light curves disagree.** Five of sixteen B0218+357 flux ratios differ materially between the table and the plotted light curve. Even after averaging over archive scan windows, the plot admits a slower source than the table requires. Both trial delays still fit each point-date reduction. [Source comparison and finite-exposure test](research/67-bc214-products.md)

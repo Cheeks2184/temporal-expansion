@@ -1,0 +1,29 @@
+{
+  "title": "Additional data for Optical frequency ratio of a 171Yb+ single-ion clock and a 87Sr lattice clock",
+  "authors": [
+    "Sören Dörscher",
+    "Nils Huntemann",
+    "Richard Schwarz",
+    "Richard Lange",
+    "Erik Benkler",
+    "Burghard Lipphardt",
+    "Uwe Sterr",
+    "Ekkehard Peik",
+    "Christian Lisdat"
+  ],
+  "publisher": "Physikalisch-Technische Bundesanstalt (PTB)",
+  "released": "2021-01-28",
+  "dataset": "https://doi.org/10.7795/720.20210126",
+  "source": "https://oar.ptb.de/files/download/681c528953218de84f08e833",
+  "archive_bytes": 8444198,
+  "archive_sha256": "58cfad17eb015df9a4097b3df33ff9ed3ad1f6d32a839cc80e68710703458a17",
+  "member": "frequency_ratios.csv",
+  "member_bytes": 4998,
+  "member_sha256": "7de56b6e309620a0c69f60af7e7d3586caf09e99b02ed8ae2694b4c6437a5350",
+  "local": "ptb-e3-sr.tsv.gz",
+  "rights": "CC BY-ND 4.0, original member byte-for-byte in a lossless gzip container. No changes to contents.",
+  "license": "https://creativecommons.org/licenses/by-nd/4.0/",
+  "primary_paper": "https://doi.org/10.1088/1681-7575/abc86f",
+  "paper_v1_pdf": "https://arxiv.org/pdf/2009.05470v1",
+  "paper_v1_pdf_sha256": "b20c8002d90a19488f0aff40d4cfefcee7a07484f7cc994ca146b034c211a526"
+}
