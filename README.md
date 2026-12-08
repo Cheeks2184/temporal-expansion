@@ -105,6 +105,7 @@ python3 -m experiments.coordinated_returns
 python3 -m experiments.return_interval
 python3 -m experiments.calibrated_circumference
 python3 -m experiments.lapse_volume
+python3 -m experiments.desi_radial
 ```
 
 The last command replays the review's seed calculations: a lapse tied to the scale factor acts as a dark fluid, the published stability band for such a fluid, and the expansion history of the disformal branch.

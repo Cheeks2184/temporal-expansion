@@ -436,3 +436,5 @@ The cell reports are stored in full under [reviews/2026-12-08-cells](../reviews/
 **Unresolved.** The DESI comparison in R2 needs a pinned primary release. R4 and R5 need a research pass. Notes 85–98 reached main during the review and were not audited.
 
 **Charter.** The project owner approved the review's six charter changes and the merge to main on 8 December 2026. They are written into `AGENTS.md`: a named ledger row for each pass, the cheapest decisive test first, relevance and novelty on each row, reviews that may decline a correct result and are stored in full, a synthesis pass after every eight notes, and registered predictions.
+
+**DESI release replay, R2.** An independent Astra 6.2 high cell reproduced the registered statistic against the pinned primary release. Accepted the branch-specific classification and the limits of a Gaussian distance compression. [Referee report](../reviews/2026-12-08-research-cells/desi-radial.md) · [Registration at e65d963](../research/decisions/desi-dr2-radial.md)
