@@ -16,6 +16,7 @@ python3 -m experiments.orbital_clock
 python3 -m experiments.orbital_clock_rank
 python3 -m experiments.magic_frequency
 python3 -m experiments.calcium_thermal
+python3 -m experiments.sr_thermal
 python3 -m experiments.controlled_clocks
 python3 -m experiments.common_orbits
 python3 -m experiments.seasonal_slope

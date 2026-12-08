@@ -404,3 +404,7 @@ The lead considered extrapolating residuals across the unknown launch boundary. 
 ## Mean excitation with a certain later click · 8 December 2026
 
 An Astra 6.2 high cell reduced arbitrary effects to a survival projector, supplied the product argument and positive Chebyshev weights, and derived a one-strip improvement. Another Astra 6.2 high cell checked the trace construction and used monotonicity of the tilted mass to bound both strip boundaries in the same strip. The lead verified the Poisson normalization, both derivative limits, the factor two for probability, and the finite spectral replay. Accept B25 as a bound on the unrestricted coefficient. The observed effect itself need not be reflection symmetric.
+
+## Strontium thermal scale · 8 December 2026
+
+Sol 6.2 high traced the fixed PTB polarizability, distinguished the final publication from arXiv v1, located independent VTT field thermometry, reconstructed all ten monthly budgets and checked the covariance model. Astra 6.2 high independently extracted six vector ordinates, identified their common reference, verified conditional curvature precision and derived the middle-temperature perturbation. The lead checked the graphical tick and bar paths in the final PDF, independently retrieved and verified the Zenodo files, checked Table IV and replayed both sensitivity calculations. Accept C32 as a conditional sensitivity statement. The total-diagonal VTT result is a diagnostic. The independent readout floor subsists without the full international transfer covariance.
