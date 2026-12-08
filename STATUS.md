@@ -35,3 +35,7 @@ The initial investigation established two obstructions and tested two ways of in
 **Precision of the blue iron pair.** On the four published 1611 epoch grids, a known positive line of total area 1 km/s has a best-case local shift error above 70.0 m/s under the adopted Gaussian instrument profiles and independent pixel noise. That is 2.90 ppm even with a perfect reference line. The observed finite-window area cannot set this total. [Derivation and pixel replay](research/14-shift-information.md)
 
 **Laboratory proton response.** Two H₂⁺ studies measured the same spin-averaged line, with a difference of −0.257 MHz within the earlier 1.5 MHz uncertainty. The available acquisition times and precision do not support a useful secular rate. Hydrogen and KRb clock projections identify where nuclear structure enters. [Laboratory comparison](research/16-proton-clocks.md)
+
+**Moving lithium clocks.** Later hyperfine data shift the reconstructed ESR time-dilation residual by about 5 parts per billion on the same stored-beam spectra. A separate two-speed measurement at Heidelberg cancels the absolute optical reference but has less sensitivity to a cone split. [Clock model and calibration test](research/17-beam-clock.md)
+
+Zhou et al. had already reanalyzed the ESR data with a new optical Ramsey calibration. The independent replay gives −3.35 ppb and reproduces their published high-boost result after the same normalization. [Primary reanalysis](https://doi.org/10.1364/PRJ.538659)

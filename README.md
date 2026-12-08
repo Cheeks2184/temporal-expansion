@@ -19,6 +19,7 @@ python3 -m experiments.proton_clocks
 python3 -m experiments.supernova_aging
 python3 -m experiments.absorber
 python3 -m experiments.yukawa
+python3 -m experiments.beam_clock
 python3 -m experiments.uves_blue
 python3 -m experiments.shift_information
 python3 -m experiments.disformal
@@ -57,3 +58,5 @@ With Elan installed, run the following from the repository root. The package pin
 The [dust proof](formalization/Dust.lean) verifies strict sign persistence on the full physical interval for the positive-charge acceleration polynomial. The [multimessenger distance figure](research/host-distance.png) can be regenerated with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.host_distance_figure`.
 
 The same Dust module verifies the polynomial inequality behind the sharp lower bound on the spread of the three propagating speeds during material acceleration. [Characteristics and physical scope](research/15-scalar-cone.md)
+
+Regenerate the lithium calibration comparison with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.beam_clock_figure`. Its calibration choices use the same stored-ion beam frequencies.
