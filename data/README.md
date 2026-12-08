@@ -186,3 +186,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **DES epoch width fits.** The [three input hashes and attribution](des-epoch-width.json) cover the legacy survey photometry, metadata and the analysis roster. The [i subset](des-1303317-i.json.gz) and [g subset](des-1282736-g.json.gz) retain project-normalized reference flux and phase, and target flux, phase and error. See the manifest for upstream credit and CC BY 4.0 terms.
 
 **DES passband mixing.** Both compressed epoch records now retain the contributing event, observer band, heliocentric redshift and observer-frame phase for each reference point. The [epoch manifest](des-epoch-width.json) records the 30 archived trial values used for the single-stack reproduction check.
+
+**Untimed finite return schedule.** The [paired word check](../experiments/unanchored_schedule.py) uses an explicit nonlinear conformal history and solves each true edge as a diagnostic. Receptions do not enter the proposed data vector.

@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Finite light returns without a timed anchor.** On a launch window with a strict width margin, N deliberately scheduled frequency reports determine acceleration at coasting to sharp order max(N⁻¹, δ¹⁄⁴) at log-redshift tolerance δ. [Unknown launch-coordinate correction and matching examples](research/89-unanchored-schedule.md)
+
 **One supernova reference stack under two binning rules.** On 1,404 DES epochs, 98.4% of strict changes in time ordering cross observer bands. The minimum-scatter grid point moves from 0.966 with equal-count bins to the search boundary of 2.0 with 30 equal-time bins. [Passbands and matched-epoch controls](research/88-des-stack-dispersion.md)
 
 **Two measured supernova width fits.** The published starting convention reaches the best full-coverage plateau for the preselected DES example. On a second, retrospectively selected event it misses a lower residual with all six target epochs retained. [Observed epochs and two optimizer starts](research/87-des-width-plateaus.md)
