@@ -412,3 +412,7 @@ Sol 6.2 high traced the fixed PTB polarizability, distinguished the final public
 ## Variable disformal coupling and coincident speeds · 8 December 2026
 
 An Astra 6.2 high cell independently derived the sourced momentum equation, checked conservation at the zero, identified the fixed-theory stiff-fluid witness and required a product bound across a sign change. A second Astra 6.2 high cell checked the characteristic order against the primary field equation and the lead’s sharp relative-slope family. It verified the uniform division for variable q_E and the positive endpoint potential only at negative D. The lead checked the field-coordinate qualification, variation at fixed material current, and the finite-difference material Hubble derivatives. Accept D37 in its local canonical model. Note 49 already gave a test-matter coincidence example. No observational fit or dynamical selection of the coupling was established.
+
+## Common cone at photon reception · 8 December 2026
+
+The lead derived the two integral bounds, the coasting extremizer and a redshift-dependent source-lag threshold. Independent Astra 6.2 high recovered both inequalities and showed that moving the common-cone epoch to tensor reception can destroy even the positive floor at fixed redshift. The lead checked the small-distance sign, saturated kernels, input epochs and both high-precision inversions. Accept D38 for flat common-scale kinematics. A marginal event bound does not by itself impose sustained acceleration, source-lag transfer or the local cone calibration.

@@ -136,3 +136,5 @@ The [certain-click bounds](../research/95-certain-click.md) combine semibounded 
 The [Sr⁺ thermal contrast](../research/96-sr-thermal.md) compares the information in a clock-inferred local rise at PTB with independently modeled radiation at VTT. A separate Ca⁺ reference experiment also infers part of the local heating through the Sr⁺ response. [PTB](https://doi.org/10.1103/PhysRevLett.131.083002) · [VTT](https://doi.org/10.1103/czlf-bfvp) · [Sr⁺/Ca⁺ comparison](https://arxiv.org/abs/2602.05626v1)
 
 The changing disformal coefficient and its derivative appear separately in the principal and lower-order scalar equation. The [gravitating crossing and slope cost](../research/97-variable-coupling.md) use a universally coupled fluid. [Koivisto et al., Eqs. 7–9](https://arxiv.org/pdf/1205.3167v2)
+
+The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compares two exact distance integrals using the original GW170817 trigger, host flow redshift and SBF observations. [Abbott et al.](https://arxiv.org/abs/1710.05834v2) · [Hjorth et al.](https://arxiv.org/abs/1710.05856v1) · [Cantiello et al.](https://arxiv.org/abs/1801.06080v2)
