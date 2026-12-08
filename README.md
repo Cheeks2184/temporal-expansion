@@ -184,3 +184,5 @@ The native-chain comparison uses the same CAMB environment. Run `python -m exper
 Run `python -m experiments.timescape_bao` in the BAO fit environment for the independently checked wall-observer tracker comparison. [Source-observable audit](research/107-timescape-tracker.md)
 
 The [primordial growth calculation](research/111-primordial-growth.md) requires the [pinned CLASS source and build instructions](data/class-growth.json). The unmodified vacuum control and both lapse gauges share the same linear power-spectrum integration.
+
+In the pinned CAMB environment, run the experiments.lrg1_resolution module for the one-bin [DESI growth sensitivity](research/112-lrg1-resolution.md).

@@ -148,3 +148,5 @@ The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compar
 [Preferred shift and charge](../research/110-preferred-shift.md) compares the 2019 canonical constraints, the 2020 covariant reconstruction and the more restrictive June 2026 comoving ansatz.
 
 [Primordial growth](../research/111-primordial-growth.md) uses the versioned CLASS Einstein–Boltzmann integrator and an independent CAMB vacuum calculation. The numerical amplitudes assume a common curvature spectrum.
+
+[LRG1 growth resolution](../research/112-lrg1-resolution.md) compares §3 and the labeled matrix in Figure 1 of the [joint DESI release paper](https://arxiv.org/abs/2602.18761v1).
