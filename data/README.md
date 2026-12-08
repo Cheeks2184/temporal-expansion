@@ -190,3 +190,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Untimed finite return schedule.** The [paired word check](../experiments/unanchored_schedule.py) uses an explicit nonlinear conformal history and solves each true edge as a diagnostic. Receptions do not enter the proposed data vector.
 
 **Rolling-potential backgrounds.** The [dimensionless replay](../experiments/potential_cones.py) evaluates specified initial data derived in [note 90](../research/90-rolling-potential.md). It uses the existing fluid characteristic implementation. No sky data, fitted parameters or external downloads enter this calculation.
+
+**Logarithmic potential slope.** The [bracket calculation](../experiments/log_slope_gap.py) evaluates necessary and example-based thresholds for the dimensionless initial data in [note 91](../research/91-log-slope-gap.md), with no external input.

@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Positive potentials with a conventional slope bound.** For fixed Einstein deceleration margin 0<m<2 and logarithmic slope ceiling λ, the least squared-speed spread R²−1 needed for material acceleration tends to m√(1+m)/[(2−m)λ] in ratio as λ grows. The result covers either sign of the coupling and includes fluid sound. [Uniform bound and realizing backgrounds](research/91-log-slope-gap.md)
+
 **Rolling scalar potential.** A bound on the potential force relative to Hubble damping gives a sharp minimum spread among the tensor, photon and scalar speeds during material acceleration with Einstein deceleration. Removing that force bound permits the speeds to approach coincidence at an instant. Sustaining the acceleration for a fixed number of e-folds forces a metric speed gap at one endpoint. [Derivation and two limiting families](research/90-rolling-potential.md)
 
 **Finite light returns without a timed anchor.** On a launch window with a strict width margin, N deliberately scheduled frequency reports determine acceleration at coasting to sharp order max(N⁻¹, δ¹⁄⁴) at log-redshift tolerance δ. [Unknown launch-coordinate correction and matching examples](research/89-unanchored-schedule.md)
