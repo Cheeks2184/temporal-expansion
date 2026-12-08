@@ -172,3 +172,7 @@ Astra 6.2 high independently derived the conservation integral, curvature coeffi
 ## Exact repeated solar phases · 8 December 2026
 
 Astra 6.2 high supplied the cycle-space rank criterion, counted consecutive triple overlaps, and challenged independence of overlapping differences. Sol 6.2 high independently parsed the hash-verified raw records using decimal timestamps, obtained the two coefficients by an independent QR reduction, and reproduced both covariance matrices to 2 × 10⁻¹¹. Its residual and day-deletion checks identified excess scatter and substantial date leverage. The lead used original-time Brownian weights, verified the released-data derivative and injected a nonsinusoidal repeating waveform and irregular date jumps. Accept C20 under the declared nuisance and noise models. A signal common to the lunar frequency from a changing laboratory or another constituent remains unresolved.
+
+## Reciprocal local detector · 8 December 2026
+
+Astra 6.2 high independently reproduced the extension coefficients and infinite-chain rational error bound, checked the loaded acoustic radius and flagged the importance of a magnitude threshold. The lead checked energy, calibration, unique shortest paths and the complete endpoint classification against the source-off case. Accept B10 within its synthetic sampling and noise assumptions. No universal propagation limit follows.

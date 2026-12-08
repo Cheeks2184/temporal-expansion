@@ -20,6 +20,7 @@ python3 -m experiments.european_harmonic
 python3 -m experiments.repeated_phase
 python3 -m experiments.propagation
 python3 -m experiments.chain_precursor
+python3 -m experiments.resonant_detector
 python3 -m experiments.optical_microwave
 python3 -m experiments.molecular_clock
 python3 -m experiments.proton_clocks

@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Lattice detector with backreaction.** In the equal-mass resonator chain, local spring extensions at sites −4 through +4 exceed the fixed threshold at one calibrated time even after bounded readout error. [Calibrated response](research/40-reciprocal-detector.md)
+
 **Repeated solar days.** Allowing an arbitrary repeating daily disturbance and one offset per date preserves 15.2–16.2% of the date-centered lunar information. The 95% joint ellipse includes zero with the benchmark offset drift. [Exact-time comparison](research/39-repeated-clock-phases.md)
 
 **Near-critical matter.** For a pressure/density ratio tending to 2/3, a finite limit of 1/(a⁵ke) is necessary and sufficient for local C² continuation of the sheared material metric across all incoming directions. A bounded oscillating example still fails. [Criterion and counterexamples](research/38-critical-density-law.md)

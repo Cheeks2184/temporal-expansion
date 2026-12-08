@@ -88,3 +88,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Near-critical pressure.** The [conservation replay](../experiments/critical_density.py) uses synthetic high-density equations of state and an independently integrated density law. No observational fit enters D17. The Bianchi I curvature reference is the pinned v2 source in the shear-threshold entry.
 
 **Exact UTC phases.** The [projected ratios by date](npl-ptb-repeat-scores.json) are additive contributions for the full-sample equal-second fit, derived under CC BY 4.0 from Pizzocaro et al. Verify with `python3 -m experiments.repeated_phase --verify-zip PATH`. [Manifest](european-tide.json)
+
+**Reciprocal lattice detector.** The [rational enclosure](../experiments/resonant_detector.py) uses a synthetic finite-energy release, fixed dimensionless horizon and bounded length-gauge error. Prior art for the mass-in-mass dynamics is [Huang and Sun](https://doi.org/10.1088/1367-2630/11/1/013003).

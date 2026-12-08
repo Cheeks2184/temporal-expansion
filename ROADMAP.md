@@ -1,8 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can a local detector with a finite response time and reciprocal coupling distinguish an early lattice precursor? Specify its rest calibration, energy exchange, release conditions, and a threshold before comparing signals.
+**Next bounded question.** On the stationary ring, can a physically stated bound on spatial lapse derivatives turn uniform timing and redshift errors into an upper bound on local curvature error? Specify which arc coordinates and emitter labels are calibrated and seek matching counterexamples.
 
-The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. A detector with its own response time and calibrated noise remains a distinct test.
+The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. The [reciprocal detector](research/40-reciprocal-detector.md) tests a finite-inertia local spring gauge at fixed time with bounded error. A finite-integration or energy-triggered readout remains open.
 
 [Stationary clock rings](research/35-stationary-clock-ring.md) identify the optical period and synchronization offset. Exact short echoes recover the metric, but a uniform timing tolerance alone cannot control curvature.
 
