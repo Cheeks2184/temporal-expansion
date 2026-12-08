@@ -4,7 +4,7 @@ from math import isclose, sqrt
 from experiments.fluid_cones import fluid_point
 
 
-def evaluate(coupling, velocity, density, w, potential, force, *, check_derivative=False):
+def evaluate(coupling, velocity, density, w, potential, force, *, coupling_slope=0., check_derivative=False):
     """Compute both clock decelerations and the three-speed ratio in Planck units."""
     fluid = fluid_point(coupling, velocity, density, w * density, w)
     b = fluid.speeds[1]
@@ -12,9 +12,12 @@ def evaluate(coupling, velocity, density, w, potential, force, *, check_derivati
     hubble = sqrt(rho / 3)
     total_pressure = velocity**2 / 2 - potential + b * w * density
     q_einstein = (1 + 3 * total_pressure / rho) / 2
-    acceleration = (-3 * hubble * velocity * fluid.gradient - force) / fluid.kinetic
+    # The Euler equation differentiates both the scalar momentum and the
+    # matter lapse with respect to the field when D depends on phi.
+    source = force + coupling_slope * density * velocity**2 / (2*b**3)
+    acceleration = (-3 * hubble * velocity * fluid.gradient - source) / fluid.kinetic
     # This form stays regular at a turning point of the field.
-    q_material = q_einstein - coupling * velocity * acceleration / (b**2 * hubble)
+    q_material = q_einstein - (coupling * velocity * acceleration + coupling_slope * velocity**3 / 2) / (b**2 * hubble)
     speeds = fluid.speeds[:3]
     spread = max(speeds) / min(speeds)
 
@@ -30,7 +33,8 @@ def evaluate(coupling, velocity, density, w, potential, force, *, check_derivati
         u = velocity + dt * acceleration
         e = density - dt * 3 * hubble * density * (1 + w)
         v = potential + dt * force * velocity
-        lapse = sqrt(1 - coupling * u**2)
+        local_coupling = coupling + dt * coupling_slope * velocity
+        lapse = sqrt(1 - local_coupling * u**2)
         return sqrt((u**2 / 2 + v + e / lapse) / 3) / lapse
 
     derivative = (material_hubble(step) - material_hubble(-step)) / (2 * step)

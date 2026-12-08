@@ -134,3 +134,5 @@ The [critical-width design](../research/94-critical-launch.md) uses the same bou
 The [certain-click bounds](../research/95-certain-click.md) combine semibounded survival amplitudes with an explicit positive spectral distribution from a classical array window. [Facchi and Lonigro](https://arxiv.org/abs/2309.03625v1) · [Dolph](https://doi.org/10.1109/JRPROC.1946.225956)
 
 The [Sr⁺ thermal contrast](../research/96-sr-thermal.md) compares the information in a clock-inferred local rise at PTB with independently modeled radiation at VTT. A separate Ca⁺ reference experiment also infers part of the local heating through the Sr⁺ response. [PTB](https://doi.org/10.1103/PhysRevLett.131.083002) · [VTT](https://doi.org/10.1103/czlf-bfvp) · [Sr⁺/Ca⁺ comparison](https://arxiv.org/abs/2602.05626v1)
+
+The changing disformal coefficient and its derivative appear separately in the principal and lower-order scalar equation. The [gravitating crossing and slope cost](../research/97-variable-coupling.md) use a universally coupled fluid. [Koivisto et al., Eqs. 7–9](https://arxiv.org/pdf/1205.3167v2)

@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Coincident speeds at an accelerating event.** A smooth matter coupling that passes through zero lets tensor waves, light, scalar waves and sound have exactly the same local speed while material clocks measure accelerated expansion and the Einstein geometry decelerates. This works with a positive potential and gravitating stiff matter. Finite relative slope bounds restore a gap. [Crossing, duration and sharp slope dependence](research/97-variable-coupling.md)
+
 **Thermal calibration of the strontium-ion clock.** In the PTB three-power experiment, a change in assumed trap heating conceals a 15.3% response difference to within 4.6×10⁻²¹ in fractional frequency. VTT measured its thermal environment independently, but the radiation contrast across ten months was too small to distinguish these responses. [Six plotted comparisons and ten monthly budgets](research/96-sr-thermal.md)
 
 **A certain later detector click.** The optimal suppression of earlier clicks has a limiting exponential rate per unit mean excitation. For a window one to two seconds before the certain click, the coefficient lies between 2.51520 and 5.44687 seconds. [Positive spectral weights, strip bound and realizable preparation](research/95-certain-click.md)
