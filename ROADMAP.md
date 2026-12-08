@@ -8,7 +8,7 @@ The [nearby-supernova calibration result](research/124-lowz-calibration.md) call
 
 ## Queue after that question
 
-1. **Synthesis completed after note 116.** [One-page state](STATUS.md) and [history](STATUS-HISTORY.md). The next eight-note synthesis is due after note 124.
+1. **Synthesis completed after note 124.** [One-page state](STATUS.md) and [history](STATUS-HISTORY.md). The next eight-note synthesis is due after note 132.
 2. **Lapse-fluid dynamics and measurement reach.** The [native finite-mode lift](research/110-preferred-shift.md), [primordial cb transfer](research/111-primordial-growth.md) and [finite-epoch entropy test](research/114-finite-epoch-matching.md) are verified within stated boundary data. Reopen the growth prediction with a physical UV model injecting different ordinary or scalar stress. An empirical redshift-space test needs a validated density/velocity template and a covariance with adequate predicted separation. [One-tracer reach](research/112-lrg1-resolution.md)
 3. **Primary CMB alternative.** The [ACT-only lensing forecast](research/116-act-lensing-reach.md) is weak for the common-primordial and free-amplitude cases. An independently useful test replaces the native distance-summary likelihood with the full primary TT/TE/EE likelihood, calibrating amplitude, optical depth and foregrounds in the model. Retain DESI and SN covariance, reoptimize vacuum and CPL controls and register the decision before inspecting the spectra. The [year-five DESI forecast](predictions/desi-five-year.md) awaits its external release and cross-release covariance.
 4. **Tracker.** [Original wall-distance audit](research/107-timescape-tracker.md) corrects the transferred comparison. Reopen with tracker-specific clustering and ruler physics.
