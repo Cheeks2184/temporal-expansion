@@ -1,0 +1,40 @@
+# D40 CamSpec-NPIPE instrument control
+
+Independent check at `b367e733dba3f8e4e09edecb4e4222ab788c8409`, using GPT-6.2 Sol at high effort, CAMB 1.6.6, Cobaya 3.6.2 and NumPy 2.5.5. The control evaluates the published vacuum point and associated foreground fixture. The three data terms are the full CamSpec PR4 high-multipole measurement and the already pinned PR3 Commander TT and SimAll EE products. [Registration](../../predictions/primary-npipe.md) · [Cobaya test fixture](https://github.com/CobayaSampler/cobaya/blob/v3.6.2/tests/test_cosmo_planck_NPIPE.py)
+
+## Inputs and convention
+
+Use the fixture's sampled acoustic coordinate $100\theta_{\rm MC}=1.04240171$ with $\omega_b=0.02235048$, $\omega_c=0.12121379$, $\ln(10^{10}A_s)=3.04920413$, $n_s=0.96399503$, $\tau=0.05$, and the CAMB Planck base model. Cobaya sets one 0.06 eV massive neutrino, $N_{\rm eff}=3.044$, the PArthENoPE 880.2 helium table and lensed spectra with Mead 2020 nonlinear corrections. Temperature foregrounds use the three TT power-law amplitudes and slopes at the published point. The relative TE and EE gains and the absolute gain take their fixture values. The native high-multipole wrapper divides each TT theory-plus-foreground vector by $A_{\rm Planck}^2$, and each TE/EE theory vector by $A_{\rm Planck}^2$ times its relative polarization gain. The three published reference values are raw likelihood contributions $-2\ln{\cal L}$; the sampled gain priors are outside those blocks. The same absolute gain is passed to the two low-multipole terms. [Cobaya 3.6.2 CamSpec wrapper](https://github.com/CobayaSampler/cobaya/blob/v3.6.2/cobaya/likelihoods/base_classes/planck_2018_CamSpec_python.py#L285-L328) · [CamSpec PR4 nuisance defaults](https://github.com/CobayaSampler/cobaya/tree/v3.6.2/cobaya/likelihoods/planck_NPIPE_highl_CamSpec)
+
+The upstream Cobaya fixture also includes the PR4 reconstruction likelihood. Its dataset requires TT, TE, EE and PP through $\ell=2500$ for the reconstruction and its response correction. I reproduced those spectrum requests with `model.add_requirements`. The model contains only the three registered likelihood terms, so no reconstruction data, parameter inference or extra gain prior enters. The source uses CAMB `lens_potential_accuracy=1` explicitly in `cmb_precision`. CamSpec itself already requests CMB theory through $\ell=2500$. The separate PP request keeps the reference spectrum construction explicit. A theory-only run with the three primary requests, TT to 2500 and TE/EE to 2000, returned identical TT, TE and EE arrays through $\ell=2500$ with the same CAMB precision. This tests the PP requirement without requesting reconstruction data. [PR4 reconstruction dataset definition](https://github.com/carronj/planck_PR4_lensing/blob/d0e89baf8f32bec9aab25a4486d31b20ff59f51f/planckpr4lensing/data_pr4/pp_consext8_npipe_smicaed_TiPi_jTP_pre30T_kfilt_rdn0cov_PS1.dataset) · [Cobaya precision defaults](https://github.com/CobayaSampler/cobaya/blob/v3.6.2/cobaya/cosmo_input/input_database.py)
+
+## Cache preparation and memory
+
+The CamSpec archive independently verified at 85,421,478 bytes with SHA-256 `1978dd0c148a87678b4cf07340401814a3bc81b5cb87dbdccb76565a3a883e15`. Its raw float32 covariance is 509,495,184 bytes at dimension 11,286. The native wrapper excludes the first 1,371 rows and columns belonging to inactive TT 100×100 and retains a complete covariance for the other 9,915 coordinates. Commander and SimAll were verified against the release manifest before staging. The ordinary Cobaya installer writes `version.dat`; the manual, hash-verified installation recorded `v1` there for each of the three packages. These products remain in an external local cache. [Native archive release](https://github.com/CobayaSampler/planck_native_data/releases/tag/v1) · [Pinned low-multipole hashes](../../data/primary-planck.json)
+
+Under the worker's memory limit the uncached native `np.linalg.inv` failed during allocation. The normal native inverse cache was then prepared separately in one thread. The retained covariance is memory-mapped and copied in row slabs into one Fortran-contiguous double-precision matrix. Its maximum absolute entry asymmetry is $3.15\times10^{-5}$ in archive units, or $2.51\times10^{-6}$ after dividing by the geometric mean of the associated diagonal variances. In-place LU and inverse routines preserve the archive values, including the small asymmetry. The cache uses exactly the native filename key from the merged dataset options and native float32 storage. The likelihood wrapper itself is unmodified. [Native cache and covariance conventions](https://github.com/CobayaSampler/cobaya/blob/v3.6.2/cobaya/likelihoods/base_classes/planck_2018_CamSpec_python.py#L135-L209)
+
+For three seeded independent right-hand sides, applying the cached inverse agrees with direct double-precision LU solves to relative Euclidean errors $1.82,1.98,2.01$ times $10^{-8}$. The corresponding forward residuals $\lVert CP_{32}b-b\rVert_2/\lVert b\rVert_2$ are $2.27,2.11,2.37$ times $10^{-5}$. These test the archived matrix and selected row order as well as the cast to Cobaya's normal cache precision. Cache preparation took 56.41 seconds and peaked at 1,725,084 KiB RSS. The native likelihood replay took 11.16 seconds and peaked at 2,559,576 KiB RSS. Preparation and replay ran sequentially with one BLAS/OMP thread, no process swaps, and per-process address-space caps at launch that left at least 2.05 GiB of the reported available host memory. The launch `MemAvailable` values were about 5.52 GiB and 4.93 GiB, respectively.
+
+## Result
+
+| Block | Published $-2\ln{\cal L}$ | Native replay | Signed difference |
+| --- | ---: | ---: | ---: |
+| CamSpec-NPIPE high-$\ell$ TTTEEE | 11341.17 | 11341.17043120 | +0.00043120 |
+| Commander low-$\ell$ TT | 24.81 | 24.80991467 | −0.00008533 |
+| SimAll low-$\ell$ EE | 395.72 | 395.72014394 | +0.00014394 |
+
+All three blocks pass the registered absolute 0.10 gate. CAMB returned $H_0=67.39679063149512\,\mathrm{km\,s^{-1}\,Mpc^{-1}}$, $Y_{\rm He}=0.24538765166147$, an internal scalar maximum multipole of 2650 and $k_{\max}\eta_0=18000$. The independent Gaussian gain penalties for $A_{\rm Planck}$, $\mathrm{cal}_{TE}$ and $\mathrm{cal}_{EE}$ at this fixture are respectively 0.52983841, 1.48461553 and 1.78089025 in squared units. They are absent from the table, as in the upstream likelihood fixture.
+
+**Relevance.** The validation is an instrument replay at a published vacuum point. It checks the numerical likelihood normalization and calibration convention needed for D40. The next comparison requires the project’s common physical spectra and model reoptimization. The PR4/PR3 comparison reuses the same sky and partly shared time streams. No new empirical classification follows from this replay. [CamSpec PR4 source paper](https://doi.org/10.1093/mnras/stac2744) · [Registered comparison](../../predictions/primary-npipe.md)
+
+## Replay
+
+With the verified products staged in `/tmp/te-d40-npipe/packages/data`, run the two recorded scripts in this order. The first command is needed only on an empty or deliberately regenerated CamSpec inverse cache. Its final cache is `CamSpec_NPIPE_12_6_cl_covinv_7ca1326fc793dc0c41bc8bbcbd8a148a.npy`, 393,229,028 bytes. The second command reads the local copy of the linked Cobaya fixture, SHA-256 `c4c009b490c3c914890bc9374a3f1c54c24d745df06cbf0d36a61ff6ecd21dc1`. The reproducible scripts are archived in the repository. Pass the directory holding the pinned fixture and the installed release products. The theory control reads the reference spectra saved by the replay. [Inverse preparation](../../experiments/npipe/prepare_precision.py) · [Instrument replay](../../experiments/npipe/replay.py) · [Theory-only control](../../experiments/npipe/spectrum_control.py)
+
+~~~bash
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+python -m experiments.npipe.prepare_precision /tmp/te-d40-npipe
+python -m experiments.npipe.replay /tmp/te-d40-npipe
+python -m experiments.npipe.spectrum_control /tmp/te-d40-npipe
+~~~

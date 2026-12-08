@@ -43,5 +43,21 @@
       "linear_vs_legacy_lapse": 0.11202831440363344,
       "linear_vs_corrected_lapse": 0.11361649164245614
     }
+  },
+  "npipe_control": {
+    "protocol": "predictions/primary-npipe.md",
+    "instrument": "Rosenberg et al. CamSpec NPIPE 12.6cl (same Planck sky)",
+    "release_sha256": "1978dd0c148a87678b4cf07340401814a3bc81b5cb87dbdccb76565a3a883e15",
+    "release_bytes": 85421478,
+    "provenance_and_data_terms": "reviews/2026-12-08-primary-fit/foreground-frontier.md",
+    "fixture": "https://github.com/CobayaSampler/cobaya/blob/v3.6.2/tests/test_cosmo_planck_NPIPE.py",
+    "fixture_sha256": "c4c009b490c3c914890bc9374a3f1c54c24d745df06cbf0d36a61ff6ecd21dc1",
+    "chi2": {
+      "CamSpec": 11341.1704312,
+      "Commander": 24.80991467,
+      "SimAll": 395.72014394
+    },
+    "absolute_tolerance_per_block": 0.1,
+    "report": "reviews/2026-12-08-primary-fit/npipe-control.md"
   }
 }
