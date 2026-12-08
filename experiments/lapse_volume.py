@@ -14,8 +14,8 @@ Three small checks, all offline and standard-library only.
    volume element, w = 2 dlnN/dln(gamma), Omega = 1 + w + 2 dln(w)/dln(gamma)
    and scalar sound speed c_s^2 = w(1+w)/Omega, with no ghost and no gradient
    instability iff w/Omega > 0 and 1+w > 0. Rewritten with w' = dw/dln(a)
-   and gamma = a**6 these become the bounds evaluated below. The rewriting is
-   the review's own algebra and has not been independently reviewed.
+   and gamma = a**6 these become the bounds evaluated below. The independent
+   derivation and the positive-density domain are recorded in note 101.
 
 3. Expansion history of the scalar-only constant-disformal branch (claim D6).
    The same formulas that give material acceleration today bound the material

@@ -200,3 +200,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **GW170817 common-cone reception.** The [sharp lag calculation](../research/98-common-cone-flight.md) reuses only the [NGC 4993 manifest](ngc4993.json). The burst and HST endpoint ceilings represent different transfers of the same data.
 
 **DESI DR2 radial distances.** Two released distance estimates and their marginal covariance enter the registered R2 contrast. The manifest identifies the upstream revision, hashes, rows, units and license. [Manifest](desi-dr2-radial.json) · [Analysis](../research/99-desi-expansion.md)
+
+**Local gravity and cosmic-ray bounds.** [Note 102](../research/102-local-disformal.md) uses the published lunar-ranging drift and the original Galactic cosmic-ray bound as separate conditional estimates. No raw tracking, ray-event data or joint likelihood is used. [Note 101](../research/101-lapse-fluid.md) reuses the DESI ratio retrospectively.
