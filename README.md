@@ -18,6 +18,7 @@ python3 -m experiments.molecular_clock
 python3 -m experiments.supernova_aging
 python3 -m experiments.absorber
 python3 -m experiments.yukawa
+python3 -m experiments.uves_blue
 python3 -m experiments.disformal
 python3 -m experiments.disformal_dust
 ```

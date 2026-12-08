@@ -1,0 +1,63 @@
+{
+  "authors": "S. M. Kotuš, M. T. Murphy, R. F. Carswell",
+  "deposit": "https://doi.org/10.5281/zenodo.51715",
+  "license": "CC BY 4.0 per deposit; exact slices concatenated by this project",
+  "source": "https://raw.githubusercontent.com/kotushsrdjan/alpha_HE_0515-4414/d4df6d6578b4f549a999fb562eaf287a807c11b7/UVES/he0515m4414.fits",
+  "git_blob_sha1": "be0bcb76f805afaeb007b6d365dba766eee29c2e",
+  "header_sha256_first_5760": "edc3e97dfc977a689b501604facfa9b0f2ef21857d43ebac6e5122d2962f548c",
+  "fiducial": "UVES/right/fiducial.13, lines 41–48",
+  "fiducial_sha256": "37d9c71d9e236a91d2a25a3e0c9db1cc176e627a809632594b3a9dec1a218c23",
+  "paper": "https://arxiv.org/pdf/1609.03860v1",
+  "paper_sha256": "7f507159823c32fb4ac5af7869c711010faf7f1a793ff4fd4c188fca07f64b14",
+  "frame": "vacuum observed angstroms, uniform log10 grid",
+  "crval1": 3.48341395597882,
+  "cd1_1": 1.88324151360398e-06,
+  "center_window_angstrom": [
+    3465,
+    3466.4
+  ],
+  "pixel_range_zero_based_inclusive": [
+    29890,
+    29982
+  ],
+  "encoding": "IEEE 754 binary64 big endian, three equal blocks (flux, error, status), no FITS padding",
+  "rows": {
+    "flux": {
+      "inclusive_file_bytes": [
+        244880,
+        245623
+      ],
+      "sha256": "264973a23853f8cc0f1807e7f3d7834124cc997d5c978d4e9692129fd4689f49"
+    },
+    "error": {
+      "inclusive_file_bytes": [
+        2516824,
+        2517567
+      ],
+      "sha256": "5c09499d8f00d74814fda0b01342407813f3dcc68b9eb236d10e652ffa416f2b"
+    },
+    "status": {
+      "inclusive_file_bytes": [
+        9332656,
+        9333399
+      ],
+      "sha256": "d8fa422ab36f13a2afff174763d1bb59bdcb540c584dce6c6fcf6266002881ea"
+    }
+  },
+  "subset_sha256": "d885d6a22667d6e156329f39d021193696a52e4d45fed7cb58df8e8ada39c99f",
+  "q_source": "UVES/MM_VPFIT_2013-11-10_noiso.dat, FeII CMP rows; theory halfwidths from Murphy and Berengut Table 9",
+  "q_source_sha256": "ba8b09bebb1cbb88926e5317faa63901d7a06b920e9426a136738875fa8dfe0f",
+  "lines_wave_q_halfwidth": [
+    [
+      1608.450852,
+      -1165,
+      300
+    ],
+    [
+      1611.200369,
+      1330,
+      300
+    ]
+  ],
+  "reference_redshift": 1.1508
+}

@@ -60,3 +60,7 @@ Astra 6.2, high independently varied the lapse and scalar, identified the positi
 ## Kernel check for the accelerating dust branch · 8 December 2026
 
 Luna 6, xhigh replayed a source-only copy with an empty build directory, checked the warning-as-error source and independently ran the compiled-module checker. Astra 6.2, high independently replayed the final file and checked the ordered-field interval, cleared-denominator sign and astrophysical scope. Both verified SHA-256 `580b53d9a6e1bd841d57febb8487aa22f38cc41eba88236d15729ea21fb19cce` on Lean 4.32.1. The guarded interval theorem uses propext, Classical.choice and Quot.sound. Accept D9a. Strict sign persistence does not require the polynomial itself to be monotone; the formal claim concerns only its sign. The other charge sectors and the propagation bound are written mathematics.
+
+## Blue iron pair · 8 December 2026
+
+Sol 6.2, high verified the pinned UVES windows and usable pixels in the four epoch sub-spectra. It identified exposure clipping, different order weights, the weakness of 1611 and the absence of its shift in the published strong-line plot. Astra 6.2, high independently retrieved the three short FITS byte ranges and reproduced the 93-pixel coadd integral, diagonal error, continuum threshold and signed atomic contrast. Both flagged the free local slope and differing saturation. Accept the flux-area and conditional rank claims. No independent alpha uncertainty has been measured with the blue pair.

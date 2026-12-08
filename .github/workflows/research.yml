@@ -21,6 +21,7 @@ jobs:
       - run: python -m experiments.disformal
       - run: python -m experiments.disformal_dust
       - run: python -m experiments.yukawa
+      - run: python -m experiments.uves_blue
       - run: python -m experiments.optical_microwave
   formal-proofs:
     runs-on: ubuntu-latest
