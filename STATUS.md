@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**A heralded photon gate.** The neighboring-pulse contrast is concentrated after the heralded peak. Two calibration files labeled electrical drive and optical response contain identical values in all five million samples, preventing an independent transfer-delay estimate from the archive. [Photon counts and channel audit](research/73-heralded-gate.md)
+
 **Distinguishing two local quantum pulses.** A receiver sees identical probabilities from opposite finite-energy pulses until their front arrives. After contact the best probability contrast scales as the square root of the overlap over tunable preparations and receivers. A single fixed smooth pulse is much harder to detect at its edge. [Receiver noise, energy and causal timing](research/72-local-current.md)
 
 **Coordinated light returns.** With two known winding paths and exact local clock calibrations, N deliberately placed timed pulses resolve acceleration at coasting to order 1/N. Even adaptive launch placement admits an indistinguishable history at that order. [Schedule and sharp lower limit](research/71-coordinated-returns.md)

@@ -96,3 +96,5 @@ The [solar-exposure test](../research/70-exposure-orbit.md) uses two JPL ephemer
 The [coordinated winding design](../research/71-coordinated-returns.md) uses bounded-type rotation spacing and covering. [Slater (1967)](https://doi.org/10.1017/S0305004100042195) treats the gap and step problem. The operational count limit concerns locally calibrated primitive clock returns.
 
 The [local pulse calculation](../research/72-local-current.md) uses the derivative field and the published vacuum relative entropy for a bounded interval. [Bostelmann, Cadamuro and Del Vecchio v3](https://arxiv.org/abs/2012.14401v3) · [Garbarz and Palau v1](https://arxiv.org/abs/2209.00035v1) · [Giovannetti, Lloyd and Maccone](https://doi.org/10.1103/PhysRevA.67.052109)
+
+The [photon-gate audit](../research/73-heralded-gate.md) distinguishes normalized supplemental histograms, integrated main-figure counts and separate scope calibrations. [Thiele et al., Optica](https://doi.org/10.1364/OPTICA.551287) · [Fig. S9](https://doi.org/10.6084/m9.figshare.28789199) · [Raw data](https://doi.org/10.5281/zenodo.15148487)

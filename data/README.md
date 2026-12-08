@@ -154,3 +154,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Coordinated winding pulses.** The [146-pulse synthetic control](../experiments/coordinated_returns.py) generates two known dimensionless path lengths, coasting launch dates and alternative histories offline. No sky measurements enter the schedule.
 
 **Local current receiver.** The [offline calculation](../experiments/local_current.py) uses synthetic compact tent profiles, analytic mean-energy normalization, and independent Fourier quadrature. Its probabilities are ideal predictions.
+
+**Herald-conditioned photon counts and scope traces.** Thiele and Lamberty, [Zenodo release](https://doi.org/10.5281/zenodo.15148487), 4 April 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [manifest](thiele-gate.json) identifies all inputs. The [derived subset](thiele-gate-subset.json.gz) retains the central count windows and half-sample sums of one duplicated waveform collection. Axis interpretation, selection and aggregation are project work.

@@ -1,0 +1,45 @@
+{
+  "title": "Cryogenic feed-forward of a Photonic Quantum State",
+  "creators": [
+    "Frederik, Thiele",
+    "Lamberty, Niklas"
+  ],
+  "version_doi": "10.5281/zenodo.15148487",
+  "license": "cc-by-4.0",
+  "source_date": "2025-04-04",
+  "files": {
+    "ResponsSignal_ModulationTrace.csv": {
+      "bytes": 34749762,
+      "url": "https://zenodo.org/api/records/15148487/files/ResponsSignal_ModulationTrace.csv/content",
+      "md5": "b5a8ceb047f87180c32e5e03b694ab72",
+      "sha256": "3908344061c4216dc0abb6b198dc191c8fd0d0b8110575f3dba82529cb86fb26"
+    },
+    "unprocessed_coincidences_no_modulator.csv": {
+      "bytes": 5150000,
+      "url": "https://zenodo.org/api/records/15148487/files/unprocessed_coincidences_no_modulator.csv/content",
+      "md5": "d958c03c8c59ca3c2945b7fee8822b38",
+      "sha256": "130076d0d72c7ed217a4ded8ce0121879da05489d7f962874961d294ffcb583d"
+    },
+    "DrivingSignal_ModulationTrace.csv": {
+      "bytes": 34749833,
+      "url": "https://zenodo.org/api/records/15148487/files/DrivingSignal_ModulationTrace.csv/content",
+      "md5": "f735a707a632db06e94dc4bdcc3f3b00",
+      "sha256": "dda0d77c1d2b2e3c07094dc2ea79f18b41165bc3c1dbf70bc742b9b2d208d56c"
+    },
+    "Time_ModulationTrace.csv": {
+      "bytes": 39510,
+      "url": "https://zenodo.org/api/records/15148487/files/Time_ModulationTrace.csv/content",
+      "md5": "64575d742146f35e4de9e46639f8842f",
+      "sha256": "1b0300fd763dedd7f20c1dfd726390a0fda2f19b240824626edadf04193819c9"
+    },
+    "unprocessed_coincidences_with_modulator.csv": {
+      "bytes": 5150000,
+      "url": "https://zenodo.org/api/records/15148487/files/unprocessed_coincidences_with_modulator.csv/content",
+      "md5": "d9db0f623dc9a44f83f1ac63c6824844",
+      "sha256": "605e5a6b876edf391d8d45e06867cb637ce904bae053645a6b61324f06b0254b"
+    }
+  },
+  "common_numeric_body_sha256": "69277cf6c3975d7017b2b1df775bda9fc1141a44142fc54621d9970413f10cc6",
+  "derivative": "Counts within -275 to +275 numerical ns, 0.25 ns spacing, full-file argmax centers. Scope sums of first and second 500 rows in microvolts at -168.05 ns + j*0.1 ns. Derived by experiments.heralded_gate.extract. Source CC BY 4.0.",
+  "subset_sha256": "6a66e00980b2342b6f0986fb1537fb818bcc4de0da80a89a50792a6dabda9135"
+}
