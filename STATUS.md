@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**No timed anchor for complete light-return records.** Two incommensurate paths identify zero acceleration at exact coasting redshifts when the common conformal launch window spans the longer path. Shorter windows can hide acceleration. [Sharp threshold and continuous noise law](research/85-unanchored-returns.md)
+
 **Sharp error bound for an exponential energy budget.** A finite quiet interval limits later detector contrast by the harmonic-measure power times a logarithmic correction. A single fixed receiver attains this order as preparations vary. [Proof and receiver construction](research/84-exponential-receiver.md)
 
 **Calcium clock calibration.** Warm and cryogenic calcium clocks give a thermal-to-RF polarizability ratio of 1.0031 ± 0.0261 under the published corrections. A later comparison uses the same cold clock. [Two campaigns and the plotted observable](research/83-calcium-thermal.md)

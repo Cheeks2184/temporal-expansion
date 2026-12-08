@@ -87,6 +87,7 @@ python3 -m experiments.winding_precision
 python3 -m experiments.winding_slab
 python3 -m experiments.winding_cadence
 python3 -m experiments.coordinated_frequency
+python3 -m experiments.unanchored_returns
 python3 -m experiments.coordinated_returns
 python3 -m experiments.return_interval
 python3 -m experiments.calibrated_circumference

@@ -178,3 +178,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Calcium thermal comparisons.** The [manifest and graphical coordinates](calcium-thermal.json) pin both author manuscripts, signed clock budgets, the shared cold reference and all 39 graphical bars. The two clock differences have opposite sign conventions.
 
 **Exponential-budget receiver.** The [rectangle-edge quadrature](../experiments/exponential_receiver.py) uses specified synthetic times and precision. A finite sampled frequency maximum checks the estimated decay. The uniform bound follows from the proof.
+
+**Anchor-free return experiment.** The [clock offset and ripple replay](../experiments/unanchored_returns.py) uses prescribed synthetic path lengths, unit reference time and a bounded conformal-rate derivative.
