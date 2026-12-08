@@ -156,3 +156,5 @@ The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compar
 [CMB lensing transfer](../research/115-cmb-lensing.md) uses the physical Weyl potential, the native CLASS output convention and a separate CAMB line-of-sight control.
 
 [ACT conditional lensing reach](../research/116-act-lensing-reach.md) uses the Qu et al. DR6 band windows and marginal response covariance, with the likelihood-wrapper precision convention. [Reconstruction](https://arxiv.org/abs/2304.05202) · [Cosmological likelihood](https://arxiv.org/abs/2304.05203)
+
+[Matter variation and the fixed-action rank test](../research/129-spectator-family.md) use [Barvinsky, Kolganov and Vikman, §§5–6](https://arxiv.org/abs/2011.06521) for the environment dependence of the reconstructed clock coupling, [Arroja and Sasaki](https://doi.org/10.1103/PhysRevD.81.107301) for the barotropic scalar criterion and [Creminelli et al.](https://arxiv.org/abs/0811.0827) for independently variable perturbation operators.

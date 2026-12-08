@@ -140,7 +140,7 @@ The [clock covariance figure](research/clock-drift.png) uses the same measuremen
 With Elan installed, run the following from the repository root. The package pins Lean 4.32.1, uses its standard library and has no external Lake dependencies. The first run needs the pinned toolchain if it is not installed.
 
 ```sh
-(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust && lake env leanchecker Burst && lake env leanchecker Kinetic)
+(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust && lake env leanchecker Burst && lake env leanchecker Kinetic && lake env leanchecker Spectator)
 ```
 
 [The Lean theorems](formalization/Lattice.lean) verify the signed Pascal coefficients, support and edge coefficients of all iterates on the infinite lattice. The analytic step to early-time response and the [two-sector speed calculation](research/06-common-acoustic-cone.md) are written mathematical arguments.
@@ -212,3 +212,5 @@ For the [released calibration budget](research/126-calibration-budget.md), use `
 To redraw the calibration-width figure, add `--figure research/lowz-calibration.png` to the `experiments.lowz_width` command with Matplotlib 3.11.2 installed.
 
 Replay the [primary joint fit](research/127-primary-fit.md) with `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python -m experiments.replay_primary_fit /path/to/corrected/class /path/to/Planck-cache /path/to/Dovekie-cache` in the note 120 CAMB environment. Use the note 123 halo patch and check its binary configuration. The saved coordinates are in `data/primary-fits.json`; `--set refined` and `--set linear` replay the two alternate theory prescriptions. To repeat a search, `python -m experiments.primary_search CLASS PLANCK DOVEKIE MODEL --iterations 4 --joint-gain` runs the original simultaneous proposals; the saved independent initial coordinates can be passed with `--initial`. The step-profiled gain, centered derivatives and direct minimizer are additional numerical checks.
+
+[The stress-map algebra](formalization/Spectator.lean) checks the determinant cancellation and sound-speed identity in the [fixed-action comparison](research/129-spectator-family.md). The physical premises and local inverse argument are given in the note.
