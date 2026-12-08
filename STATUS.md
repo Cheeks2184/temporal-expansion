@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Two light-return paths at finite precision.** Complete timing on two incommensurate loops approaching the coasting record fixes the relative scale and expansion rate uniformly under the dominant energy condition. Recovering local acceleration requires more regularity. With a bounded third derivative and a bounded-type length ratio, the sharp error powers are 1/5 for primitive timing and 1/4 for primitive redshift. [Recovery bounds and matching histories](research/59-winding-precision.md)
+
 **How much leaks beyond the front?** The total exterior probability obeys a factorial bound in the number of unwanted hops required. In a four-step cold-atom experiment, the measured edge spin is about 0.10 compared with a minimum of 0.410 for a model with only the deliberately applied pulse errors. [Bound and experimental contrast](research/58-front-leakage.md)
 
 **An exact moving lattice front.** Alternating smooth swaps transport a localized excitation by two sites per period. An arbitrary launch phase requires a two-site allowance even at arbitrarily short elapsed times. Simultaneous nonzero hopping throughout the scalar chain restores distant tails. [Continuous drive and pulse errors](research/57-driven-front.md)

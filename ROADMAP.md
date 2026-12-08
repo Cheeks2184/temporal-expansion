@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** For two known winding lengths and a bounded third derivative of the conformal clock calibration, determine the optimal acceleration precision at coasting. Distinguish two primitive returns from independently timed multiple windings. For the [leakage test](research/58-front-leakage.md), audit whether the released photonic detector counts can identify an exterior probability.
+**Next bounded question.** Can the archived waveguide counts independently locate a population beyond the moving front? Use detector-bin calibration from the primary release, distinguish integrated light from individual returns, and test an alternative pixel/time registration. In direction D test what comparing two lensed images of the same transient cancels when two propagation sectors couple differently to the lens. The [two winding precision bounds](research/59-winding-precision.md) apply to complete returns.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

@@ -68,3 +68,5 @@ The [finite-grid clock result](../research/56-competing-clocks.md) combines sepa
 The [smooth dimer drive](../research/57-driven-front.md) credits the optical-superlattice swap proposal and uses partitioned walks as the discrete baseline. [Romero-Isart and García-Ripoll v2](https://arxiv.org/abs/0709.3463v2) · [Gross et al. v2](https://arxiv.org/abs/0910.3675v2) · [Portugal et al. v2](https://arxiv.org/abs/1605.02774v2)
 
 The [front leakage bound](../research/58-front-leakage.md) uses an interaction-picture remainder and compares the ideal edge spin with the noisy four-period momentum-lattice experiment. [Low and Wiebe v2](https://arxiv.org/abs/1805.00675v2) · [Xiao et al. v1](https://arxiv.org/abs/2009.09643v1)
+
+The [winding precision calculation](../research/59-winding-precision.md) applies near-periodic translations and derivative estimates to calibrated FLRW return data. Rotation small divisors have established mathematical precedents. [Avila and Kocsard, Proposition 2.3](https://arxiv.org/abs/1002.3392)
