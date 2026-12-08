@@ -1,10 +1,10 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does finite conserved charge change the sharp shear threshold on either regular rolling orientation? Test other algebraic roots and the first nonzero curvature term.
+**Next bounded question.** Can a one-clock round trip measure a stationary synchronization shift that is locally removable on a compact path? Compare opposite winding times, causal regularity and a moving-clock special-relativistic control.
 
 The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. Check the sign and applied tide corrections in the released NPL/PTB ratio before fitting a physical amplitude.
 
-The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. Finite charge and a high-density equation of state approaching the threshold with logarithmic corrections remain open.
+The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. [Finite charge](research/34-charged-shear.md) preserves the threshold on both regular roots. A high-density equation of state approaching the threshold with logarithmic corrections remains open.
 
 The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. The [finite-packet comparison](research/30-finite-packet-clock.md) supplies common-window overlap and error bounds. A self-contained detector and its calibration remain open.
 

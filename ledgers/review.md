@@ -148,3 +148,7 @@ Astra 6.2, high independently verified the general null-ray chart and the angula
 ## European tides and sampling · 8 December 2026
 
 Astra 6.2 high independently challenged the species determinant and found the incorrect site, species and epoch of the proposed control. Corrected the geometry and retained the dependence on filter gain. Luna 6 xhigh (priority requested) inspected the paper archive, dataset catalogs and Zenodo release. The 2025 raw control remains unlocated. Sol 6.2 high independently obtained the principal angles (28.5776°, 28.9187°), checked the six ZIP member CRCs and flagged incorrect flooring of rounded MJD tags. The lead regenerated the mask from hashed members and compared the resulting information with complete coverage. Accept C18 in those scopes. Full ZIP checksum is publisher-reported.
+
+## Charged shear · 8 December 2026
+
+Astra 6.2 high independently analyzed the competing central root, fold and opposite-orientation branch domain, and bounded the third derivative to establish the sharp Hölder exponent. The lead checked the signed charge, constraint and axis derivative, then tested the unsquared roots against the zero-charge calculation and the common axis limit for both charge signs. Accept D16 on regular homogeneous branches. The fold itself, variable high-density pressure and continuation of the matter fields are outside the claim.
