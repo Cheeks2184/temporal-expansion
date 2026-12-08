@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Coordinated light returns.** With two known winding paths and exact local clock calibrations, N deliberately placed timed pulses resolve acceleration at coasting to order 1/N. Even adaptive launch placement admits an indistinguishable history at that order. [Schedule and sharp lower limit](research/71-coordinated-returns.md)
+
 **Solar response across real clock windows.** On the 94 PTB E3/Sr exposures, the solar potential remains distinguishable from a free annual sinusoid. Even the most favorable allowed exposure gives a conditional coupling error above 1.35×10⁻⁷, over thirteen times the 10⁻⁸ benchmark. [JPL ephemeris and exposure bounds](research/70-exposure-orbit.md)
 
 **Annual sensitivity on measured clock windows.** Ninety-four PTB Yb⁺/Sr comparisons retain both annual quadratures for every exposure consistent with their published times. On the longest window, the sharp error from using the rounded center is 1.633% of the input annual amplitude. Year-specific baselines cost much more sensitivity than the unknown exposure weights. [Measured schedule and sharp single-window construction](research/69-clock-exposures.md)

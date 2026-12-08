@@ -92,3 +92,5 @@ The [finite-interval detector calculation](../research/68-positive-click.md) use
 The [annual exposure analysis](../research/69-clock-exposures.md) uses the released centers of gravity and interval boundaries. The fixed-support variance bound enters the rounded-time estimate. [Dörscher et al.](https://doi.org/10.1088/1681-7575/abc86f) · [Bhatia and Davis](https://doi.org/10.1080/00029890.2000.12005203)
 
 The [solar-exposure test](../research/70-exposure-orbit.md) uses two JPL ephemeris solutions and the differential E3/Sr alpha sensitivities. [Park et al.](https://doi.org/10.3847/1538-3881/abd414) · [Sherrill et al., Table 1](https://doi.org/10.1088/1367-2630/aceff6)
+
+The [coordinated winding design](../research/71-coordinated-returns.md) uses bounded-type rotation spacing and covering. [Slater (1967)](https://doi.org/10.1017/S0305004100042195) treats the gap and step problem. The operational count limit concerns locally calibrated primitive clock returns.
