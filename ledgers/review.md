@@ -258,3 +258,7 @@ Astra 6.2 high derived the primitive and multi-turn rates, nearly resonant lower
 ## Photonic detector archive · 8 December 2026
 
 Sol 6.2 high identified the primary experiment and checked the moving bright pairs. A fresh Sol 6.2 high independently decoded the archived histogram, tested competing registrations and found the offset residual and selection sensitivity. The lead downloaded and hashed the original, read the supplementary peak-selection procedure and inspected Fig. S2, independently reproduced all ten candidate columns and both registration residuals, then implemented a standard-library replay. Accept the detector-coordinate counts, retain the negative result for pass-specific identification. The bfb7751 clean archive passed 55 modules and 65 tests.
+
+## Lensed repeats and B0218+357 · 8 December 2026
+
+Astra 6.2 high independently derived the lag cancellation, point-mass coefficient degeneracy and astrometric bounds. Sol 6.2 high checked the primary VLA and LAT windows, overlapping radio reductions, unoriented gamma autocorrelation and Fieller interval. It identified a coeval resolved radio record that lacks a measured radio flare delay. The lead derived the exact isothermal blindness to the geometric coefficient, verified both stationary-image differences numerically and recalculated the signed alternatives. Accept D25 for a stationary thin lens; transferring coefficients to a cosmological action or claiming co-location remains open. Clean 522c6a2 replay passed 56 offline experiments and 65 tests.

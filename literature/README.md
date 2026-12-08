@@ -72,3 +72,5 @@ The [front leakage bound](../research/58-front-leakage.md) uses an interaction-p
 The [winding precision calculation](../research/59-winding-precision.md) applies near-periodic translations and derivative estimates to calibrated FLRW return data. Rotation small divisors have established mathematical precedents. [Avila and Kocsard, Proposition 2.3](https://arxiv.org/abs/1002.3392)
 
 The [detector-coordinate audit](../research/60-waveguide-counts.md) uses the published recycling protocol, peak-selection description and supplementary timing display. [Mukherjee et al. v2](https://arxiv.org/abs/1712.08145v2) · [Raw data](https://doi.org/10.17861/490f2eff-e1a8-45d0-846d-3444b42af3f1)
+
+The [interimage timing comparison](../research/61-lensed-delays.md) credits lensed transient timing as an emission-lag-free test and separates its interpretation under two Fermat coefficients. [Collett and Bacon v2](https://arxiv.org/abs/1602.05882v2) · [Minazzoli v2](https://arxiv.org/abs/1912.06891v2)

@@ -1,0 +1,15 @@
+{
+  "system": "JVAS B0218+357",
+  "unit": "observer days, positive delay magnitude",
+  "radio": {
+    "estimate": 11.3, "sigma": 0.2, "source": "Biggs and Browne, 2018, abstract and sec. 4; reanalysis combining the 1996-1997 VLA monitoring programs",
+    "version": "https://arxiv.org/abs/1802.10088v1",
+    "pdf_sha256": "80881574422f12873d88d6ce8bcac65276d956b5e6428568a4d647b539050e11"
+  },
+  "gamma": {
+    "estimate": 11.46, "sigma": 0.16, "source": "Cheung et al., 2014, sec. 3; autocorrelation of unresolved Fermi-LAT flare light curve from June 2012 to March 2013",
+    "version": "https://arxiv.org/abs/1401.0548v1",
+    "pdf_sha256": "caa079363723b0323ddbaf61e803891c44467c14a7dbebfbe874fbdc516f7f7d"
+  },
+  "provenance": "Factual published summary estimates only; no article files or light curves redistributed. The earlier VLA results reuse observations. No joint cross-campaign covariance or signed gamma-ray image identification is supplied."
+}

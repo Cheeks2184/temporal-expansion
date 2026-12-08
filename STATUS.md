@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Two images of one source.** A repeated transient removes an unknown emission lag from a delay comparison. Even exact equality of the image delays leaves different geometric and gravitational responses possible. The revised B0218+357 gamma/radio delay ratio is 1.014, with a conditional 95% interval of 0.971–1.060. [Lens counterexamples and measured delays](research/61-lensed-delays.md)
+
 **A measured moving light pattern.** The first two bright detector pairs in a 24-waveguide device split their integrated excess counts about 53:47. Aligning the four raw intensity peaks with the published display by one common offset misses by about one cavity round trip. [Archive replay and calibration limit](research/60-waveguide-counts.md)
 
 **Two light-return paths at finite precision.** Complete timing on two incommensurate loops approaching the coasting record fixes the relative scale and expansion rate uniformly under the dominant energy condition. Recovering local acceleration requires more regularity. With a bounded third derivative and a bounded-type length ratio, the sharp error powers are 1/5 for primitive timing and 1/4 for primitive redshift. [Recovery bounds and matching histories](research/59-winding-precision.md)

@@ -44,6 +44,7 @@ python3 -m experiments.shift_information
 python3 -m experiments.disformal
 python3 -m experiments.disformal_dust
 python3 -m experiments.joint_paths
+python3 -m experiments.lensed_delays
 python3 -m experiments.unequal_epochs
 python3 -m experiments.two_cone_paths
 python3 -m experiments.kinetic_cones
