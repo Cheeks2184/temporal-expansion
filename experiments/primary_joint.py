@@ -34,7 +34,7 @@ class OutsideDomain(ValueError):
 
 
 class JointLikelihood:
-    def __init__(self, binary, planck_dir, sn_dir, *, refined=False, linear=False, free_lowz=False):
+    def __init__(self, binary, planck_dir, sn_dir, *, refined=False, linear=False, free_lowz=False, precision=None):
         self.acoustic = False
         self.binary = binary.resolve()
         self.cmb = PrimaryPlanck(archives(planck_dir))
@@ -51,6 +51,7 @@ class JointLikelihood:
             self.lowz_direction = direction/np.linalg.norm(direction)
         self.helium = bbn.get_predictor("PArthENoPE_880.2_standard.dat")
         self.refined = refined
+        self.precision = dict(precision or {})
         self.linear = linear
 
     def parameter_box(self, model):
@@ -86,8 +87,7 @@ class JointLikelihood:
         if not self.linear:
             inputs.update({"non linear": "hmcode", "hmcode_version": "2016",
                            "feedback_model": "emu_dmonly"})
-        if self.refined:
-            inputs.update(REFINED)
+        inputs.update(REFINED if self.refined else self.precision)
         with TemporaryDirectory(prefix="temporal-joint-") as scratch:
             directory = Path(scratch)
             inputs.update({"root": directory/"theory_", "write background": "yes"})

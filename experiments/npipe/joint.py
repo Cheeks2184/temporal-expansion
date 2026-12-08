@@ -9,6 +9,8 @@ import numpy as np
 from scipy.optimize import lsq_linear, minimize
 
 from experiments.primary_joint import JointLikelihood, OutsideDomain, start
+from experiments.primary_search import profile_stepped_gain
+from experiments.primary_transfer import REFINED
 
 DATA = Path(__file__).resolve().parents[2] / "data"
 SPECTRA = "like_NPIPE_12.6_unified_spectra.txt"
@@ -17,6 +19,17 @@ INVERSE = "CamSpec_NPIPE_12_6_cl_covinv_7ca1326fc793dc0c41bc8bbcbd8a148a.npy"
 NUISANCE = [10., 20., 10., 1., 1., 1., 1., 1., 1.]
 NUISANCE_BOX = [(0., 50.)]*3 + [(0., 5.)]*3 + [(None, None)]*2 + [(.97, 1.03)]
 NUISANCE_SCALE = [2., 3., 2., .2, .2, .2, .01, .01, .0025]
+
+# Isolate the three changes that enter the project's full refined CLASS run.
+# Each one-group control holds the remaining settings at their nominal values.
+GROUPS = {"remapping": ("accurate_lensing", "delta_l_max"),
+          "ell": ("l_linstep", "l_logstep"),
+          "integration": ("k_max_tau0_over_l_max", "k_step_sub", "q_linstep",
+                          "tol_perturbations_integration")}
+
+
+def precision_group(name):
+    return {key: REFINED[key] for key in GROUPS.get(name, ())}
 
 
 def verify(path, digest):
@@ -120,6 +133,21 @@ def score(instrument, cmb, vectors_at_point):
                  late[:13]@late[:13], late[13:-3]@late[13:-3], late[-3:]@late[-3:]]
 
 
+def polish_gain(instrument, cmb, sky, nuisance):
+    """At fixed sky and foregrounds compress the exact high-ell gain dependence."""
+    seed = nuisance[-1]
+    residual = instrument.residual(sky, nuisance)
+    theory = instrument.data - residual
+    gram = instrument.gram(np.column_stack((residual, theory)))
+    pair = np.r_[sky[0][2:30], sky[2][2:30]]
+
+    def objective(gain):
+        coeff = np.array([1., 1.-(seed/gain)**2])
+        return coeff@gram@coeff + low(cmb, pair/gain**2).sum() + ((gain-1.)/.0025)**2
+
+    return profile_stepped_gain(sky[2][2:30], len(cmb.low_ee), objective, seed)
+
+
 def evaluate(joint, model, params):
     """A thread-starved CLASS run gets a fresh scratch directory on retry."""
     for attempt in range(15):
@@ -134,7 +162,8 @@ def evaluate(joint, model, params):
 def fit(args):
     verify(args.binary, json.loads((DATA/"primary-fits.json").read_text())["nominal_binary_sha256"])
     instrument = CamSpec(args.npipe)
-    joint = JointLikelihood(args.binary, args.planck, args.supernova)
+    joint = JointLikelihood(args.binary, args.planck, args.supernova, refined=args.refined, linear=args.linear,
+                            precision=precision_group(args.precision_group))
     if args.initial:
         point = np.array(args.initial)
     elif args.seed == "pr3":
@@ -148,29 +177,35 @@ def fit(args):
     if any((a is not None and x < a) or (b is not None and x > b)
            for x, (a, b) in zip(point, box)):
         raise ValueError("Initial point is outside the registered parameter box")
+    if args.initial_theta is not None:
+        point[0] = args.initial_theta
+        joint.acoustic = True
     sky, info = evaluate(joint, args.model, point[:-9])
     if args.score_only:
         parts = score(instrument, joint.cmb, vectors(instrument, sky, point[-9:]))
-        print(json.dumps(dict(model=args.model, params=point.tolist(),
+        print(json.dumps(dict(model=args.model, params=[info[5], *point[1:]],
                               blocks=parts.tolist(), total=parts.sum())), flush=True)
         return
-    point[0] = info[-1]
-    joint.acoustic = True
-    scale = np.array([.00035, .00015, .0013, .014, .005, .008]
+    if args.initial_theta is None and not args.physical:
+        point[0] = info[-1]
+        joint.acoustic = True
+        sky, info = evaluate(joint, args.model, point[:-9])
+    scale = np.array([.00035 if joint.acoustic else .006, .00015, .0013, .014, .005, .008]
                      + {"vacuum": [], "lapse": [.08, .8], "cpl": [.12, .4]}[args.model]
                      + NUISANCE_SCALE)
     box = joint.parameter_box(args.model) + NUISANCE_BOX
     lower = np.array([-np.inf if a is None else a for a, _ in box])
     upper = np.array([np.inf if b is None else b for _, b in box])
-    # Shoot the initial acoustic coordinate as well. Report physical h so the
-    # saved coordinates can be replayed independently of the search chart.
-    sky, info = evaluate(joint, args.model, point[:-9])
     for iteration in range(args.iterations+1):
         point[-9:-6] = instrument.profile_amplitudes(sky, point[-9:])
+        if args.polish_gain:
+            point[-1] = polish_gain(instrument, joint.cmb, sky, point[-9:])
+            point[-9:-6] = instrument.profile_amplitudes(sky, point[-9:])
         v = vectors(instrument, sky, point[-9:])
         parts = score(instrument, joint.cmb, v)
         print(json.dumps(dict(model=args.model, iteration=iteration,
                               params=[info[5], *point[1:]], blocks=parts.tolist(),
+                              acoustic_input=point[0] if joint.acoustic else None,
                               total=parts.sum(), trust=args.radius)), flush=True)
         if iteration == args.iterations:
             break
@@ -227,6 +262,14 @@ if __name__ == "__main__":
     for name in ("binary", "planck", "supernova", "npipe"):
         parser.add_argument(name, type=Path)
     parser.add_argument("model", choices=("vacuum", "lapse", "cpl"))
+    parser.add_argument("--linear", action="store_true", help="omit nonlinear matter corrections for a sensitivity check")
+    accuracy = parser.add_mutually_exclusive_group()
+    accuracy.add_argument("--precision-group", choices=GROUPS, help="isolate part of the refined CLASS settings")
+    accuracy.add_argument("--refined", action="store_true", help="use the note 122 refined precision settings")
+    parser.add_argument("--polish-gain", action="store_true", help="scan the native low-EE calibration steps")
+    chart = parser.add_mutually_exclusive_group()
+    chart.add_argument("--initial-theta", type=float, help="replay the exact saved acoustic shooting input")
+    chart.add_argument("--physical", action="store_true", help="search directly in physical h")
     parser.add_argument("--score-only", action="store_true", help="score physical coordinates without refitting")
     parser.add_argument("--seed", choices=("pr3", "distance"), default="pr3")
     parser.add_argument("--iterations", type=int, default=4)

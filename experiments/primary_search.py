@@ -8,12 +8,18 @@ from experiments.primary_joint import arguments, JointLikelihood, OutsideDomain,
 
 def calibration_profile(fit, prediction, seed):
     """Test both sides of every SimAll gain step and smooth stationary candidates."""
+    return profile_stepped_gain(prediction[641:669], len(fit.cmb.low_ee),
+                                lambda gain: fit.scores(prediction, gain).sum(), seed)
+
+
+def profile_stepped_gain(unscaled_ee, table_rows, objective, seed):
+    """Test both interiors and boundaries in the exact native SimAll calibration."""
     low, high = .97, 1.03
-    ee = prediction[641:669] / .0001
+    ee = unscaled_ee / .0001
     edges = [low, high, seed]
     for amplitude in ee:
         levels = np.arange(max(1, int(np.ceil(amplitude/high**2))),
-                           min(len(fit.cmb.low_ee), int(amplitude/low**2))+1)
+                           min(table_rows, int(amplitude/low**2))+1)
         edges.extend(np.sqrt(amplitude/levels))
     edges = np.unique(np.clip(edges,low,high))
     # Rounding at a mathematical boundary can select either native table row.
@@ -21,8 +27,6 @@ def calibration_profile(fit, prediction, seed):
     offset = np.minimum(np.diff(edges)*.25, 8*np.spacing(edges[:-1]))
     samples = np.unique(np.r_[edges, edges[:-1]+offset, edges[1:]-offset,
                               .5*(edges[1:]+edges[:-1])])
-    def objective(gain):
-        return fit.scores(prediction, gain).sum()
     scores = np.array([objective(g) for g in samples])
     best = samples[np.argmin(scores)]
     # Within each open SimAll interval the remaining terms are smooth. Check
