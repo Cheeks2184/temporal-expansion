@@ -22,3 +22,9 @@ Accept the scoped mathematical equivalences and the numerical replays under thei
 - Astra 6.2, high, independently derived the rank-two response matrix, blind direction and worst-correlation interval. It identified the distinction between the Cs magnetic moment and its effective nuclear factor, and the neglected optical field-shift response. The reported quantity uses the effective factor and explicitly states the atomic approximation.
 - Sol 6.2, high, independently integrated the slope windows and checked them by a mixture of pairwise secant slopes. The result, 1.82363264123024 years, agrees with the implemented CDF integral. Its equal-mean, unequal-window counterexample is now a regression test.
 - Decision: accept the conditional response and mathematical bound. The unpublished covariance, exposure windows and coefficient errors remain outside the numerical coverage claim. No detection or new underlying mechanism has been established.
+
+## Full-line lattice formalization and acoustic sectors · 8 December 2026
+
+Astra 6.2, high independently verified the support induction, the positive leading term at either edge and the site-by-site quantifiers needed to rule out a strict cone. Its two-field strain model supplies the positive-energy exchange-symmetric counterexample. The implemented proof uses integer sites directly, avoiding a separate half-line reflection argument.
+
+Luna 6, xhigh replayed the pinned toolchain, source and compiled module. The source SHA-256 was `015129130a3e95a2273c9d5fce3367c01e0115ba3c861467df9dfe97cf50d9f6`. The build, warning-as-error source replay and `lake env leanchecker Lattice` passed. Both theorems report only propext and Quot.sound. CI now explicitly checks the compiled module as well. The integer spatial coefficients receive proved-formal status. The analytic limit, two-field spectrum and physical interpretation retain their separate classifications.

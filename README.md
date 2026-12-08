@@ -27,6 +27,16 @@ The optical–microwave experiment projects out the leading alpha response and q
 - [Literature map](literature/README.md) and [observational catalog](data/README.md)
 - [Review decisions](ledgers/review.md) and [candidate and claim ledger](ledgers/claims.md)
 
-The proofs here are written mathematical arguments. The tests replay specific examples and statistical calculations. Formal proof artifacts can be introduced when a theorem would benefit from them.
+The claim ledger identifies the kernel-checked theorems, written derivations and numerical replays separately.
 
 The [clock covariance figure](research/clock-drift.png) uses the same measurements in all three rows. To regenerate the standalone PNG, use `uv run --no-project --with matplotlib==3.10.7 python -m experiments.clock_figure`. Matplotlib is optional for the research tests.
+
+## Replay the formal proof
+
+With Elan installed, run the following from the repository root. The package pins Lean 4.32.1, uses its standard library and has no external Lake dependencies. The first run needs the pinned toolchain if it is not installed.
+
+```sh
+(cd formalization && lake build && lake env leanchecker Lattice)
+```
+
+[The Lean theorems](formalization/Lattice.lean) verify the exact support and edge coefficients of all iterates on the infinite lattice. The analytic step to early-time response and the [two-sector speed calculation](research/06-common-acoustic-cone.md) are written mathematical arguments.

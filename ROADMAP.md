@@ -14,8 +14,8 @@ Construct a covariant example whose characteristics predict a specified redshift
 
 ## 3. Symmetry and emergence
 
-Try two interacting long-wavelength sectors and derive the eigenmode speeds. Establish whether a symmetry forces equality under perturbations, and derive what clocks built from those modes measure. An approximate acoustic cone without an operational universality argument leaves B2 open. Causal-order reconstruction or a fundamentally finite-step update rule alone cannot establish the dynamical origin of causality.
+The two-sector strain calculation found exact proportionality is required and exchange symmetry permits a split. Next evaluate a dynamical mechanism for speed convergence across inequivalent representations. Establish whether a symmetry forces equality under perturbations, and derive what clocks built from those modes measure. An approximate acoustic cone without an operational universality argument leaves B2 open. Causal-order reconstruction or a fundamentally finite-step update rule alone cannot establish the dynamical origin of causality.
 
 ## 4. Cosmological dynamics and formal checks
 
-Only take a candidate to supernova, BAO, BBN or CMB likelihoods after deriving its background expansion, perturbations, photon and clock couplings and observable-to-data map. Test whether it predicts a clock or cone relation beyond GR plus a varying constant. For formalization, the interval reparameterization theorem and the lattice finite-path coefficient are bounded targets. Existing proof status is mathematical and computational.
+Only take a candidate to supernova, BAO, BBN or CMB likelihoods after deriving its background expansion, perturbations, photon and clock couplings and observable-to-data map. Test whether it predicts a clock or cone relation beyond GR plus a varying constant. The lattice coefficient theorem is now kernel-checked. A further bounded target is the homogeneous interval reparameterization or the analytic bridge from coefficient support to a precursor. Estimate the dependency and storage costs before introducing a real-analysis library.
