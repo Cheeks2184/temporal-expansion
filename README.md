@@ -140,7 +140,7 @@ The [clock covariance figure](research/clock-drift.png) uses the same measuremen
 With Elan installed, run the following from the repository root. The package pins Lean 4.32.1, uses its standard library and has no external Lake dependencies. The first run needs the pinned toolchain if it is not installed.
 
 ```sh
-(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust && lake env leanchecker Burst && lake env leanchecker Kinetic && lake env leanchecker Spectator)
+(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust && lake env leanchecker Burst && lake env leanchecker Kinetic && lake env leanchecker Spectator && lake env leanchecker VolumeModes)
 ```
 
 [The Lean theorems](formalization/Lattice.lean) verify the signed Pascal coefficients, support and edge coefficients of all iterates on the infinite lattice. The analytic step to early-time response and the [two-sector speed calculation](research/06-common-acoustic-cone.md) are written mathematical arguments.
@@ -218,3 +218,5 @@ Replay the [primary joint fit](research/127-primary-fit.md) with `OMP_NUM_THREAD
 Replay the fixed-shape [induced-volume distance test](research/132-induced-distances.md) with `OPENBLAS_NUM_THREADS=1 python -m experiments.induced_distances /path/to/Dovekie-cache` in the note 104 NumPy/SciPy environment.
 
 Replay the [induced-matter DESI screen](research/133-material-volume.md) with `OPENBLAS_NUM_THREADS=1 python -m experiments.induced_matter_bao` in the note 103 NumPy/SciPy environment. The two hash-checked inputs are included.
+
+[VolumeModes](formalization/VolumeModes.lean) checks the two-species characteristic polynomial of [the full four-label symmetry test](research/138-label-symmetry.md).
