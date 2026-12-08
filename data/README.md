@@ -172,3 +172,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Designed redshift returns.** The [translated-word experiment](../experiments/coordinated_frequency.py) generates its own nonlinear calibration-preserving history and solves each return to check the finite difference. The inputs are synthetic.
 
 **Marginal tail bound.** The [cutoff and continuation replay](../experiments/marginal_continuation.py) uses only specified dimensionless moment and accuracy inputs. The finite ceilings are calculated guarantees.
+
+**Local marginal-tail receiver.** The [spatial integral bounds](../experiments/local_tail.py) use a synthetic coherent pulse and a fixed triangular smear. No photon counts are inputs.

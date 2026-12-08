@@ -114,3 +114,5 @@ The [finite-interval continuation calculation](../research/79-quantitative-conti
 The [redshift-only return design](../research/80-coordinated-frequency.md) uses bounded-type gaps on a rotation, building on [Slater](https://doi.org/10.1017/S0305004100042195) and the project’s earlier calibrated [interval reconstruction](../research/65-winding-slab.md).
 
 The [marginal energy calculation](../research/81-marginal-continuation.md) compares direct spectral truncation with the Bang-degree Remez estimate for the derivative sequence. [Nazarov, Sodin and Volberg, Theorem B](https://arxiv.org/abs/math/0208233v2)
+
+The [local energy-tail comparison](../research/82-local-energy-tail.md) uses the [chiral current construction](https://doi.org/10.1007/s00220-021-04249-x) and [Knight’s operational localization criterion](https://doi.org/10.1063/1.1703731).
