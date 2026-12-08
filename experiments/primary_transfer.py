@@ -9,6 +9,9 @@ from experiments.primary_planck import PrimaryPlanck, archives, reference_spectr
 from experiments.primordial_growth import run_class
 
 GAIN = 1.00044
+REFINED = {"accurate_lensing": 1, "delta_l_max": 1000, "l_linstep": 25,
+           "l_logstep": 1.025, "k_max_tau0_over_l_max": 3, "k_step_sub": .025,
+           "q_linstep": .25, "tol_perturbations_integration": 1e-6}
 
 
 def vacuum_inputs():
@@ -43,7 +46,6 @@ def read_spectra(directory, unlensed=False):
     return tuple(np.r_[0., 0., spectrum[:2507]] for spectrum in (tt, te, ee))
 
 
-
 def diagnostics(like, reference, trial):
     r = like.whiten_bands(like.bandpowers(*reference)/GAIN**2 - like.high_data)
     d = like.whiten_bands((like.bandpowers(*trial)-like.bandpowers(*reference))/GAIN**2)
@@ -60,13 +62,10 @@ def main():
     args = parser.parse_args()
     like = PrimaryPlanck(archives(args.directory))
     reference = reference_spectra()
-    refined = {"accurate_lensing": 1, "delta_l_max": 1000, "l_linstep": 25,
-               "l_logstep": 1.025, "k_max_tau0_over_l_max": 3, "k_step_sub": .025,
-               "q_linstep": .25, "tol_perturbations_integration": 1e-6}
     binary = args.binary.resolve()
     inputs = vacuum_inputs()
     default = lensed_spectra(binary, inputs)
-    precise = lensed_spectra(binary, dict(inputs, **refined))
+    precise = lensed_spectra(binary, dict(inputs, **REFINED))
 
     def report(name, base, trial):
         norm, delta = diagnostics(like, base, trial)
@@ -79,7 +78,7 @@ def main():
     boosted = reference_spectra(boosted=True)
     report("boosted CAMB minus published CAMB", reference, boosted)
     report("refined CLASS minus boosted CAMB", boosted, precise)
-    linear = {k:v for k,v in dict(inputs, **refined).items()
+    linear = {k:v for k,v in dict(inputs, **REFINED).items()
               if k not in ("non linear", "hmcode_version", "feedback_model")}
     report("linear-lensed cross-code", reference_spectra(linear=True),
            lensed_spectra(binary, linear))

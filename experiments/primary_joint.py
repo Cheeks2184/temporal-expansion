@@ -12,7 +12,7 @@ from scipy.linalg import cholesky, solve_triangular
 from experiments.mixed_bao import DistanceFit, MODELS
 from experiments.mixed_supernova import SupernovaFit, verify_inputs
 from experiments.primary_planck import PrimaryPlanck, archives
-from experiments.primary_transfer import read_spectra
+from experiments.primary_transfer import REFINED, read_spectra
 from experiments.primordial_growth import class_inputs, run_class
 
 # Coordinates are h, physical baryon/CDM densities, log primordial amplitude, tilt,
@@ -23,9 +23,6 @@ START = {
     "cpl": [.67418036, .0224302071, .119116849, -.81951008, -.64598131],
 }
 BOX = [(.5,.9),(.018,.026),(.06,.18),(2.5,3.7),(.85,1.1),(.01,.15)]
-REFINED = {"accurate_lensing": 1, "delta_l_max": 1000, "l_linstep": 25,
-           "l_logstep": 1.025, "k_max_tau0_over_l_max": 3, "k_step_sub": .025,
-           "q_linstep": .25, "tol_perturbations_integration": 1e-6}
 
 
 def start(model):
@@ -37,7 +34,7 @@ class OutsideDomain(ValueError):
 
 
 class JointLikelihood:
-    def __init__(self, binary, planck_dir, sn_dir, *, refined=False, linear=False):
+    def __init__(self, binary, planck_dir, sn_dir, *, refined=False, linear=False, free_lowz=False):
         self.binary = binary.resolve()
         self.cmb = PrimaryPlanck(archives(planck_dir))
         self.sky_data = self.cmb.whiten_bands(self.cmb.high_data)
@@ -45,6 +42,12 @@ class JointLikelihood:
         verify_inputs(sn_dir, False)
         self.sn = SupernovaFit(sn_dir)
         self.sn_whiten = cholesky(self.sn.precision, lower=False)
+        self.lowz_direction = None
+        if free_lowz:
+            nearby = (self.sn.z < .1).astype(float)
+            nearby -= self.sn.precision_sum@nearby/self.sn.precision_sum.sum()
+            direction = self.sn_whiten@nearby
+            self.lowz_direction = direction/np.linalg.norm(direction)
         self.helium = bbn.get_predictor("PArthENoPE_880.2_standard.dat")
         self.refined = refined
         self.linear = linear
@@ -104,8 +107,11 @@ class JointLikelihood:
         bao = self.bao.measured-solve_triangular(self.bao.chol,bao,lower=True)
         sn = self.sn.constant+5*np.log10(dm(self.sn.z)/self.sn.z)
         sn -= self.sn.precision_sum@sn/self.sn.precision_sum.sum()
+        sn = self.sn_whiten@sn
+        if self.lowz_direction is not None:
+            sn -= self.lowz_direction*(self.lowz_direction@sn)
         prediction = np.r_[self.cmb.whiten_bands(self.cmb.bandpowers(tt,te,ee)),
-                           tt[2:30],ee[2:30],bao,self.sn_whiten@sn]
+                           tt[2:30],ee[2:30],bao,sn]
         return prediction, (drag,zstar,om[0],q0,early)
 
     def scores(self, prediction, gain, *, smooth=False):
@@ -132,13 +138,14 @@ def arguments():
     parser.add_argument("supernova", type=Path)
     parser.add_argument("--refined", action="store_true")
     parser.add_argument("--linear", action="store_true")
+    parser.add_argument("--free-lowz", action="store_true")
     return parser
 
 
 if __name__ == "__main__":
     args = arguments().parse_args()
     fit = JointLikelihood(args.binary, args.planck, args.supernova,
-                          refined=args.refined, linear=args.linear)
+                          refined=args.refined, linear=args.linear, free_lowz=args.free_lowz)
     for model in START:
         prediction, info = fit.theory(model, start(model))
         print(model,"blocks",fit.scores(prediction,1.),"drag,z*,matter,q0,early",info,flush=True)

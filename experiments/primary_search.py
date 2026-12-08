@@ -37,13 +37,14 @@ def calibration_profile(fit, prediction, seed):
     return best
 
 
-def search(fit, model, initial, iterations, radius):
+def search(fit, model, initial, iterations, radius, profile_gain=True):
     point = np.array(initial)
     scales = np.array([.006,.00015,.0013,.014,.005,.008]
                       + {"vacuum":[],"lapse":[.08,.8],"cpl":[.12,.4]}[model]+[.0025])
     bounds = np.array(BOX+MODELS[model][1:]+[(.97,1.03)])
     vector, info = fit.theory(model, point[:-1])
-    point[-1] = calibration_profile(fit,vector,point[-1])
+    if profile_gain:
+        point[-1] = calibration_profile(fit,vector,point[-1])
     blocks = fit.scores(vector,point[-1])
 
     def record(iteration):
@@ -93,7 +94,8 @@ def search(fit, model, initial, iterations, radius):
                 actual, derived = fit.theory(model,candidate[:-1])
             except OutsideDomain:
                 continue
-            candidate[-1] = calibration_profile(fit,actual,candidate[-1])
+            if profile_gain:
+                candidate[-1] = calibration_profile(fit,actual,candidate[-1])
             score = fit.scores(actual,candidate[-1])
             if score.sum() < best[0]:
                 best = (score.sum(),candidate,actual,derived,score)
@@ -104,13 +106,47 @@ def search(fit, model, initial, iterations, radius):
         record(iteration)
 
 
+def direct_search(fit, model, initial, evaluations):
+    """Derivative-free cross-check of a local fit using actual spectra at every point."""
+    initial = np.array(initial,dtype=float)
+    best = [np.inf]
+    intervals = np.array(BOX+MODELS[model][1:])
+    scale = np.array([.004,.00012,.0008,.012,.004,.006]
+                     + {"vacuum":[],"lapse":[.04,.5],"cpl":[.06,.22]}[model])
+    bounds = (intervals-initial[:-1,None])/scale[:,None]
+    def objective(delta):
+        pars = np.clip(initial[:-1]+delta*scale,*intervals.T)
+        try:
+            vector, info = fit.theory(model,pars)
+        except OutsideDomain:
+            return 1e8
+        gain = calibration_profile(fit,vector,initial[-1])
+        blocks = fit.scores(vector,gain)
+        total = float(blocks.sum())
+        if total < best[0]:
+            best[0] = total
+            print(json.dumps(dict(model=model,total=total,params=[*pars,gain],
+                                  blocks=list(blocks),derived=list(info))),flush=True)
+        return total
+    result = minimize(objective,np.zeros(len(scale)),method="COBYQA",bounds=bounds,
+                      options={"initial_tr_radius":.15,"final_tr_radius":.005,
+                               "maxfev":evaluations})
+    print("direct search",result.nfev,result.message,flush=True)
+
+
 if __name__ == "__main__":
     parser = arguments()
     parser.add_argument("model",choices=START)
     parser.add_argument("--iterations",type=int,default=5)
     parser.add_argument("--radius",type=float,default=2.)
     parser.add_argument("--initial",type=float,nargs="+")
+    parser.add_argument("--direct-evaluations",type=int,default=0)
+    parser.add_argument("--joint-gain",action="store_true",
+                        help="replay the initial simultaneous gain proposals without a step scan")
     args = parser.parse_args()
-    fit = JointLikelihood(args.binary,args.planck,args.supernova,refined=args.refined,linear=args.linear)
+    fit = JointLikelihood(args.binary,args.planck,args.supernova,refined=args.refined,linear=args.linear,free_lowz=args.free_lowz)
     initial = args.initial if args.initial else [*start(args.model),1.]
-    search(fit,args.model,initial,args.iterations,args.radius)
+    if args.direct_evaluations:
+        direct_search(fit,args.model,initial,args.direct_evaluations)
+    else:
+        search(fit,args.model,initial,args.iterations,args.radius,not args.joint_gain)
