@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Which continuous-time linear lattices can have an exact finite propagation cone once a fixed allowance for source and detector size is included? Test connected flat-band cages, dispersive perturbations and incomplete readout.
+**Next bounded question.** Can a finite local source and detector certify exact confinement when other Bloch modes disperse? Identify the transfer-level test, the number of short-time coefficients needed and a connected hidden-mode control.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

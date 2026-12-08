@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Exact lattice fronts.** For an autonomous finite-range linear lattice with finitely many channels per cell, exact confinement to any finite-speed cone implies confinement to a fixed neighborhood forever. Interference can realize that case in a connected lattice. [Classification and perturbation](research/51-caged-lattices.md)
+
 **Two reception dates.** Later reception of the earlier-emitted signal can remove the two-path obstruction. Neither of two audited candidate counterparts supplies a second calibrated flight residual. [Classification and evidence](research/50-unequal-receptions.md)
 
 **Variable matter coupling.** A smooth clock-rate change can hide sustained acceleration on one photon–tensor path. It cannot hide the integrated distance mismatch on two nested paths ending at the same epoch. [Sharp limits and endpoint clocks](research/49-two-cone-paths.md)

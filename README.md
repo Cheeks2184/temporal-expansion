@@ -23,6 +23,7 @@ python3 -m experiments.burst_network
 python3 -m experiments.burst_window
 python3 -m experiments.propagation
 python3 -m experiments.chain_precursor
+python3 -m experiments.rhombic_cage
 python3 -m experiments.lattice_energy
 python3 -m experiments.resonant_detector
 python3 -m experiments.optical_microwave

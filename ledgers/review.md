@@ -216,3 +216,7 @@ Astra 6.2 high independently derived the ordered logarithmic averages, supplied 
 ## Unequal epochs and second-path candidates · 8 December 2026
 
 Astra 6.2 high independently checked prefix-length lower bounds, strict reachability and the reversed-order threshold. It required coupling the scale-factor endpoints to the measured redshift when reception varies. Another Astra 6.2 high cell derived the dynamics-independent nested bound and exhibited exact cancellation on symmetric windows at different reception epochs. Sol 6.2 high audited both candidate triggers against the published gamma and optical records, including conflicting interpretations of SN2025ulz. The lead checked the scalar realization, normalized minimax calculation and threshold. Accept D23 as mathematics; neither candidate is admitted as a new flight measurement.
+
+## Exact cones and fixed cages · 8 December 2026
+
+Astra 6.2 high independently proved both directions including changing Jordan rank, identified that individual readouts can miss dispersive bands and distinguished an exact fixed cage from nonunitary growth. It pointed to existing Hermitian and non-Hermitian caging literature and the effective photonic propagation experiment. The lead checked the finite-dimensional power argument, countable-time conclusion and exact hopping perturbation. Accept B12 with all cell channels accessible; no observation of exact microscopic support.
