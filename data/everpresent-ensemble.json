@@ -12,7 +12,69 @@
   },
   "release_rights": "Simon code MIT, original research content CC BY 4.0. Third-party data retain their respective rights. No upstream package redistributed.",
   "observations": "desi-dr2-radial.json identifies and hashes the full DESI DR2 combined Gaussian tables used here. All rows and off-diagonal covariance enter. The extracted two-row summary is not used.",
-  "uniform_mesh_counts": {"labels": 4096, "coarse": 640, "fine": 720, "both": 369, "quadrature_doubled_coarse": 642, "quadrature_doubled_fine": 720},
-  "log_grid_anchor": {"labels": 2000, "survived": 761, "mean_survivor_H0_km_s_Mpc": 40.17580321},
-  "held_out_log_grid": {"labels": [100000, 104095], "full_baseline_chi2": 10.271041003, "coarse_refined_crash_fail_pass_table": [[2406,150,0],[364,1176,0],[0,0,0]], "minimum_survivor_chi2": [75.32611291,79.05959277]}
+  "uniform_mesh_counts": {
+    "labels": 4096,
+    "coarse": 640,
+    "fine": 720,
+    "both": 369,
+    "quadrature_doubled_coarse": 642,
+    "quadrature_doubled_fine": 720
+  },
+  "log_grid_anchor": {
+    "labels": 2000,
+    "survived": 761,
+    "mean_survivor_H0_km_s_Mpc": 40.17580321
+  },
+  "held_out_log_grid": {
+    "labels": [
+      100000,
+      104095
+    ],
+    "full_baseline_chi2": 10.271041003,
+    "coarse_refined_crash_fail_pass_table": [
+      [
+        2406,
+        150,
+        0
+      ],
+      [
+        364,
+        1176,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "minimum_survivor_chi2": [
+      75.32611291,
+      79.05959277
+    ]
+  },
+  "transverse_relaxation": {
+    "chi2_ceiling": 16.271041003,
+    "coarse_refined_crash_over_within_table": [
+      [
+        2406,
+        132,
+        18
+      ],
+      [
+        334,
+        1087,
+        4
+      ],
+      [
+        30,
+        0,
+        85
+      ]
+    ],
+    "minimum": [
+      0.7607956303,
+      1.2215405157
+    ]
+  }
 }

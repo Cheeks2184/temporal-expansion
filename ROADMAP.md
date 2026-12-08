@@ -2,7 +2,7 @@
 
 **Direction after the independent review.** The [review of 8 December 2026](reviews/2026-12-08-independent-review.md) found the mathematics sound and the sources real, and found that no note after 48 changes the standing of any mechanism for acceleration. It freezes six lines of work and redirects the project to the one place a relation between temporal and spatial expansion can still act: the constraint sector of gravity, where a lapse tied to spatial volume is equivalent to a dark fluid. Every pass now opens by naming the ledger row it can change and the observation that would change it, as the amended [charter](AGENTS.md) requires.
 
-**Next bounded question · D45.** Which part of the stochastic expansion screen depends on radial measurement transfer? Give the radial and isotropic coordinates arbitrary freedom and compute the exact remaining transverse lower bound on the full score. [Registration](predictions/everpresent-transverse.md) · [Full ensemble result](research/117-everpresent-ensemble.md)
+**Next bounded question · D45.** The [transverse relaxation](research/118-transverse-rescue.md) leaves enough possible histories for radial measurement transfer to matter. Replace the midpoint radial distance with an ideal finite acoustic-pair separation, freeing the isotropic row. [Registration](predictions/everpresent-finite-ruler.md)
 
 ## Queue after that question
 
