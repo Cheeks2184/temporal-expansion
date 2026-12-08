@@ -156,3 +156,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Local current receiver.** The [offline calculation](../experiments/local_current.py) uses synthetic compact tent profiles, analytic mean-energy normalization, and independent Fourier quadrature. Its probabilities are ideal predictions.
 
 **Herald-conditioned photon counts and scope traces.** Thiele and Lamberty, [Zenodo release](https://doi.org/10.5281/zenodo.15148487), 4 April 2025, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [manifest](thiele-gate.json) identifies all inputs. The [derived subset](thiele-gate-subset.json.gz) retains the central count windows and half-sample sums of one duplicated waveform collection. Axis interpretation, selection and aggregation are project work.
+
+**Spectral uniqueness control.** The [spectral cutoff calculation](../experiments/spectral_cutoff.py) uses analytic Fourier coefficients of a synthetic compact waveform and Parseval normalization. It requires no external files.

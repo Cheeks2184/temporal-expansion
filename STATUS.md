@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**When equal early click rates fix the later signal.** If the total-energy distribution has a finite moment weighted by exp[aX/log(e+X)], two preparations with identical early click probabilities have identical probabilities forever under a fixed detector and autonomous evolution. Slightly weaker logarithmic weights admit strictly local counterexamples. [Threshold and finite-precision control](research/74-energy-tail.md)
+
 **A heralded photon gate.** The neighboring-pulse contrast is concentrated after the heralded peak. Two calibration files labeled electrical drive and optical response contain identical values in all five million samples, preventing an independent transfer-delay estimate from the archive. [Photon counts and channel audit](research/73-heralded-gate.md)
 
 **Distinguishing two local quantum pulses.** A receiver sees identical probabilities from opposite finite-energy pulses until their front arrives. After contact the best probability contrast scales as the square root of the overlap over tunable preparations and receivers. A single fixed smooth pulse is much harder to detect at its edge. [Receiver noise, energy and causal timing](research/72-local-current.md)
