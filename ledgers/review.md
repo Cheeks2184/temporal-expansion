@@ -262,3 +262,7 @@ Sol 6.2 high identified the primary experiment and checked the moving bright pai
 ## Lensed repeats and B0218+357 · 8 December 2026
 
 Astra 6.2 high independently derived the lag cancellation, point-mass coefficient degeneracy and astrometric bounds. Sol 6.2 high checked the primary VLA and LAT windows, overlapping radio reductions, unoriented gamma autocorrelation and Fieller interval. It identified a coeval resolved radio record that lacks a measured radio flare delay. The lead derived the exact isothermal blindness to the geometric coefficient, verified both stationary-image differences numerically and recalculated the signed alternatives. Accept D25 for a stationary thin lens; transferring coefficients to a cosmological action or claiming co-location remains open. Clean 522c6a2 replay passed 56 offline experiments and 65 tests.
+
+## Seasonal bias and random uncertainty · 8 December 2026
+
+Astra 6.2 high independently whitened the PTB data by SVD and enumerated all 330 four-arc supports. It checked the weighted-median extremizer, the variance ratio, both signed estimates and exact folded-normal coverage, and challenged treating the benchmark rate as measured. The lead used the existing dual certificate, checked all four null columns and the orbital normalization, and reproduced the intervals. Accept C24 for the stated point dates and conditional noise model. Clean 0fcf0fc passed 57 modules and 65 tests.

@@ -9,6 +9,10 @@ from experiments.orbital_clock import ECCENTRICITY
 from experiments.ptb_clock import DATA
 
 
+ACTIVE_ARCS = ((58240, 57527, 1), (58036, 58865, 1),
+               (58878, 58169, -1), (59052, 59081, -1))
+
+
 def drift_limit(samples, period):
     # At a trial seasonal slope S every pair restricts the drift to
     # [rate - S*width, rate + S*width]. Test their joint intersection.
@@ -56,10 +60,8 @@ def annual_certificate(samples, period):
         arc = (u-t) % period
         a, b = [2*pi*(epoch-CALIBRATION["perihelion_mjd"])/period for epoch in (t, u)]
         edges[t, u] = ([(u-t)/arc, (cos(b)-cos(a))/arc, (sin(b)-sin(a))/arc], (h-g)/arc)
-    active = [(58240, 57527, 1), (58036, 58865, 1),
-              (58878, 58169, -1), (59052, 59081, -1)]
     system, rhs = [], []
-    for t, u, sign in active:
+    for t, u, sign in ACTIVE_ARCS:
         columns, target = edges[t, u]
         system.append([sign*v for v in columns]+[1.])
         rhs.append(sign*target)

@@ -74,3 +74,5 @@ The [winding precision calculation](../research/59-winding-precision.md) applies
 The [detector-coordinate audit](../research/60-waveguide-counts.md) uses the published recycling protocol, peak-selection description and supplementary timing display. [Mukherjee et al. v2](https://arxiv.org/abs/1712.08145v2) · [Raw data](https://doi.org/10.17861/490f2eff-e1a8-45d0-846d-3444b42af3f1)
 
 The [interimage timing comparison](../research/61-lensed-delays.md) credits lensed transient timing as an emission-lag-free test and separates its interpretation under two Fermat coefficients. [Collett and Bacon v2](https://arxiv.org/abs/1602.05882v2) · [Minazzoli v2](https://arxiv.org/abs/1912.06891v2)
+
+The [seasonal-bias comparison](../research/62-seasonal-contrasts.md) uses the circular transport norm and symmetric Gaussian bias-aware intervals. [Delon, Rabin and Gousseau v3](https://arxiv.org/abs/0906.5499v3) · [Armstrong and Kolesár](https://doi.org/10.3982/QE1199)

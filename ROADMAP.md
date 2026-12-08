@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** At the actual PTB dates, how much seasonal bias does the minimum-variance solar coupling estimate incur compared with the minimum-bias contrast? Use independent campaign errors as a named benchmark, and compare Gaussian coverage for zero residual season and a hypothetical residual slope of 10⁻²⁰ fractional ratio per day. For the [lensed-delay test](research/61-lensed-delays.md), the coeval 2012 VLBA flux table offers a separate test of what a shared source history permits.
+**Next bounded question.** Use all 16 coeval resolved 22 GHz VLBA pairs in Spingola et al. Table 1 to test the two prior B0218+357 delay values, 11.30 and 11.46 days. With a free common gain at each date and one magnification ratio, determine the minimum source log-flux rate that can explain each set of central values. Also check differential error boxes and whether an arbitrary smooth source can fit both delays. The [clock contrast calculation](research/62-seasonal-contrasts.md) quantifies bias versus noise on real dates.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

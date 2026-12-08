@@ -14,6 +14,7 @@ python3 -m experiments.ptb_clock
 python3 -m experiments.annual_clocks
 python3 -m experiments.orbital_clock
 python3 -m experiments.seasonal_slope
+python3 -m experiments.seasonal_contrasts
 python3 -m experiments.clock_transfer
 python3 -m experiments.boulder_ratios
 python3 -m experiments.external_clock_ratios

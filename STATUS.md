@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**The price of seasonal protection.** On eleven PTB clock dates, the contrast with the smallest worst-case seasonal bias reduces that bias by 29.6% and increases stochastic variance 5.09-fold under independent campaign errors. [Sharp bias and interval widths](research/62-seasonal-contrasts.md)
+
 **Two images of one source.** A repeated transient removes an unknown emission lag from a delay comparison. Even exact equality of the image delays leaves different geometric and gravitational responses possible. The revised B0218+357 gamma/radio delay ratio is 1.014, with a conditional 95% interval of 0.971–1.060. [Lens counterexamples and measured delays](research/61-lensed-delays.md)
 
 **A measured moving light pattern.** The first two bright detector pairs in a 24-waveguide device split their integrated excess counts about 53:47. Aligning the four raw intensity peaks with the published display by one common offset misses by about one cavity round trip. [Archive replay and calibration limit](research/60-waveguide-counts.md)
