@@ -1,0 +1,13 @@
+# Can the primary Planck likelihood be replayed before testing the lapse fluid?
+
+**D40, calibration only.** A direct implementation of the three registered Planck PR3 likelihood components reproduces the published ΛCDM regression within 0.093 in χ² per component. An independent implementation using unmodified Cobaya agrees to the displayed precision when given identical lensed spectra. This opens a primary-spectrum comparison for the mixed lapse fluid; no candidate likelihood or new relative fit was computed here. The starting question and per-component tolerance of 0.15 were fixed in the [prediction](../predictions/primary-planck.md). [Independent regression](../reviews/2026-12-08-everpresent/planck-reference.md)
+
+| Component | Published control | Project CAMB spectra | Canonical Cobaya with CAMB |
+|---|---:|---:|---:|
+| Plik_lite high-ℓ TT, TE, EE | 584.64 | 584.64272 | 584.64312 |
+| Commander low-ℓ TT | 23.25 | 23.15710 | 23.15704 |
+| SimAll low-ℓ EE | 396.05 | 396.03083 | 396.03083 |
+
+The 613 high-ℓ bandpowers share one covariance across temperature and polarization. Apply the released weights to the three appropriately ordered lensed spectra, with the conversion from Dℓ=ℓ(ℓ+1)Cℓ/(2π) to Cℓ, and divide the signal by A_Planck². At low multipoles, Commander Gaussianizes the TT multipoles and includes the transformation Jacobian and reference offset; SimAll indexes a tabulated EE likelihood. The shared instrument calibration has one Gaussian prior in a fit. The reported regression omits its separate penalty. Scaling the three theory spectra and the square of the calibration by the same factor reproduced each score. The likelihood assumes the foreground model and priors already marginalized in Plik_lite. The spectra and weights remain in the small external release cache. [Planck likelihood paper](https://doi.org/10.1051/0004-6361/201936386) · [Acquisition manifest](../data/primary-planck.json) · [Likelihood and control replay](../experiments/primary_planck.py)
+
+The calibration universe uses the published sampled acoustic coordinate, one 0.06 eV neutrino, N_eff=3.044, Planck-era BBN helium, CAMB lensing, Mead 2016 nonlinear corrections, ln(10¹⁰A_s)=3.0448, n_s=.96605 and τ=.0543. Lowering the physical precision on one of these settings can shift the scores. This particular reference does not establish accuracy for the derived pressure law, early perturbations or fitted parameters of the lapse fluid. A fit must replace the earlier Planck distance block, calculate the sound horizon in each cosmology, propagate the specified ordinary and scalar hierarchy, and reoptimize all three hypotheses. [Theory and release audit](../reviews/2026-12-08-everpresent/cmb-frontier.md)

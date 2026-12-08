@@ -212,3 +212,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Timescape comparison.** Reuses the full DESI DR2 covariance. [Note 107](../research/107-timescape-tracker.md) uses the primary Wiltshire PDF (SHA-256 e37321e9d6021c6f5eb6bc5084ad331f4fca9dc0bc426097d1c5ce5ce7b2a8aa), the December certXiv PDF (8c06e1f93f2f4f2e363672590539b47375f710897ac7c1f9391d29291e086688) and the prior public script at fb3a4da (4862c2cf9c4f2deed71e9306445adf6ee270300a68b49eb62f7c7b4ffe450f12). Only factual results and the project implementation are redistributed.
 
 **Everpresent Λ.** Romain Simon's versioned reproduction archive supplies a discrete expansion history and an ensemble summary. The [manifest](everpresent-ensemble.json) distinguishes these numerical references from the project’s unselected draws and the DESI Collaboration’s measured distance vector.
+
+**Planck PR3 primary spectra.** The [three externally cached native archives](primary-planck.json) provide foreground-marginalized joint high-ℓ TTTEEE, Commander TT and SimAll EE. Only the version, checksums and project calculation are stored here.

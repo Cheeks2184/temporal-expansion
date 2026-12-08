@@ -1,4 +1,4 @@
-# State of the question after note 119
+# State of the question after note 120
 
 **A prescribed relation between lapse and spatial volume can generate viable acceleration and a calculable growth history. Its origin remains undetermined.** A lapse is normally a coordinate choice. Fixing it as a function of volume *before* varying the gravitational action changes the constraint and produces an effective dark fluid. A conventional scalar with the matched action, couplings and initial data gives the same classical observables. No tested parameter independently predicts both cosmic acceleration and universal relativistic clock behavior. [Claim ledger](ledgers/claims.md) · [Original action and stable branch](research/101-lapse-fluid.md) · [Preferred-coordinate check](research/110-preferred-shift.md)
 
@@ -23,4 +23,4 @@ At fixed fluctuation amplitude and physical matter density, none of 4096 unselec
 
 Transverse distances alone admit 115 and 107 possible rescues. Giving each history one finite acoustic ruler and integrating the exact redshift separation rules out all of them under the symmetric-pair assumption. A physical survey transfer still needs tracer-specific clustering and estimator weights. [Transverse relaxation](research/118-transverse-rescue.md) · [Finite ruler](research/119-finite-radial-pair.md)
 
-**Next question.** Does the lapse fluid retain its six-unit improvement when primary CMB TT/TE/EE replaces the distance compression in the joint fit? The [registered comparison](predictions/primary-planck.md) begins with three published likelihood controls. [Frontier](ROADMAP.md)
+**Next question.** Does the lapse fluid retain its six-unit improvement when primary CMB TT/TE/EE replaces the distance compression in the joint fit? The [registered comparison](predictions/primary-planck.md) has passed its [three published likelihood controls](research/120-primary-calibration.md). Next validate the perturbation transfer and refit the three cosmologies. [Frontier](ROADMAP.md)

@@ -2,7 +2,7 @@
 
 **Direction after the independent review.** The [review of 8 December 2026](reviews/2026-12-08-independent-review.md) found the mathematics sound and the sources real, and found that no note after 48 changes the standing of any mechanism for acceleration. It freezes six lines of work and redirects the project to the one place a relation between temporal and spatial expansion can still act: the constraint sector of gravity, where a lapse tied to spatial volume is equivalent to a dark fluid. Every pass now opens by naming the ledger row it can change and the observation that would change it, as the amended [charter](AGENTS.md) requires.
 
-**Next bounded question · D40.** Replace the Planck distance summary with the joint angular-spectrum likelihood. First replay the high-ℓ TTTEEE, low TT and low EE reference values. Then validate ordinary and scalar matching effects in CMB spectra and reoptimize vacuum, lapse and CPL jointly with DESI and supernovae. [Signed protocol](predictions/primary-planck.md) · [Release and calibration audit](reviews/2026-12-08-everpresent/cmb-frontier.md)
+**Next bounded question · D40.** Replace the Planck distance summary with the joint angular-spectrum likelihood. The [high-ℓ TTTEEE, low TT and low EE controls](research/120-primary-calibration.md) pass. Next validate ordinary and scalar matching effects in CMB spectra and reoptimize vacuum, lapse and CPL jointly with DESI and supernovae. [Signed protocol](predictions/primary-planck.md) · [Release and calibration audit](reviews/2026-12-08-everpresent/cmb-frontier.md)
 
 ## Queue after that question
 
