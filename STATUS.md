@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**A measured moving light pattern.** The first two bright detector pairs in a 24-waveguide device split their integrated excess counts about 53:47. Aligning the four raw intensity peaks with the published display by one common offset misses by about one cavity round trip. [Archive replay and calibration limit](research/60-waveguide-counts.md)
+
 **Two light-return paths at finite precision.** Complete timing on two incommensurate loops approaching the coasting record fixes the relative scale and expansion rate uniformly under the dominant energy condition. Recovering local acceleration requires more regularity. With a bounded third derivative and a bounded-type length ratio, the sharp error powers are 1/5 for primitive timing and 1/4 for primitive redshift. [Recovery bounds and matching histories](research/59-winding-precision.md)
 
 **How much leaks beyond the front?** The total exterior probability obeys a factorial bound in the number of unwanted hops required. In a four-step cold-atom experiment, the measured edge spin is about 0.10 compared with a minimum of 0.410 for a model with only the deliberately applied pulse errors. [Bound and experimental contrast](research/58-front-leakage.md)

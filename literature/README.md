@@ -70,3 +70,5 @@ The [smooth dimer drive](../research/57-driven-front.md) credits the optical-sup
 The [front leakage bound](../research/58-front-leakage.md) uses an interaction-picture remainder and compares the ideal edge spin with the noisy four-period momentum-lattice experiment. [Low and Wiebe v2](https://arxiv.org/abs/1805.00675v2) · [Xiao et al. v1](https://arxiv.org/abs/2009.09643v1)
 
 The [winding precision calculation](../research/59-winding-precision.md) applies near-periodic translations and derivative estimates to calibrated FLRW return data. Rotation small divisors have established mathematical precedents. [Avila and Kocsard, Proposition 2.3](https://arxiv.org/abs/1002.3392)
+
+The [detector-coordinate audit](../research/60-waveguide-counts.md) uses the published recycling protocol, peak-selection description and supplementary timing display. [Mukherjee et al. v2](https://arxiv.org/abs/1712.08145v2) · [Raw data](https://doi.org/10.17861/490f2eff-e1a8-45d0-846d-3444b42af3f1)

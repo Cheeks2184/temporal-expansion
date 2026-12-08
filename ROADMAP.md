@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can the archived waveguide counts independently locate a population beyond the moving front? Use detector-bin calibration from the primary release, distinguish integrated light from individual returns, and test an alternative pixel/time registration. In direction D test what comparing two lensed images of the same transient cancels when two propagation sectors couple differently to the lens. The [two winding precision bounds](research/59-winding-precision.md) apply to complete returns.
+**Next bounded question.** For two lensed images, can a relative arrival-delay measurement identify a propagation-speed ratio when geometric and potential terms vary independently? Compare the scalar-lens counterexample with the measured radio and gamma delays of B0218+357. The [waveguide archive](research/60-waveguide-counts.md) requires additional per-pixel timing calibration before a pass-specific leakage test.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

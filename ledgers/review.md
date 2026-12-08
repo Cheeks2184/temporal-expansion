@@ -254,3 +254,7 @@ A separate Astra 6.2 high challenge verified the exact unitary remainder, improv
 ## Finite precision on two winding families · 8 December 2026
 
 Astra 6.2 high derived the primitive and multi-turn rates, nearly resonant lower examples, and compact convergence of the scale and H under DEC. Sol 6.2 high independently checked the four exponents, separate error budgets and zero-time redshift anchor; it identified the required interior smoothness class and strengthened compact DEC convergence to global relative convergence. The lead checked the forward/backward scale bounds, the secant and uniform-difference argument, and sampled implicit receptions against analytic bounds. Accept A12 at coasting. No calibrated cosmic windings are known in this analysis. The clean e73e648 replay passed 54 offline modules and 65 tests.
+
+## Photonic detector archive · 8 December 2026
+
+Sol 6.2 high identified the primary experiment and checked the moving bright pairs. A fresh Sol 6.2 high independently decoded the archived histogram, tested competing registrations and found the offset residual and selection sensitivity. The lead downloaded and hashed the original, read the supplementary peak-selection procedure and inspected Fig. S2, independently reproduced all ten candidate columns and both registration residuals, then implemented a standard-library replay. Accept the detector-coordinate counts, retain the negative result for pass-specific identification. The bfb7751 clean archive passed 55 modules and 65 tests.
