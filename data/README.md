@@ -112,3 +112,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Unequal reception epochs.** The [calculation](../experiments/unequal_epochs.py) uses synthetic scale-factor intervals. The [candidate audit](../research/50-unequal-receptions.md) cites the individual GCN circulars and dated primary papers for the reported trigger times, redshifts, follow-up photometry and search coverage. Only factual summaries are reproduced. Neither candidate is used as a fitted observation.
 
 **Caged lattice.** The [exact hopping check](../experiments/rhombic_cage.py) uses a synthetic half-flux rhombic Hamiltonian and an illustrative 1/20 bond imbalance. The published photonic images are qualitative prior evidence for the mechanism and are not used to set numerical thresholds.
+
+**Restricted lattice readout.** The [synthetic controls](../experiments/hidden_channel.py) use exact integer hopping coefficients, an illustrative detector imbalance of 1/1000 and cell sizes 1, 2, 3 and 5. No photonic intensity data enter the calculation.

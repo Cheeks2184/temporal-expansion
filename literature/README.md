@@ -54,3 +54,5 @@ The [variable-coupling test](../research/49-two-cone-paths.md) compares integrat
 The [second-path audit](../research/50-unequal-receptions.md) compares GW231109_235456 and S250818k to primary gamma-ray timing and optical follow-up. A reported optical redshift does not establish a GW association. [Niu et al. v3](https://arxiv.org/abs/2509.09741v3) · [ENGRAVE v2](https://arxiv.org/abs/2605.02639v2)
 
 [Vidal et al.](https://arxiv.org/abs/cond-mat/9806068v1) introduced Aharonov–Bohm cages. [Mukherjee et al.](https://arxiv.org/abs/1805.03564v2) observed caging in optical waveguides. [Zhang and Jin](https://arxiv.org/abs/2005.01044v1) treat non-Hermitian examples. The [continuous-time test](../research/51-caged-lattices.md) permits all finite-range matrix generators under its stated hypotheses.
+
+The [restricted-channel test](../research/52-hidden-channel.md) relates the reduced scalar transfer to caging, using established state-space realization ideas and a connected rhombic control. [Ho and Kalman](https://doi.org/10.1524/auto.1966.14.112.545) · [Photonic flat-band mode experiment](https://arxiv.org/abs/1509.08445v2)

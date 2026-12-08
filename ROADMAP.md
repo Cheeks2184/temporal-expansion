@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can a finite local source and detector certify exact confinement when other Bloch modes disperse? Identify the transfer-level test, the number of short-time coefficients needed and a connected hidden-mode control.
+**Next bounded question.** For a finite set of photon–tensor paths with different endpoint epochs, determine whether pair-by-pair feasibility suffices for one accelerating material clock history. Seek a counterexample or a finite joint test before transferring it to any observations.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

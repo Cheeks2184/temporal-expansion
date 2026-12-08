@@ -220,3 +220,7 @@ Astra 6.2 high independently checked prefix-length lower bounds, strict reachabi
 ## Exact cones and fixed cages · 8 December 2026
 
 Astra 6.2 high independently proved both directions including changing Jordan rank, identified that individual readouts can miss dispersive bands and distinguished an exact fixed cage from nonunitary growth. It pointed to existing Hermitian and non-Hermitian caging literature and the effective photonic propagation experiment. The lead checked the finite-dimensional power argument, countable-time conclusion and exact hopping perturbation. Accept B12 with all cell channels accessible; no observation of exact microscopic support.
+
+## Restricted lattice readout · 8 December 2026
+
+Astra 6.2 high independently derived the interpolation necessity, reduced-denominator recurrence and sharp 2n-moment criterion. It supplied a Hermitian indistinguishable-moments example and challenged checking individual wave numbers at a pole degeneracy. The lead verified the rational transfer, checked the spatial derivatives in two independent graph examples and bounded every cell’s response to detector imbalance at all times. Accept B13 for exact moments; finite resolution cannot certify absence of an arbitrarily weak observable mode.
