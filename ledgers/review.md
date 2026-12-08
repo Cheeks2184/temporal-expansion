@@ -240,3 +240,5 @@ Astra 6.2 high derived the all-pair drift requirement, obtained the annual-sinus
 ## Selecting the fastest clock · 8 December 2026
 
 Astra 6.2 high constructed the two-peak ambiguity for both continuum redshift noise and an exact finite grid, and independently checked the nonlinear curvature factor for a fixed marked clock. It challenged using a nominal symmetric spacing or treating the observed winner as the true winner. The lead checked the competing-peak third derivatives, the local gradient and interpolation bounds, and the spacing obstruction within an isolated family. Accept the finite-grid result as a written conditional theorem with numerical controls.
+
+**Checkpoint replay.** On a clean archive of 9516f50 Luna 6 xhigh passed all 51 documented offline modules, 65 unit tests, the pinned SymPy certificate and kernel checks for Lattice, Dust, Burst and Kinetic. The lead then replayed all 52 offline modules and 65 unit tests on a separate clean archive of fedd314. The last checkpoint changed no formal or symbolic source.

@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can a continuously driven finite-range lattice support an exact moving signal front? Compare a periodic nearest-neighbor swap drive with the autonomous fixed-cage theorem, specify continuous-time and stroboscopic support separately, and test stability to incomplete swaps.
+**Next bounded question.** Can a continuously driven finite-range lattice support an exact moving signal front? Compare a periodic nearest-neighbor swap drive with the autonomous fixed-cage theorem, specify continuous-time and stroboscopic support separately, and test stability to incomplete swaps. Use the partitioned-unitary walk of [Gross, Nesme, Vogts and Werner](https://arxiv.org/abs/0910.3675) as the discrete-time baseline. The discriminant is compact support at every intermediate time for arbitrary start phase. Compare a pulse-area error with simultaneous activation of neighboring bonds.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 
