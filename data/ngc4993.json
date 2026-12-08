@@ -1,0 +1,18 @@
+{
+  "sources": [
+    ["Abbott et al., sections 2 and 4.1", "https://arxiv.org/pdf/1710.05834v2", "bf06bd2ae6a23cf7f7092307677c2b681ce02abab3b5bbe37bbce76a8960140a"],
+    ["Cantiello et al., F110W Table 1 and calibration in section 4", "https://arxiv.org/pdf/1801.06080v2", "b2a9f624db5d8f63a3e3fc930f11577c964b3afd89ee40b8c9099547d03bc41a"],
+    ["Hjorth et al., section 2 host spectroscopy", "https://arxiv.org/pdf/1710.05856v1", "21e7edc66fd88f86ed0b2808de3b36ee8a5c84716ba37967e7c0e4a6cec597d6"]
+  ],
+  "inputs": {
+    "geocentric_gamma_onset_minus_gw_coalescence_s": 1.74,
+    "arrival_stat_error_s": 0.05,
+    "assumed_max_source_lag_s": 10,
+    "sbf_luminosity_distance_mpc": 40.7,
+    "sbf_random_error_mpc": 1.4,
+    "sbf_systematic_error_mpc": 1.9,
+    "host_heliocentric_redshift": 0.009783,
+    "redshift_error": 0.000023
+  },
+  "provenance": "Factual summaries only. The SBF estimate uses the HST image spatial power spectrum, a color-dependent absolute fluctuation luminosity, and a Cepheid-tied zero point. No galaxy redshift or GW distance is needed for its distance modulus. Same-host F160W and recalibrations share data and systematics. No joint covariance used. The transfer to angular distance assumes metric photon transport, modest peculiar motions, and low host redshift at the imaging epochs. The 10 s lag is an illustrative source-frame prior, not a measured source interval. No source PDFs or images redistributed."
+}

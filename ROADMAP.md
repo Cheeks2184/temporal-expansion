@@ -28,4 +28,6 @@ The [right-region Fe II test](research/09-absorber.md) found a nominal contrast 
 
 The [two-sector running and many-species counterexample](research/10-interacting-speeds.md) resolve the finite-scale transfer at weak coupling. A mechanism for material clocks and gravity remains open.
 
-**Next bounded target.** Derive the redshift-dependent tensor/photon propagation delay for a homogeneous canonical scalar with constant disformal test-matter coupling. Check its exact material acceleration against the same candidate's cone ratio. Any timing test must specify source lag, distance calibration and the domain of the weak-split expansion.
+The [covariant test-matter model](research/11-disformal-timing.md) fixes the redshift kernel. For the flat pure kinetic scalar it also gives an exact, conditional late-time acceleration exclusion.
+
+**Next bounded target.** Include gravitating, comoving pressureless matter in the constant-disformal action before fixing the lapse. Test whether the scalar-only acceleration identity survives, and whether sustained acceleration across the measured host redshift can evade arrival ordering even if an instantaneous speed split is arbitrarily small. Require an independent check of regularity and of the exact finite-interval bound.
