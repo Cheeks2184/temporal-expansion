@@ -1,0 +1,17 @@
+# Independent research and review record
+
+## 2026-12-08 · Initial execution
+
+The project lead integrated the results and ran the calculations from source. The following cells were separately dispatched with these model and effort settings. The cell reports are summarized here so resumption does not require conversation history.
+
+| Cell | Assignment | Evidence returned and disposition |
+| --- | --- | --- |
+| Astra 6.2, high | Derive lapse equivalence, try counterexamples, audit lattice causality | Accepted the interval diffeomorphism and the nonzero lattice path coefficient. Incorporated the endpoint-duration modulus, finite time image, fixed-scale-function curvature counterexample and distinct group/front speeds. |
+| Sol 6.2, high | Verify signed PTB clock observable, recompute fit and identify independent comparisons | Obtained the official PTB archive independently and reproduced −6.83050 ± 7.50457 in units of 10⁻¹⁸/yr. Identified overlapping clock inferences and the independent NIST endpoint. Corrected NIST sensitivity coefficients after inspecting original p. 1811. The source gives +0.008 and −3.19. |
+| Luna 6, xhigh, priority requested | Locate DES, GW, optical-redshift and resonator sources | Supplied publications, locators, quantities and assumption boundaries. Accepted as an initial bibliographic catalog. Their summary estimates have distinct likelihoods. |
+| Independent Astra 6.2, high | Review integrated source and equations, audit signs and systematics | Replayed eight initial tests and three experiments. Recomputed GLS independently and showed a hypothetical two-epoch covariance flips the central slope. Incorporated this as an executable stress test and ninth test. Clarified moving-clock notation, zero mode and the limited power of NIST transfer. |
+| Independent Astra 6.2, high | Challenge scalar action, clock rank, cones and explanatory claims | Confirmed the free-scalar acceleration sign. Required the frozen-field equation and laboratory time normalization. Identified exact alpha-response collinearity and a matched-window null combination. Incorporated all four in the clock derivation. |
+
+## Decision
+
+Accept the scoped mathematical equivalences and the numerical replays under their recorded assumptions. The theoretical calculations have written proofs and independent scientific review. No formal proof has been claimed. The empirical material includes an original-data reproduction and a retrospective comparison across laboratories. No independent evidence establishes a new physical degree of freedom. Time-dependent systematics, cross-epoch extrapolation and source emission are material limitations. See [claims and reopening conditions](claims.md).

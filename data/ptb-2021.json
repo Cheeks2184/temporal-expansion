@@ -1,0 +1,20 @@
+{
+  "id": "PTB-2021",
+  "creators": "R. Lange, N. Huntemann, J. M. Rahm, C. Sanner, H. Shao, B. Lipphardt, Chr. Tamm, S. Weyers and E. Peik",
+  "title": "Additional data for the publication Improved Limits for Violations of Local Position Invariance from Atomic Clock Comparisons",
+  "publisher": "Physikalisch-Technische Bundesanstalt",
+  "doi": "10.7795/720.20211028",
+  "related_article": "10.1103/PhysRevLett.126.011102",
+  "release_date": "2021-10-28",
+  "version": "Original dated deposit, fixed by archive digest",
+  "landing_page": "https://oar.ptb.de/resources/show/10.7795/720.20211028",
+  "download": "https://oar.ptb.de/files/download/681c535c53218de84f08e868",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "local_file": "ptb-2021.zip",
+  "sha256": "3f38135ebfab1375391195c282aa1980a76657ba9125b59e6e1cb85695a400e6",
+  "member": "Data/E3_E2_frequency_ratio_measurement.txt",
+  "columns": ["MJD (days)", "E3/E2 minus 0.932829404530965 (dimensionless)", "statistical uncertainty (absolute ratio)", "reproducibility (absolute ratio)", "combined standard uncertainty (absolute ratio)"],
+  "ratio_reference": "0.932829404530965",
+  "uncertainty_model": "Baseline uses the tabulated combined errors and independent campaigns. The archive supplies no cross-campaign covariance matrix. A time-constant common offset is absorbed by the intercept. The separate absolute frequency table uses Cs references and is unused.",
+  "preprocessing": "Read the original ASCII ratio table directly from the unmodified ZIP. Retain every campaign, work with ratio offsets to preserve precision, center MJD, use 365.25 days per Julian year, and divide offsets and errors by the reference ratio."
+}

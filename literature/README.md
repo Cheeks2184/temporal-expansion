@@ -1,0 +1,16 @@
+# Literature map
+
+The entries distinguish an established tool from a proposed physical mechanism. Use the linked source and stated section or version when reopening an argument.
+
+| Question | Reading | Use here |
+| --- | --- | --- |
+| Which time does FLRW evolution describe? | [Carroll, 1997, §§1, 4, 8](https://arxiv.org/abs/gr-qc/9712019), [Kim, Lasenby & Hobson, 2016](https://arxiv.org/abs/1601.07890v2) | Local Lorentz frames, proper time, Einstein dynamics and an explicit analysis of a spurious restriction from the FLRW lapse. |
+| Can a material clock supply missing structure? | [Brown & Kuchař, 1995](https://doi.org/10.1103/PhysRevD.51.5600) | Dust can serve as a physical reference system. One must include its dynamical variables and stress. |
+| Are a time relabeling and a conformal transformation equivalent operations? | [Faraoni & Nadeau, 2007](https://arxiv.org/abs/gr-qc/0612075) | An invertible change of frame calls for consistent transformation of matter and standards. Massive observations require more information than null directions. |
+| What can causal order encode? | [Malament, 1977](https://doi.org/10.1063/1.523436), [Bombelli et al., 1987](https://doi.org/10.1103/PhysRevLett.59.521) | For suitably distinguishing continuum spacetimes causal relations constrain conformal geometry. Conformal rescalings preserve cones while volume changes. Causal set theory postulates a locally finite order, with counting as a volume proxy under a suitable continuum approximation. Reconstructing geometry from order assumes order as input. |
+| Can a finite effective speed emerge? | [Raz & Sims, 2009](https://arxiv.org/abs/0902.0025), [exact oscillator analysis, §2.4](https://doi.org/10.3390/sym13061008) | Decay bounds and dispersive acoustic cones are different statements from exact microscopic domains of dependence. |
+| Can clocks and signals couple to different geometries? | [Bekenstein, 1993](https://arxiv.org/abs/gr-qc/9211017), [Clayton & Moffat, 1999](https://arxiv.org/abs/astro-ph/9812481) | Non-conformal metric relations can split cones. A relative cone requires explicit couplings and a causal initial-value problem. |
+| Can a scalar alter dimensionless clock ratios? | [Bekenstein, 1982](https://doi.org/10.1103/PhysRevD.25.1527), [Lange et al., 2021](https://arxiv.org/abs/2010.06620v2) | A gauge kinetic coupling can vary alpha. Different transition sensitivities turn a field into a measurable relative rate. Historical precedent removes any novelty claim for that mechanism alone. |
+| Can space and a further field evolve together? | [Gasperini & Veneziano, pre-big-bang string cosmology](https://arxiv.org/abs/hep-th/9211021) | Scale-factor duality relates branches involving a dilaton. This motivates studying field-dependent standards. The duality supplies additional dynamics and assumptions beyond the homogeneous lapse. No string cosmology fit has been attempted here. |
+
+See the [observational catalog](../data/README.md) for what the measurements constrain and which inputs are reused.

@@ -1,0 +1,12 @@
+# What GW170817 measures about two cones
+
+**C3.** Suppose material clocks and photons share a metric with lapse $b$ and scale factor $a$. Let tensor waves follow a second effective metric with lapse $B$ and scale factor $A_T$ in the same homogeneous chart. Geometric optics gives the dimensionless relative speed $q=(B/A_T)/(b/a)$. A common time relabeling cancels. Positive lapse and scale factors make these kinematic metrics Lorentzian with a common time function. The ansatz supplies no coupled field equations, kinetic signs or dynamical proof of stability. A covariant action and matter coupling would be prerequisites for cosmological inference. [Bekenstein](https://arxiv.org/abs/gr-qc/9211017) · [Clayton & Moffat](https://arxiv.org/abs/astro-ph/9812481)
+
+At low redshift approximate both paths by length $D$, constant $q$, and write $T=D/c$. The quantity $\Delta t_o=t_{\gamma,o}-t_{\rm GW,o}$ uses positive sign for later photons. In the nearby-source timing convention,
+\[
+\Delta t_o=\Delta t_e+T(1-1/q),\quad
+x=(\Delta t_o-\Delta t_e)/T,\quad q-1=x/(1-x).
+\]
+Keep the small difference $x$ in the computation; subtracting floating-point speeds near one loses precision. The measured lag is $1.74\pm0.05$ s. At $D=26$ Mpc and the central observed lag, emission lags of 0 and 10 s yield $+6.50\times10^{-16}$ and $-3.09\times10^{-15}$ respectively. These reproduce the collaboration's rounded bounds. Equal intrinsic and observed delays give $q=1$. The distance is a GW-inferred lower credible endpoint. The source lag window is astrophysical input. This construction produces conditional timing endpoints, with no confidence level obtained by treating those inputs as independent Gaussian measurements. [Abbott et al., §§2 and 4.1](https://arxiv.org/abs/1710.05834)
+
+With unrestricted emission lag there is one equation for two unknowns. Each candidate $q>0$ admits an emission lag that fits. A cosmological extension with path-dependent $q(\tau)$ would compare the two integrals of $c\,d\tau/a$ and $q c\,d\tau/a$ at a common comoving source position. It must include redshift of source-frame lags, calibration of distance in that theory and any differential gravitational delays. One nearby event primarily constrains an integrated speed difference over that path. It cannot independently constrain a universal homogeneous lapse, a pointwise arbitrary history or early-Universe propagation.

@@ -1,6 +1,6 @@
 # Does a local oscillator network derive a maximum information speed?
 
-**Question B1.** Start with an infinite one-dimensional lattice of spacing $\ell$, positive mass $m$, spring constant $\kappa>0$ and continuous external time. Its positive semidefinite spring energy and positive kinetic energy give stable normal modes, including a uniform translation zero mode. Energy is conserved for finite-energy data. Nearest-neighbor interactions and a preferred frame are physical inputs.
+**Question B1.** Start with an infinite one-dimensional lattice of spacing $\ell$, positive mass $m$, spring constant $\kappa>0$ and continuous external time. Its positive semidefinite spring energy and positive kinetic energy give stable normal modes, with a generalized uniform translation mode at zero frequency (outside the square-summable impulse space). Energy is conserved for finite-energy data. Nearest-neighbor interactions and a preferred frame are physical inputs.
 
 Set $\Omega=\sqrt{\kappa/m}$. The equations are $\ddot u_n=\Omega^2(u_{n+1}-2u_n+u_{n-1})$. Substituting a plane wave yields $\omega=2\Omega|\sin(k\ell/2)|$. In the first Brillouin zone the group speed has magnitude at most $c_*=\ell\Omega$. For small positive $k$, phase speed divided by $c_*$ is $1-(k\ell)^2/24+O((k\ell)^4)$ and group speed divided by $c_*$ is $1-(k\ell)^2/8+O((k\ell)^4)$. The dimensionful slope is derived once length and clock standards are given. Different spring constants immediately split the limiting speeds of two species on the same sites.
 

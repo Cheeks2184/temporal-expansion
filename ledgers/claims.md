@@ -1,0 +1,16 @@
+# Candidate and claim ledger
+
+Classification applies to the statement in the same row. Each source links to assumptions, calculations and counterexamples. Review dispositions are in the [review record](review.md).
+
+| ID | Statement or candidate | Classification | Evidence and reopening condition |
+| --- | --- | --- | --- |
+| A1 | A positive homogeneous lapse alone adds no local degree of freedom in a regular single-metric FLRW time chart with covariantly transformed matter. | proved-math, conditional | [Diffeomorphism proof and boundary modulus](../research/01-lapse.md). Reopen for an additional clock, changed coupling, singularity or boundary condition. |
+| A2 | A homogeneous lapse in a static flat spatial metric accounts for measured cosmological redshifts or for the existence of a finite maximum information speed. | rejected | [Zero redshift and local cone](../research/01-lapse.md). The causal cone was supplied by the metric. |
+| B1 | Every local continuous-time lattice with bounded group velocity has an exact finite signal cone. | rejected, proved-math | [Nonzero shortest-path coefficient](../research/02-causal-propagation.md). The counterexample permits effective continuum cones. |
+| B2 | A deeper dynamics could enforce one Lorentzian cone and relativistic clocks for all sectors. | open | Counterexample with independent spring constants. Require a shared symmetry, clock dynamics and quantitative violation bounds. |
+| C1 | Only differential clock sensitivities survive in co-located ratios. Independent constant rates require independent response columns. | proved-math, conditional | [Phase ratios and rank](../research/03-relative-clocks.md). Time-dependent comparisons additionally require aligned observing windows. |
+| C2 | Zero E3/E2 secular drift is compatible with PTB's 2016–2020 campaign means. | computed, empirically-consistent, conditional | [Baseline and two covariance stress tests](../research/03-relative-clocks.md). Publication reproduction uses the same observations. Revisit if a measured covariance or additional epochs become available. |
+| D1 | A single constant alpha drift inferred from PTB is compatible with the earlier Al/Hg slope. | computed, empirically-consistent, conditional | [Cross-laboratory transfer](../research/03-relative-clocks.md). Small separation from zero, retrospective test. No explanatory preference. |
+| D2 | A free homogeneous canonical scalar with negligible sources can by itself drive accelerated expansion in GR. | rejected, conditional | [Equation of state and acceleration](../research/03-relative-clocks.md). A potential or changed gravity changes the problem. A gauge-kinetic coupling supplies only ordinary alpha response in the specified atomic approximation. |
+| C3 | A second physical cone yields an invariant speed ratio. GW170817 limits a nearby constant split conditional on a distance and emission window. | proved-math, computed, conditional | [Delay inversion](../research/04-relative-cones.md). Equal speeds remain allowed. The intrinsic-lag degeneracy persists for one event. |
+| D3 | One temporal mechanism independently explains expansion, clock dilation and the causal speed. | open | No candidate has passed this joint test. Require a common dynamical parameter with a separately specified out-of-sample prediction. |

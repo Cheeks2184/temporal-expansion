@@ -1,0 +1,16 @@
+{
+  "id": "NIST-2008",
+  "authors": "T. Rosenband et al.",
+  "doi": "10.1126/science.1154622",
+  "published": "2008-03-28",
+  "version": "Science 319, 1808-1812, Fig. 3A and p. 1811",
+  "source": "https://tf.nist.gov/general/pdf/2280.pdf",
+  "ratio_Al_over_Hg": 1.052871833148990438,
+  "absolute_ratio_slope_per_year": -5.3e-17,
+  "absolute_ratio_slope_standard_error": 7.9e-17,
+  "K_Al": 0.008,
+  "K_Hg": -3.19,
+  "interpretation": "Author-reported absolute ratio change between first and last grouped measurements, about one year apart. Divide by the mean ratio for fractional slope. First point lacked first-order Doppler monitoring. The paper calls the result preliminary.",
+  "uncertainty": "Published combined slope uncertainty. No separate endpoint covariance or slope error budget is used. Assume independent of the later PTB experiment for the residual.",
+  "acquisition": "Transcribe the Fig. 3A caption and p. 1811 of the linked article. Only factual summary values are included. No figure, article or underlying time series is redistributed."
+}

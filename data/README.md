@@ -1,0 +1,22 @@
+# Observations and provenance
+
+## Inputs used in calculations
+
+**PTB-2021.** The committed ZIP is the original 28 October 2021 release by R. Lange, N. Huntemann, J. M. Rahm, C. Sanner, H. Shao, B. Lipphardt, Chr. Tamm, S. Weyers and E. Peik, Physikalisch-Technische Bundesanstalt, under CC BY 4.0. It includes the original metadata. The release was downloaded without changes. The project transforms its ratio table into fractional offsets, fits and a figure. The manifest identifies each column, the publisher's SHA-256, version, direct download and missing covariance. To check acquisition, run `python3 -m experiments.ptb_clock --verify-upstream`. The Fig. 3 absolute-frequency data are unused. [Manifest](ptb-2021.json) · [Deposit](https://doi.org/10.7795/720.20211028) · [License](https://creativecommons.org/licenses/by/4.0/)
+
+**NIST-2008.** A transcription of the endpoints' published fit summary is sufficient for the separate-laboratory comparison. The manifest records ratio orientation, absolute versus fractional uncertainty, theoretical sensitivities, source page, systematic limitation and preprocessing. It contains factual values only. The dataset stays distinct from other inferences that reuse Rosenband in Lange's analysis of mass ratios. [Manifest](rosenband-2008.json) · [Original publication](https://doi.org/10.1126/science.1154622)
+
+**GW/GRB-2017.** Abbott et al., ApJL 848 L13, published 16 October 2017. The experiment uses the reported offset between inferred gamma-ray onset and GW coalescence. The gamma rays arrived later by 1.74 ± 0.05 s. The trigger and onset times differ. Use the report's §4.1 low-redshift approximation, 26 Mpc distance (lower endpoint of a 90% GW-inferred interval) and assumed 0–10 s emission lag. Enter those summary inputs in the propagation replay. There is no joint distance/lag likelihood in this endpoint calculation. The ±0.05 s refers to timing, not to uncertainty on the assumed source lag. No detector data, figures or article files are redistributed. [Publication](https://doi.org/10.3847/2041-8213/aa920c) · [Replay](../experiments/propagation.py)
+
+## Indexed evidence
+
+These are bibliographic records of published observations. No raw releases, covariances or license grants for redistribution are assumed. The locators below reproduce the summary extraction. Additional fits require the underlying instrument or population likelihood.
+
+| Record and version | Instrument-level observation | Published inference and reuse limits |
+| --- | --- | --- |
+| Lange extension, 2023, PRL 130, 253001 | Extended Yb E3/E2 series plus a second E3/Sr comparison | Combined secular alpha slope $1.8(2.5)\times10^{-19}$ per year reuses the 2016–2020 observations. Do not pool with PTB-2021 as independent. See supplemental secular fit. [Article and supplement](https://doi.org/10.1103/PhysRevLett.130.253001) |
+| DES, White et al., arXiv v2, 20 August 2024, MNRAS 533 | Multiband flux versus observer time and redshifts for 1,504 Type Ia supernovae | Width exponent 1.003 ± 0.005 statistical ± 0.010 systematic. Flux-scatter minimization and stacked-template width fitting share data. Evolution of intrinsic widths, bandpass matching and stretch selection affect interpretation. No independent lapse parameter in this statistic. [§§4–6 and Appendix A](https://arxiv.org/abs/2406.05050v2) · [Journal DOI](https://doi.org/10.1093/mnras/stae2008) |
+| Zheng et al., 12 August 2023, Nat. Commun. 14, 4886 | Differential frequency of five Sr ensembles at distinct heights | In the authors' sign convention the measured gradient is (−12.4 ± 0.7 statistical ± 2.5 systematic) × 10⁻¹⁹/cm. Weak-field prediction uses the measured height and local gravity. This probes a spatial comparison. See Fig. 3 and systematic budget. [Journal DOI](https://doi.org/10.1038/s41467-023-40629-8) |
+| Nagel et al., 1 September 2015, Nat. Commun. 6, 8174 | Beat frequency of rotating, orthogonal microwave cavities | Orientation-dependent relative shift (9.2 ± 10.7) × 10⁻¹⁹ at the authors' **95%** convention. Fits constrain specific combinations of photon and matter responses. Photon-sector interpretation fixes electron-sector conventions. Use modulation analysis and Table 1 before translating a new model. [Journal DOI](https://doi.org/10.1038/ncomms9174) |
+
+CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A parameter posterior already conditioned on a baseline cosmology cannot independently replace the underlying observations in a competing theory.
