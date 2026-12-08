@@ -50,3 +50,5 @@ Bionta et al. published the first IMB timing and energy estimates. Bratton et al
 Magueijo identifies the constant-disformal DBI scalar by matching the scalar and matter characteristics. The [class speed bound](../research/48-kinetic-cones.md) allows arbitrary normalized kinetic actions and a finite-enthalpy medium. [Primary derivation, v2](https://arxiv.org/abs/0807.1689v2)
 
 The [variable-coupling test](../research/49-two-cone-paths.md) compares integrated tensor and photon distances with unknown normalization. [Time-dependent cone propagation](https://arxiv.org/abs/2309.10903v4) · [Multiple sources and intrinsic lags](https://arxiv.org/abs/1601.01072v2)
+
+The [second-path audit](../research/50-unequal-receptions.md) compares GW231109_235456 and S250818k to primary gamma-ray timing and optical follow-up. A reported optical redshift does not establish a GW association. [Niu et al. v3](https://arxiv.org/abs/2509.09741v3) · [ENGRAVE v2](https://arxiv.org/abs/2605.02639v2)

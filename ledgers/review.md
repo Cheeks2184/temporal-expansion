@@ -212,3 +212,7 @@ Two Astra 6.2 high cells independently derived the class floor. The first locate
 ## Two variable-coupling paths · 8 December 2026
 
 Astra 6.2 high independently derived the ordered logarithmic averages, supplied the sharp material-clock calibration and challenged extrapolating an instantaneous acceleration to a whole path. Its compactly supported counterexample hides even local cone equality. The lead checked the charge reconstruction, optimized normalizations, signed photon source and reception intervals, and numerically approached each bound. Accept D22 as a conditional written result with synthetic controls. No empirical exclusion follows from the design example.
+
+## Unequal epochs and second-path candidates · 8 December 2026
+
+Astra 6.2 high independently checked prefix-length lower bounds, strict reachability and the reversed-order threshold. It required coupling the scale-factor endpoints to the measured redshift when reception varies. Another Astra 6.2 high cell derived the dynamics-independent nested bound and exhibited exact cancellation on symmetric windows at different reception epochs. Sol 6.2 high audited both candidate triggers against the published gamma and optical records, including conflicting interpretations of SN2025ulz. The lead checked the scalar realization, normalized minimax calculation and threshold. Accept D23 as mathematics; neither candidate is admitted as a new flight measurement.

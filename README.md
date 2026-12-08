@@ -36,6 +36,7 @@ python3 -m experiments.uves_blue
 python3 -m experiments.shift_information
 python3 -m experiments.disformal
 python3 -m experiments.disformal_dust
+python3 -m experiments.unequal_epochs
 python3 -m experiments.two_cone_paths
 python3 -m experiments.kinetic_cones
 python3 -m experiments.fluid_cones

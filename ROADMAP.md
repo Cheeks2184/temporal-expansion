@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Determine exactly when distinct reception dates can destroy the two-path obstruction. Test the dependence on the assumed Einstein expansion history and inspect primary candidate counterpart data for a usable second path.
+**Next bounded question.** Which continuous-time linear lattices can have an exact finite propagation cone once a fixed allowance for source and detector size is included? Test connected flat-band cages, dispersive perturbations and incomplete readout.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

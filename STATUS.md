@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Two reception dates.** Later reception of the earlier-emitted signal can remove the two-path obstruction. Neither of two audited candidate counterparts supplies a second calibrated flight residual. [Classification and evidence](research/50-unequal-receptions.md)
+
 **Variable matter coupling.** A smooth clock-rate change can hide sustained acceleration on one photon–tensor path. It cannot hide the integrated distance mismatch on two nested paths ending at the same epoch. [Sharp limits and endpoint clocks](research/49-two-cone-paths.md)
 
 **Nonlinear kinetic scalars.** With constant disformal matter coupling and nonnegative total pressure, material acceleration requires at least an 8.01% spread in propagation speeds. A family of convex actions approaches the bound. [Derivation, sharp family and formal inequality](research/48-kinetic-cones.md)

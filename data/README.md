@@ -108,3 +108,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Kinetic scalar cones.** The [vacuum and convex-action replay](../experiments/kinetic_cones.py) uses normalized synthetic kinetic densities. The matched vacuum and varying-action family are analytical controls; no population or clock measurements enter.
 
 **Two variable-cone paths.** The [dimensionless path replay](../experiments/two_cone_paths.py) fixes two synthetic emission scale factors and approaches the exact bounds at three constant negative decelerations. No observed event is assigned either scale factor.
+
+**Unequal reception epochs.** The [calculation](../experiments/unequal_epochs.py) uses synthetic scale-factor intervals. The [candidate audit](../research/50-unequal-receptions.md) cites the individual GCN circulars and dated primary papers for the reported trigger times, redshifts, follow-up photometry and search coverage. Only factual summaries are reproduced. Neither candidate is used as a fitted observation.
