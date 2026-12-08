@@ -400,3 +400,7 @@ One Astra 6.2 high cell identified the endpoint pressure obstruction, sharp coef
 ## Critical launch width · 8 December 2026
 
 The lead considered extrapolating residuals across the unknown launch boundary. An independent Astra 6.2 high cell gave a translation of the whole comparison orbit inside the actual domain and imposed a virtual edge in the lower construction. The lead checked the telescoping signs, projected interval, derivative loss, signed ripple and event clearance, and replayed both boundary controls. Accept A19 under the integral prior. The separate one-sided pointwise bound lacks the slack used for the lower examples. Luna 6 xhigh independently verified 87 baseline experiments at 8bd5649, 65 tests, four Lean kernels, the pressure certificate and the pinned optional optimizer.
+
+## Mean excitation with a certain later click · 8 December 2026
+
+An Astra 6.2 high cell reduced arbitrary effects to a survival projector, supplied the product argument and positive Chebyshev weights, and derived a one-strip improvement. Another Astra 6.2 high cell checked the trace construction and used monotonicity of the tilted mass to bound both strip boundaries in the same strip. The lead verified the Poisson normalization, both derivative limits, the factor two for probability, and the finite spectral replay. Accept B25 as a bound on the unrestricted coefficient. The observed effect itself need not be reflection symmetric.

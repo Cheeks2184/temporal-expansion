@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**A certain later detector click.** The optimal suppression of earlier clicks has a limiting exponential rate per unit mean excitation. For a window one to two seconds before the certain click, the coefficient lies between 2.51520 and 5.44687 seconds. [Positive spectral weights, strip bound and realizable preparation](research/95-certain-click.md)
+
 **Light returns at the limiting launch width.** The sharp finite redshift count and noise bounds extend to a proper launch window exactly as wide as the longer path when the true conformal width also covers that path. A single translated comparison orbit handles all boundary launches. [Proof and synthetic replay](research/94-critical-launch.md)
 
 **Finite slope and the speed of material light.** The negative-coupling stiff fluid gives the exact smallest possible spread at any finite potential slope for 0<m≤2, including when either coupling sign is allowed. At m=2 the spread in squared speeds shrinks as the inverse square root of the slope. [Proof and limiting backgrounds](research/93-finite-slope.md)

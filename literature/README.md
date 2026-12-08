@@ -130,3 +130,5 @@ White et al. distinguish the fitted peak normalization from the normalized flux 
 The [finite-slope optimization](../research/93-finite-slope.md) uses the positive canonical potential and the local disformal characteristics from notes 90–91. [Background coupling](https://arxiv.org/abs/1205.3167v2) · [Exponential potentials](https://arxiv.org/abs/gr-qc/9711068v2)
 
 The [critical-width design](../research/94-critical-launch.md) uses the same bounded-type rotation spacing as note 71. Its shift is a comparison of admissible histories in calibrated proper time. [Slater, 1967](https://doi.org/10.1017/S0305004100042195)
+
+The [certain-click bounds](../research/95-certain-click.md) combine semibounded survival amplitudes with an explicit positive spectral distribution from a classical array window. [Facchi and Lonigro](https://arxiv.org/abs/2309.03625v1) · [Dolph](https://doi.org/10.1109/JRPROC.1946.225956)
