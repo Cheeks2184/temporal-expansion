@@ -27,6 +27,7 @@ python3 -m experiments.propagation
 python3 -m experiments.chain_precursor
 python3 -m experiments.hidden_channel
 python3 -m experiments.rhombic_cage
+python3 -m experiments.driven_front
 python3 -m experiments.lattice_energy
 python3 -m experiments.resonant_detector
 python3 -m experiments.optical_microwave

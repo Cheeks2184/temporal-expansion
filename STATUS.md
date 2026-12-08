@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**An exact moving lattice front.** Alternating smooth swaps transport a localized excitation by two sites per period. An arbitrary launch phase requires a two-site allowance even at arbitrarily short elapsed times. Simultaneous nonzero hopping throughout the scalar chain restores distant tails. [Continuous drive and pulse errors](research/57-driven-front.md)
+
 **Which fastest clock?** Two stationary rings can give exactly the same readings on arbitrarily fine grids and have different curvature at their respective unique fastest points. A quantified isolation margin restores convergence at the true maximum. [Counterexample and recovery rates](research/56-competing-clocks.md)
 
 **Seasonal calibration.** After allowing a free annual sinusoid and drift, a residual ratio change limited to 5.56×10⁻²¹ per day can exactly mimic a solar coupling of 10⁻⁸ on the eleven clock dates. Two individually bounded instrument histories need only half that rate to give identical readings. [Sharp design threshold](research/55-seasonal-slope.md)

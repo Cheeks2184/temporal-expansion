@@ -122,3 +122,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 The [seasonal calibration](../experiments/seasonal_slope.py) reuses only the eleven DE441 ranges and campaign dates. Its example coupling and error budgets are design parameters.
 
 The [competing-clock replay](../experiments/competing_clocks.py) uses two synthetic metrics and regular finite station grids. No astronomical clock location or station calibration is assumed.
+
+**Driven-front controls.** The [exact pulse replay](../experiments/driven_front.py) uses synthetic rational rotations on the infinite line. No observed site populations or device timing enter B14.
