@@ -16,3 +16,5 @@ At early times c²→1/5 and F∝a¹⁸ on the fitted κ=6 branch. Thus E₂≈0
 | E₂=18H | Scalar sound | 0.28941 | 2.03% |
 
 The split is in physical inverse Mpc. Convert to h/Mpc for the CLASS files. Integrate k³P_cbW²/(2π²) on each side at the two redshifts of the registered derivative. Dividing the upper finite difference in variance by the full finite difference cancels both the step and the rms normalization factors. Across the two numerical resolutions the four shares shift by less than 0.003 percentage points. The metric-entry diagnostic meets the registered 10% criterion. It tracks the modes in a matter observable and has no direct interpretation as the fraction sourced by dark-energy perturbations. Late scalar stress can be tested against a bounded family of finite-epoch initial data. [Replay](../experiments/early_transfer_weight.py) · [Finite-epoch matching specification](../predictions/finite-epoch-matching.md)
+
+The independent CAMB control obtains 13.828% for the primary metric-entry fraction and 0.831% for scalar sound entry. [Weight replay and unit checks](../reviews/2026-12-08-research-cells/early-weight-check.md)

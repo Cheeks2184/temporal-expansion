@@ -152,3 +152,5 @@ The [ordered-arrival lag condition](../research/98-common-cone-flight.md) compar
 [LRG1 growth resolution](../research/112-lrg1-resolution.md) compares §3 and the labeled matrix in Figure 1 of the [joint DESI release paper](https://arxiv.org/abs/2602.18761v1).
 
 [The early scattering window](../research/113-early-scalar-window.md) uses the single-field d-wave of [Baumann et al.](https://arxiv.org/abs/1502.07304) with the clock sector’s own enthalpy. [Finite matching](../research/114-finite-epoch-matching.md) uses the Einstein constraints at a second Cauchy surface.
+
+[CMB lensing transfer](../research/115-cmb-lensing.md) uses the physical Weyl potential, the native CLASS output convention and a separate CAMB line-of-sight control.
