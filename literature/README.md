@@ -32,3 +32,5 @@ See the [observational catalog](../data/README.md) for what the measurements con
 **European tides.** [Stahl et al.](https://arxiv.org/html/2610.39635v1) report same-species remote and mixed-species local comparisons. [Pizzocaro et al.](https://doi.org/10.5281/zenodo.16539534) release the overlapping March 2023 ratios and validity flags.
 
 **Stationary return times.** [Harris](https://arxiv.org/abs/1412.7742v3) derives the loop time and causal criterion from the stationary drift form. [Perlick](https://arxiv.org/abs/0708.0170v1) treats radar observations. The [labelled ring test](../research/35-stationary-clock-ring.md) asks which spatial information survives in a network of such measurements.
+
+**Lattice impulse.** [Schrödinger (1914)](https://doi.org/10.1002/andp.19143491405) obtained the Bessel-function solution for the discrete chain. The [project calculation](../research/36-simultaneous-precursor.md) adds an explicit common positivity interval, a threshold example and a kernel-checked coefficient recurrence.

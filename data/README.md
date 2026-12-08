@@ -80,3 +80,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Charged shear.** The [unsquared-root replay](../experiments/charged_shear.py) uses synthetic positive and negative orientation-adjusted charges at three fixed pressures. Bisection on the outer branch and differentiation of the exact constraint give a check independent of the asymptotic expansion. The primary curvature criterion and hash are in the preceding shear-threshold entry.
 
 **Stationary ring.** The [numerical replay](../experiments/stationary_ring.py) uses synthetic lapse and optical densities and an independent finite difference for curvature. Harris arXiv:1412.7742v3 PDF SHA-256 cfd5303e1ae872b841e127f3539649f75a45de87a6f04e9ff53542d87b0c9618.
+
+**Chain precursors.** The [rational replay](../experiments/chain_precursor.py) uses a synthetic threshold A/10⁶, no measurement archive, and exact odd/even partial sums. The Lean package uses its existing pinned compiler and no new dependencies.

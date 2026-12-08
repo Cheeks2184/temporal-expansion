@@ -17,6 +17,7 @@ python3 -m experiments.external_clock_ratios
 python3 -m experiments.tidal_response
 python3 -m experiments.european_tide
 python3 -m experiments.propagation
+python3 -m experiments.chain_precursor
 python3 -m experiments.optical_microwave
 python3 -m experiments.molecular_clock
 python3 -m experiments.proton_clocks
@@ -70,7 +71,7 @@ With Elan installed, run the following from the repository root. The package pin
 (cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust)
 ```
 
-[The Lean theorems](formalization/Lattice.lean) verify the exact support and edge coefficients of all iterates on the infinite lattice. The analytic step to early-time response and the [two-sector speed calculation](research/06-common-acoustic-cone.md) are written mathematical arguments.
+[The Lean theorems](formalization/Lattice.lean) verify the signed Pascal coefficients, support and edge coefficients of all iterates on the infinite lattice. The analytic step to early-time response and the [two-sector speed calculation](research/06-common-acoustic-cone.md) are written mathematical arguments.
 
 The [dust proof](formalization/Dust.lean) verifies strict sign persistence on the full physical interval for the positive-charge acceleration polynomial. The [multimessenger distance figure](research/host-distance.png) can be regenerated with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.host_distance_figure`.
 

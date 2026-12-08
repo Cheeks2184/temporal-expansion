@@ -156,3 +156,7 @@ Astra 6.2 high independently analyzed the competing central root, fold and oppos
 ## Stationary ring inverse problem · 8 December 2026
 
 Astra 6.2 high verified the periodic time coordinate, causal threshold and rotating-ring control, and distinguished guided light from ambient free propagation. Sol 6.2 high independently checked the curvature ratio, clock normalization and exact reconstruction. Its fixed-length and high-harmonic counterexamples show why dense emitters alone do not suffice and why approximate all-arc timings fail to control curvature. Included both qualifications. The lead checked the null and curvature formulas and replayed the examples. Accept A8 within the stationary intrinsic geometry. The Sagnac relation and causal criterion are established.
+
+## Simultaneous lattice precursors · 8 December 2026
+
+Astra 6.2 high independently derived the alternating ratio, challenged the origin at Ωt=1 where the first terms cancel, and required a uniform horizon bound without assuming late-time monotonicity. The lead checked early monotonicity only off origin, implemented exact rational threshold enclosures, and kernel-checked the signed Pascal coefficients on the integer line. Accept B9. The infinite series and detector argument remain written mathematics. The Bessel solution predates this investigation.

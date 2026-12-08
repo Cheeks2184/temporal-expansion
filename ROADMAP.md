@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** Is there one early time interval on which every site of the infinite harmonic chain responds, and how far can a fixed nonzero amplitude threshold register that response? Test the exact coefficients and a uniform alternating-series remainder.
+**Next bounded question.** Can the overlapping European one-second ratios resolve a lunar signal after an arbitrary solar semidiurnal disturbance is removed? Verify the sign, time-dependent corrections, exact selected clocks and effect of slow offset drift before fitting. Use a fixed physical template or report an unconstrained harmonic coefficient with its noise assumptions.
+
+The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. A detector with its own response time and calibrated noise remains a distinct test.
 
 [Stationary clock rings](research/35-stationary-clock-ring.md) identify the optical period and synchronization offset. Exact short echoes recover the metric, but a uniform timing tolerance alone cannot control curvature.
 
