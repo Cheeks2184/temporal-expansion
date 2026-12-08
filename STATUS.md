@@ -27,3 +27,5 @@ The initial investigation established two obstructions and tested two ways of in
 **Interacting speeds.** A scalar–fermion Yukawa interaction shrinks a small speed split. For one illustrative weak coupling, 16 decades of running leave 49% of the initial split. Adding a second equal-strength fermion creates a slower relative mode. [Transfer, assumptions and spectrum](research/10-interacting-speeds.md)
 
 **Acceleration and multimessenger timing.** In a flat universe sourced only by the free scalar, constant disformal coupling can make matter clocks report acceleration. It also predicts tensors moving slower than photons by a factor large enough to fail the GW170817 arrival-order test at the independently calibrated host distance. The exact burst distance ceiling is 13.66 light-seconds for a 10 s source lag. Even allowing a year for the host imaging gives only 1.37 light-years. [Conditional exclusion and calibration](research/11-disformal-timing.md)
+
+**Proof status.** Lean now checks the positive-charge polynomial step on its physical interval. [Formal proof](formalization/Dust.lean) · [Comparison at the host imaging epoch](research/host-distance.png)

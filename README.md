@@ -46,7 +46,9 @@ The [clock covariance figure](research/clock-drift.png) uses the same measuremen
 With Elan installed, run the following from the repository root. The package pins Lean 4.32.1, uses its standard library and has no external Lake dependencies. The first run needs the pinned toolchain if it is not installed.
 
 ```sh
-(cd formalization && lake build && lake env leanchecker Lattice)
+(cd formalization && lake build && lake env leanchecker Lattice && lake env leanchecker Dust)
 ```
 
 [The Lean theorems](formalization/Lattice.lean) verify the exact support and edge coefficients of all iterates on the infinite lattice. The analytic step to early-time response and the [two-sector speed calculation](research/06-common-acoustic-cone.md) are written mathematical arguments.
+
+The [dust proof](formalization/Dust.lean) verifies strict sign persistence on the full physical interval for the positive-charge acceleration polynomial. The [multimessenger distance figure](research/host-distance.png) can be regenerated with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.host_distance_figure`.

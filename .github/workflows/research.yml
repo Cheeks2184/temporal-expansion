@@ -22,7 +22,7 @@ jobs:
       - run: python -m experiments.disformal_dust
       - run: python -m experiments.yukawa
       - run: python -m experiments.optical_microwave
-  lattice-proof:
+  formal-proofs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -35,4 +35,6 @@ jobs:
           auto-config: false
           build: true
       - run: lake env leanchecker Lattice
+        working-directory: formalization
+      - run: lake env leanchecker Dust
         working-directory: formalization
