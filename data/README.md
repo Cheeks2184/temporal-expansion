@@ -144,3 +144,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Finite-cadence winding returns.** The [staggered-grid replay](../experiments/winding_cadence.py) uses synthetic lengths, launch times, anchors and smoothness priors. All inputs are generated locally.
 
 **BC214 observation times and light curve.** The [manifest](bc214-products.json) records the primary vector member, chart registration, sixteen plotted values and cap sizes, query and SHA-256 of the [target-window CSV](bc214-target-windows.csv). The UTC envelopes cover target records in nineteen K-band files for sixteen sessions. Only factual metadata and coordinates are included. [Primary paper](https://doi.org/10.1093/mnras/stw136) · [NRAO documentation](https://science.nrao.edu/facilities/vla/archive/scripted-access-to-the-nrao-archive)
+
+**Autonomous detector control.** The [spin and compact-pulse replay](../experiments/positive_click.py) uses synthetic probabilities and mean energies. No detector counts enter this calculation.

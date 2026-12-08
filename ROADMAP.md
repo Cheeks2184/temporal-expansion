@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** Replace the externally timed lattice swaps with an autonomous Hamiltonian bounded below, including its controller. Can a fixed distant detector have exactly zero click probability throughout an earlier interval and a positive probability later? Seek a quantitative bound under a total mean-energy budget and distinguish raw clicks from source-induced signalling. [Driven baseline](research/57-driven-front.md). For the [radio discrepancy](research/67-bc214-products.md), discriminating evidence would be a joint aperture remeasurement of BC214M/N or the authors’ numerical reductions with exposure weights.
+**Next bounded question.** On the 107 PTB E3/Sr comparisons, test whether replacing nonnegative exposures by their reported centers can materially alter an annual harmonic. Before using the ratios, count the documented time windows, derive a uniform-in-phase error bound using the first moment, and exhibit a compatible exposure approaching it. Assess the independent information on annual amplitude after drift and known apparatus changes. Compare only with documented noise and common systematics. [PTB deposit](https://doi.org/10.7795/720.20210126) · [Earlier point-date ambiguity](research/62-seasonal-contrasts.md).
+
+For the [radio discrepancy](research/67-bc214-products.md) a joint aperture remeasurement of BC214M/N or the authors' numerical reductions could resolve the November contrast. The [autonomous detector result](research/68-positive-click.md) leaves the optimal energy coefficient and local source-control dynamics open. Coordinating launches with both lengths might improve the winding-clock sampling guarantee.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

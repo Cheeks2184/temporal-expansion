@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**An autonomous detector before arrival.** A fixed detector with a later positive click probability has a nonzero earlier probability on every interval if the full Hamiltonian has a lower energy bound. Mean energy gives a quantitative floor. Two preparations can nevertheless give identical earlier counts and opposite later outcomes. [Energy bound and delayed contrast](research/68-positive-click.md)
+
 **Two published radio light curves disagree.** Five of sixteen B0218+357 flux ratios differ materially between the table and the plotted light curve. Even after averaging over archive scan windows, the plot admits a slower source than the table requires. Both trial delays still fit each point-date reduction. [Source comparison and finite-exposure test](research/67-bc214-products.md)
 
 **Finite sampling of light returns.** Even exact returns on a roughly uniform schedule can hide acceleration of order h^(4/5) for duration and h^(3/4) for frequency, where h is the spacing in log proper time. These are sharp worst-schedule rates in the anchored experiment. [Construction and calibration](research/66-winding-cadence.md)
