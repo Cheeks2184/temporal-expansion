@@ -214,3 +214,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Everpresent Λ.** Romain Simon's versioned reproduction archive supplies a discrete expansion history and an ensemble summary. The [manifest](everpresent-ensemble.json) distinguishes these numerical references from the project’s unselected draws and the DESI Collaboration’s measured distance vector.
 
 **Planck PR3 primary spectra.** The [three externally cached native archives](primary-planck.json) provide foreground-marginalized joint high-ℓ TTTEEE, Commander TT and SimAll EE. Only the version, checksums and project calculation are stored here.
+
+**Determinant tension.** The [apparatus and cosmology manifest](determinant-tension.json) transcribes the applied fields in two independent laboratories and the published flat ΛCDM central parameters. The stress settings and cosmological upper envelope are project choices. External fields, gaps and voltage are distinct from molecular effective fields, EDMs and polarizabilities. No joint likelihood is used. [Decision and field coverage](../research/142-one-tension.md)

@@ -10,6 +10,7 @@ From the repository root, use Python 3.12. These commands run offline with the s
 
 ```sh
 python3 -m unittest discover -s tests -v
+python3 -m experiments.determinant_tension
 python3 -m experiments.ptb_clock
 python3 -m experiments.annual_clocks
 python3 -m experiments.orbital_clock
