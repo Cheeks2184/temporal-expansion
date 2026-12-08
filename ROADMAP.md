@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does the non-sinusoidal solar potential retain measurable information in the eleven PTB E3/E2 campaigns after fitting an arbitrary annual sinusoid? Compare a geocentric ephemeris with the ideal orbit and distinguish a sinusoid from an arbitrary annual waveform.
+**Next bounded question.** What maximum rate of repeatable seasonal instrument variation is sufficient to hide the geocentric solar signal on these dates, including a free drift? Find a sharp calibration threshold and distinguish single-history absorption from two-history ambiguity.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

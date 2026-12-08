@@ -116,3 +116,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Restricted lattice readout.** The [synthetic controls](../experiments/hidden_channel.py) use exact integer hopping coefficients, an illustrative detector imbalance of 1/1000 and cell sizes 1, 2, 3 and 5. No photonic intensity data enter the calculation.
 
 **Joint path geometry.** The [three-window replay](../experiments/joint_paths.py) uses exact rational scale-factor endpoints, computes the rational discrepancy and verifies the limiting bin integrals numerically. The [figure](../research/joint-paths.png) uses synthetic endpoints.
+
+**PTB orbit sampling.** The [JPL range manifest](ptb-solar-ranges.json) retains the eleven original RG numbers in au, query settings, returned solution version, UTC conversion, full-response digest and data-use terms. Public-domain JPL planetary ephemerides are attributed to NASA/JPL Solar System Dynamics. The separate PTB release is CC BY 4.0.

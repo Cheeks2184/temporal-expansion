@@ -1,0 +1,111 @@
+{
+  "purpose": "Independent solar-distance reference at the 11 PTB optical campaign epochs.",
+  "retrieval_utc": "2026-12-08",
+  "request_parameters": {
+    "format": "text",
+    "COMMAND": "'399'",
+    "OBJ_DATA": "YES",
+    "MAKE_EPHEM": "YES",
+    "EPHEM_TYPE": "VECTORS",
+    "CENTER": "'500@10'",
+    "TIME_TYPE": "TDB",
+    "TLIST_TYPE": "JD",
+    "TLIST": "'2457527.500789180398' '2458036.500800721813' '2458169.500800754875' '2458206.500800759997' '2458240.500800757669' '2458267.500800752081' '2458373.500800723210' '2458865.500800745096' '2458878.500800749287' '2459052.500800735317' '2459081.500800727401'",
+    "OUT_UNITS": "'AU-D'",
+    "VEC_TABLE": "3",
+    "VEC_CORR": "'NONE'",
+    "VEC_DELTA_T": "YES",
+    "REF_SYSTEM": "'ICRF'",
+    "REF_PLANE": "'FRAME'",
+    "VEC_LABELS": "YES"
+  },
+  "time_conversion": {
+    "input": "PTB release integer MJD treated as UTC at 00:00 UTC each day; this sub-day convention is assumed because campaign tags are day-valued.",
+    "formula": "JD_UTC=MJD+2400000.5; JD_TT=JD_UTC+(TAI-UTC+32.184 s)/86400; JD_TDB=JD_TT+(0.001657 sin(g)+0.000022 sin(2g) s)/86400, g=(357.53+0.9856003*(JD_TT-2451545.0)) degrees.",
+    "leap_seconds": "TAI-UTC=36 s at 2016-05-19; 37 s from 2017-10-10 through 2020-08-20.",
+    "limitation": "Approximate TDB-TT periodic expression; PTB MJD tags specify no time within the UTC day. Horizons del_T values agree at shown precision."
+  },
+  "source_ptb": {
+    "manifest": "data/ptb-2021.json",
+    "id": "PTB-2021",
+    "doi": "https://doi.org/10.7795/720.20211028",
+    "release_archive": "https://oar.ptb.de/files/download/681c535c53218de84f08e868",
+    "archive_sha256": "3f38135ebfab1375391195c282aa1980a76657ba9125b59e6e1cb85695a400e6",
+    "member": "Data/E3_E2_frequency_ratio_measurement.txt",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "campaigns_source": "experiments.ptb_clock.campaigns() reads all rows after the ASCII header; the PTB archive digest is checked by that function."
+  },
+  "source_horizons": {
+    "endpoint": "https://ssd.jpl.nasa.gov/api/horizons.api",
+    "documentation": "https://ssd-api.jpl.nasa.gov/doc/horizons.html",
+    "response_api_version": "1.2",
+    "version_note": "Response reports API VERSION 1.2; the documentation page currently states API version 1.3 (2025 June).",
+    "ephemeris_solution": "DE441 (target and center identify source DE441 in response).",
+    "target": "Earth geocenter, ID 399.",
+    "origin": "Sun center, ID 10; CENTER=500@10.",
+    "observable": "VEC_TABLE=3 RG field; geometric vector range in AU with VEC_CORR=NONE, not a light-time-corrected range.",
+    "output_units": "AU-D (range AU, velocity AU/day).",
+    "reference_frame": "ICRF, REF_PLANE=FRAME.",
+    "data_use": "JPL Solar System Dynamics FAQ says site data are public domain, no permission needed, use does not imply NASA/Caltech/JPL endorsement, recommends citation with retrieval date/source URL, and says disclose modifications.",
+    "data_use_source": "https://ssd.jpl.nasa.gov/faq.html"
+  },
+  "response_artifact": {
+    "bytes": 10198,
+    "sha256": "4ce06bf1f41edbcab1c46b8ab7bf608097ff28b9bff64f86afee3c22959568e2",
+    "returned_epochs": 11,
+    "returned_ranges": 11,
+    "range_au_min": 0.9836669170038208,
+    "range_au_max": 1.01604846196206,
+    "note": "Digest of retrieved full response including query time. Requeries can differ in headers. Only the eleven range facts are redistributed."
+  },
+  "rows": [
+    [
+      57527,
+      "1.011721476560862E+00"
+    ],
+    [
+      58036,
+      "9.986158796360798E-01"
+    ],
+    [
+      58169,
+      "9.887286179213141E-01"
+    ],
+    [
+      58206,
+      "9.982600031138632E-01"
+    ],
+    [
+      58240,
+      "1.007673773752106E+00"
+    ],
+    [
+      58267,
+      "1.013438996307511E+00"
+    ],
+    [
+      58373,
+      "1.006600907442905E+00"
+    ],
+    [
+      58865,
+      "9.836669170038208E-01"
+    ],
+    [
+      58878,
+      "9.849463434158977E-01"
+    ],
+    [
+      59052,
+      "1.016048461962060E+00"
+    ],
+    [
+      59081,
+      "1.011886090353957E+00"
+    ]
+  ],
+  "columns": [
+    "PTB campaign MJD (assumed UTC midnight)",
+    "geometric geocentric range from Sun (AU), original RG digits"
+  ]
+}

@@ -228,3 +228,7 @@ Astra 6.2 high independently derived the interpolation necessity, reduced-denomi
 ## Joint path feasibility · 8 December 2026
 
 Astra 6.2 high checked all three pair thresholds and the signed separator, found the same sharp relative error and limiting means, and stressed that closure contact does not suffice for strict acceleration. The lead verified the smooth reconstruction, exact rational discrepancy and rendered illustration. Accept D24 for fixed windows. Endpoint covariance and source lag remain necessary for a physical application. Luna 6 xhigh separately replayed checkpoint 8cfc118 from a clean source archive: 65 tests, 48 offline experiments, all four Lean targets and kernel checks, and the pinned symbolic pressure certificate passed.
+
+## Solar ephemeris and seasonal clocks · 8 December 2026
+
+Astra 6.2 high independently derived the ideal-orbit harmonic leakage and reproduced the eleven-date fits by SVD. It challenged attribution against arbitrary smooth seasonal functions. Luna 6 xhigh retrieved the 11 geometric DE441 ranges and audited their time conversion, terms and response digest. Sol 6.2 high independently read the raw JPL response and original PTB archive, verified the geocentric statistics by QR, identified the sign-changing campaign and confirmed that the published optical table omits exposure weights. The lead replayed both templates. Accept C22 for the specified finite observations and independent-error benchmark.
