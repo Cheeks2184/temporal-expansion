@@ -186,3 +186,5 @@ Run `python -m experiments.timescape_bao` in the BAO fit environment for the ind
 The [primordial growth calculation](research/111-primordial-growth.md) requires the [pinned CLASS source and build instructions](data/class-growth.json). The unmodified vacuum control and both lapse gauges share the same linear power-spectrum integration.
 
 In the pinned CAMB environment, run the experiments.lrg1_resolution module for the one-bin [DESI growth sensitivity](research/112-lrg1-resolution.md).
+
+Use the same binary with experiments.early_transfer_weight for the [early scalar validity test](research/113-early-scalar-window.md). The [optional second patch and replay](data/class-growth.json) add the [finite matching surfaces](research/114-finite-epoch-matching.md).

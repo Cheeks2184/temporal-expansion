@@ -6,5 +6,10 @@
   "local_modification": "experiments/class-v3.3.4-lapse.patch",
   "reviewed_patch_sha256": "3f8904922b8a79d0693f120c98900399efaadccb7b66f2c501d3416b90bd1fce",
   "source_handling": "User retrieves the upstream source. This repository supplies a change set for the registered linear calculation, uses no collaboration growth data and redistributes no CLASS binary or full source archive.",
-  "replay": "Extract the verified source archive outside the repository. In the extracted directory run patch -p1 < /absolute/path/to/experiments/class-v3.3.4-lapse.patch and make -j4 class. From the project run python3 -m experiments.primordial_growth /absolute/path/to/class."
+  "replay": "Extract the verified source archive outside the repository. In the extracted directory run patch -p1 < /absolute/path/to/experiments/class-v3.3.4-lapse.patch and make -j4 class. From the project run python3 -m experiments.primordial_growth /absolute/path/to/class.",
+  "matching_extension": {
+    "after_initial_patch": "experiments/class-v3.3.4-matching.patch",
+    "sha256": "165df4fabb13f1d6b8bddcd0a641157e7c10f3b8046c9296419400c1c9ec85de",
+    "replay": "Apply this optional second patch in the same source directory with patch -p1. Rebuild class, then run python3 -m experiments.finite_matching /absolute/path/to/class."
+  }
 }

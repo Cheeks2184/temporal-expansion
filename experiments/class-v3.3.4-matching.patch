@@ -1,0 +1,119 @@
+--- a/include/background.h
++++ b/include/background.h
+@@ -107,6 +107,8 @@
+                     perturbation structure, but we leave it here in such way to have all fld parameters grouped. */
+   double c_gamma_over_c_fld; /**< ppf parameter defined in eq. (16) of 0808.3125 [astro-ph] */
+   enum equation_of_state fluid_equation_of_state; /**< parametrisation scheme for fluid equation of state */
++  double lapse_match_a, lapse_match_I, lapse_match_J;
++  int lapse_response_only;
+   double lapse_y0, lapse_kappa; /**< logistic lapse history */
+   double w0_fld;   /**< \f$ w0_{DE} \f$: current fluid equation of state parameter */
+   double wa_fld;   /**< \f$ wa_{DE} \f$: fluid equation of state parameter derivative */
+--- a/source/input.c
++++ b/source/input.c
+@@ -3295,6 +3295,14 @@
+         pba->fluid_equation_of_state = logistic_lapse;
+         pba->lapse_y0 = 0.61795352;
+         pba->lapse_kappa = 6.;
++        pba->lapse_match_a = 0.;
++        pba->lapse_match_I = 0.;
++        pba->lapse_match_J = 0.;
++        pba->lapse_response_only = 0;
++        class_read_double("lapse_match_a",pba->lapse_match_a);
++        class_read_double("lapse_match_I",pba->lapse_match_I);
++        class_read_double("lapse_match_J",pba->lapse_match_J);
++        class_read_int("lapse_response_only",pba->lapse_response_only);
+         class_read_double("lapse_y0",pba->lapse_y0);
+         class_read_double("lapse_kappa",pba->lapse_kappa);
+         class_test(pba->use_ppf || pba->lapse_y0 <= 0. || pba->lapse_y0 >= 1. ||
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -3173,6 +3173,20 @@
+     }
+   }
+ 
++  /* An optional second Cauchy surface for the registered scalar matching
++     experiment. Start a fresh evolver there and retain the current hierarchy. */
++  double match_tau = -1.;
++  bool matched = false;
++  if (pba->has_fld && pba->fluid_equation_of_state == logistic_lapse &&
++      pba->lapse_match_a > 0.) {
++    class_test(ppt->gauge != synchronous || index_md != ppt->index_md_scalars,
++               ppt->error_message,"The matching experiment uses CDM-comoving scalar modes.");
++    class_call(background_tau_of_z(pba,1./pba->lapse_match_a-1.,&match_tau),
++               pba->error_message,ppt->error_message);
++    class_test(match_tau <= interval_limit[0] || match_tau >= interval_limit[interval_number],
++               ppt->error_message,"Matching epoch is outside the evolution interval for k=%g",k);
++  }
++
+   /** - loop over intervals over which approximation scheme is uniform. For each interval: */
+ 
+   for (index_interval=0; index_interval<interval_number; index_interval++) {
+@@ -3224,26 +3238,47 @@
+       generic_evolver = evolver_ndf15;
+     }
+ 
+-    class_call(generic_evolver(perturbations_derivs,
+-                               interval_limit[index_interval],
+-                               interval_limit[index_interval+1],
+-                               ppw->pv->y,
+-                               ppw->pv->used_in_sources,
+-                               ppw->pv->pt_size,
+-                               &ppaw,
+-                               ppr->tol_perturbations_integration,
+-                               ppr->smallest_allowed_variation,
+-                               perturbations_timescale,
+-                               ppr->perturbations_integration_stepsize,
+-                               ppt->tau_sampling,
+-                               tau_actual_size,
+-                               perturbations_sources,
+-                               perhaps_print_variables,
+-                               ppt->error_message),
+-               ppt->error_message,
+-               ppt->error_message);
+-
+-  }
++    double left = interval_limit[index_interval], right = interval_limit[index_interval+1];
++    bool split = match_tau >= left && match_tau < right;
++    for (int part=0; part<(split ? 2 : 1); ++part) {
++      double from = part==1 ? match_tau : left;
++      double to = split && part==0 ? match_tau : right;
++      if (part==1) {
++        class_call(background_at_tau(pba,match_tau,normal_info,inter_normal,
++                                     &ppw->last_index_back,ppw->pvecback),
++                   pba->error_message,ppt->error_message);
++        double Hconf = ppw->pvecback[pba->index_bg_a]*ppw->pvecback[pba->index_bg_H];
++        if (pba->lapse_response_only)
++          memset(ppw->pv->y,0,ppw->pv->pt_size*sizeof(double));
++        ppw->pv->y[ppw->pv->index_pt_delta_fld] += pba->lapse_match_I-3.*pba->lapse_match_J;
++        ppw->pv->y[ppw->pv->index_pt_theta_fld] += k*k/Hconf*pba->lapse_match_J;
++        matched = true;
++      }
++      if (from == to) continue;
++      class_call(generic_evolver(perturbations_derivs,
++                                 from,
++                                 to,
++                                 ppw->pv->y,
++                                 ppw->pv->used_in_sources,
++                                 ppw->pv->pt_size,
++                                 &ppaw,
++                                 ppr->tol_perturbations_integration,
++                                 ppr->smallest_allowed_variation,
++                                 perturbations_timescale,
++                                 ppr->perturbations_integration_stepsize,
++                                 ppt->tau_sampling,
++                                 tau_actual_size,
++                                 perturbations_sources,
++                                 perhaps_print_variables,
++                                 ppt->error_message),
++                 ppt->error_message,
++                 ppt->error_message);
++    }
++
++
++  }
++
++  class_test(match_tau > 0. && !matched,ppt->error_message,"Matching epoch was skipped");
+ 
+   /** - if perturbations were printed in a file, close the file */
+ 
