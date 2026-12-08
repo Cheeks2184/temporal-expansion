@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** What part of the difference between the two Boulder optical-clock campaigns can be tested against one common change in the fine-structure constant? Use two independent log ratios, publish their signed sensitivity projection before computing it, and treat the third as a closure check only with compatible coverage. Audit the 2026 version of record, dated observations, clock replacements, redshift and covariance. A free offset per clock per campaign or unmatched exposure may erase attribution even when the alpha-only hypothesis with fixed calibrations is testable. [First campaign](https://doi.org/10.1038/s41586-021-03253-4) · [Second campaign](https://doi.org/10.1103/g865-9mk1)
+**Next bounded question.** Does acceleration at one instant in the pressureful disformal model persist into its connected regular past? Test the sign on the zero-acceleration surface for all allowed sound slopes. A regular reverse crossing invalidates the dust transfer. In parallel, compare independently realized Al/Sr and Yb/Sr ratios with each Boulder epoch, retaining their acquisition times and systematic budgets. [Boulder projection](research/26-boulder-ratios.md)
 
 The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. A finite-bandwidth measurement still needs a common observation window with demonstrable overlap, phase unwrapping and sufficiently small dispersion bias.
 

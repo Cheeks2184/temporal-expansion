@@ -14,3 +14,5 @@ The entries distinguish an established tool from a proposed physical mechanism. 
 | Can space and a further field evolve together? | [Gasperini & Veneziano, pre-big-bang string cosmology](https://arxiv.org/abs/hep-th/9211021) | Scale-factor duality relates branches involving a dilaton. This motivates studying field-dependent standards. The duality supplies additional dynamics and assumptions beyond the homogeneous lapse. No string cosmology fit has been attempted here. |
 
 See the [observational catalog](../data/README.md) for what the measurements constrain and which inputs are reused.
+
+**Boulder ratio reproducibility.** BACON directly compared three optical species in two campaigns, with rebuilt Al and Sr clocks in the later experiment. The published correlations permit a signed two-coordinate test under fixed calibration. [Nature record](https://doi.org/10.1038/s41586-021-03253-4) · [PRL record](https://doi.org/10.1103/g865-9mk1) · [Versioned joint posterior](https://arxiv.org/html/2512.21428v2) · [Project transfer](../research/26-boulder-ratios.md)

@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Boulder optical clocks.** The Al/Yb and Yb/Sr ratios both fell between the 2017–18 and 2025 campaigns. A single alpha change predicts opposite signs. The residual is at least 12.16 standard uncertainties for the reported error budgets and unrestricted cross-campaign correlation. Rebuilt instruments and unequal exposure leave the cause open. [Signed projection](research/26-boulder-ratios.md)
+
 **Moving lattice clock.** Wave pairs with identical rest beats and a shared continuum speed tick at different rates when their packets move together on a finite lattice. The higher-frequency pair ticks more slowly on the branch connected to zero momentum. A local phase readout and a bandwidth calibration enter the comparison. [Exact ordering](research/25-lattice-beat-clock.md)
 
 **Calibrated circumference.** A stable single barotropic fluid in flat GR cannot reproduce both the duration and circumference of a coasting light return. For a redshift factor of two and the coasting duration, the sharp minimum circumference exceeds coasting by 0.44%. Canonical scalar histories can match both measurements exactly while having opposite emission acceleration. [Sharp band and scalar control](research/24-calibrated-circumference.md)

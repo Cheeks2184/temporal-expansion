@@ -1,0 +1,25 @@
+{
+  "kind": "Collaboration ratio estimates and absolute standard uncertainties in the final printed digits. Frequencies and ratios are positive, the ratios dimensionless.",
+  "early": {
+    "dates": "November 2017 through June 2018",
+    "Al/Yb": ["2.162887127516663703", "0.000000000000000013"],
+    "Yb/Sr": ["1.2075070393433378482", "0.0000000000000000082"],
+    "Al/Sr": ["2.611701431781463025", "0.000000000000000021"],
+    "rho_AY_YS": -0.207
+  },
+  "late": {
+    "dates": "16 January through 21 March 2025",
+    "Al/Yb": ["2.1628871275166636674", "0.0000000000000000070"],
+    "Yb/Sr": ["1.2075070393433377230", "0.0000000000000000037"],
+    "Al/Sr": ["2.6117014317814627101", "0.0000000000000000058"],
+    "rho_AY_YS": -0.74
+  },
+  "alpha_sensitivity": {"Al": 0.008, "Yb": 0.31, "Sr": 0.06},
+  "sources": [
+    ["Nature 591, 566 and Methods", "https://tf.nist.gov/general/pdf/3104.pdf", "bbc1d6724dff74fd32b8b2741e41fb462fc152bdc09f9ed0ad799092a41f5929"],
+    ["CCTF 2021 measurement inputs q102-q104", "https://webtai.bipm.org/ftp/pub/tai/publication/wgfs/MeasurInput_2021", "2bae390387693a7c5441ca167356c8b87e7f7469da4c45bdb165902bcb579adb"],
+    ["CCTF 2021 input correlation q102,q104", "https://webtai.bipm.org/ftp/pub/tai/publication/wgfs/CorrelInput_2021", "53fe1587ed8e2dc0aeaef76f88949eb84e0baf5eb79901bfea1044565b49ba44"],
+    ["Author v2 Eq. 1 and Supplementary Figure 1, associated with PRL 137, 033201 (check DOI for version of record)", "https://arxiv.org/pdf/2512.21428v2", "21975e22251e2f5218a1a3158933213d92c5322989b6a5ed236f12cab74773d8"]
+  ],
+  "rights": "Selected numerical facts transcribed. The publisher or author documents and BIPM files are not redistributed. The author manuscript uses the arXiv non-exclusive distribution license; no separate raw-data reuse grant assumed."
+}
