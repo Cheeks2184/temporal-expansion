@@ -41,6 +41,7 @@ python3 -m experiments.local_current
 python3 -m experiments.local_tail
 python3 -m experiments.marginal_continuation
 python3 -m experiments.continuation
+python3 -m experiments.exponential_receiver
 python3 -m experiments.spectral_cutoff
 python3 -m experiments.heralded_gate
 python3 -m experiments.front_leakage

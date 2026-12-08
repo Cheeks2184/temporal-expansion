@@ -176,3 +176,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Local marginal-tail receiver.** The [spatial integral bounds](../experiments/local_tail.py) use a synthetic coherent pulse and a fixed triangular smear. No photon counts are inputs.
 
 **Calcium thermal comparisons.** The [manifest and graphical coordinates](calcium-thermal.json) pin both author manuscripts, signed clock budgets, the shared cold reference and all 39 graphical bars. The two clock differences have opposite sign conventions.
+
+**Exponential-budget receiver.** The [rectangle-edge quadrature](../experiments/exponential_receiver.py) uses specified synthetic times and precision. A finite sampled frequency maximum checks the estimated decay. The uniform bound follows from the proof.
