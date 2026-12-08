@@ -13,6 +13,7 @@ python3 -m unittest discover -s tests -v
 python3 -m experiments.ptb_clock
 python3 -m experiments.clock_transfer
 python3 -m experiments.boulder_ratios
+python3 -m experiments.external_clock_ratios
 python3 -m experiments.propagation
 python3 -m experiments.optical_microwave
 python3 -m experiments.molecular_clock

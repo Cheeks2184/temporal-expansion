@@ -2,7 +2,7 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
-**Boulder optical clocks.** The Al/Yb and Yb/Sr ratios both fell between the 2017–18 and 2025 campaigns. A single alpha change predicts opposite signs. The residual is at least 12.16 standard uncertainties for the reported error budgets and unrestricted cross-campaign correlation. Rebuilt instruments and unequal exposure leave the cause open. [Signed projection](research/26-boulder-ratios.md)
+**Boulder optical clocks.** The Al/Yb and Yb/Sr ratios both fell between the 2017–18 and 2025 campaigns. A single alpha change predicts opposite signs. The residual is at least 12.16 standard uncertainties for the reported error budgets and unrestricted cross-campaign correlation. Rebuilt instruments and unequal exposure leave the cause open. [Signed projection](research/26-boulder-ratios.md) Separate German Al/Sr and Chinese Yb/Sr measurements differ from the later Boulder ratios by 1.15 and 1.39 combined standard uncertainties under independent errors. [External comparisons](research/28-external-clock-ratios.md)
 
 **Moving lattice clock.** Wave pairs with identical rest beats and a shared continuum speed tick at different rates when their packets move together on a finite lattice. The higher-frequency pair ticks more slowly on the branch connected to zero momentum. A local phase readout and a bandwidth calibration enter the comparison. [Exact ordering](research/25-lattice-beat-clock.md)
 

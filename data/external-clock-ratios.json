@@ -1,0 +1,20 @@
+{
+  "Al/Sr": {
+    "ratio": ["2.611701431781462668","0.000000000000000036"],
+    "laboratory": "PTB",
+    "coverage": "Four dates on Fig. 3a, 2025-03-31 through 2025-04-03",
+    "reference": "https://arxiv.org/pdf/2606.23151v2",
+    "source": "Dawel et al., equation 2",
+    "sha256": "611864f605a71abf9864d57bfbd4d1ea0eb36541ce5db61bd912b47d650736b0",
+    "license": "CC BY 4.0"
+  },
+  "Yb/Sr": {
+    "ratio": ["1.2075070393433377168","0.0000000000000000025"],
+    "laboratory": "Wuhan and Shanghai",
+    "coverage": "16 segments spanning 58 days, June-August 2026",
+    "reference": "https://arxiv.org/pdf/2610.34250v2",
+    "source": "Hou et al., equation 1 of the revised paper",
+    "sha256": "ce38ede44f627edd77a6f09b015a7fa82aa2cd137390c80ce8f5bec71a076ed7",
+    "license": "arXiv non-exclusive distribution license. Only selected numerical facts transcribed."
+  }
+}

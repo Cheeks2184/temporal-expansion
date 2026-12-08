@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does acceleration at one instant in the pressureful disformal model persist into its connected regular past? Test the sign on the zero-acceleration surface for all allowed sound slopes. A regular reverse crossing invalidates the dust transfer. In parallel, compare independently realized Al/Sr and Yb/Sr ratios with each Boulder epoch, retaining their acquisition times and systematic budgets. [Boulder projection](research/26-boulder-ratios.md)
+**Next bounded question.** Does acceleration at one instant in the pressureful disformal model persist into its connected regular past? Test the sign on the zero-acceleration surface for all allowed sound slopes. A regular reverse crossing invalidates the dust transfer. [Independent Al/Sr and Yb/Sr comparisons](research/28-external-clock-ratios.md) favor the later values. A dated same-species comparison or new absolute offset calibration could localize the change. [Boulder projection](research/26-boulder-ratios.md)
 
 The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. A finite-bandwidth measurement still needs a common observation window with demonstrable overlap, phase unwrapping and sufficiently small dispersion bias.
 

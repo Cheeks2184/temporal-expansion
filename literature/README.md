@@ -16,3 +16,5 @@ The entries distinguish an established tool from a proposed physical mechanism. 
 See the [observational catalog](../data/README.md) for what the measurements constrain and which inputs are reused.
 
 **Boulder ratio reproducibility.** BACON directly compared three optical species in two campaigns, with rebuilt Al and Sr clocks in the later experiment. The published correlations permit a signed two-coordinate test under fixed calibration. [Nature record](https://doi.org/10.1038/s41586-021-03253-4) · [PRL record](https://doi.org/10.1103/g865-9mk1) · [Versioned joint posterior](https://arxiv.org/html/2512.21428v2) · [Project transfer](../research/26-boulder-ratios.md)
+
+**Independent optical ratios.** Dawel et al. measured Al/Sr with PTB standards, and Hou et al. measured Yb/Sr between two Chinese laboratories. Both are versioned author manuscripts. [PTB](https://arxiv.org/abs/2606.23151v2) · [Wuhan–Shanghai revised full text](https://arxiv.org/pdf/2610.34250v2)
