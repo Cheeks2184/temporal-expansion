@@ -116,3 +116,5 @@ The [redshift-only return design](../research/80-coordinated-frequency.md) uses 
 The [marginal energy calculation](../research/81-marginal-continuation.md) compares direct spectral truncation with the Bang-degree Remez estimate for the derivative sequence. [Nazarov, Sodin and Volberg, Theorem B](https://arxiv.org/abs/math/0208233v2)
 
 The [local energy-tail comparison](../research/82-local-energy-tail.md) uses the [chiral current construction](https://doi.org/10.1007/s00220-021-04249-x) and [Knight’s operational localization criterion](https://doi.org/10.1063/1.1703731).
+
+**Calcium thermal scale.** Independent thermometry and the RF cancellation probe the same transition under different controls. The second warm-clock experiment reuses the cold reference. [RF null](https://doi.org/10.1103/PhysRevA.99.011401) · [First thermal comparison](https://doi.org/10.1103/PhysRevApplied.17.034041) · [Transportable clock](https://doi.org/10.1103/PhysRevApplied.19.064004)

@@ -350,3 +350,7 @@ Astra 6.2 high independently checked the half-line statement, representation ass
 Astra 6.2 high supplied the stronger fixed-source energy-floor challenge to B22. The lead independently checked weak convergence using all translates of the fixed smear, the uniform high-frequency bound from the compound Poisson total, and the finite-band compactness argument. Accept B23 for the specified coherent symbol pair. The source floor measures sign-dependent displacement energy and the result gives no measured lower contrast.
 
 The lead replayed d2d3a47 in a fresh archive. All 78 documented offline experiments, 65 tests, four Lean proof kernels and 622 local Markdown links passed. The two fixed-source arguments are written proofs; the Lean verification covers the existing four formal modules.
+
+## Calcium radiation calibration · 8 December 2026
+
+Astra 6.2 high independently checked the sign, the height ambiguity, shared cold surface temperatures, common kinetic correction and rank. Sol 6.2 high traced the later cryogenic reference, distinguished the transportable clock’s independently measured difference from its RF-based warm shift and flagged the 12.4 mHz prose conversion. The lead checked the two pinned PDFs and recovered all 39 graphical bars. Accept C31 conditional on the stated nuisance calibrations. Luna 6 xhigh verified baseline c8e0dbe in a temporary clean clone with 78 standard experiments, 65 tests, four Lean checkers and the offline pressure certificate.

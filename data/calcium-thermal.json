@@ -1,0 +1,284 @@
+{
+  "papers": [
+    {
+      "source": "https://arxiv.org/pdf/2103.08913v1",
+      "doi": "10.1103/PhysRevApplied.17.034041",
+      "bytes": 551837,
+      "sha256": "60f8774262dcd7c2499b51b01dbd84e2125e72b6018ec8e165290865d88bdd58"
+    },
+    {
+      "source": "https://arxiv.org/pdf/2303.07566v1",
+      "doi": "10.1103/PhysRevApplied.19.064004",
+      "bytes": 854993,
+      "sha256": "8bb8e24efbe02569c2596d942c7e31559e9fd6092b0d6a1fa828a3708bf53b06"
+    },
+    {
+      "source": "https://doi.org/10.1103/PhysRevA.99.011401",
+      "quantity": "2019 RF null, static inference and 300 K prediction; publisher abstract."
+    }
+  ],
+  "license": "Both arXiv manuscripts carry the nonexclusive distribution license. Only numerical facts and project-extracted coordinates are retained. No license for raw clock records identified.",
+  "clock_THz": 411.042129776,
+  "rf_null_MHz": [
+    24.801,
+    0.002
+  ],
+  "rf_polarizability_1e-40": [
+    -7.2677,
+    0.0021
+  ],
+  "reference_300K_Hz": [
+    0.37913,
+    0.00012
+  ],
+  "huang": {
+    "cold_minus_warm_mHz": [
+      -336,
+      9
+    ],
+    "height_mHz": [
+      7,
+      0.5
+    ],
+    "stat_fractional_1e-18": 7,
+    "thermal_polarizability_1e-40": [
+      -7.29,
+      0.19
+    ],
+    "warm_temperature_K": [
+      293,
+      1.5
+    ],
+    "cold_temperature_K": [
+      82,
+      5
+    ],
+    "view_percent": [
+      33.64,
+      5.45,
+      14.19,
+      46.63,
+      0.09
+    ],
+    "cold_field_budget_components_1e-18": [
+      0.43,
+      0.07,
+      0.18,
+      0.59,
+      1.46
+    ],
+    "aperture_rise_mHz": [
+      0.3,
+      1.5
+    ],
+    "bbr_cold_warm_1e-18": [
+      7.3,
+      839
+    ],
+    "secular_cold_warm_1e-18": [
+      -3.1,
+      -2.5
+    ]
+  },
+  "zeng": {
+    "warm_minus_cold_mHz": [
+      329.9,
+      2.0
+    ],
+    "predicted_mHz": [
+      331.7,
+      2.3
+    ],
+    "warm_temperature_K": [
+      293.31,
+      0.4
+    ],
+    "bbr_warm_cold_1e-18": [
+      842.8,
+      7.3
+    ],
+    "secular_warm_cold_1e-18": [
+      -4.1,
+      -3.1
+    ],
+    "gravity_1e-18": [
+      -27.5,
+      1.0
+    ]
+  },
+  "figure2": {
+    "method": "Poppler 24.02.0 pdftocairo -f 7 -l 7 -svg, Huang v1. Group horizontal 3.75-stroke path caps of length 50 to 52 in path units by rounded abscissa. Retain upper and lower cap ordinates sorted by measurement number. Left-axis ticks calibrated at -1.05 and -0.60 in units of 1e-15. The filled black mean rectangle is in page units. Its ordinate maps to path units by y_page = intercept + slope * y_path.",
+    "y_ticks": [
+      754.617562,
+      3265.371571
+    ],
+    "tick_fractional_1e-15": [
+      -1.05,
+      -0.6
+    ],
+    "mean_rect_page_y": [
+      462.808594,
+      464.378906
+    ],
+    "y_intercept": 585.369568,
+    "y_slope": -0.0589838,
+    "caps": [
+      [
+        1566.347671,
+        2549.80138
+      ],
+      [
+        1588.79823,
+        2535.496599
+      ],
+      [
+        2144.697923,
+        3069.607991
+      ],
+      [
+        1902.377578,
+        2801.790698
+      ],
+      [
+        1838.602095,
+        2541.52315
+      ],
+      [
+        1999.133529,
+        2681.060993
+      ],
+      [
+        1487.538922,
+        2157.413284
+      ],
+      [
+        912.897317,
+        1582.043195
+      ],
+      [
+        1972.113386,
+        2636.755907
+      ],
+      [
+        1793.568524,
+        2453.707688
+      ],
+      [
+        1334.491008,
+        1993.106977
+      ],
+      [
+        1455.286939,
+        2107.147872
+      ],
+      [
+        1815.356826,
+        2419.998736
+      ],
+      [
+        1417.008404,
+        1909.861098
+      ],
+      [
+        1997.610335,
+        2468.740953
+      ],
+      [
+        2180.658554,
+        2638.279101
+      ],
+      [
+        1734.362624,
+        2188.208299
+      ],
+      [
+        1826.615218,
+        2276.68602
+      ],
+      [
+        1420.783277,
+        1865.622237
+      ],
+      [
+        1859.595686,
+        2303.706162
+      ],
+      [
+        1789.065167,
+        2230.923965
+      ],
+      [
+        1840.853774,
+        2281.917861
+      ],
+      [
+        1683.368728,
+        2123.638106
+      ],
+      [
+        2088.40596,
+        2528.013079
+      ],
+      [
+        1975.159775,
+        2413.972184
+      ],
+      [
+        2006.617049,
+        2443.97249
+      ],
+      [
+        1703.567609,
+        2139.399856
+      ],
+      [
+        1801.846754,
+        2237.679001
+      ],
+      [
+        2344.96486,
+        2780.797107
+      ],
+      [
+        1580.586226,
+        2016.418473
+      ],
+      [
+        1861.11888,
+        2295.494158
+      ],
+      [
+        1980.391616,
+        2412.44899
+      ],
+      [
+        1785.35652,
+        2217.413894
+      ],
+      [
+        1609.063337,
+        2039.663742
+      ],
+      [
+        2032.908707,
+        2462.714402
+      ],
+      [
+        1781.581648,
+        2210.658859
+      ],
+      [
+        1615.818373,
+        2042.643905
+      ],
+      [
+        1849.860488,
+        2274.434342
+      ],
+      [
+        2545.298023,
+        2963.116842
+      ]
+    ]
+  }
+}
