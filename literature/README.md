@@ -28,3 +28,5 @@ See the [observational catalog](../data/README.md) for what the measurements con
 **Tidal clock response.** The absolute-ratio paper gives 16 summer slopes. The later combined-tide and lunar fits reuse summer observations and extend the epoch range. [Summer v2](https://arxiv.org/pdf/2610.34250v2) · [Longer record v2](https://arxiv.org/pdf/2611.14293v2) · [European network](https://arxiv.org/abs/2610.39635v1)
 
 **Shear threshold.** The general momentum chart complements the published principal-axis curvature tests with a constructive local extension above the disformal fluid threshold. [Prior Bianchi I criteria](https://arxiv.org/abs/2105.05642v2) · [Project proof](../research/32-shear-threshold.md)
+
+**European tides.** [Stahl et al.](https://arxiv.org/html/2610.39635v1) report same-species remote and mixed-species local comparisons. [Pizzocaro et al.](https://doi.org/10.5281/zenodo.16539534) release the overlapping March 2023 ratios and validity flags.

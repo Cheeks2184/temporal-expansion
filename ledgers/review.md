@@ -144,3 +144,7 @@ Astra 6.2, high independently replayed Table V, identified the large residual su
 ## Sharp shear threshold · 8 December 2026
 
 Astra 6.2, high independently verified the general null-ray chart and the angular cancellation from momentum homogeneity. It required an injective collar, distinguished the analytic threshold continuation from a de Sitter join, and used the affine Ricci difference quotient to obstruct a third continuous metric derivative above threshold. The lead verified the threshold expansions and tested an oblique mixed metric coefficient by quadrature. Accept D15 within the zero-charge constant-w branch. No claim of a smooth matter-source continuation or of global geodesic completeness.
+
+## European tides and sampling · 8 December 2026
+
+Astra 6.2 high independently challenged the species determinant and found the incorrect site, species and epoch of the proposed control. Corrected the geometry and retained the dependence on filter gain. Luna 6 xhigh (priority requested) inspected the paper archive, dataset catalogs and Zenodo release. The 2025 raw control remains unlocated. Sol 6.2 high independently obtained the principal angles (28.5776°, 28.9187°), checked the six ZIP member CRCs and flagged incorrect flooring of rounded MJD tags. The lead regenerated the mask from hashed members and compared the resulting information with complete coverage. Accept C18 in those scopes. Full ZIP checksum is publisher-reported.

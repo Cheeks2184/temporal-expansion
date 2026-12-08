@@ -1,8 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does a separate same-species Sr/Sr tidal comparison reproduce the unit response, and can it identify a species parameter when paired with the Chinese mixed-species result? Select the primary same-species European fit and contemporaneous local null before replaying their outputs. Audit the shared PTB clock, S2 environmental confounders, Kalman-filter prior and sampling coverage. Compare amplitudes only with their source-specific station templates. [European primary paper](https://arxiv.org/abs/2610.39635v1) · [Chinese waveform and rank](research/31-tidal-clock-response.md)
+**Next bounded question.** Does finite conserved charge change the sharp shear threshold on either regular rolling orientation? Test other algebraic roots and the first nonzero curvature term.
 
-The [tidal waveform test](research/31-tidal-clock-response.md) calls for an independently calibrated same-species baseline. The [European network](https://arxiv.org/abs/2610.39635v1) supplies a candidate. Check the selected response, common PTB clock, null geometry and time overlap before comparing to Wuhan–Shanghai.
+The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. Check the sign and applied tide corrections in the released NPL/PTB ratio before fitting a physical amplitude.
 
 The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. Finite charge and a high-density equation of state approaching the threshold with logarithmic corrections remain open.
 

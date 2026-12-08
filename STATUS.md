@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**European tide comparison.** NPL–PTB Sr/Sr gave 1.12 ± 0.24 times its modeled tide. The Turin local control used Yb/Sr in a separate campaign. Released NPL/PTB timestamps retain 22.9–23.4% of lunar semidiurnal information after fitting a solar sinusoid in the stated noise model. [Sampling and species transfer](research/33-european-tide.md)
+
 **Terrestrial tides and optical clocks.** The 16 Wuhan–Shanghai summer segments give 0.881 ± 0.152 times the modeled differential tide under independent segment errors. A separate reading of 814 plotted windows gives 0.878. Species-dependent coupling requires the two station waveforms and their projections. [Waveform and rank test](research/31-tidal-clock-response.md)
 
 **Boulder optical clocks.** The Al/Yb and Yb/Sr ratios both fell between the 2017–18 and 2025 campaigns. A single alpha change predicts opposite signs. The residual is at least 12.16 standard uncertainties for the reported error budgets and unrestricted cross-campaign correlation. Rebuilt instruments and unequal exposure leave the cause open. [Signed projection](research/26-boulder-ratios.md) Separate German Al/Sr and Chinese Yb/Sr measurements differ from the later Boulder ratios by 1.15 and 1.39 combined standard uncertainties under independent errors. [External comparisons](research/28-external-clock-ratios.md)

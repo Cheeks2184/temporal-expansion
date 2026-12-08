@@ -1,0 +1,38 @@
+{
+  "source": "Pizzocaro et al., Dataset for International Optical Clock Comparison Using the European Optical Fiber Network, v1",
+  "doi": "https://doi.org/10.5281/zenodo.16539534",
+  "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/",
+  "archive_bytes": 87204378,
+  "archive_md5_from_publisher": "d72833aa30a5f43f500ca111329bf412",
+  "derivative": "Validity only. One byte per UTC second from MJD 60018 inclusive for seven days, zlib compressed. No ratio values.",
+  "mask_sha256": "e5add6e55219f1c5172a4aea712512553025f8ad3ef58dc3170a236c54ee9005",
+  "members_sha256": {
+    "NPL_Sr1-PTB_Sr3_CombKnoten/2023-03-15_NPL_Sr1-PTB_Sr3_CombKnoten.dat": "7ba954302c408fcf2706de5ac4cd3319c28882dbcd9b1f7cce90d3820c66d3f9",
+    "NPL_Sr1-PTB_Sr3_CombKnoten/2023-03-16_NPL_Sr1-PTB_Sr3_CombKnoten.dat": "feafdb1ba7c2035be0de3dfdbe9ce8558949f17d0e7600dc16dd5f16ef3206ca",
+    "NPL_Sr1-PTB_Sr3_CombKnoten/2023-03-18_NPL_Sr1-PTB_Sr3_CombKnoten.dat": "9349ab9af5bc374e70f66b6520f3cf0c7d75ea1baebe8ef48bb7dee2f108552d",
+    "NPL_Sr1-PTB_Sr3_CombKnoten/2023-03-19_NPL_Sr1-PTB_Sr3_CombKnoten.dat": "071ff75a0a20196d762663499255316a1d9f9c8b5e918747f0f2ca16dd450e57",
+    "NPL_Sr1-PTB_Sr3_CombKnoten/2023-03-20_NPL_Sr1-PTB_Sr3_CombKnoten.dat": "a5fdbf544470d65f4b39014a084379e253bcddc9b70c8754a28f294748f66f0c",
+    "NPL_Sr1-PTB_Sr3_CombKnoten/2023-03-21_NPL_Sr1-PTB_Sr3_CombKnoten.dat": "53b496a3790820841ec3292a9ed6d8597e7368f5459acb7e97b28d720bd280f7"
+  },
+  "amplitude_source": "https://arxiv.org/pdf/2610.39635v1",
+  "pdf_sha256": "6e2a3aef4285a8afb63b7af23062ea7ea89c650d40311e8aa3c44235ca867b04",
+  "paper_license": "arXiv non-exclusive distribution license. Only numerical facts transcribed.",
+  "printed_amplitudes": {
+    "NPL_Sr1_PTB_Sr3_2023_I": [
+      1.12,
+      0.24
+    ],
+    "INRiM_Sr4_PTB_Sr3_2025": [
+      1.42,
+      0.35
+    ],
+    "local_INRiM_template": [
+      0.41,
+      0.27
+    ],
+    "same_local_NPL_template": [
+      0.28,
+      0.4
+    ]
+  }
+}

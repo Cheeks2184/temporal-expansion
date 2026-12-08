@@ -15,6 +15,7 @@ python3 -m experiments.clock_transfer
 python3 -m experiments.boulder_ratios
 python3 -m experiments.external_clock_ratios
 python3 -m experiments.tidal_response
+python3 -m experiments.european_tide
 python3 -m experiments.propagation
 python3 -m experiments.optical_microwave
 python3 -m experiments.molecular_clock
@@ -82,3 +83,5 @@ The [circumference band](research/24-calibrated-circumference.md) can be plotted
 The pressureful acceleration history has an additional exact coefficient replay. Run `uv run --no-project --with sympy==1.14.0 python -m experiments.pressure_certificate`. Once cached, adding `--offline` runs it without network access. [Derivation and chart](research/27-pressure-history.md)
 
 For the optional optical tide figure check, take `figs/figS2_fit_grid_page1.pdf` and `figs/figS2_fit_grid_page2.pdf` from the [Hou v2 source archive](https://arxiv.org/src/2610.34250v2). Run `python3 -m experiments.tidal_figure PAGE1.pdf PAGE2.pdf` with Poppler 24.02.0. The script checks both hashes before reading the plotted windows.
+
+The [European sampling test](research/33-european-tide.md) runs offline. Supply `--verify-zip PATH` to rederive the mask from the Pizzocaro ZIP.
