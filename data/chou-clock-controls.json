@@ -1,0 +1,120 @@
+{
+  "paper": "Chou, Hume, Rosenband, Wineland, Optical Clocks and Relativity, Science 329 (2010)",
+  "doi": "10.1126/science.1192720",
+  "source": "https://tf.nist.gov/general/pdf/2447.pdf",
+  "source_sha256": "e687c386989c820f171aca25fe0f55165c19506a144609efe83f4f16178d5d7b",
+  "jpeg_sha256": "dc4c4c9e1a35e21513eb2b1ea1639f8374ba31252d08a70eb8109254981fad56",
+  "license": "Article marks the U.S. government contribution as not subject to U.S. copyright. No separate raw-data license identified. Project-derived factual pixel coordinates only; original figure is not included.",
+  "figure": "Figure 2, page 2 in PDF; pdfimages -f 2 -l 2 -j; 1428 x 1086 CMYK image. Top left origin. Scales [x at v=0,pixels/(m/s),y at shift=0,pixels/(1e-15)]. Use inset for the three low speeds only.",
+  "axes": {
+    "main": [
+      205.0,
+      26.975,
+      176.5,
+      75.075
+    ],
+    "inset": [
+      926.5,
+      45.5,
+      136.5,
+      372.5
+    ]
+  },
+  "points": [
+    {
+      "panel": "inset",
+      "seed": [
+        950,
+        143
+      ],
+      "rectangle": [
+        946,
+        956,
+        129,
+        157
+      ]
+    },
+    {
+      "panel": "inset",
+      "seed": [
+        1110,
+        214
+      ],
+      "rectangle": [
+        1103,
+        1124,
+        186,
+        241
+      ]
+    },
+    {
+      "panel": "inset",
+      "seed": [
+        1315,
+        296
+      ],
+      "rectangle": [
+        1296,
+        1339,
+        270,
+        325
+      ]
+    },
+    {
+      "panel": "main",
+      "seed": [
+        605,
+        293
+      ],
+      "rectangle": [
+        584,
+        627,
+        283,
+        301
+      ]
+    },
+    {
+      "panel": "main",
+      "seed": [
+        804,
+        397
+      ],
+      "rectangle": [
+        772,
+        835,
+        387,
+        405
+      ]
+    },
+    {
+      "panel": "main",
+      "seed": [
+        1005,
+        537
+      ],
+      "rectangle": [
+        963,
+        1046,
+        529,
+        548
+      ]
+    },
+    {
+      "panel": "main",
+      "seed": [
+        1182,
+        729
+      ],
+      "rectangle": [
+        1132,
+        1232,
+        720,
+        738
+      ]
+    }
+  ],
+  "g_m_s2": 9.8,
+  "lift_m": 0.33,
+  "shift": 4.1e-17,
+  "statistical_sigma": 1.6e-17
+}
