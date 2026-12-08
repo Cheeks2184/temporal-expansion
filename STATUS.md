@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**The same clock orbit in two solutions.** Two orbit products agree on the weak separating rate to about 0.05 m²/s². Adding the Sun and Moon changes the same rate by about 8 m²/s². The gravitational model matters much more than the difference between the two fitted orbits. [Matched epochs and receiver reference](research/76-common-orbits.md)
+
 **Gravity and motion in Galileo clock tests.** In stationary conservative gravity, fitting a free clock rate makes the potential and kinetic anomalies exactly degenerate. On a real day of eccentric Galileo orbits the calculated separating component is about two parts in 100,000 of the potential signal; using terrestrial speed spuriously raises it to roughly one quarter. [Orbital rank and frame check](research/75-orbital-clock-rank.md)
 
 **When equal early click rates fix the later signal.** If the total-energy distribution has a finite moment weighted by exp[aX/log(e+X)], two preparations with identical early click probabilities have identical probabilities forever under a fixed detector and autonomous evolution. Slightly weaker logarithmic weights admit strictly local counterexamples. [Threshold and finite-precision control](research/74-energy-tail.md)

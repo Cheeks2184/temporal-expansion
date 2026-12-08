@@ -102,3 +102,5 @@ The [photon-gate audit](../research/73-heralded-gate.md) distinguishes normalize
 The [total-energy uniqueness boundary](../research/74-energy-tail.md) transfers Denjoy–Carleman and Ingham estimates to two-state probabilities and compound Poisson field energies. [Ingham](https://doi.org/10.1112/jlms/s1-9.1.29) · [Bhowmik, Ray and Sen v1](https://arxiv.org/abs/1605.09616v1)
 
 The [orbital clock rank test](../research/75-orbital-clock-rank.md) compares two scalar anomaly conventions on overlapping ESA data and the orbital Jacobi integral. [Delva et al.](https://doi.org/10.1103/PhysRevLett.121.231101) · [Herrmann et al.](https://doi.org/10.1103/PhysRevLett.121.231102) · [Wang et al., Appendix A](https://doi.org/10.1111/j.1365-246X.2012.05578.x)
+
+The [matched-orbit calculation](../research/76-common-orbits.md) uses the IAU orientation model, ESA's measured Earth orientation and an independent JPL ephemeris check. [IERS conventions](https://iers-conventions.obspm.fr/content/chapter5/icc5.pdf) · [ESA primary release](https://gssc.esa.int/news/galileo-general-relativity-tests-published/) · [JPL Horizons](https://ssd-api.jpl.nasa.gov/doc/horizons.html)

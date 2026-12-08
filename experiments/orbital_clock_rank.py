@@ -20,15 +20,18 @@ def gravity(position):
     return GM/r * (1 - J2*(RADIUS/r)**2*p2)
 
 
-def columns(positions, step=900., radius=5):
-    """Use identical interior epochs for the two central-difference orders."""
+def terrestrial_velocities(positions, step, radius):
+    """Centered derivative on the common epochs retained at both tested orders."""
     weights = [(-1)**(j+1)*math.comb(2*radius,radius-j)/(j*math.comb(2*radius,radius))
                for j in range(1,radius+1)]
-    rows = []
     for i in range(5,len(positions)-5):
-        x,y,z = positions[i]
-        vx,vy,vz = [math.fsum(w*(positions[i+j][axis]-positions[i-j][axis])
-                              for j,w in enumerate(weights,1))/step for axis in range(3)]
+        yield [math.fsum(w*(positions[i+j][axis]-positions[i-j][axis])
+                         for j,w in enumerate(weights,1))/step for axis in range(3)]
+
+
+def columns(positions, step=900., radius=5):
+    rows = []
+    for (x,y,z),(vx,vy,vz) in zip(positions[5:-5],terrestrial_velocities(positions,step,radius)):
         kinetic = ((vx-OMEGA*y)**2+(vy+OMEGA*x)**2+vz*vz)/2
         rows.append((gravity((x,y,z)),kinetic,(vx*vx+vy*vy+vz*vz)/2))
     return rows

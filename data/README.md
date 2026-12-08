@@ -160,3 +160,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Spectral uniqueness control.** The [spectral cutoff calculation](../experiments/spectral_cutoff.py) uses analytic Fourier coefficients of a synthetic compact waveform and Parseval normalization. It requires no external files.
 
 **Eccentric Galileo clock design.** The [derived orbital columns](galileo-clock-rank.json) identify the compressed and decompressed CODE daily orbit, spacecraft, frame, epochs and differencing order. [CODE product series](https://doi.org/10.7892/boris.75882.1) · [IGS MGEX public-use statement](https://igs.org/mgex/). The replay uses no clock estimates.
+
+**Common Galileo arc, 2016.** Derived from ESA geodetic data (GREAT repro3 orbit and Earth orientation) and CODE MGEX. The [source manifest and derived features](galileo-common-orbits.json) give product identifiers, checksums, units and array order. [ESA data terms](https://gssc.esa.int/tou1/) · [CODE dataset](https://doi.org/10.48620/97775).
