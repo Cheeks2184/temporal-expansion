@@ -140,3 +140,5 @@ The [competing-clock replay](../experiments/competing_clocks.py) uses two synthe
 The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same sixteen published VLBA point pairs and no additional observational inputs. Its rational boundary witnesses are project-derived.
 
 **Finite-slab clock control.** The [legal-word and bump replay](../experiments/winding_slab.py) uses synthetic lengths 1 and √2 and synthetic log-time coverage. No astronomical winding sample is input.
+
+**Finite-cadence winding returns.** The [staggered-grid replay](../experiments/winding_cadence.py) uses synthetic lengths, launch times, anchors and smoothness priors. All inputs are generated locally.

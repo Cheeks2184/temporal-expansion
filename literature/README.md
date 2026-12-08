@@ -82,3 +82,5 @@ The [coeval flux test](../research/63-lensed-flux.md) uses the resolved 22 GHz o
 The [complete feasible delay set](../research/64-lens-delay-set.md) extends the coeval VLBA analysis by finite difference constraints and order-preserving interpolation. The three components are a retrospective project inference. [Spingola et al., data source](https://arxiv.org/abs/1601.03591v1)
 
 The [finite observing slab](../research/65-winding-slab.md) builds on the classical sharp period threshold and isolates the clock measurement, local calibration and finite-precision consequences. [Fine and Wilf, Theorem 3](https://doi.org/10.1090/S0002-9939-1965-0174934-9)
+
+The [cadence bound](../research/66-winding-cadence.md) uses elementary one-dimensional interpolation on each launch family. Sampling inequalities for functions with scattered zeros give prior approximation-theory context. [Narcowich, Ward and Wendland (2005)](https://doi.org/10.1090/S0025-5718-04-01708-9)

@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** How does finite observing cadence change the [two-length window test](research/65-winding-slab.md)? Fix a known slab and quasi-uniform emission grid on each primitive family, calibrated endpoints and a bound on the third derivative of the conformal rate. Compare direct cubic interpolation of duration residuals and quadratic interpolation of frequency residuals to localized shared-record counterexamples. State which result needs timing anchors and whether the sampling loss is sharp. Keep a separate experimental frontier for independent differential radio calibration or exposure-resolved optical clocks.
+**Next bounded question.** Audit the observation dates and frequency setup of the sixteen BC214 radio flux pairs against NRAO target scans before transferring their published point-date delay set. If dates differ, compare the binding paired-epoch source-rate constraint under explicit alternatives. Keep the printed-date analysis reproducible. A separate mathematical target is whether deliberate orbit-aligned launches improve the [worst-schedule cadence rate](research/66-winding-cadence.md).
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 
