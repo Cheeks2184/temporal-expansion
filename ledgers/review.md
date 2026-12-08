@@ -140,3 +140,7 @@ Astra 6.2, high independently bounded the full dispersion curvature, constructed
 ## Differential tidal waveform · 8 December 2026
 
 Astra 6.2, high independently replayed Table V, identified the large residual sum and maximum covariance-compatible error, derived the mean-site projection, and challenged using reduced electronic sensitivities across two sites without a common frequency-scale response. It found 814 plotted window means in the public vector supplement, correcting the initial impression that all window-level checks required the raw data. The lead independently implemented and ran the source-hashed figure replay and identified the summer data reuse in the later long-baseline analysis. Accept C17 as a calibrated waveform comparison. The figures retain only a differential template, and no new species-specific coupling limit follows.
+
+## Sharp shear threshold · 8 December 2026
+
+Astra 6.2, high independently verified the general null-ray chart and the angular cancellation from momentum homogeneity. It required an injective collar, distinguished the analytic threshold continuation from a de Sitter join, and used the affine Ricci difference quotient to obstruct a third continuous metric derivative above threshold. The lead verified the threshold expansions and tested an oblique mixed metric coefficient by quadrature. Accept D15 within the zero-charge constant-w branch. No claim of a smooth matter-source continuation or of global geodesic completeness.

@@ -1,10 +1,10 @@
 # Frontier and decision rules
 
-**Next bounded question.** Is the radiation shear counterexample sharp in the zero-charge constant-w family? Test local C² continuation for w ≥ 2/3 along general null directions by constructing a ray-based chart, retaining the angular metric and the threshold case. [Baseline](research/29-material-past.md)
+**Next bounded question.** Does a separate same-species Sr/Sr tidal comparison reproduce the unit response, and can it identify a species parameter when paired with the Chinese mixed-species result? Select the primary same-species European fit and contemporaneous local null before replaying their outputs. Audit the shared PTB clock, S2 environmental confounders, Kalman-filter prior and sampling coverage. Compare amplitudes only with their source-specific station templates. [European primary paper](https://arxiv.org/abs/2610.39635v1) · [Chinese waveform and rank](research/31-tidal-clock-response.md)
 
 The [tidal waveform test](research/31-tidal-clock-response.md) calls for an independently calibrated same-species baseline. The [European network](https://arxiv.org/abs/2610.39635v1) supplies a candidate. Check the selected response, common PTB clock, null geometry and time overlap before comparing to Wuhan–Shanghai.
 
-The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. At and above the threshold, a bounded principal-axis Ricci contraction leaves open the extension of the metric.
+The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. Finite charge and a high-density equation of state approaching the threshold with logarithmic corrections remain open.
 
 The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. The [finite-packet comparison](research/30-finite-packet-clock.md) supplies common-window overlap and error bounds. A self-contained detector and its calibration remain open.
 

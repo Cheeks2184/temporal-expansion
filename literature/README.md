@@ -26,3 +26,5 @@ See the [observational catalog](../data/README.md) for what the measurements con
 **Lattice packet observations.** Schelling et al. simulated phonon packets at an interface. Phononic-crystal waveguide experiments directly studied group-velocity dispersion. These precedents concern packet transport. The project's ideal clock comparison uses an independently calibrated coherent beat. [Simulation](https://doi.org/10.1063/1.1465106) · [Waveguide observations](https://doi.org/10.1088/1367-2630/17/11/113032)
 
 **Tidal clock response.** The absolute-ratio paper gives 16 summer slopes. The later combined-tide and lunar fits reuse summer observations and extend the epoch range. [Summer v2](https://arxiv.org/pdf/2610.34250v2) · [Longer record v2](https://arxiv.org/pdf/2611.14293v2) · [European network](https://arxiv.org/abs/2610.39635v1)
+
+**Shear threshold.** The general momentum chart complements the published principal-axis curvature tests with a constructive local extension above the disformal fluid threshold. [Prior Bianchi I criteria](https://arxiv.org/abs/2105.05642v2) · [Project proof](../research/32-shear-threshold.md)
