@@ -66,10 +66,11 @@ def rebuild(directory, manifest, target_id, target_band):
             if key == (target_id, target_band):
                 target.append([t, flux/peak[key], error/peak[key]])
             else:
-                reference.append([t/(1+catalog[key[0]][0]), flux/peak[key]])
+                reference.append([t/(1+catalog[key[0]][0]), flux/peak[key], key[0], key[1], catalog[key[0]][0], t])
     reference.sort()
     target = sorted(row for row in target if reference[0][0] <= row[0] <= reference[-1][0])
-    return {"target":target,"reference":reference}
+    return {"target":target, "reference":[row[:2] for row in reference],
+            "origins":[row[2:] for row in reference]}
 
 
 class WidthScore:

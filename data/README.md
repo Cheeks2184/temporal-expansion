@@ -184,3 +184,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **DES reference clocks.** [Release manifest and sufficient statistics](des-widths.json) pin twelve width and flux-scatter products at the analysis commit. Download those named files into one directory and run python3 -m experiments.des_widths --verify-dir DIR to reconstruct all recorded aggregates.
 
 **DES epoch width fits.** The [three input hashes and attribution](des-epoch-width.json) cover the legacy survey photometry, metadata and the analysis roster. The [i subset](des-1303317-i.json.gz) and [g subset](des-1282736-g.json.gz) retain project-normalized reference flux and phase, and target flux, phase and error. See the manifest for upstream credit and CC BY 4.0 terms.
+
+**DES passband mixing.** Both compressed epoch records now retain the contributing event, observer band, heliocentric redshift and observer-frame phase for each reference point. The [epoch manifest](des-epoch-width.json) records the 30 archived trial values used for the single-stack reproduction check.

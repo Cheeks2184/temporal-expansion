@@ -370,3 +370,9 @@ Sol 6.2 high independently derived the fixed-filter degeneracy, reproduced the n
 ## Starting point of the DES width optimizer · 8 December 2026
 
 Astra 6.2 high independently derived the piecewise constant criterion, audited eight products and supplied the retrospective g case, including an independently reproduced reference count and lower score at fixed coverage. Sol 6.2 high independently reconstructed the preselected i case, tested fourteen starts, and found that the published initialization reached the best plateau on the stated domain. The lead rebuilt both from three hashed files, enumerated all open cells, and replayed three starts with SciPy 1.16.3. Accept D31 with the two selection rules explicit. The other fits and the population exponent have not undergone this search.
+
+## DES passband mixing and bin definitions · 8 December 2026
+
+Astra 6.2 high independently reconstructed all 121 contributors, separate redshift ranges, the two main binning curves and the flat equal-redshift controls. It flagged tied single-band minima, confirmed the archived grid minimum and 0.00395 maximum reconstruction difference, and found no empty or singleton equal-time bin in its 30-bin scans. The lead checked all four bin/count combinations and counted strict epoch-order reversals directly. Accept D32 as a single-stack calibration test. These reference rows share data with D30 and D31.
+
+Luna 6 xhigh independently verified the clean 40729fd tree with 83 documented experiments, 65 tests, all four existing Lean kernels, the pressure certificate, the SciPy optimizer for both events and the local document links. The new DES and continuation results have numerical or written-math classifications.
