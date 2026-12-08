@@ -111,6 +111,7 @@ python3 -m experiments.lapse_envelope
 python3 -m experiments.local_disformal
 python3 -m experiments.mixed_modes
 python3 -m experiments.finite_growth
+python3 -m experiments.native_shift
 ```
 
 The last command replays the review's seed calculations: a lapse tied to the scale factor acts as a dark fluid, the published stability band for such a fluid, and the expansion history of the disformal branch.

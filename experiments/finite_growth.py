@@ -53,7 +53,7 @@ def rhs(x, state, k, model):
 
 def evolve(state, start, end, step, k, model):
     x, stop = log(start), log(end)
-    n = ceil((stop - x) / step)
+    n = max(1, ceil(abs(stop - x) / step))
     dx = (stop - x) / n
     def advance(y, slope, interval):
         return tuple(t + interval*p for t, p in zip(y, slope))
@@ -67,13 +67,17 @@ def evolve(state, start, end, step, k, model):
     return state
 
 
-def transfer(k, model=LAPSE, entropy=0., start=1e-8, step=.004):
+def growing_state(start, k, model):
     # In the regular early dust mode, s and v are O(a), with coefficients
     # fixed by the scalar conservation equations as k/H_conformal tends to zero.
     _, _, _, sound, b, _, _ = background(start, k, model)
     ratio = sound / (2.5 - 3*sound) if model.scalar else 0.
     s = start / (1 + 3*b + 9*b*ratio) if model.scalar else 0.
-    state = (start, start, s, ratio*s)
+    return (start, start, s, ratio*s)
+
+
+def transfer(k, model=LAPSE, entropy=0., start=1e-8, step=.004):
+    state = growing_state(start, k, model)
     rows = []
     for end in (.5, 2/3, 1.):
         # A finite-epoch entropy excitation rings at the sound frequency.
