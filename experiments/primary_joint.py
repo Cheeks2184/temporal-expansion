@@ -20,6 +20,9 @@ from experiments.primordial_growth import class_inputs, run_class
 START = {
     "vacuum": [.68316567, .0225157584, .117866435],
     "lapse": [.66824149, .0225531783, .1174184, .61795352, 6.],
+    # Shared-magnitude distance optimum of note 132, with h=0.68 and
+    # independent initial early parameters. The induced model has no free kappa.
+    "induced": [.68, .02237, .30711*.68**2-.02237-.00064487, .80812],
     "cpl": [.67418036, .0224302071, .119116849, -.81951008, -.64598131],
 }
 BOX = [(.5,.9),(.018,.026),(.06,.18),(2.5,3.7),(.85,1.1),(.01,.15)]
@@ -80,15 +83,21 @@ class JointLikelihood:
         # The angular coordinate is used for local minimization only. The physical
         # h prior is enforced after shooting the CLASS background in every run.
         first = [(0.5,1.8)] if self.acoustic else BOX[:1]
-        return first+BOX[1:]+MODELS[model][1:]
+        shape_box = MODELS["lapse"][1:2] if model == "induced" else MODELS[model][1:]
+        return first+BOX[1:]+shape_box
 
     def observables(self, model, params):
         """Return full lensed D_ell and distance residuals before instrument compression."""
         shape = list(params[len(BOX):])
-        if len(params) != len(BOX)+len(MODELS[model])-1 or any(
-            not lo <= x <= hi for x,(lo,hi) in zip(params, self.parameter_box(model))
+        box = self.parameter_box(model)
+        if len(params) != len(box) or any(
+            not lo <= x <= hi for x,(lo,hi) in zip(params, box)
         ):
             raise OutsideDomain("Parameter box")
+        if model == "induced":
+            model = "lapse"
+            shape.append(2.)
+            params = [*params, 2.]
         if model == "cpl" and sum(shape) >= 0:
             raise OutsideDomain("Early CPL equation of state")
         if (model == "lapse" and shape[0] == 1.) or (model == "cpl" and shape == [-1.,0.]):

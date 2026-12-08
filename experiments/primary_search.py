@@ -43,7 +43,7 @@ def profile_stepped_gain(unscaled_ee, table_rows, objective, seed):
 def search(fit, model, initial, iterations, radius, profile_gain=True, centered=False):
     point = np.array(initial)
     scales = np.array([.006,.00015,.0013,.014,.005,.008]
-                      + {"vacuum":[],"lapse":[.08,.8],"cpl":[.12,.4]}[model]+[.0025])
+                      + {"vacuum":[],"lapse":[.08,.8],"induced":[.08],"cpl":[.12,.4]}[model]+[.0025])
     if fit.acoustic:
         scales[0] = .00035
     bounds = np.array(fit.parameter_box(model)+[(.97,1.03)])
@@ -125,7 +125,7 @@ def direct_search(fit, model, initial, evaluations):
     best = [np.inf]
     intervals = np.array(fit.parameter_box(model))
     scale = np.array([.004,.00012,.0008,.012,.004,.006]
-                     + {"vacuum":[],"lapse":[.04,.5],"cpl":[.06,.22]}[model])
+                     + {"vacuum":[],"lapse":[.04,.5],"induced":[.04],"cpl":[.06,.22]}[model])
     if fit.acoustic:
         scale[0] = .00035
     bounds = (intervals-initial[:-1,None])/scale[:,None]
@@ -156,14 +156,19 @@ if __name__ == "__main__":
     parser.add_argument("--radius",type=float,default=2.)
     parser.add_argument("--initial",type=float,nargs="+")
     parser.add_argument("--direct-evaluations",type=int,default=0)
-    parser.add_argument("--acoustic",action="store_true",help="shoot for the peak scale instead of varying h directly")
+    chart = parser.add_mutually_exclusive_group()
+    chart.add_argument("--acoustic",action="store_true",help="shoot for the peak scale instead of varying h directly")
+    chart.add_argument("--initial-theta",type=float,help="start from a specified acoustic scale in the shooting chart")
     parser.add_argument("--centered",action="store_true",help="use paired spectral derivatives inside the box")
     parser.add_argument("--joint-gain",action="store_true",
                         help="replay the initial simultaneous gain proposals without a step scan")
     args = parser.parse_args()
     fit = JointLikelihood(args.binary,args.planck,args.supernova,refined=args.refined,linear=args.linear,free_lowz=args.free_lowz)
     initial = args.initial if args.initial else [*start(args.model),1.]
-    if args.acoustic:
+    if args.initial_theta is not None:
+        fit.acoustic = True
+        initial[0] = args.initial_theta
+    elif args.acoustic:
         # The CLI and the archived checkpoints always use physical h. Change
         # coordinates only inside the optimizer, keeping the same likelihood.
         _, info = fit.theory(args.model,initial[:-1])
