@@ -100,3 +100,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Local energy measurements.** The [energy replay](../experiments/lattice_energy.py) uses synthetic dimensionless initial conditions, index-space integer recurrences and rational time integrals. Absolute thresholds are design choices. No observed heat data enter.
 
 **Annual solar transfer.** The [source manifest](annual-clocks.json) records the phase, period, signed potential coefficients, reported errors and overlapping PTB update. The two [PTB tables](ptb-2021.json) are used under CC BY 4.0. External reductions are factual published summaries with no redistribution of article figures or tables.
+
+**SN1987A dispersion.** The [1987 Kamiokande and inverse-beta records](sn1987a-kamiokande.json) retain separate lepton readings and inferred incident energies. Source versions, rights, column units and archival hashes accompany the event list. Event 6 is retained for audit and excluded by the published hit cut.

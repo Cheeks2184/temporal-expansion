@@ -1,0 +1,25 @@
+{
+  "release": "Kamiokande II, 1987 initial publication; do not mix calibrations across versions",
+  "detector_source": "https://doi.org/10.1103/PhysRevLett.58.1490, Table I p.1492",
+  "crosscheck_pdf": "https://inspirehep.net/files/dd17d6a098701bf5034274e62186d459",
+  "crosscheck_pdf_sha256": "c193858d65a4f7593819cadf46fe8f43d10a67e7a77e3e1f1b4078c8cefa485f",
+  "reconstruction": "Kolb, Stebbins and Turner, FERMILAB-Pub-87/74-A (May 1987), Eq. 3 and Table 2. Incident energy assumes inverse beta decay and uses their published recoil/angle treatment.",
+  "reconstruction_pdf": "https://lss.fnal.gov/archive/1987/pub/fermilab-pub-87-074-a.pdf",
+  "reconstruction_pdf_sha256": "97d3b71df70e71b43a412faa26aa03c362427e8834a20e720c26ce3295a4da83",
+  "rights": "Factual numerical transcriptions only. No separate open license identified for the tables. No paper, figure or detector event files redistributed.",
+  "columns": ["event", "relative_seconds", "PMT_hits", "lepton_MeV", "sigma_lepton_MeV", "inferred_neutrino_MeV", "sigma_inferred_MeV"],
+  "events": [
+    [1,0,58,20.0,2.9,21.3,2.9],
+    [2,0.107,36,13.5,3.2,14.8,3.2],
+    [3,0.303,25,7.5,2.0,8.9,2.05],
+    [4,0.324,26,9.2,2.7,10.6,2.75],
+    [5,0.507,39,12.8,2.9,14.4,3.05],
+    [6,0.686,16,6.3,1.7,7.6,1.7],
+    [7,1.541,83,35.4,8.0,36.9,8.1],
+    [8,1.728,54,21.0,4.2,22.4,4.25],
+    [9,1.915,51,19.8,3.2,21.2,3.25],
+    [10,9.219,21,8.6,2.7,10.0,2.8],
+    [11,10.433,37,13.0,2.6,14.4,2.65],
+    [12,12.439,24,8.9,1.9,10.3,1.95]
+  ]
+}

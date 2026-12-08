@@ -42,3 +42,5 @@ Fleury, Pitrou and Uzan solve the Sachs optics for homogeneous Bianchi I. The [e
 Frazier and Hussein analyze damped mass-in-mass dispersion. The [loaded energy calculation](../research/44-lattice-energy.md) integrates the locally absorbed mechanical work after a finite release. [Primary paper v1](https://arxiv.org/abs/1601.00683v1)
 
 The [annual clock transfer](../research/45-annual-clock-transfer.md) uses the original [PTB fit](https://arxiv.org/abs/2010.06620v2), the [Al/Hg seasonal analysis](https://arxiv.org/abs/0806.4317v2), the [two-isotope Dy comparison](https://arxiv.org/abs/1304.6940v1) and the overlapping [later PTB analysis](https://doi.org/10.1103/PhysRevLett.130.253001).
+
+[Arnett and Rosner](https://doi.org/10.1103/PhysRevLett.58.1906) already tested a four-second source duration on the eight prompt Kamiokande events. [Kolb, Stebbins and Turner](https://doi.org/10.1103/PhysRevD.35.3598) examined the energy, reaction-channel and source assumptions. The [interval replay](../research/46-burst-window.md) computes an exact set conditional on hard bounds.

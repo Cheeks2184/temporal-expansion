@@ -19,6 +19,7 @@ python3 -m experiments.tidal_response
 python3 -m experiments.european_tide
 python3 -m experiments.european_harmonic
 python3 -m experiments.repeated_phase
+python3 -m experiments.burst_window
 python3 -m experiments.propagation
 python3 -m experiments.chain_precursor
 python3 -m experiments.lattice_energy

@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** What does one burst with multiple detected energies identify about dispersive propagation if its emission duration and individual event energies are only bounded? Use the original Kamiokande-II SN1987A table, a massless baseline and explicit emission and membership controls.
+**Next bounded question.** Do the independent IMB event times narrow the Kamiokande-II dispersion set when both source chronology and the relative clock zero are treated as uncertain? Test shared calibration, one global deletion and exact source-window logic.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

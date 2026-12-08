@@ -196,3 +196,7 @@ Two independent Astra 6.2 high cells checked the conservative integral and the l
 ## Annual solar clock transfer · 8 December 2026
 
 Sol 6.2 high independently replayed all 11 optical and 82 microwave campaigns, found the Al/Hg reanalysis and identified the overlapping PTB update. Astra 6.2 high checked both external signs against the authors’ definitions, the dysprosium isotope response, the weaker systematic verification of three NIST groups and the 2023 supplement. The lead profiled extra phase and fountain terms, checked the primary equations and repeated both transfers under each PTB calibration. Accept C21 only for the declared source, atomic sensitivities and covariance assumptions.
+
+## Burst dispersion and source duration · 8 December 2026
+
+Sol 6.2 high independently transcribed the original Kamiokande table, checked the detector cut, historical four-second prior, recoil-free replay and marginal versus simultaneous errors. Astra 6.2 high independently derived the interval inequalities and disjoint deletion counterexample and replayed the full 13-second calculation with the published recoil-corrected values. It identified that scattering and shared calibration invalidate unrestricted independent energy boxes as a physical likelihood. The lead checked both primary tables, verified the reconstruction PDF hash and ran the exact union and invariance regressions. Accept D19 under its explicit assumptions. Source duration and event membership are unmeasured.

@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**SN1987A dispersion.** With an assumed 13-second emission interval, allowing each reconstructed energy to move by one quoted error increases the compatible dispersion ceiling sixfold. Without a source-duration bound every finite coefficient fits. [Original events and exact feasible sets](research/46-burst-window.md)
+
 **Annual clock transfer.** Berkeley dysprosium and NIST Al/Hg allow both the historical PTB alpha-only prediction and zero annual coupling. A later, overlapping PTB calibration changes the predicted sign. [Signed transfers and archive replay](research/45-annual-clock-transfer.md)
 
 **Lattice energy.** An internal viscous load receives positive work at every distance by every positive time. At the calibrated horizon nine cells exceed the finite threshold. [Heat balance and local readings](research/44-lattice-energy.md)
