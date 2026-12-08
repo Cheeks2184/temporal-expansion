@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** For near-critical matter, does cancellation of Ricci focusing along an individual incoming ray permit its continuation in an open material spacetime? Compare the full transverse tide with the behavior of nearby ray directions.
+**Next bounded question.** Does a local energy readout of the loaded lattice retain any finite detectable range outside its acoustic radius? Separate integrated stored spring energy from work dissipated in an actual load.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 
@@ -10,7 +10,7 @@ The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneo
 
 The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. The [released harmonic fit](research/37-released-lunar-harmonic.md) resolves the sign and tests stochastic drift. The [exact UTC-phase fit](research/39-repeated-clock-phases.md) removes a general repeating daily waveform and daily offsets. A physical amplitude needs the time-dependent correction record and station template.
 
-The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. [Finite charge](research/34-charged-shear.md) preserves the threshold on both regular roots. The [integral criterion](research/38-critical-density-law.md) resolves variable high-density pressure approaching 2/3, including bounded nonconvergent curvature. The fate of individual directions whose leading Ricci contraction cancels remains open.
+The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. [Finite charge](research/34-charged-shear.md) preserves the threshold on both regular roots. The [integral criterion](research/38-critical-density-law.md) resolves variable high-density pressure approaching 2/3, including bounded nonconvergent curvature. The [individual-ray result](research/43-exceptional-rays.md) resolves the open-extension question even for the exceptional bisectors. Spatially varying shear requires a new dynamical argument.
 
 The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. The [finite-packet comparison](research/30-finite-packet-clock.md) supplies common-window overlap and error bounds. A self-contained detector and its calibration remain open.
 

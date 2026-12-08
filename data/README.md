@@ -94,3 +94,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Ring precision.** [Periodic witness pairs](../experiments/ring_precision.py) use a synthetic 2π-second optical period and normalized derivative budgets. No observation is fitted.
 
 **Extremal reference clock.** The [synthetic replay](../experiments/extremal_clock.py) evaluates the periodic shared-label constructions at a 2π-second period and three predetermined budgets. The derivative bounds follow from the written argument. No observational data enter.
+
+**Exceptional material rays.** The [dimensionless replay](../experiments/exceptional_ray.py) uses the synthetic oscillatory law of D17 with zero charge, ε=0.3 and shear eigenvalues ±0.7,0. Its finite quadrature checks the analytic coefficients. No observed density or tidal data enter.

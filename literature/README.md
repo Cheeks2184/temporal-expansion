@@ -36,3 +36,5 @@ See the [observational catalog](../data/README.md) for what the measurements con
 **Lattice impulse.** [Schrödinger (1914)](https://doi.org/10.1002/andp.19143491405) obtained the Bessel-function solution for the discrete chain. The [project calculation](../research/36-simultaneous-precursor.md) adds an explicit common positivity interval, a threshold example and a kernel-checked coefficient recurrence.
 
 Ramm and Smirnova study deterministic differentiation with noisy function values. The [extremal clock calculation](../research/42-extremal-clock.md) also permits unknown errors in the optical coordinates. [Primary paper](https://math.k-state.edu/~ramm/papers/441.pdf)
+
+Fleury, Pitrou and Uzan solve the Sachs optics for homogeneous Bianchi I. The [exceptional-ray test](../research/43-exceptional-rays.md) uses the transverse tide in a high-density disformal model and continuity of affine arrival time. [Primary optics paper v3](https://arxiv.org/abs/1410.8473v3)

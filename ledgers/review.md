@@ -184,3 +184,7 @@ Astra 6.2 high independently checked the warp lower bound and highlighted three 
 ## Curvature at an extremal clock · 8 December 2026
 
 Astra 6.2 high independently derived both exponents, the circular derivative bound and the localized warp. It flagged failure of a global harmonic warp away from the extremum and asked whether the same unique extremum survives in both rings. The lead used a single fundamental base maximum and two perturbations preserving it, checked the chain rule and replayed the shared records. Accept A10 for fixed regularity budgets. No optimal prefactor, empirical measurement or formal proof is claimed.
+
+## Individual shear rays · 8 December 2026
+
+Astra 6.2 high independently derived the screen tensor, classified its zero directions, computed the two next-order coefficients and challenged a possible inference of extension just from their decay. Its geodesic-flow argument relies on continuity of the affine endpoint time as initial momentum varies. The lead derived the restricted Gauss tensor, checked the differentiated Friedmann coefficient and independently integrated the anisotropy. Accept D18 for an open extension of the full interior. No claim about an excised narrowing ray tube.

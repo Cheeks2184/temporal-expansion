@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Individual past light rays.** Even a ray whose transverse tide vanishes cannot cross an open twice-differentiable material boundary if arbitrarily nearby rays have nonconvergent focusing. [Exceptional directions and crossing proof](research/43-exceptional-rays.md)
+
 **Extremal clock precision.** At a known fastest clock, timing uncertainty sets a square-root curvature error while log-redshift uncertainty retains its cube-root error. [Matching bounds](research/42-extremal-clock.md)
 
 **Curvature precision.** Bounding the first and third optical-distance derivatives of the log clock rate gives a sharp cube-root error exponent for curvature at a marked reference station. [Estimate and matching pairs](research/41-clock-ring-precision.md)
