@@ -124,3 +124,7 @@ Astra 6.2, high derived the null independently with the reciprocal normalization
 ## External optical ratios · 8 December 2026
 
 Sol 6.2, high independently audited both external papers and calculated all four signed differences from the printed digits. It identified the faulty PTB prose date, the different aluminum budgets, the revised Chinese Eq. 1 and the common dynamic blackbody input for Sr. The lead replayed the paired comparisons and unrestricted-covariance lower bounds. An additional completed source audit supplied the eight earlier common calendar dates and identified the coauthor origin of the BIPM covariance inputs. Accept C16 as a retrospective instrument comparison under the stated time transfer. No secular rate or unique clock attribution follows.
+
+## Acceleration history with pressure · 8 December 2026
+
+Astra 6.2, high searched for a reverse crossing, reduced the extremum to unit sound slope, then constructed three positive charts and a single rational chart. A second Astra 6.2, high derived the crossing derivative independently, checked the three-chart expansions and identified the need to specify the high-density EOS domain. Both derived bounds preventing a finite-redshift kinetic singularity for a globally defined causal barotrope. The lead independently replayed the single-chart sign by differentiating the boundary polynomial and checking the reduced denominator. Accept D12 with the dust comparison's astronomical qualifications. The earlier dust Lean theorem alone cannot settle this derivative sign.

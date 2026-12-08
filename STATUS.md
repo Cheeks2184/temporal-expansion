@@ -12,6 +12,8 @@ The initial investigation established two obstructions and tested two ways of in
 
 **Rotating cavities.** Rotating fused-silica and sapphire resonators distinguish two spatial anisotropy coefficients under the published material calibration. The later 2012–13 sapphire comparison differs from the earlier prediction by 1.26 standard errors for independent campaigns. The same sapphire response enters both epochs. [Measurements and covariance](research/22-rotating-resonators.md)
 
+**Acceleration history.** In the pressureful constant-disformal model, present material acceleration persists throughout its connected regular past. The GW170817 timing and host-distance obstruction therefore extends to a causal positive-pressure fluid under the same source and calibration assumptions. [Crossing proof and path domain](research/27-pressure-history.md)
+
 **Fluid dynamics.** Positive fluid pressure preserves the disformal dust model’s speed gap. Whenever material clocks report acceleration, the fastest of the tensor, photon and scalar waves exceeds the slowest by more than 15.47%. One fixed fluid equation of state approaches the threshold even with its sound wave included. This concerns local propagation on regular expanding backgrounds. [Derivation and sharpness test](research/21-fluid-cones.md)
 
 **Returning light.** A single clock’s calibrated return time and redshift constrain expansion only with additional information about its history. Under a specified bound on the change of deceleration, an exact coasting example admits emission deceleration from −0.1222 to +0.1216. Both acceleration signs survive. [Sharp interval](research/20-return-interval.md) · [What happens without the smoothness bound](research/19-winding-stability.md)

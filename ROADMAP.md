@@ -1,13 +1,13 @@
 # Frontier and decision rules
 
-**Next bounded question.** Does acceleration at one instant in the pressureful disformal model persist into its connected regular past? Test the sign on the zero-acceleration surface for all allowed sound slopes. A regular reverse crossing invalidates the dust transfer. [Independent Al/Sr and Yb/Sr comparisons](research/28-external-clock-ratios.md) favor the later values. A dated same-species comparison or new absolute offset calibration could localize the change. [Boulder projection](research/26-boulder-ratios.md)
+**Next bounded question.** On the rolling pressureful branch extending to all higher densities, is the material past boundary a curvature singularity, a regular null boundary, or a failure of the matter description? Separate affine null reach, comoving elapsed time, curvature in a freely falling frame, and extension of the coupled fields. [Past persistence](research/27-pressure-history.md)
 
 The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. A finite-bandwidth measurement still needs a common observation window with demonstrable overlap, phase unwrapping and sufficiently small dispersion bias.
 
 The [calibrated circumference](research/24-calibrated-circumference.md) distinguishes causal barotropic stress from some canonical scalars for exact coasting returns. A real transfer requires an identified path, independent ruler, expansion calibration and joint errors.
 
 
-The [positive-pressure calculation](research/21-fluid-cones.md) establishes the local speed gap, including a fixed-fluid four-mode sharpness family. Whether acceleration at one epoch persists over a finite-redshift path in a pressureful fluid remains open.
+The [positive-pressure calculation](research/21-fluid-cones.md) establishes the local speed gap, including a fixed-fluid four-mode sharpness family. The [history proof](research/27-pressure-history.md) gives past persistence on the connected regular branch.
 
 ## 1. Separate mass and nuclear responses
 

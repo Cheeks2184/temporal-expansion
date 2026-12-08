@@ -64,3 +64,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Boulder optical ratios.** The [manifest](boulder-ratios.json) includes the dated campaign estimates, absolute printed uncertainties, atomic sensitivities and source hashes. The early covariance comes from the BIPM input file for the same measurements, the later one from the collaboration posterior. No adjusted frequency recommendations or raw time series enter.
 
 **External Sr comparisons.** [Inputs and document hashes](external-clock-ratios.json) use the printed ratio and absolute standard uncertainty from Dawel v2 Eq. 2 and Hou v2 Eq. 1. They enter as separate metrology estimates at distinct dates. The PDFs remain upstream.
+
+**Pressureful history.** The [symbolic certificate](../experiments/pressure_certificate.py) uses exact integer coefficients, with no sampled grid or new astronomical data. Its observational transfer reuses the [NGC 4993 manifest](ngc4993.json).

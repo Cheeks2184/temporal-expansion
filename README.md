@@ -74,3 +74,5 @@ Regenerate the lithium calibration comparison with `uv run --no-project --with m
 Regenerate the winding-clock stability figure with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.winding_figure`.
 
 The [circumference band](research/24-calibrated-circumference.md) can be plotted with `uv run --no-project --with matplotlib==3.10.7 python -m experiments.circumference_figure`.
+
+The pressureful acceleration history has an additional exact coefficient replay. Run `uv run --no-project --with sympy==1.14.0 python -m experiments.pressure_certificate`. Once cached, adding `--offline` runs it without network access. [Derivation and chart](research/27-pressure-history.md)
