@@ -1,0 +1,18 @@
+{
+  "dynamics": "https://arxiv.org/html/2304.03819v2#S4.SS2",
+  "ensemble_reference": "Das, Nasiri and Yazdi, Fig. 2 at physical matter density 0.14 and alpha 0.010, 3228 of 10000 completions",
+  "step_count_context": "https://arxiv.org/html/2307.13743v2#S4.SS1",
+  "release": "Romain Simon, v1.0.0, https://doi.org/10.5281/zenodo.21721755",
+  "archive": "https://zenodo.org/api/records/21721755/files/reproducibility-archive.tar.gz/content",
+  "archive_bytes": 193125,
+  "sha256": "9ff8ed7b22c6f66def60f6984a9646105c97690c7593a4e3e1eb7eb7e7b589b4",
+  "member_sha256": {
+    "tools/inhomogeneous-cosmology/e2_dense_search.py": "cc305481607526860942b43ee7bf84ffe5a43c4694d43f9702b2271b5ac285f9",
+    "output/computations/inhomogeneous-cosmology/e2f_tail90k.json": "a1d18e526d97fd1a2399228d1f11319af83188ba7e3ef514203a61d5c7c747c3"
+  },
+  "release_rights": "Simon code MIT, original research content CC BY 4.0. Third-party data retain their respective rights. No upstream package redistributed.",
+  "observations": "desi-dr2-radial.json identifies and hashes the full DESI DR2 combined Gaussian tables used here. All rows and off-diagonal covariance enter. The extracted two-row summary is not used.",
+  "uniform_mesh_counts": {"labels": 4096, "coarse": 640, "fine": 720, "both": 369, "quadrature_doubled_coarse": 642, "quadrature_doubled_fine": 720},
+  "log_grid_anchor": {"labels": 2000, "survived": 761, "mean_survivor_H0_km_s_Mpc": 40.17580321},
+  "held_out_log_grid": {"labels": [100000, 104095], "full_baseline_chi2": 10.271041003, "coarse_refined_crash_fail_pass_table": [[2406,150,0],[364,1176,0],[0,0,0]], "minimum_survivor_chi2": [75.32611291,79.05959277]}
+}

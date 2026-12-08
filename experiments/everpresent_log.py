@@ -96,6 +96,13 @@ def profile(rows, fit):
 
 
 def anchor():
+    # Published SN-selected history is a release checksum only.
+    _, selected, completed = histories([52987], alpha=.010384905811846165,
+                                       matter=.19797107858028154)
+    selected_h = selected[0, 0]
+    print(f"Selected 52987: h={selected_h:.13f}")
+    if not completed[0] or abs(selected_h - .7333698299750407) > 1e-9:
+        return False
     endpoints = []
     for first in range(0, 2000, 200):
         _, h, alive = histories(range(first, first+200))
@@ -111,16 +118,18 @@ def score():
     fit = DistanceFit()
     _, baseline, _ = fit.fit('vacuum')
     paired = Counter()
+    best = [float("inf"), float("inf")]
     for first in range(100000, 104096, 256):
         states = []
         for refined in (False, True):
             z, h, alive = histories(range(first, first+256), refined)
             state = np.where(alive, 1, 0)
             chi = profile(distance_rows(z, h[:, alive], fit), fit)
+            best[refined] = min(best[refined], float(chi.min(initial=np.inf)))
             state[alive] += chi <= baseline + 6
             states.append(state)
         paired.update(zip(*states))
-    print(f"vacuum chi2 {baseline:.9f}")
+    print(f"vacuum chi2 {baseline:.9f}; best survivor chi2 coarse/fine {best}")
     print("rows coarse, columns refined; ordered crash, survive/fail, pass")
     for i in range(3):
         print([paired[i, j] for j in range(3)])

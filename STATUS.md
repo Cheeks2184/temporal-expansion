@@ -1,4 +1,4 @@
-# State of the question after note 116
+# State of the question after note 117
 
 **A prescribed relation between lapse and spatial volume can generate viable acceleration and a calculable growth history. Its origin remains undetermined.** A lapse is normally a coordinate choice. Fixing it as a function of volume *before* varying the gravitational action changes the constraint and produces an effective dark fluid. A conventional scalar with the matched action, couplings and initial data gives the same classical observables. No tested parameter independently predicts both cosmic acceleration and universal relativistic clock behavior. [Claim ledger](ledgers/claims.md) · [Original action and stable branch](research/101-lapse-fluid.md) · [Preferred-coordinate check](research/110-preferred-shift.md)
 
@@ -17,4 +17,8 @@ The scalar-only constant-disformal history fails the observed expansion-ratio te
 
 Exact cones on a continuous-time finite-range linear lattice restrict transport to caged sectors. Discrete local updates and relativistic fields can support operational causal cones. None of these facts establishes common boost dynamics for all clocks and matter. Clock-ratio, lunar-ranging and multimessenger limits constrain particular material responses and relative cones. They supply no universal map from a coordinate lapse to clock drift. [Lattice classification](research/51-caged-lattices.md) · [Clock and local-gravity evidence](research/102-local-disformal.md) · [Earlier synthesis](STATUS-HISTORY.md)
 
-**Next question.** How often does an unselected ensemble of causal-set-inspired Everpresent Λ histories pass a ruler-profiled DESI expansion test when failed histories count in the denominator? Earlier DR2 analyses include a validation notice and a separate result for six supernova-selected histories. This probes a different proposed link between causal structure and acceleration. Freeze the stochastic law, initialization, acoustic-ruler treatment, statistic and pass-fraction criterion before generating the ensemble. A full primary-CMB spectrum test replacing the distance compression remains available for the lapse fluid. [Roadmap and reopening criteria](ROADMAP.md)
+### Causal volume and acceleration · D45
+
+At fixed fluctuation amplitude and physical matter density, none of 4096 unselected histories from the verified Simon implementation passed a freely ruler-profiled DESI DR2 shape test on either mesh. The separate uniform-scale-factor calculation missed its published survival benchmark and received no DESI classification. [Computation and scope](research/117-everpresent-ensemble.md)
+
+**Next question.** Could a change in the radial or isotropic distance estimator rescue the stochastic histories if the transverse measurements transfer? The full primary CMB likelihood remains a distinct test of the lapse fluid. [Frontier](ROADMAP.md)
