@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Stationary clock rings.** Two geometries give identical redshifts and oriented laps at every clock while differing in curvature at the fastest clock. Exact echoes on shrinking, identified arcs recover the intrinsic metric. Timing errors can tend uniformly to zero while the curvature discrepancy stays fixed. [Counterexample and inverse](research/35-stationary-clock-ring.md)
+
 **European tide comparison.** NPL–PTB Sr/Sr gave 1.12 ± 0.24 times its modeled tide. The Turin local control used Yb/Sr in a separate campaign. Released NPL/PTB timestamps retain 22.9–23.4% of lunar semidiurnal information after fitting a solar sinusoid in the stated noise model. [Sampling and species transfer](research/33-european-tide.md)
 
 **Terrestrial tides and optical clocks.** The 16 Wuhan–Shanghai summer segments give 0.881 ± 0.152 times the modeled differential tide under independent segment errors. A separate reading of 814 plotted windows gives 0.878. Species-dependent coupling requires the two station waveforms and their projections. [Waveform and rank test](research/31-tidal-clock-response.md)

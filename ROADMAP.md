@@ -1,6 +1,8 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can a one-clock round trip measure a stationary synchronization shift that is locally removable on a compact path? Compare opposite winding times, causal regularity and a moving-clock special-relativistic control.
+**Next bounded question.** Is there one early time interval on which every site of the infinite harmonic chain responds, and how far can a fixed nonzero amplitude threshold register that response? Test the exact coefficients and a uniform alternating-series remainder.
+
+[Stationary clock rings](research/35-stationary-clock-ring.md) identify the optical period and synchronization offset. Exact short echoes recover the metric, but a uniform timing tolerance alone cannot control curvature.
 
 The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. Check the sign and applied tide corrections in the released NPL/PTB ratio before fitting a physical amplitude.
 

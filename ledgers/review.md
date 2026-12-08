@@ -152,3 +152,7 @@ Astra 6.2 high independently challenged the species determinant and found the in
 ## Charged shear · 8 December 2026
 
 Astra 6.2 high independently analyzed the competing central root, fold and opposite-orientation branch domain, and bounded the third derivative to establish the sharp Hölder exponent. The lead checked the signed charge, constraint and axis derivative, then tested the unsquared roots against the zero-charge calculation and the common axis limit for both charge signs. Accept D16 on regular homogeneous branches. The fold itself, variable high-density pressure and continuation of the matter fields are outside the claim.
+
+## Stationary ring inverse problem · 8 December 2026
+
+Astra 6.2 high verified the periodic time coordinate, causal threshold and rotating-ring control, and distinguished guided light from ambient free propagation. Sol 6.2 high independently checked the curvature ratio, clock normalization and exact reconstruction. Its fixed-length and high-harmonic counterexamples show why dense emitters alone do not suffice and why approximate all-arc timings fail to control curvature. Included both qualifications. The lead checked the null and curvature formulas and replayed the examples. Accept A8 within the stationary intrinsic geometry. The Sagnac relation and causal criterion are established.

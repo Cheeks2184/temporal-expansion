@@ -30,3 +30,5 @@ See the [observational catalog](../data/README.md) for what the measurements con
 **Shear threshold.** The general momentum chart complements the published principal-axis curvature tests with a constructive local extension above the disformal fluid threshold. [Prior Bianchi I criteria](https://arxiv.org/abs/2105.05642v2) · [Project proof](../research/32-shear-threshold.md)
 
 **European tides.** [Stahl et al.](https://arxiv.org/html/2610.39635v1) report same-species remote and mixed-species local comparisons. [Pizzocaro et al.](https://doi.org/10.5281/zenodo.16539534) release the overlapping March 2023 ratios and validity flags.
+
+**Stationary return times.** [Harris](https://arxiv.org/abs/1412.7742v3) derives the loop time and causal criterion from the stationary drift form. [Perlick](https://arxiv.org/abs/0708.0170v1) treats radar observations. The [labelled ring test](../research/35-stationary-clock-ring.md) asks which spatial information survives in a network of such measurements.
