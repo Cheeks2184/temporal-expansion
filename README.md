@@ -177,3 +177,5 @@ For the joint fit run `OPENBLAS_NUM_THREADS=1 uv run --no-project --with numpy==
 Replay the three-block geometry fit with `OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 uv run --no-project --with camb==2.0.5 --with numpy==2.5.5 --with scipy==1.18.1 python -m experiments.mixed_cmb /tmp/temporal-dovekie-c9a4` after obtaining the supernova inputs above. In the same environment `python -m experiments.five_year_distances 0.51 2.33` evaluates the frozen forecast. [Acoustic calibration](research/105-calibrated-distances.md) · [Forecast and scoring](predictions/desi-five-year.md)
 
 The native-chain comparison uses the same CAMB environment. Run `python -m experiments.native_planck /tmp/temporal-dovekie-c9a4` for the fit. To reconstruct the covariance from the four original chains add `--verify-archive /path/to/COM_CosmoParams_base-plikHM-TTTEEE-lowl-lowE_R3.00.zip`. The [manifest](data/planck-native.json) gives the direct NASA/IPAC IRSA download and hash.
+
+Run `python -m experiments.timescape_bao` in the BAO fit environment for the independently checked wall-observer tracker comparison. [Source-observable audit](research/107-timescape-tracker.md)
