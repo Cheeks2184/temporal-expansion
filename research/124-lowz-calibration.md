@@ -1,0 +1,15 @@
+# How much of the distance-fit improvement depends on the nearby supernovae?
+
+**D39. Giving the 201 supernovae below z=0.1 their own magnitude offset reduces the lapse fluid's improvement over flat ΛCDM from 7.604 to 0.225 in χ².** All 1,820 objects and their shared statistical and systematic uncertainties remain in this comparison. Removing the 201 nearby objects instead gives 0.173. Both tests refit the full 13-coordinate DESI block and its free ruler. The six-unit material improvement therefore depends on the common magnitude calibration for this data combination. [Registered intervention](../predictions/dovekie-lowz.md) · [Independent calculation](../reviews/2026-12-08-primary-fit/lowz.md)
+
+| Supernova model | Objects | Vacuum χ² | Lapse χ² | CPL χ² | Gain for lapse | Gain for CPL |
+|---|---:|---:|---:|---:|---:|---:|
+| One magnitude offset | 1,820 | 1645.278 | 1637.674 | 1638.120 | 7.604 | 7.158 |
+| Separate offsets below and above z=0.1 | 1,820 | 1637.196 | 1636.972 | 1636.758 | 0.225 | 0.439 |
+| z≥0.1 with marginal covariance | 1,619 | 1425.530 | 1425.357 | 1424.905 | 0.173 | 0.626 |
+
+Compare cosmologies within a row. The third row uses fewer events. The DES moduli already include the collaboration's corrections and their supplied precision P includes photometric systematics. The sensitivity adds a freely variable relative magnitude to that baseline. The collaboration recalibrated the light curves and their white-dwarf standards. Efstathiou identified a related low-redshift dependence in a different DESI and CMB comparison. Neither analysis supplies a measured bias for the step used here. [DES calibration and release](https://doi.org/10.1093/mnras/stag632) · [Prior analysis](https://arxiv.org/abs/2611.37391v1)
+
+Let r be the predicted minus released distance modulus in magnitudes and t the indicator of zHD<0.1. Remove the common intercept from both using the P-weighted mean. The information for the relative offset is I=tᵀPt and its best additive correction to the predicted low-z modulus is δ=−tᵀPr/I. The fully profiled SN score falls by Iδ² at fixed cosmology. For the high-z-only fit, the retained precision is P_HH−P_HL P_LL⁻¹ P_LH. Using P_HH alone would condition on the omitted measurements. An independent inversion of the retained covariance recovered the Schur result to relative precision 1.9×10⁻¹⁵. [Exact projection and replay](../experiments/lowz_calibration.py)
+
+In the two-intercept fit, the distance-model shifts are +0.03625 mag for vacuum, +0.02596 for lapse and +0.03056 for CPL. The conditional standard error at fixed cosmology is 0.01196 mag in each case. For the lapse, Ω_m moves from 0.31167 to 0.30080, y₀ from 0.58409 to 0.92848 and κ from the upper boundary of six to the lower boundary of two. The two-intercept BAO and SN contributions are (10.276, 1626.920) for vacuum and (9.726, 1627.245) for lapse. Multiple starts matter because a competing lapse solution is about 0.106 worse. The redshift split can absorb population changes or genuine differences in the smooth distance curve as well as a calibration error. A finite external constraint on the relative magnitude would give a sharper test.

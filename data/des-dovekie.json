@@ -6,7 +6,23 @@
   "rights": "Public download. No express data-specific redistribution grant identified at this revision. Analysis retrieves the two originals into a caller-specified local directory.",
   "precision": "Covariance of statistical and systematic uncertainties already inverted by DES. NPZ field cov stores the packed upper triangle of the precision including its diagonal. All 1820 rows in original order.",
   "inputs": {
-    "DES-Dovekie_HD.csv": ["2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf", 148002],
-    "STAT+SYS.npz": ["ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b", 6244951]
+    "DES-Dovekie_HD.csv": [
+      "2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf",
+      148002
+    ],
+    "STAT+SYS.npz": [
+      "ffd3124b32148b1372bd95fda9299269f0352a9f8eee02d416c610e38495463b",
+      6244951
+    ]
+  },
+  "lowz_check": {
+    "protocol": "predictions/dovekie-lowz.md",
+    "redshift": "zHD < 0.1",
+    "counts": [
+      201,
+      1619
+    ],
+    "offset_error_mag_conditional": 0.01196136919282919,
+    "replay": "experiments.lowz_calibration"
   }
 }
