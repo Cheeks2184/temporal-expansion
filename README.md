@@ -169,3 +169,5 @@ Regenerate the [radio product comparison](research/bc214-products.png) using the
 To re-extract the selected DE440 records from the kernel pinned in the [solar manifest](data/e3-sr-solar-ranges.json), run the experiments.solar_blocks_build module with jplephem 2.23 and the downloaded kernel path as its argument. The standard replay uses the included squared-range coefficients.
 
 For the two [DES width reconstructions](research/87-des-width-plateaus.md), the standard command replays the measured score and scans every open cell in the stated search range. Add --verify-dir DIR with the three files named in the manifest to rebuild the compressed subsets. To reproduce the local optimization as well, run uv run --no-project --with scipy==1.16.3 python -m experiments.des_epoch_width --optimizer.
+
+The registered full-covariance BAO shape fit uses the two small original DESI tables included in the repository. Replay it with `OPENBLAS_NUM_THREADS=1 uv run --no-project --with numpy==2.5.5 --with scipy==1.18.1 python -m experiments.mixed_bao`. [Registered models and decision](predictions/mixed-fluid-distances.md)
