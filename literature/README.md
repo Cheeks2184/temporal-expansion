@@ -112,3 +112,5 @@ The [strontium frequency scan](../research/78-magic-frequency.md) compares two R
 The [finite-interval continuation calculation](../research/79-quantitative-continuation.md) uses [Trefethen’s continuation analysis](https://doi.org/10.1007/s10543-020-00802-7), the [rectangle map](https://dlmf.nist.gov/19.32) and the [quasianalytic norm literature](https://arxiv.org/abs/math/0208233).
 
 The [redshift-only return design](../research/80-coordinated-frequency.md) uses bounded-type gaps on a rotation, building on [Slater](https://doi.org/10.1017/S0305004100042195) and the project’s earlier calibrated [interval reconstruction](../research/65-winding-slab.md).
+
+The [marginal energy calculation](../research/81-marginal-continuation.md) compares direct spectral truncation with the Bang-degree Remez estimate for the derivative sequence. [Nazarov, Sodin and Volberg, Theorem B](https://arxiv.org/abs/math/0208233v2)

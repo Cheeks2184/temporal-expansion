@@ -170,3 +170,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Finite-time continuation.** The [dimensionless continuation replay](../experiments/continuation.py) uses no observational data. Its inputs are explicit synthetic bounds on energy, time and probability.
 
 **Designed redshift returns.** The [translated-word experiment](../experiments/coordinated_frequency.py) generates its own nonlinear calibration-preserving history and solves each return to check the finite difference. The inputs are synthetic.
+
+**Marginal tail bound.** The [cutoff and continuation replay](../experiments/marginal_continuation.py) uses only specified dimensionless moment and accuracy inputs. The finite ceilings are calculated guarantees.

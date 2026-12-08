@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Sharp accuracy loss for a marginal energy tail.** A common numerical bound on exp[aX/log(e+X)] now gives a computable later error ceiling. A fixed detector and shifted quantum states attain the limiting exponent exp(−πT/a) for the loss of log accuracy. The finite-error bound can be weak even at moderate delays. [Bound and matching preparations](research/81-marginal-continuation.md)
+
 **Redshift-only light returns.** Two translated launch schedules cancel the unknown reception-time correction. With the two boundary anchors and calibrated clocks, N redshift samples reach the same optimal 1/N count dependence as timed returns. [Frequency-only and combined error laws](research/80-coordinated-frequency.md)
 
 **What a quiet early interval guarantees.** A common exponential total-energy budget supplies an explicit finite-error ceiling on a later detector contrast. A weaker logarithmic budget still forces exact agreement forward, but a single fixed receiver and Hamiltonian can defeat every positive power of the earlier error. [Continuation and explicit quantum control](research/79-quantitative-continuation.md)
