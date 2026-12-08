@@ -138,3 +138,5 @@ The [competing-clock replay](../experiments/competing_clocks.py) uses two synthe
 **Spingola-2016.** The [22 GHz table](b0218-vlba.json) transcribes the dates, both resolved flux densities and both quoted errors in mJy for all sixteen Table 1 epochs. The v1 source tar and original member digests are recorded; no article files or artwork are redistributed. The experiment treats dates as point samples. The paper reports absolute flux calibration uncertainty but no paired differential covariance. [Primary paper and table](https://doi.org/10.1093/mnras/stw136) · [Pinned source](https://arxiv.org/src/1601.03591v1)
 
 The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same sixteen published VLBA point pairs and no additional observational inputs. Its rational boundary witnesses are project-derived.
+
+**Finite-slab clock control.** The [legal-word and bump replay](../experiments/winding_slab.py) uses synthetic lengths 1 and √2 and synthetic log-time coverage. No astronomical winding sample is input.

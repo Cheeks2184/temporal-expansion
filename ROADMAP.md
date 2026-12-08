@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can a finite observing window retain the primitive two-length acceleration exponents of the [winding precision theorem](research/59-winding-precision.md)? Set paired log-time and redshift errors on observed returns, fix the available emission and reception slab and local reference calibrations, and test whether balanced sequences of forward and backward translations stay in the slab. Specify what anchors the frequency-only timing integral and seek an exact sparse-data counterexample. The [full radio delay set](research/64-lens-delay-set.md) leaves a differential flux covariance and a physical source-rate calibration open.
+**Next bounded question.** How does finite observing cadence change the [two-length window test](research/65-winding-slab.md)? Fix a known slab and quasi-uniform emission grid on each primitive family, calibrated endpoints and a bound on the third derivative of the conformal rate. Compare direct cubic interpolation of duration residuals and quadratic interpolation of frequency residuals to localized shared-record counterexamples. State which result needs timing anchors and whether the sampling loss is sharp. Keep a separate experimental frontier for independent differential radio calibration or exposure-resolved optical clocks.
 
 [Extremal reference clocks](research/42-extremal-clock.md) resolve the timing exponent for an independently identified maximum or minimum. Noisy identification on a finite station grid would require a separate location and sampling model.
 

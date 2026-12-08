@@ -80,3 +80,5 @@ The [seasonal-bias comparison](../research/62-seasonal-contrasts.md) uses the ci
 The [coeval flux test](../research/63-lensed-flux.md) uses the resolved 22 GHz observations during the high-energy campaign and profiles a free common flux calibration at each epoch. [Spingola et al., v1, Table 1](https://arxiv.org/abs/1601.03591v1)
 
 The [complete feasible delay set](../research/64-lens-delay-set.md) extends the coeval VLBA analysis by finite difference constraints and order-preserving interpolation. The three components are a retrospective project inference. [Spingola et al., data source](https://arxiv.org/abs/1601.03591v1)
+
+The [finite observing slab](../research/65-winding-slab.md) builds on the classical sharp period threshold and isolates the clock measurement, local calibration and finite-precision consequences. [Fine and Wilf, Theorem 3](https://doi.org/10.1090/S0002-9939-1965-0174934-9)

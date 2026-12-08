@@ -68,6 +68,7 @@ python3 -m experiments.competing_clocks
 python3 -m experiments.ring_precision
 python3 -m experiments.winding_stability
 python3 -m experiments.winding_precision
+python3 -m experiments.winding_slab
 python3 -m experiments.return_interval
 python3 -m experiments.calibrated_circumference
 ```

@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**A sharp observing window for acceleration.** Continuous coverage of two winding paths needs a conformal width equal to the sum of their lengths to guarantee the primitive precision rates. Below that width, even exact return times and redshifts can conceal a different acceleration at the marked event. [Finite-window proof and counterexample](research/65-winding-slab.md)
+
 **Three disjoint delay ranges.** At the minimum source-variation rate, the sixteen central radio flux ratios of B0218+357 admit three intervals of image delays. Both published delays lie in the middle interval. Separate quoted flux errors admit every delay. [Exact boundaries and full feasible set](research/64-lens-delay-set.md)
 
 **Radio flux during the gamma-ray campaign.** All sixteen resolved 22 GHz flux pairs require the same minimum source log-flux rate, 0.03286 per observer day, throughout the 11.30–11.46 day delay interval. A constant ratio fits within the separate quoted flux errors. [Table replay and exact rational certificates](research/63-lensed-flux.md)
