@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can the cavity estimates predict the independent trapped-calcium quadrupole combination most closely aligned with XY? Verify the spatial tensor signs, symmetrization and all four published loadings. Use the original site-level covariance where available and bound the missing correlations. A convention mismatch or free nuisance that erases the tested projection blocks a quantitative comparison. [Cavity baseline](research/22-rotating-resonators.md)
+**Next bounded question.** At a fixed return redshift and calibrated coasting duration, can a stable causal barotropic fluid match the coasting physical circumference as well? Seek sharp extremal histories and a scalar-field control with the same two observations. [One-return integrals](research/20-return-interval.md)
 
 
 The [positive-pressure calculation](research/21-fluid-cones.md) establishes the local speed gap, including a fixed-fluid four-mode sharpness family. Whether acceleration at one epoch persists over a finite-redshift path in a pressureful fluid remains open.

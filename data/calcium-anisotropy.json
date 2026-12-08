@@ -1,0 +1,62 @@
+{
+  "experiment": "Pruttivarasin et al., Nature 517, 592 (2015), two-ion difference, 23 hours, April 2014",
+  "doi": "https://doi.org/10.1038/nature14091",
+  "pdf": "https://arxiv.org/pdf/1412.2194v2",
+  "pdf_sha256": "c459a76bf0f1bbde0a50dbf760a8ed13262b6a4d4c3e7aeef51675454c3f5c58",
+  "component_order": [
+    "XX-YY",
+    "XY",
+    "XZ",
+    "YZ"
+  ],
+  "table_1_xy_loadings": [
+    0.33,
+    -0.32,
+    -0.38,
+    -0.65
+  ],
+  "selected_row": {
+    "one_based_index": 4,
+    "weights": [
+      -0.31,
+      -0.65,
+      0.07,
+      -0.69
+    ],
+    "estimate_times_1e18": 0.7,
+    "standard_error_times_1e18": 1.2
+  },
+  "berlin_correlation": {
+    "source": "Herrmann dissertation, Tables 6.3 and 6.4, complete 27 datasets; published rounded block in component_order",
+    "pdf": "https://www.physics.hu-berlin.de/en/qom/pdfs/Herrmann2008.pdf",
+    "pdf_sha256": "4403ac93d0a68807f56e28412a8b395847eee33d1e2398f2ad9e6fd386bbedf4",
+    "matrix": [
+      [
+        1,
+        0,
+        0.02,
+        -0.01
+      ],
+      [
+        0,
+        1,
+        0,
+        0.01
+      ],
+      [
+        0.02,
+        0,
+        1,
+        0.07
+      ],
+      [
+        -0.01,
+        0.01,
+        0.07,
+        1
+      ]
+    ]
+  },
+  "uncertainty": "Calcium fit standard error already scaled by 1.3. Perth correlations unknown. Independent inter-site and inter-experiment errors are an explicit sensitivity case.",
+  "redistribution": "Only factual numerical summaries and project analysis. No source PDF, figure or experimental time series is redistributed."
+}
