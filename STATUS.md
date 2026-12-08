@@ -2,7 +2,7 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
-**Local preparation and local detection have different costs.** A strictly local deterministic source acting on the chiral vacuum cannot change any reading while meeting the marginal total-energy budget. Spatially decaying coherent pulses with nonzero tails attain the unrestricted error index at one fixed local receiver. [Source support, receiver and sharpness](research/82-local-energy-tail.md)
+**Local preparation and local detection have different costs.** A strictly local deterministic source acting on the chiral vacuum cannot change any reading while meeting the marginal total-energy budget. Spatially decaying pulses attain the unrestricted error index at a fixed local receiver as their cores recede. Requiring finite signal energy bounded away from zero in a fixed source region instead forces a positive early contrast floor. [Source support, receiver and sharpness](research/82-local-energy-tail.md)
 
 **Sharp accuracy loss for a marginal energy tail.** A common numerical bound on exp[aX/log(e+X)] now gives a computable later error ceiling. A fixed detector and shifted quantum states attain the limiting exponent exp(−πT/a) for the loss of log accuracy. The finite-error bound can be weak even at moderate delays. [Bound and matching preparations](research/81-marginal-continuation.md)
 

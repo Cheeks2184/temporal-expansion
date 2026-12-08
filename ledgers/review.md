@@ -346,3 +346,7 @@ Astra 6.2 high independently checked the spectral-cutoff and finite-step iterati
 ## Local source and receiver under the marginal prior · 8 December 2026
 
 Astra 6.2 high independently checked the half-line statement, representation assumptions, compact-truncation cost, the smearing argument including arbitrary positive distance to the receiver boundary, and the operational role of deterministic preparation. The lead checked compound Poisson integrability, spatial translation and the double-log squeeze for the fixed positive smear. Accept B22 on the chiral current in its vacuum sector. It assumes exact translation dynamics and constrains total energy. The noncompact source includes tails before the nominal arrival.
+
+Astra 6.2 high supplied the stronger fixed-source energy-floor challenge to B22. The lead independently checked weak convergence using all translates of the fixed smear, the uniform high-frequency bound from the compound Poisson total, and the finite-band compactness argument. Accept B23 for the specified coherent symbol pair. The source floor measures sign-dependent displacement energy and the result gives no measured lower contrast.
+
+The lead replayed d2d3a47 in a fresh archive. All 78 documented offline experiments, 65 tests, four Lean proof kernels and 622 local Markdown links passed. The two fixed-source arguments are written proofs; the Lean verification covers the existing four formal modules.
