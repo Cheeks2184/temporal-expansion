@@ -29,6 +29,28 @@ def start(model):
     return np.array([*START[model][:3], 3.0448, .96605, .0543, *START[model][3:]])
 
 
+def spectrum_inputs(model, params, helium, *, acoustic=False, linear=False):
+    """Shared training-fit physics for a physical or acoustic cosmological point."""
+    h, ob, oc, loga, ns, tau, *shape = params
+    inputs = class_inputs("lapse" if model == "lapse" else "vacuum")
+    inputs.update(h=h, omega_b=ob, omega_cdm=oc, A_s=np.exp(loga)*1e-10, n_s=ns,
+                  tau_reio=tau, YHe=helium.Y_He(ob, .002), helium_fullreio_width=.4,
+                  output="tCl,pCl,lCl", lensing="yes", format="camb", l_max_scalars=2508,
+                  thermodynamics_verbose=1)
+    if acoustic:
+        inputs.pop("h")
+        inputs["theta_s_100"] = params[0]
+    if model == "lapse":
+        inputs.update(lapse_y0=shape[0], lapse_kappa=shape[1])
+    elif model == "cpl":
+        inputs.update(Omega_Lambda=0, w0_fld=shape[0], wa_fld=shape[1],
+                      use_ppf="yes", cs2_fld=1.)
+    if not linear:
+        inputs.update({"non linear": "hmcode", "hmcode_version": "2016",
+                       "feedback_model": "emu_dmonly"})
+    return inputs
+
+
 class OutsideDomain(ValueError):
     """A valid numerical solution falls outside the registered physical parameter box."""
 
@@ -62,7 +84,7 @@ class JointLikelihood:
 
     def observables(self, model, params):
         """Return full lensed D_ell and distance residuals before instrument compression."""
-        h, ob, oc, loga, ns, tau, *shape = params
+        shape = list(params[len(BOX):])
         if len(params) != len(BOX)+len(MODELS[model])-1 or any(
             not lo <= x <= hi for x,(lo,hi) in zip(params, self.parameter_box(model))
         ):
@@ -71,22 +93,7 @@ class JointLikelihood:
             raise OutsideDomain("Early CPL equation of state")
         if (model == "lapse" and shape[0] == 1.) or (model == "cpl" and shape == [-1.,0.]):
             model = "vacuum"
-        inputs = class_inputs("lapse" if model == "lapse" else "vacuum")
-        inputs.update(h=h, omega_b=ob, omega_cdm=oc, A_s=np.exp(loga)*1e-10, n_s=ns,
-                      tau_reio=tau, YHe=self.helium.Y_He(ob, .002), helium_fullreio_width=.4,
-                      output="tCl,pCl,lCl", lensing="yes", format="camb", l_max_scalars=2508,
-                      thermodynamics_verbose=1)
-        if self.acoustic:
-            inputs.pop("h")
-            inputs["theta_s_100"] = params[0]
-        if model == "lapse":
-            inputs.update(lapse_y0=shape[0], lapse_kappa=shape[1])
-        elif model == "cpl":
-            inputs.update(Omega_Lambda=0, w0_fld=shape[0], wa_fld=shape[1],
-                          use_ppf="yes", cs2_fld=1.)
-        if not self.linear:
-            inputs.update({"non linear": "hmcode", "hmcode_version": "2016",
-                           "feedback_model": "emu_dmonly"})
+        inputs = spectrum_inputs(model, params, self.helium, acoustic=self.acoustic, linear=self.linear)
         inputs.update(REFINED if self.refined else self.precision)
         with TemporaryDirectory(prefix="temporal-joint-") as scratch:
             directory = Path(scratch)

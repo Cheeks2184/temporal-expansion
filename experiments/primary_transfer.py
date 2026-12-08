@@ -34,16 +34,16 @@ def vacuum_inputs():
 def lensed_spectra(binary, inputs, *, unlensed=False):
     with TemporaryDirectory(prefix="temporal-primary-") as scratch:
         run_class(binary, scratch, dict(inputs, root=Path(scratch)/"sky_"))
-        return read_spectra(Path(scratch), unlensed)
+        return read_spectra(Path(scratch), unlensed, lmax=inputs.get("l_max_scalars", 2508))
 
 
-def read_spectra(directory, unlensed=False):
+def read_spectra(directory, unlensed=False, *, lmax=2508):
     path, = directory.glob("*cl.dat" if unlensed else "*cl_lensed.dat")
     ell, tt, ee, _, te = np.loadtxt(path, usecols=range(5)).T
-    if not np.array_equal(ell[:2507], np.arange(2, 2509)):
+    if not np.array_equal(ell[:lmax-1], np.arange(2, lmax+1)):
         raise ValueError("Incomplete CLASS lensed multipole coverage")
     # CAMB format writes microkelvin-squared D_ell. Insert the omitted monopole and dipole.
-    return tuple(np.r_[0., 0., spectrum[:2507]] for spectrum in (tt, te, ee))
+    return tuple(np.r_[0., 0., spectrum[:lmax-1]] for spectrum in (tt, te, ee))
 
 
 def diagnostics(like, reference, trial):
