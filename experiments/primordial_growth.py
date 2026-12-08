@@ -49,6 +49,7 @@ def run_class(binary, directory, inputs):
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     if result.returncode:
         raise RuntimeError(result.stdout)
+    return result.stdout
 
 
 def measure_spectra(binary, model, gauge, fine, measure, extra_inputs=None):
