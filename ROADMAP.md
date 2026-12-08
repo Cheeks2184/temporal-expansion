@@ -8,6 +8,8 @@
 
 The [nearby-supernova calibration result](research/124-lowz-calibration.md) sets a [6.4 mmag additional calibration target](research/125-finite-calibration.md). The [released covariance projection](research/126-calibration-budget.md) measures the existing calibration contribution. The [primary-spectrum refit](research/128-primary-lowz.md) independently confirms sensitivity to the extra magnitude freedom. A determination of residual variance needs independent calibration evidence.
 
+**Next measurement · D40.** Before viewing candidate scores, [freeze event membership and covariance for corrected Pantheon+](predictions/pantheon-event-transfer.md). Physical events used to train the DES-Dovekie fits must be removed under every alias. The Unite paper reports 2,884 objects and shared-calibration modeling. The public project repository and raw main-branch README returned HTTP 404 on 8 December 2026; its current preprint describes release upon acceptance. Reopen Unite with the authors’ identified measured vector, ordering, covariance and event identities. [Release statement](https://arxiv.org/pdf/2609.05053v2)
+
 ## Queue after that question
 
 1. **Synthesis completed after note 148.** [One-page state](STATUS.md) and [history](STATUS-HISTORY.md). The next eight-note synthesis is due after note 156.
