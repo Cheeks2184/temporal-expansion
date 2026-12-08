@@ -1,6 +1,6 @@
 # Frontier and decision rules
 
-**Next bounded question.** Determine whether a logarithmic approach to the high-density shear threshold from above or below preserves a twice differentiable material null boundary.
+**Next bounded question.** Use the repeated UTC seconds in March 2023 to determine how much lunar information survives an arbitrary exactly daily waveform and a free offset on each observed day. Check calibration using the original sample times.
 
 The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. A detector with its own response time and calibrated noise remains a distinct test.
 
@@ -8,7 +8,7 @@ The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneo
 
 The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. The [released harmonic fit](research/37-released-lunar-harmonic.md) resolves the sign and tests stochastic drift. Exact daily repeat-time contrasts remain available to remove a general periodic solar disturbance. A physical amplitude needs the time-dependent correction record and station template.
 
-The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. [Finite charge](research/34-charged-shear.md) preserves the threshold on both regular roots. A high-density equation of state approaching the threshold with logarithmic corrections remains open.
+The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. [Finite charge](research/34-charged-shear.md) preserves the threshold on both regular roots. The [integral criterion](research/38-critical-density-law.md) resolves variable high-density pressure approaching 2/3, including bounded nonconvergent curvature. The fate of individual directions whose leading Ricci contraction cancels remains open.
 
 The [lattice beat result](research/25-lattice-beat-clock.md) gives an exact carrier comparison. The [finite-packet comparison](research/30-finite-packet-clock.md) supplies common-window overlap and error bounds. A self-contained detector and its calibration remain open.
 

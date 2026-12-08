@@ -34,6 +34,7 @@ python3 -m experiments.fluid_cones
 python3 -m experiments.material_past
 python3 -m experiments.shear_chart
 python3 -m experiments.charged_shear
+python3 -m experiments.critical_density
 python3 -m experiments.lattice_beat
 python3 -m experiments.packet_clock
 python3 -m experiments.rotating_cavities

@@ -84,3 +84,5 @@ CMB, BAO and BBN are potential later tests of a specified dynamical cosmology. A
 **Chain precursors.** The [rational replay](../experiments/chain_precursor.py) uses a synthetic threshold A/10⁶, no measurement archive, and exact odd/even partial sums. The Lean package uses its existing pinned compiler and no new dependencies.
 
 **Released European ratios.** The [433 bin means](npl-ptb-bin-means.txt) are a CC BY 4.0 derivative of Pizzocaro et al. The [manifest](european-tide.json) records source members, units and SHA-256. Run the harmonic experiment with `--verify-zip PATH` to replay extraction.
+
+**Near-critical pressure.** The [conservation replay](../experiments/critical_density.py) uses synthetic high-density equations of state and an independently integrated density law. No observational fit enters D17. The Bianchi I curvature reference is the pinned v2 source in the shear-threshold entry.
