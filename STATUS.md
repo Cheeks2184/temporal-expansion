@@ -2,6 +2,8 @@
 
 The initial investigation established two obstructions and tested two ways of introducing additional physical structure. No tested model explains the universal causal speed, relativistic clock behavior and cosmological expansion through one temporal mechanism.
 
+**Repeated solar days.** Allowing an arbitrary repeating daily disturbance and one offset per date preserves 15.2–16.2% of the date-centered lunar information. The 95% joint ellipse includes zero with the benchmark offset drift. [Exact-time comparison](research/39-repeated-clock-phases.md)
+
 **Near-critical matter.** For a pressure/density ratio tending to 2/3, a finite limit of 1/(a⁵ke) is necessary and sufficient for local C² continuation of the sheared material metric across all incoming directions. A bounded oscillating example still fails. [Criterion and counterexamples](research/38-critical-density-law.md)
 
 **Released clock ratios.** The March 2023 NPL–PTB series gives a joint lunar-harmonic p-value of 0.61 with the published offset-drift scale and 0.030 with white noise alone. [Signed fit and covariance](research/37-released-lunar-harmonic.md)

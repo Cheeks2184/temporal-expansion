@@ -1,12 +1,12 @@
 # Frontier and decision rules
 
-**Next bounded question.** Use the repeated UTC seconds in March 2023 to determine how much lunar information survives an arbitrary exactly daily waveform and a free offset on each observed day. Check calibration using the original sample times.
+**Next bounded question.** Can a local detector with a finite response time and reciprocal coupling distinguish an early lattice precursor? Specify its rest calibration, energy exchange, release conditions, and a threshold before comparing signals.
 
 The [precursor bound](research/36-simultaneous-precursor.md) resolves simultaneous support and finite-threshold range. A detector with its own response time and calibrated noise remains a distinct test.
 
 [Stationary clock rings](research/35-stationary-clock-ring.md) identify the optical period and synchronization offset. Exact short echoes recover the metric, but a uniform timing tolerance alone cannot control curvature.
 
-The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. The [released harmonic fit](research/37-released-lunar-harmonic.md) resolves the sign and tests stochastic drift. Exact daily repeat-time contrasts remain available to remove a general periodic solar disturbance. A physical amplitude needs the time-dependent correction record and station template.
+The [European comparison](research/33-european-tide.md) measures lunar/solar separation on released timestamps. The [released harmonic fit](research/37-released-lunar-harmonic.md) resolves the sign and tests stochastic drift. The [exact UTC-phase fit](research/39-repeated-clock-phases.md) removes a general repeating daily waveform and daily offsets. A physical amplitude needs the time-dependent correction record and station template.
 
 The [past-boundary calculation](research/29-material-past.md) identifies a shear-driven singularity for constant 0 < w < 2/3. The [null-coordinate construction](research/32-shear-threshold.md) resolves the threshold for zero charge and constant w. [Finite charge](research/34-charged-shear.md) preserves the threshold on both regular roots. The [integral criterion](research/38-critical-density-law.md) resolves variable high-density pressure approaching 2/3, including bounded nonconvergent curvature. The fate of individual directions whose leading Ricci contraction cancels remains open.
 

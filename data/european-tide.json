@@ -36,5 +36,7 @@
     ]
   },
   "bin_means_sha256": "3859ad5c2a18deb86fc6cce1946d235d29c25b1f0dd2174367ec8917bcdba215",
-  "bin_means_description": "Derived from the six authenticated daily records under CC BY 4.0. Released column two, times 1e18, averaged on the valid seconds in the retained bins; 12 digits after decimal, chronological order."
+  "bin_means_description": "Derived from the six authenticated daily records under CC BY 4.0. Released column two, times 1e18, averaged on the valid seconds in the retained bins; 12 digits after decimal, chronological order.",
+  "repeat_scores_sha256": "18ce7018a9214d937ebb2b19a5d9b7ec6813527da6912f21a7f8781687f6f287",
+  "repeat_scores_description": "CC BY 4.0 derivative of six identified Pizzocaro et al. v1 daily files. Per-MJD additive contributions to the full-sample cosine and sine coefficients, in 1e-18; coefficients use the complete phase and date fixed-effects projection. Rounded to 10 decimals. Residual sum of squares in units of 1e-36 over all valid seconds, rounded to three decimal places."
 }
