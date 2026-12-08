@@ -1,6 +1,7 @@
 # Frontier and decision rules
 
-**Next bounded question.** Can two dissimilar rotating resonators separate the same spatial photon and electron anisotropy component after accounting for material response and shared uncertainties? Use the Berlin and Perth XY estimates of Müller et al., check the frequency response and sector convention, and replay their two-input inversion. A singular response or missing independent inputs blocks an empirical reconstruction. [Primary experiment](https://doi.org/10.1103/PhysRevLett.99.050401)
+**Next bounded question.** Can the cavity estimates predict the independent trapped-calcium quadrupole combination most closely aligned with XY? Verify the spatial tensor signs, symmetrization and all four published loadings. Use the original site-level covariance where available and bound the missing correlations. A convention mismatch or free nuisance that erases the tested projection blocks a quantitative comparison. [Cavity baseline](research/22-rotating-resonators.md)
+
 
 The [positive-pressure calculation](research/21-fluid-cones.md) establishes the local speed gap, including a fixed-fluid four-mode sharpness family. Whether acceleration at one epoch persists over a finite-redshift path in a pressureful fluid remains open.
 

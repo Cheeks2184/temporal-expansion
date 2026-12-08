@@ -25,6 +25,7 @@ python3 -m experiments.shift_information
 python3 -m experiments.disformal
 python3 -m experiments.disformal_dust
 python3 -m experiments.fluid_cones
+python3 -m experiments.rotating_cavities
 python3 -m experiments.winding_clocks
 python3 -m experiments.winding_stability
 python3 -m experiments.return_interval
