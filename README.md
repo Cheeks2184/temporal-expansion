@@ -192,6 +192,8 @@ The [primordial growth calculation](research/111-primordial-growth.md) requires 
 
 In the pinned CAMB environment, run `python -m experiments.lrg1_resolution` for the one-bin [DESI growth sensitivity](research/112-lrg1-resolution.md).
 
+With CAMB 1.6.6 installed, run `python3 -m experiments.restricted_deuterium` for the [two-network fixed-point deuterium transfer](research/168-restricted-deuterium.md). The experiment checks the shipped grid hashes.
+
 Run `python3 -m experiments.early_transfer_weight /absolute/path/to/class` with the patched CLASS binary for the [early scalar validity test](research/113-early-scalar-window.md). The [optional second patch and replay](data/class-growth.json) add the [finite matching surfaces](research/114-finite-epoch-matching.md).
 
 Run `python3 -m experiments.lensing_transfer /absolute/path/to/class` with the same binary for the [registered convergence-power comparison](research/115-cmb-lensing.md).
