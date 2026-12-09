@@ -13,3 +13,5 @@
 The [independent publication assessment](reviews/2026-12-09-transfer/compact-curvature-and-trace-gravity.md) supports a conditional theory paper and identifies a bounded three-dimensional rearrangement as the next locality test.
 
 **Since the synthesis.** The [independent review of notes 221–222](reviews/2026-12-09-transfer/braiding-and-bounded-curvature.md) accepts the scalar obstruction under independent radiation variation and the inverse-volume decay of the bounded initial exterior curvature difference. The next foundation is a propagating three-form. The next locality question is uniform evolution over finite observer proper time.
+
+The [review of notes 223–224](reviews/2026-12-09-transfer/three-form-and-adjusting-clock.md) distinguishes exact reconstructions on one history from the inability of these two actions to reproduce the required stress or joint phase and stress when radiation changes. Neither supplies a physical scale. The [clean replay](reviews/2026-12-09-transfer/bounded-curvature-replay.md) passed 71 regression tests and reproduced the initial curvature scaling of note 222.
