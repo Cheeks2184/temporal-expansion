@@ -14,7 +14,7 @@ double reference_beta = 1.0;
 
 // Physical densities are in units of the critical density for h=1.
 bool trained = false;
-double h0, physical_matter, physical_radiation, y0, baryon_fraction, helium_fraction;
+double h0, physical_matter, physical_radiation, present_negative_w, baryon_fraction, helium_fraction;
 
 double expansion(double z) {
     if (trained) {
@@ -22,7 +22,7 @@ double expansion(double z) {
         const double dark = h0*h0 - physical_matter - physical_radiation;
         return 100*std::sqrt(physical_matter*std::pow(ratio, 3)
                              + physical_radiation*std::pow(ratio, 4)
-                             + dark/std::sqrt(y0 + (1-y0)/std::pow(ratio, 6)));
+                             + dark/std::sqrt(present_negative_w + (1-present_negative_w)/std::pow(ratio, 6)));
     }
     return 70.0 * std::sqrt(0.3 * std::pow(1 + z, 3) + 0.7);
 }
@@ -101,10 +101,10 @@ int main(int argc, char** argv) {
         else if (option == "--trained-background") trained = true;
         else throw std::runtime_error("unrecognized control option");
     }
-    if (trained && (!(std::cin >> h0 >> physical_matter >> physical_radiation >> y0
+    if (trained && (!(std::cin >> h0 >> physical_matter >> physical_radiation >> present_negative_w
                               >> baryon_fraction >> helium_fraction)
                     || !(h0>0 && physical_matter>0 && physical_radiation>=0 &&
-                         h0*h0>physical_matter+physical_radiation && y0>0 && y0<=1 &&
+                         h0*h0>physical_matter+physical_radiation && present_negative_w>0 && present_negative_w<=1 &&
                          baryon_fraction>0 && baryon_fraction<1 && helium_fraction>0 &&
                          helium_fraction<1)))
         throw std::runtime_error("invalid trained background inputs");
