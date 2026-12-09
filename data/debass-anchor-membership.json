@@ -1,0 +1,30 @@
+{
+  "registration": "b2c2082",
+  "survey_paper": "https://doi.org/10.3847/1538-4357/ae48ff",
+  "table": {
+    "url": "https://arxiv.org/html/2508.10878v1",
+    "bytes": 446810,
+    "sha256": "c1ccd4f513897aedbe5b734aacf0b519baf0803116e212fcc161aadfb8e18300",
+    "selector": "Table 5, HTML table S7.T5.2. Read event name, RA, Dec, zCMB. The simultaneous presence of columns 8 and 9 marks the pre-bias-correction subset. Use only their presence."
+  },
+  "bias_correction_paper": {
+    "doi": "https://doi.org/10.3847/1538-4357/ae1e78",
+    "text_checked": "https://arxiv.org/html/2508.10877v2",
+    "bytes": 276926,
+    "sha256": "1bdf2341403aab480f430c8ded5749236cef394f4ee759750d6c79ee6a9cbebf"
+  },
+  "release": {
+    "repository": "https://github.com/DEBASSCollaboration/DEBASS-DR0.5",
+    "commit": "cf0a4f097965f2c88592e5602b20981d1e8498f5",
+    "archive": "https://codeload.github.com/DEBASSCollaboration/DEBASS-DR0.5/tar.gz/cf0a4f097965f2c88592e5602b20981d1e8498f5",
+    "bytes": 354579,
+    "sha256": "8aac40ad645e03023c3a53c9e0c34a663829126dae74b0ea0425fb47ebc92c66",
+    "fit_products": {
+      "DEBASS.FITRES": [28900, "d5601d27994bb2d75740d4a9a1e9cedd09fa75a817e078bebfd3d892f1f29377"],
+      "FITOPT000.FITRES.gz": [9945, "924f865ea50641259236a4b7c6e57df8a13fbf0009806c436c0ff7ce836c76f8"]
+    },
+    "rights": "The pinned companion repository contains no express data redistribution license. Fetch the original tables separately."
+  },
+  "training_sources": "data/pantheon-membership.json, source_files entries DES-Dovekie_HD.csv, DES-Dovekie_Metadata.csv and the three DES-SN5YR HEAD FITS products for DES, Foundation and LOWZ. Each includes a versioned URL, bytes and SHA-256. DES-Dovekie terms are recorded in data/des-dovekie.json.",
+  "usage": "Event identity and observation epoch only. No Hubble residual or magnitude fit."
+}
