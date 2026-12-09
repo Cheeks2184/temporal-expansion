@@ -824,3 +824,5 @@ The [clean c220ff4 replay](../reviews/2026-12-09-transfer/affine-and-drift-repla
 **Cluster calibration at 601c322.** The [Luna xhigh clean-archive replay](../reviews/2026-12-09-transfer/cluster-ten-parameter-control.md) passed 71 tests, the ten-parameter native comparison and all 216 trained single-lens controls. The remaining ten-dimensional marginal likelihood and the absolute-adequacy test are open.
 
 **317–318 at e3edb3b.** The [independent Astra high review](../reviews/2026-12-09-transfer/kinetic-capture-and-holonomy.md) accepted the conditional kinetic theorem and the charge-resolved one-loop trace. The referee supplied the unused-plane instability for every matched angle. Global kinetic existence through mass crossings remains open.
+
+**319 at 3880368.** The [Astra high review](../reviews/2026-12-09-transfer/geometric-tachyon-stress.md) checked both signs, arbitrary calibrations, analytic continuation as a test of functional identity and the physical future coefficient. The D3 control includes the orientation-dependent RR potential and an independent exclusion of the exact pure inverse fourth power.
