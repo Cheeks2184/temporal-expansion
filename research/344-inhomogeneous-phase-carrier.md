@@ -24,7 +24,7 @@ The last pairing denotes the average product with complex conjugation on ẇ. Co
 
     a(t)²E(t) ≤ a(tᵢ)² E(tᵢ) exp[B ∫ₜᵢᵗ a(s)ds].
 
-The right side tends to zero as tᵢ→0. It follows that each carrier is spatially constant. The same estimate on successive compact regular time slabs propagates that conclusion as long as the source-free normal equations apply. A smooth field zero and an arbitrarily small volume filling fraction do not evade the estimate. The result does allow time-dependent *uniform* amplitudes and phases. They cannot label spatial cells. At a finite initial time the displayed inequality instead transmits an initial energy budget with a finite amplification factor. A small nonzero seed can then matter and the singular-limit verdict alone gives no finite-epoch exclusion.
+The right side tends to zero as tᵢ→0. It follows that each carrier is spatially constant. The same estimate on successive compact regular time slabs propagates that conclusion as long as the source-free normal equations apply. A smooth field zero and an arbitrarily small volume filling fraction do not evade the estimate. A uniform amplitude may evolve but cannot label spatial cells. On the stated early branch its angular momentum a³ Im(Ψ*Ψ̇) is conserved and vanishes in the limit. Its phase is therefore constant on intervals of nonzero amplitude. A signed radial solution can pass through zero. At a finite initial time the displayed inequality instead transmits an initial energy budget with a finite amplification factor. A small nonzero seed can then matter and the singular-limit verdict alone gives no finite-epoch exclusion.
 
 ## A nonzero winding at the borderline rate
 
