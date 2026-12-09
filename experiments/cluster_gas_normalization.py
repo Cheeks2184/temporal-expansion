@@ -2,12 +2,15 @@
 import argparse
 from dataclasses import dataclass
 import math
+import subprocess
 from pathlib import Path
 
 import numpy as np
 from scipy.special import log_ndtr, logsumexp
 
-from .cluster_reference_likelihood import catalog, gas_log_likelihood, geometry, trained_background
+from .cluster_reference_likelihood import (catalog, gas_log_likelihood, geometry,
+                                           released_mass_centers, trained_background)
+from .restricted_redshift_drift import OMEGA_NU, OMEGA_RAD
 
 
 def log_difference(upper, lower):
@@ -141,7 +144,52 @@ def controls(release):
             raise ValueError('Gas normalization control exceeds the registered tolerance')
 
 
+def all_nuisance_control(release, native):
+    """Compare both likelihoods with all ten shared coordinates displaced."""
+    masses = released_mass_centers(release)
+    for endpoint in ('vacuum', 'induced'):
+        background = trained_background(endpoint)
+        entries = list(catalog(release, background))
+        gas_geometry = GasGeometry.from_catalog(entries, background)
+        residual, variance = gas_geometry.terms(
+            mass_slope=-0.12, calibration_evolution=0.03, calibration=1.04,
+            depletion_evolution=-0.025, radial_slope=0.43, total_mass_slope=1.11,
+            gas_scatter=0.08)
+        gas = -0.5*np.sum((residual + math.log(0.848))**2/variance + np.log(variance))
+        lenses = [lens for _, _, _, lens in entries if lens is not None]
+        shear = sum(lens.log_likelihood(mass, 0.03, 0.23, calibration=1.04,
+                                        lens_systematic=1.02, lens_evolution=-0.04)
+                    for mass, lens in zip(masses, lenses, strict=True))
+        expected = {(1, 0, 1.): gas, (0, 1, 1.): shear,
+                    (1, 1, 1.): gas + shear, (1, 1, 0.8): gas + shear}
+
+        h, baryons, cdm = background.params[:3]
+        inputs = (h, baryons + cdm + OMEGA_NU, OMEGA_RAD, background.y0,
+                  background.baryon_fraction, background.helium_fraction)
+        result = subprocess.run(
+            [str(native.resolve()), str((release/'data/fgas.dat').resolve()),
+             '--release-centers', '--trained-background', '--all-nuisance-control'],
+            input=' '.join(map(str, inputs)), text=True, check=True, capture_output=True)
+        errors = []
+        for line in result.stdout.splitlines():
+            values = line.split()
+            if values and values[0] == '2':
+                _, fractions, calibration, beta, value = values
+                key = (int(fractions), int(calibration), float(beta))
+                errors.append(abs(expected.pop(key) - float(value)))
+        if expected or any(not math.isfinite(error) or error > 1e-6 for error in errors):
+            raise ArithmeticError(f'Incomplete or inconsistent native control at {endpoint}')
+        print(f'{endpoint}: gas={gas:.12f} lens={shear:.12f} joint={gas+shear:.12f} '
+              f'maximum native difference={max(errors):.3g}')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('release', type=Path)
-    controls(parser.parse_args().release)
+    parser.add_argument('--native-control', type=Path,
+                        help='Compare the registered ten-parameter point with this native executable')
+    args = parser.parse_args()
+    if args.native_control:
+        all_nuisance_control(args.release, args.native_control)
+    else:
+        controls(args.release)

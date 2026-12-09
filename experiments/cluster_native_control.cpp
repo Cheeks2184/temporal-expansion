@@ -11,6 +11,7 @@
 namespace {
 const double light_speed = 299792.458; // km/s
 double reference_beta = 1.0;
+bool all_nuisance_control = false;
 
 // Physical densities are in units of the critical density for h=1.
 bool trained = false;
@@ -75,10 +76,17 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions, bool
         nuisance[19 + 5] = 33.8;
         nuisance[19 + 8] = 34.2;
     }
-    for (int point = 0; point < 2; ++point) {
+    for (int point = 0; point < (all_nuisance_control ? 3 : 2); ++point) {
         if (point == 1) {
             nuisance[7] = .15;  // mass slope
             nuisance[15] = .02; // mass calibration evolution
+        }
+        if (point == 2) {
+            // All ten shared coordinates vary together at the registered control.
+            nuisance[1] = -.025; nuisance[4] = .08; nuisance[5] = .43;
+            nuisance[6] = 1.11; nuisance[7] = -.12;
+            nuisance[14] = 1.04; nuisance[15] = .03; nuisance[16] = .23;
+            nuisance[17] = 1.02; nuisance[18] = -.04;
         }
         if (!model.load_parameters(nuisance)) throw std::runtime_error("invalid nuisance point");
         const double value = model.lnP(background);
@@ -98,6 +106,7 @@ int main(int argc, char** argv) {
     for (int i=2; i<argc; ++i) {
         const std::string option(argv[i]);
         if (option == "--release-centers") release_centers = true;
+        else if (option == "--all-nuisance-control") all_nuisance_control = true;
         else if (option == "--trained-background") trained = true;
         else throw std::runtime_error("unrecognized control option");
     }

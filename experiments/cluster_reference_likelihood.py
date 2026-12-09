@@ -177,12 +177,16 @@ class LensMeasurement:
         reduced = self.beta*weight*(mean-local)/(1 - self.beta2/self.beta*weight*local)
         return np.sum(((reduced-self.shear)/self.sigma)**2, axis=1)
 
-    def log_calibration(self, evolution):
-        return math.log(0.95*(1 + self.z*evolution)*(0.96 - 0.09*(self.z-0.4)))
+    def log_calibration(self, evolution, calibration=0.95, lens_systematic=0.96,
+                        lens_evolution=-0.09):
+        return math.log(calibration*(1 + self.z*evolution)
+                        * (lens_systematic + lens_evolution*(self.z-0.4)))
 
-    def log_likelihood(self, log_mass, cal_evolution, scatter=0.17):
+    def log_likelihood(self, log_mass, cal_evolution, scatter=0.17, *,
+                       calibration=0.95, lens_systematic=0.96, lens_evolution=-0.09):
         rs = self.scale_radius(log_mass)
-        residual = (self.log_calibration(cal_evolution) - self.aperture_log_ratio(rs))/scatter
+        center = self.log_calibration(cal_evolution, calibration, lens_systematic, lens_evolution)
+        residual = (center - self.aperture_log_ratio(rs))/scatter
         chi2 = self.shear_chi2(rs) + residual**2
         return np.logaddexp.reduce(-chi2/2) - math.log(len(rs)*scatter)
 
@@ -215,11 +219,15 @@ def catalog(release, background=AUXILIARY):
         yield name, z, gas, lens
 
 
-def reference(release, release_centers, background=AUXILIARY):
+def released_mass_centers(release):
     _, read = release_reader(release)
     ini = read('cosmomc/fgas.ini')
     initial_masses = dict(re.findall(r'param\[fg_lnMwl_(\d+)\]\s*=\s*([\d.]+)', ini))
-    log_masses = [float(initial_masses[str(i)]) for i in range(1, 13)]
+    return [float(initial_masses[str(i)]) for i in range(1, 13)]
+
+
+def reference(release, release_centers, background=AUXILIARY):
+    log_masses = released_mass_centers(release)
     if not release_centers:
         # The original native driver used different sixth and ninth masses.
         log_masses[5], log_masses[8] = 34.2, 34.3

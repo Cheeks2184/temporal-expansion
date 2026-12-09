@@ -8,7 +8,7 @@ import numpy as np
 from scipy.special import ndtr
 
 from .cluster_mass_integral import HIGH, LOW, invert_ratio, probability_integral
-from .cluster_reference_likelihood import catalog
+from .cluster_reference_likelihood import AUXILIARY, catalog, trained_background
 
 
 @dataclass
@@ -55,10 +55,10 @@ class CalibrationDensity:
             self.left_values*(probability - right_weight) + self.right_values*right_weight)
 
 
-def controls(release, spacing):
+def controls(release, spacing, background=AUXILIARY):
     maximum = 0.
     count = 0
-    for name, _, _, lens in catalog(release):
+    for name, _, _, lens in catalog(release, background):
         if lens is None:
             continue
         density = CalibrationDensity.from_lens(lens, spacing)
@@ -82,5 +82,7 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('release', type=Path)
     parser.add_argument('--spacing', type=float, default=0.001)
+    parser.add_argument('--endpoint', choices=('vacuum', 'induced'),
+                        help='Use a trained geometry for every paired mass and shear draw')
     args = parser.parse_args()
-    controls(args.release, args.spacing)
+    controls(args.release, args.spacing, trained_background(args.endpoint) if args.endpoint else AUXILIARY)
