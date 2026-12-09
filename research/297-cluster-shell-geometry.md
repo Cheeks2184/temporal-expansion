@@ -95,3 +95,5 @@ The [clean-archive replay](../reviews/2026-12-09-transfer/cluster-first-shared-i
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -m experiments.cluster_native_lens_floor /tmp/temporal-fgas-759723f /tmp/te-cluster-control
 
 The [clean replay](../reviews/2026-12-09-transfer/native-lens-floor-replay.md) also checked all 49 release fingerprints and all 71 project tests. The native control now covers the registered floor and two moderate scatters. Two converged ten-parameter integrations and an absolute adequacy diagnostic remain outstanding.
+
+The next [registered joint evaluation](../predictions/restricted-cluster-gas.md) fixes a symmetric pilot, a full-support mixture proposal and independent production seeds. The prior component bounds the importance ratio by four while allowing concentrated samples to retain their proper normalization. Registration neither supplies a second native evaluator across all ten coordinates nor resolves the existing 1.323 integration error.
