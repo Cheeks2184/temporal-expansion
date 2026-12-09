@@ -19,7 +19,7 @@ struct Draw {
     }
 
     double ratio(double log_mass, Clusters::NFWmodel& model) const {
-        const double r500 = std::pow(3*std::exp(log_mass)/(4*pi*500*critical_density), .33333);
+        const double r500 = std::pow(3*std::exp(log_mass)/(4*Clusters::pi*500*critical_density), .33333);
         model.set_from_rs_c_rhocr(r500/concentration500, concentration, critical_density);
         const double value = std::log(model.mass(aperture)/xray_mass);
         if (!std::isfinite(value)) throw std::runtime_error("invalid native log mass ratio");
