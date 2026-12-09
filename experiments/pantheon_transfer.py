@@ -20,8 +20,8 @@ DATA = Path(__file__).resolve().parents[1] / "data"
 MODELS = ("vacuum", "lapse", "cpl")
 
 
-def distances(binary, model, point, helium, zhd, refined):
-    # Only the background enters D_L. Keep the training neutrino prescription
+def background_at(binary, model, point, helium, redshifts, refined, column):
+    # Distances and differential ages use the same training neutrino prescription
     # and physical h; skip computation of perturbations and angular spectra.
     inputs = spectrum_inputs(model, point, helium, linear=True)
     inputs.update(output="", lensing="no")
@@ -35,12 +35,16 @@ def distances(binary, model, point, helium, zhd, refined):
         with path.open() as stream:
             header = next(line for line in stream if re.match(r"#\s+1:z", line))
             names = [s.strip() for s in re.split(r"\s+\d+:", header)[1:]]
-            z, dm = np.loadtxt(stream, usecols=[names.index("z"), names.index("comov. dist.")]).T[:, ::-1]
-    late = z < max(zhd) + 0.1
-    result = CubicSpline(z[late], dm[late], extrapolate=False)(zhd)
+            z, values = np.loadtxt(stream, usecols=[names.index("z"), names.index(column)]).T[:, ::-1]
+    late = z < max(redshifts) + 0.1
+    result = CubicSpline(z[late], values[late], extrapolate=False)(redshifts)
     if not np.all(np.isfinite(result) & (result > 0)):
-        raise ValueError("Missing positive CLASS distance for a retained redshift")
+        raise ValueError(f"Missing positive CLASS {column} for a retained redshift")
     return result
+
+
+def distances(binary, model, point, helium, zhd, refined):
+    return background_at(binary, model, point, helium, zhd, refined, "comov. dist.")
 
 
 def profile(chol, constant, residual):

@@ -1,0 +1,62 @@
+{
+  "inputs_sha256": "452ec4735c8b87b407bb5bc5e7aeb81c1320c19bc37a26f629ffc8b4329ad429",
+  "training_sha256": "181ac1e47bf1715c6cc6090159bd224a25b02304fe1eb20123373ae60c0dd3ec",
+  "class_sha256": "40ac1cb0def17c654fb30c7e77ae0b350c5d6fa3635727569ad00e0d7514b61b",
+  "units": "km/s/Mpc",
+  "models": {
+    "vacuum": [
+      {
+        "z": 0.57,
+        "H": 93.35685192238958,
+        "refined_minus_nominal": 2.5650592760939617e-11,
+        "prediction_minus_mode": -10.14314807761042,
+        "marginal_width": 29.176017548664863,
+        "residual_over_width": -0.3476536186164511
+      },
+      {
+        "z": 0.64,
+        "H": 97.35998807811202,
+        "refined_minus_nominal": 9.094947017729282e-12,
+        "prediction_minus_mode": 9.859988078112025,
+        "marginal_width": 18.28797419070795,
+        "residual_over_width": 0.5391514650716124
+      }
+    ],
+    "lapse": [
+      {
+        "z": 0.57,
+        "H": 93.57755399137108,
+        "refined_minus_nominal": 1.816707140278595e-08,
+        "prediction_minus_mode": -9.922446008628924,
+        "marginal_width": 29.176017548664863,
+        "residual_over_width": -0.34008911572933265
+      },
+      {
+        "z": 0.64,
+        "H": 97.56059003241157,
+        "refined_minus_nominal": 1.3181761460145935e-08,
+        "prediction_minus_mode": 10.060590032411568,
+        "marginal_width": 18.28797419070795,
+        "residual_over_width": 0.5501205287966403
+      }
+    ],
+    "cpl": [
+      {
+        "z": 0.57,
+        "H": 94.2190240709339,
+        "refined_minus_nominal": -2.2427996526630523e-06,
+        "prediction_minus_mode": -9.280975929066102,
+        "marginal_width": 29.176017548664863,
+        "residual_over_width": -0.31810290467455565
+      },
+      {
+        "z": 0.64,
+        "H": 98.07026697149337,
+        "refined_minus_nominal": -2.135077139087116e-06,
+        "prediction_minus_mode": 10.570266971493368,
+        "marginal_width": 18.28797419070795,
+        "residual_over_width": 0.5779900420498232
+      }
+    ]
+  }
+}
