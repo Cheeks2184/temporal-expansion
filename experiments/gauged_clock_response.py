@@ -1,5 +1,6 @@
 """Vary the cell action and the transverse Lagrangian independently of the wave reduction."""
 
+from fractions import Fraction
 from math import isclose, sqrt
 
 
@@ -74,7 +75,40 @@ def check_transverse(extra_inertia):
     print(f"entrainment={extra_inertia:g}, total squared gap={pole_squared:.8f}")
 
 
+
+def longitudinal_determinant(rate):
+    """Use the three coordinates of the reduced quadratic action for the k=10 witness."""
+    a = stiffness = Fraction(1, 2)
+    inertia = Fraction(1, 4)
+    electric = 100
+    # Here R and the compensator inertia are one. The matrix is
+    # T r² + (S - S-transpose) r - V for L=(vTv + 2vSx + xVx)/2.
+    mixing = (-electric * a + a + inertia) * rate
+    label_stiffness = stiffness * a + electric * a*a - 2 * a*a
+    pp = electric * rate**2 + stiffness - inertia
+    xx = inertia * rate**2 - label_stiffness
+    mm = rate**2
+    return (pp * (xx * mm - a*a)
+            - mixing * (-mixing * mm + a * rate)
+            - rate * (mixing * a - xx * rate))
+
+
+def check_longitudinal():
+    left = longitudinal_determinant(1)
+    right = longitudinal_determinant(2)
+    assert left == Fraction(-247, 8) and right == Fraction(12595, 16)
+    lo, hi = 1.0, 2.0
+    for _ in range(45):
+        rate = (lo + hi) / 2
+        if longitudinal_determinant(rate) < 0:
+            lo = rate
+        else:
+            hi = rate
+    print(f"longitudinal determinant endpoints {left}, {right}; growing rate/k {(lo+hi)/2:.8f}")
+
+
 if __name__ == "__main__":
     check_cell()
     for strength in (0, 1):
         check_transverse(strength)
+    check_longitudinal()
