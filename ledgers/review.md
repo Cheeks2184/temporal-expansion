@@ -578,3 +578,5 @@ GPT-6 Luna xhigh [replayed c43b801 from a clean archive](../reviews/2026-12-09-t
 **Replay through 163.** The [clean archive replay](../reviews/2026-12-09-transfer/replay-163.md) at 20e7e70 passed 71 unit tests, all 105 documented offline experiments and 895 local Markdown links. The reviewer reproduced the two hydrogen ceilings and the finite-window rate enclosures. This checks the calculations and repository, with the physical hypotheses assessed in the separate signed reviews.
 
 **164 · no-scale volume.** The [independent Astra high review](../reviews/2026-12-09-transfer/no-scale-volume.md) of a65684d requested a correction to the printed seed geometry and a fully stabilized published comparator. The revised note uses the reviewed intersection metric and includes the STU comparator. No density or transition scale has been selected for κ=2. Freeze this line pending such a derivation.
+
+**Replay through 164 and charter shift.** The [independent clean replay](../reviews/2026-12-09-transfer/replay-164.md) verifies revision 56e904c, including 71 tests, 105 experiments, the local links in scope, and byte identity of the frozen DESI forecast.
