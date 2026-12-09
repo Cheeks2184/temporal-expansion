@@ -19,3 +19,5 @@
 A continuum gas offers an absolute number measurement through its calibrated response to a uniform velocity. Free and hard-core bosons give identical responses at fixed mass and count but different dilute lapse sources. A common relativistic tilt of the aligned restricted material gives a conditional inertia per winding; its sound mode depends on the dynamical completion. [Boost test and independent review](research/290-boost-mass-response.md)
 
 **Deformed quantum rings.** Every finite transition in the studied conformal spectrum slows as the ring expands. The restricted proper clock speeds up. The disagreement persists even for a tension-completed Casimir state that can source acceleration. [Spectrum, varied stress and review](research/291-deformed-ring-spectrum.md)
+
+The finite [orbital transfer](research/292-expanding-orbit-transfer.md) now resolves the mean-stress mechanism on one specified expanding orbit. One independently checked comoving fractional density gain reaches about 9,560 before the sampled end of acceleration and 17,074 at the registered endpoint. A physical cutoff and primordial mode distribution remain open.
