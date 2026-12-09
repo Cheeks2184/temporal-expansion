@@ -12,5 +12,3 @@ GPT-6 Luna, xhigh reasoning, requested priority tier. Independent routine execut
 Resource counters showed no new PID denial or OOM: `app-t3code.slice` was at 621/2,769 PIDs before the run and 623/2,769 afterward; `pids.events` was unchanged, and OOM counters remained zero. Available host memory was about 8.6 GiB before and 9.3 GiB afterward.
 
 The existing tracked deletion was left untouched. The shared checkout’s HEAD now reports `662bad162cf04f3ee35cc0be1a685f4ab88cf112`; the results above are specifically for the requested archived revision `7abf6eb`. D47 is the closest ledger row; this replay check adds computational verification only and does not change its scientific classification.
-
-

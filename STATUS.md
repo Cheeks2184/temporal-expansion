@@ -12,7 +12,7 @@
 
 **Allocation.** Five passes primarily tested foundations (261, 262, 264, 266, 268), two tested material or nonlinear viability (263, 265), and one tested observational identifiability (267). Pass counts approximate effort.
 
-The next foundational test asks whether causal bubble growth during a first-order transition can yield the false-vacuum fraction required by the rolling pressure. On viability, the open calculation is the finite outgoing acoustic packet with matched gravity and winding constraints. [Decision program](ROADMAP.md)
+The synthesis identified causal bubble growth as its next foundation test and the outgoing radiation packet as its next viability test. The subsequent decisions appear below. [Decision program](ROADMAP.md)
 
 The [eight-note independent publication review](reviews/2026-12-09-transfer/lensed-candle-matched-dust-and-publication.md) confirms the distinction between a derived compact-sector ratio and an origin for the cosmological scales. It specifies the packet coherence interval and the different lens observable obtained with an unlensed apparent-flux reference.
 
@@ -21,3 +21,5 @@ The [eight-note independent publication review](reviews/2026-12-09-transfer/lens
 **Local curvature.** Even when H, Ḣ and Ḧ agree, two allowed preparations can differ in dark density by a factor of two. The next derivative resolves the ambiguity if the rolling law and zero vacuum are supplied. A smooth pure metric action algebraic in curvature cannot generate the required family on any open rolling interval with only minimally coupled dust and radiation. This narrows a physical origin and leaves observational adequacy open. [Curvature test and independent reviews](research/270-local-curvature-density.md)
 
 **Rolling packets.** On a fixed compact slice one can prescribe a dark density packet and its initial compression rate independently, while holding winding, charge and physical volume fixed. Uniform radiation at rest on that slice generically launches free sound. Its density and velocity can instead be adjusted to match the two initial acoustic readings. A finite emitted amplitude still needs incoming-mode transport, mixed initial data and a bound on the phase error through overlap. [Construction and matching](research/271-travelling-compression-data.md)
+
+The curvature obstruction also holds for a fixed finite polynomial in covariant derivatives of curvature, with smooth undifferentiated-curvature coefficients, at every finite order. The next foundational test is a retarded nonlocal metric source with a specified initial history. The eleven-lens likelihood remains open pending its joint release; the DESI forecast retains its original registration. [Derivative test](research/272-curvature-derivative-polynomials.md) · [Next mechanism](ROADMAP.md) · [Lens release check](research/226-lens-geometry-transfer.md)
