@@ -832,3 +832,5 @@ The [clean c220ff4 replay](../reviews/2026-12-09-transfer/affine-and-drift-repla
 **Note 320 at ad99a915.** The [independent Astra high referee](../reviews/2026-12-09-transfer/toral-holonomy-minima.md) confirmed the multiplicities, bounded the differentiated massive trace and checked Weyl-fixed cases. The projector and vacuum normalization of an interacting parent remain open.
 
 **Notes 321–322.** The [independent bulk referee](../reviews/2026-12-09-transfer/warped-probe-null-convergence.md) at ebb6799 verified the finite off-orbit deficit and showed that short patches pass the radial test. The [independent cubic-scalar referee](../reviews/2026-12-09-transfer/shift-charge-spectator-response.md) at 232306a identified the overlap with note 221. Retain only the finite-interval corollary. Both reviews used Astra high.
+
+**Clean verification at 84bd85c.** The [Luna xhigh replay](../reviews/2026-12-09-transfer/warped-bulk-checkpoint-replay.md) passed 71 tests and checked changed link targets and the two frozen DESI files. Proper-radial finite differences reproduce the bulk witness independently of the analytic radial-curvature expression.
