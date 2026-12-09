@@ -20,9 +20,11 @@ The last equality uses lapse variation of the two separate sectors on the common
 
 ### Which energy sources the expansion?
 
-Varying V at fixed charges gives p=−Tcᵦ and ρ=E/V. Equivalently the brane contributes all of the spatial pressure, the cold comoving load has zero spatial pressure, and w=−s cᵦ². Even when s approaches one, this goes from dustlike to vacuumlike as a nearly unloaded expanding brane slows. The restricted rolling component with the same normalized rate would require w=−(1−cᵦ²), going from vacuumlike to dustlike. Equality of w at the instantaneous clock rate requires TV(TV+M)=P², possible at only one positive V. The derivative (∂E/∂M) at fixed V,P is cᵦ. A differential rest-mass excitation can thus read the clock law even though the g-metric couples to the full E. A finite clock transition at fixed P involves a finite energy difference; using the derivative assumes an infinitesimal change or a test clock.
+Varying V at fixed charges gives p=−Tcᵦ and ρ=E/V. Equivalently the brane contributes all of the spatial pressure, the cold comoving load has zero spatial pressure, and w=−s cᵦ². Even when s approaches one, this goes from dustlike to vacuumlike as a nearly unloaded expanding brane slows. The restricted rolling component with the same normalized rate would require w=−(1−cᵦ²), going from vacuumlike to dustlike. Equality of w at the instantaneous clock rate requires TV(TV+M)=P², possible at only one positive V. The derivative (∂E/∂M) at fixed V,P is cᵦ. A differential rest-mass excitation can thus read the clock law even though the g-metric couples to the full E. At M=0 an infinitesimal increase δM has differential pressure −δM dcᵦ/dV. Its first-order energy and pressure both equal those of a restricted source with limiting mass δM. The complete unloaded moving brane still gravitates. A finite clock transition at fixed P involves a finite energy difference; using the derivative assumes an infinitesimal change or a test clock.
 
-Allow the conventional baseline to reassign any homogeneous constant vacuum and any conserved ordinary dust term. At large V the full energy in the cell has the analytic expansion
+Allow the conventional baseline to reassign any homogeneous constant vacuum and any conserved ordinary dust term. The referee found a local discriminator: E″(V)=T²P²/E³>0, whereas the restricted cell energy has second derivative −3M∞Vₜ²V/(V²+Vₜ²)⁵ᐟ²<0. Both dust and a vacuum add an affine term to cell energy. The mismatch holds on every open rolling interval. [Independent stress and excitation calculation](../reviews/2026-12-09-transfer/proper-clock-load.md)
+
+As a second check, at large V the full energy in the cell has the analytic expansion
 
     E = TV+M+P²/(2TV)+O(V⁻²).
 
