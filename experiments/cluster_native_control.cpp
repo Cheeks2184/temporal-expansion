@@ -43,6 +43,48 @@ double angular_distance(double from, double to) {
     return light_speed * dz * total / (3.0 * (1 + to));
 }
 
+// Prepare the released per-cluster mass integrand once at a given geometry
+// and shared calibration. Each output column follows a named catalog lens.
+void lens_mass_queries(const std::string& catalog) {
+    Clusters::ClusterModel model;
+    func2 distance_function = angular_distance;
+    if (!model.init(distance_function, "")) throw std::runtime_error("lens model initialization");
+    model.set_from_YHe(helium_fraction);
+    Clusters::NuisanceParameters nuisance;
+    double calibration, evolution, scatter, systematic, systematic_evolution;
+    if (!(std::cin >> calibration >> evolution >> scatter >> systematic >> systematic_evolution)
+        || !(scatter > 0)) throw std::runtime_error("invalid lens calibration");
+    nuisance.load_parameters(1., calibration, evolution, scatter, systematic, systematic_evolution);
+    Clusters::Dataset data;
+    data.use_fgas = false;
+    data.do_lensing_calibration = true;
+    if (!data.init(catalog) || data.size() != 44) throw std::runtime_error("invalid lens catalog");
+    Clusters::ClusterVector lenses;
+    for (size_t i = 0; i < data.size(); ++i) {
+        Clusters::Cluster& cluster = *data.clusters[i];
+        if (!cluster.load_parameters(34.)) continue;
+        if (!cluster.xray.has_mass_data() || !(nuisance.calibration_z(cluster.z) > 0))
+            throw std::runtime_error("invalid mass calibration");
+        const double z = cluster.z, da = angular_distance(0., z);
+        const double rhocr = 2.77536627e11 * std::pow(expansion(z)/100., 2);
+        // lnP sets the native X-ray conversion, source distances and integrand state.
+        cluster.lnP(model, nuisance, da, da*std::pow(1+z, 2), rhocr);
+        lenses.push_back(&cluster);
+        std::cout << cluster.name << ' ';
+    }
+    if (lenses.size() != 12) throw std::runtime_error("expected twelve paired lenses");
+    std::cout << '\n' << std::setprecision(17);
+    double log_mass;
+    while (std::cin >> log_mass) {
+        if (!(log_mass >= 30 && log_mass <= 39)) throw std::runtime_error("mass outside prior");
+        for (size_t i = 0; i < lenses.size(); ++i)
+            std::cout << lenses[i]->lnP_lensing_integrand(log_mass) << ' ';
+        std::cout << '\n';
+    }
+    if (!std::cin.eof()) throw std::runtime_error("invalid lens mass query");
+    for (size_t i = 0; i < data.size(); ++i) delete data.clusters[i];
+}
+
 void evaluate(const std::string& catalog, bool calibration, bool fractions, bool release_centers,
               bool gas_queries = false) {
     Clusters::Wrapper model;
@@ -122,7 +164,7 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions, bool
 
 int main(int argc, char** argv) {
     bool release_centers = false;
-    bool gas_queries = false;
+    bool gas_queries = false, lens_queries = false;
     if (argc < 2) {
         std::cerr << "Pass the pinned data/fgas.dat path.\n";
         return 2;
@@ -132,6 +174,7 @@ int main(int argc, char** argv) {
         if (option == "--release-centers") release_centers = true;
         else if (option == "--all-nuisance-control") all_nuisance_control = true;
         else if (option == "--trained-background") trained = true;
+        else if (option == "--lens-queries") lens_queries = true;
         else if (option == "--gas-queries") gas_queries = true;
         else throw std::runtime_error("unrecognized control option");
     }
@@ -142,6 +185,11 @@ int main(int argc, char** argv) {
                          baryon_fraction>0 && baryon_fraction<1 && helium_fraction>0 &&
                          helium_fraction<1)))
         throw std::runtime_error("invalid trained background inputs");
+    if (lens_queries) {
+        if (!trained || gas_queries) throw std::runtime_error("lens queries require trained geometry");
+        lens_mass_queries(argv[1]);
+        return 0;
+    }
     if (gas_queries) {
         evaluate(argv[1], false, true, release_centers, true);
         return 0;
