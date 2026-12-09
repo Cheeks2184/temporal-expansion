@@ -1,0 +1,17 @@
+# Clean replay of `27116ac0b7c5c7b38e17a492a4e5aaec9c72a72d`
+
+**Fingerprint and scope.** Replayed a temporary `git archive` of commit `27116ac0b7c5c7b38e17a492a4e5aaec9c72a72d` (tree `668201a05915d6ccc5ad5428ccb087f42aee64a9`), extracted at `/tmp/te-verify-27116ac0.HxAfro` (5.5 MB). At intake the shared worktree already had the deletion `reviews/2026-12-08-primary-fit/explanation.md`; it was left untouched. This report is the only repository file written by this pass.
+
+**Offline unit suite.** In the clean archive, ran `python3 -m unittest discover -s tests -v` with the default single-thread settings. All 71 tests passed.
+
+**README reproduction block.** Parsed the no-argument module commands in the `Reproduce the experiments` code block and ran all 107 modules sequentially, setting `OPENBLAS_NUM_THREADS=1`, `OMP_NUM_THREADS=1`, and `MKL_NUM_THREADS=1`. All 107 exited successfully. This covers the README block explicitly described as offline and standard-library only. Later README sections also describe specialized commands in pinned CAMB/NumPy/SciPy environments or with external products; these were outside that block and were not replayed in this bounded pass.
+
+**Notes 165–167 diagnostics.** `experiments.restricted_early_interactions` printed a derivative quadrupole plateau of `0.00711558 eV` and a leading-potential diagnostic scale `a=8.22072e-10`, matching note 165's `0.00712 eV` and `8.22e-10` rounding. `experiments.restricted_redshift_drift` printed separations `0.447154` and `0.013960`, matching note 166's reported `0.44715446` and `0.01396027`; the five bin values also match its table to the shown precision. Note 167 has no corresponding experiment module in this revision. Independently evaluating its registered SI coefficient gives `4.50248737e-27`, consistent with the note's `4.50249e-27` before outward rounding.
+
+**Changed-document links and whitespace.** Checked 345 local Markdown file targets in the six changed Markdown documents (`ROADMAP.md`, `STATUS.md`, both changed ledgers, note 167, and its independent review); no missing targets were found. `git diff --check` for the target commit against its parent passed. This check covered local target existence, not fragment-anchor resolution.
+
+**Frozen DESI identities.** Both frozen files have identical Git blob IDs at the target revision and `e2f837d`: `predictions/desi-five-year.md` (`1c372278eb5a5de93fddbf45fbec2a03cbb4b1b6`) and `predictions/desi-five-year-curves.json` (`386429776df156e93a806f24384d3ae38a3d3f8f`).
+
+**Resources and exceptions.** The literal `/sys/fs/cgroup/app-t3code.slice` path is absent; `/proc/self/cgroup` identified the active cgroup-v2 hierarchy. At intake, the enclosing app slice had 272 PIDs of 2,769, 3.55 GB current memory, and zero `oom`, `oom_kill`, or `oom_group_kill` events. At the end of replay it had 799 PIDs and 4.99 GB current memory; a later shared-app snapshot showed 852 PIDs and 8.12 GB. The final `pids.events` counter read `max 30487153`; no intake value was captured, so its delta cannot be attributed. OOM counters stayed zero in all snapshots. The host reported 10,238,932 kB available memory at intake. No process creation denial or T3 execution block occurred. No network retrieval was used.
+
+**Qualification.** The new BBN bound's numerical coefficient was checked independently, but no script-backed BBN stdout exists in this revision. The specialized README commands outside the self-contained reproduction block remain unverified here.
