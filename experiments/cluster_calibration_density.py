@@ -67,6 +67,8 @@ def controls(release, spacing):
                 direct = probability_integral(lens, scatter, 24, offset)
                 approx = density.integral(lens.log_calibration(0.) + offset, scatter)
                 delta = math.log(approx/direct)
+                if not math.isfinite(delta):
+                    raise ArithmeticError(f'Nonfinite calibration control for {name}')
                 maximum = max(maximum, abs(delta))
                 count += 1
                 print(f'{name} scatter={scatter} offset={offset:+.1f} log_error={delta:.9g}',
@@ -79,6 +81,6 @@ def controls(release, spacing):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('release', type=Path)
-    parser.add_argument('--spacing', type=float, default=0.01)
+    parser.add_argument('--spacing', type=float, default=0.001)
     args = parser.parse_args()
     controls(args.release, args.spacing)
