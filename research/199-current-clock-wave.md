@@ -5,7 +5,7 @@
 Use the second variation derived by the [independent referee of note 197](../reviews/2026-12-09-transfer/current-clock.md). The unperturbed local oscillator is u₀=A cos(ωτ), v₀=−A Bω sin(ωτ)/(m²−ω²), with ω the lower frequency. Its cycle-averaged energy sets A. For a cosine field pair U,W and a sine longitudinal carrier displacement ξ of physical wave number p, the equations are
 
     Ü = −(Ω²+p²)U − BẆ + Bp v̇₀ ξ,
-    Ẅ = −(m²+p²)W + BŮ − Bp u̇₀ ξ,
+    Ẅ = −(m²+p²)W + B U̇ − Bp u̇₀ ξ,
     ξ̈ = −c_f²p² ξ + (Bp/h)(v̇₀ U−u̇₀ W).
 
 Here h is the carrier enthalpy density, c_f its unperturbed sound speed, and B the current coupling at the chosen uniform density. The velocities in the last terms are those of the background orbit. Real time-dependent coefficients have a common period 2π/ω. Propagating the identity matrix for one period maps initial perturbations to final perturbations. An eigenvalue of that matrix outside the unit circle gives exponential amplification under repeated periods of this same background. The [replay](../experiments/current_clock_wave.py) includes the velocity-to-canonical-momentum change and checks the symplectic form and reciprocal eigenvalue pairs.
