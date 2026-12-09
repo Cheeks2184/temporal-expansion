@@ -84,8 +84,8 @@ def controls(release, native):
             refinement = comparison = 0.
             for depletion in DEPLETIONS:
                 for width in WIDTHS:
-                    first = log_integral(coefficients, depletion, width, 80)
-                    second = log_integral(coefficients, depletion, width, 160)
+                    first = log_integral(coefficients, depletion, width, 160)
+                    second = log_integral(coefficients, depletion, width, 320)
                     reference = marginal_loglike(residual, variance, depletion, width)
                     if not all(map(math.isfinite, (first, second, reference))):
                         raise ArithmeticError('Nonfinite integrated gas likelihood')

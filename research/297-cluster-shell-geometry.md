@@ -83,3 +83,7 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 ```
 
 The [clean-archive replay](../reviews/2026-12-09-transfer/cluster-first-shared-integral.md) reproduced the finite normalized estimates and the jackknife calculation. At 256 points per scramble the largest estimated standard error was 1.323, and doubling from 128 points shifted one contrast by 0.830. The registered comparison remains unscored.
+
+**Independent native gas evaluation.** The [registered native gas check](../predictions/restricted-cluster-gas.md) passed 24 conditional normalization integrals at the two trained endpoints. The unmodified release supplies the gas likelihood inside the [query driver](../experiments/cluster_native_control.cpp). Three evaluations determine the quadratic in log amplitude. Direct native evaluations at the paired extremes agree to 1.82×10⁻¹² in log likelihood. Order 80 missed the refinement criterion at the vacuum central point. Orders 160 and 320 agreed within 3.36×10⁻¹², and order 320 agreed with the separate analytic normalization code within 4.46×10⁻¹¹. Both comparisons used the registered 10⁻⁶ tolerance. The native gas calculation can now support an independent full evaluator; a native per-lens integral, the remaining prior integration and absolute adequacy are open. With the executable compiled as above, run:
+
+    OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -m experiments.cluster_native_gas_integral /tmp/temporal-fgas-759723f /tmp/te-cluster-control
