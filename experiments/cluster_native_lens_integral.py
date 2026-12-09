@@ -45,7 +45,7 @@ def native_integrals(native, release, background, control, names):
             for values, (_, weights) in zip(pieces, rules)]
 
 
-def controls(release, native):
+def controls(release, native, reference_order):
     failures = []
     for endpoint in ('vacuum', 'induced'):
         background = trained_background(endpoint)
@@ -58,7 +58,7 @@ def controls(release, native):
             for lens in lenses.values():
                 offset = lens.log_calibration(evolution, calibration, systematic, trend)
                 offset -= lens.log_calibration(0.)
-                reference.append(math.log(probability_integral(lens, scatter, 24, offset)))
+                reference.append(math.log(probability_integral(lens, scatter, reference_order, offset)))
             # The sum is the log of the product only with all shared coordinates fixed.
             errors = []
             for check in (coarse, reference):
@@ -77,5 +77,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('release', type=Path)
     parser.add_argument('native', type=Path)
+    parser.add_argument('--reference-order', type=int, choices=(24, 48), default=48)
     args = parser.parse_args()
-    controls(args.release, args.native)
+    controls(args.release, args.native, args.reference_order)
