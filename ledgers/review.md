@@ -786,3 +786,5 @@ The [clean c220ff4 replay](../reviews/2026-12-09-transfer/affine-and-drift-repla
 **298 at 84a35fd.** The [Astra high referee](../reviews/2026-12-09-transfer/photon-crossing-opacity.md) independently derived both crossing epochs and the optical-depth upper bound. The lead specified the common 2.7255 K background calibration.
 
 **299 at 4bea675.** The [Astra high referee](../reviews/2026-12-09-transfer/vortex-charge-and-mass.md) verified localization and the finite scaling mismatch, bounded the calibration change for any radius response, and identified the exact cancellation of the odd tensor pole for a symmetric two-core elastic probe.
+
+**300 at 45baecc and synthesis at 367f348.** The [Astra high publication referee](../reviews/2026-12-09-transfer/ring-stress-and-publication.md) accepted the conditional paper judgment and found a stronger two-radius obstruction requiring no tail limit. Incorporated the finite test and corrected the distinction between an oscillating ring force and its three-dimensional pressure. The referee found both the massive-flavor gravitational threshold and cluster likelihood tests productive.

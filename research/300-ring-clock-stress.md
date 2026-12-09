@@ -8,7 +8,7 @@ For a circle at rest use the positive deformation t>0 and the regular zero-total
 
     E₁(R)=m+E₀(R+δ),        ω(R)=m+E₀(R+δ)−E₀(R).
 
-Thus the clock compares the same vacuum energy at two lengths even though the spectroscopic measurement is performed at one length. A smooth size-dependent difference in the two seed levels, different boundary sectors or a nonzero total momentum would change this identity. [Cavaglià et al.](https://arxiv.org/abs/1608.05534v2) · [Smirnov and Zamolodchikov](https://arxiv.org/abs/1608.05499v2)
+Thus the clock compares the same vacuum energy at two lengths even though the spectroscopic measurement is performed at one length. A size-dependent seed gap or nonzero total momentum requires another calculation. Different boundary sectors still obey the identity if their two seed functions differ by exactly m and follow the same flow. [Cavaglià et al.](https://arxiv.org/abs/1608.05534v2) · [Smirnov and Zamolodchikov](https://arxiv.org/abs/1608.05499v2)
 
 On an unbounded tail of this branch assume the bulk-subtracted dressed level has a finite limit E∞. Allow any massless finite-size physics compatible with that assumption. Winding once under isotropic expansion gives V proportional to R³. Grant exact equality with the restricted proper frequency after choosing its late calibration:
 
@@ -18,7 +18,7 @@ Telescope the translation equation from R to R+Nδ and take N→∞. The unique 
 
     E₀(R)=E∞ + Σ_{j=0}^∞ [m−ω(R+jδ)].
 
-The terms are positive and O((R+jδ)⁻⁶); each decreases strictly with R. The corresponding derivatives are uniformly summable on closed positive tails, hence E₀′=−Σω′(R+jδ)<0. The excited level also has E₁′<0 by translation. Without a limit the difference equation admits an additional δ-periodic function, which would constitute new finite-size data and would generally give a nonconvergent stress. Agreement of the gap at just finitely many measured lengths does not imply the tail hypothesis.
+The terms are positive and O((R+jδ)⁻⁶); each decreases strictly with R. The corresponding derivatives are uniformly summable on closed positive tails, hence E₀′=−Σω′(R+jδ)<0. The excited level also has E₁′<0 by translation. Without a limit the difference equation admits an additional δ-periodic function, which would constitute new finite-size data. Its ring force can oscillate indefinitely even when the corresponding three-dimensional pressure tends to zero. Agreement of the gap at just finitely many measured lengths does not imply the tail hypothesis.
 
 ## Full stress and the first correction
 
@@ -29,3 +29,5 @@ Any nonempty mixture with fixed nonnegative populations of these two levels has 
 The same leading coefficient occurs for the excited level. The target comoving energy approaches its positive rest limit from below with leading correction proportional to −R⁻⁶. A nonempty population necessarily retains the positive R⁻⁵ term, independent of its vacuum offset or excitation fraction. Common terms proportional to R from a string tension or R³ from a spacetime vacuum cannot render the source equal on the tail. A counterterm inserted before deformation is already included in C. If it leaves a dressed extensive term τR, subtract that known term for the sum and recalibrate the limiting gap to m+τδ>0. The remainder obeys the same difference equation with the gap deficit measured from that new limit; a positive R⁻⁵ term remains even if the extensive energy is canceled by a separate tension.
 
 **Decision.** A gapless common spectator may repair the sign or the power of the spectral shift in this class. Exact repair of the frequency tail forces the wrong stress from the two populated levels. This is a conditional obstruction to one microscopic identification, with no parameter scan, cosmological likelihood or determination of the seed from independent principles. Explanatory superiority is unsupported here. A seed with an independently derived size-dependent rest transition, a different state contributing its own compensating stress, or a different embedding has a new physical input to test. The rolling scalar itself retains its own stress and sound cone.
+
+The [independent referee](../reviews/2026-12-09-transfer/ring-stress-and-publication.md) obtained a finite version with no infrared limit. Across a single step δ, the mixed energy changes by n₀[ω(R)−m]+n₁[ω(R+δ)−m]. If both observed gaps are below m and the second is larger, the fixed-population energy falls while the target comoving energy proportional to ω rises. This compares the two-level contribution with fixed subtraction and embedding; additional size-dependent sources must be included in full.
