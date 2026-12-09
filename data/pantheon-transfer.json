@@ -1,0 +1,111 @@
+{
+  "membership_sha256": "48998f6eea2e9a13f24be1ebd510ef9cf74a76c8e5e7a44fc01c10fc66200571",
+  "training_sha256": "181ac1e47bf1715c6cc6090159bd224a25b02304fe1eb20123373ae60c0dd3ec",
+  "class_sha256": "40ac1cb0def17c654fb30c7e77ae0b350c5d6fa3635727569ad00e0d7514b61b",
+  "N": 1197,
+  "dof": 1196,
+  "results": {
+    "nominal": {
+      "projected_lapse_vacuum_norm": 2.3494182498834277,
+      "corrected": {
+        "models": {
+          "vacuum": {
+            "intercept": -19.406733682192716,
+            "Q": 1108.4163774280728,
+            "scatter": -1.7907803346209998
+          },
+          "lapse": {
+            "intercept": -19.42253978495622,
+            "Q": 1103.8136745202949,
+            "scatter": -1.8848895939928945
+          },
+          "cpl": {
+            "intercept": -19.41080600969327,
+            "Q": 1103.7154156706051,
+            "scatter": -1.8868986455776509
+          }
+        },
+        "gains": {
+          "vacuum_minus_lapse": 4.602702907777939,
+          "vacuum_minus_cpl": 4.700961757467667,
+          "lapse_minus_cpl": 0.09825884968972787
+        }
+      },
+      "original": {
+        "models": {
+          "vacuum": {
+            "intercept": -19.411011739288597,
+            "Q": 1104.5371001048725,
+            "scatter": -1.8700980579456226
+          },
+          "lapse": {
+            "intercept": -19.4268178420521,
+            "Q": 1102.1085684616444,
+            "scatter": -1.9197530799804345
+          },
+          "cpl": {
+            "intercept": -19.41508406678916,
+            "Q": 1102.3654325717598,
+            "scatter": -1.9145011026865417
+          }
+        },
+        "gains": {
+          "vacuum_minus_lapse": 2.428531643228098,
+          "vacuum_minus_cpl": 2.171667533112668,
+          "lapse_minus_cpl": -0.25686411011542987
+        }
+      }
+    },
+    "refined": {
+      "projected_lapse_vacuum_norm": 2.3494183256892125,
+      "corrected": {
+        "models": {
+          "vacuum": {
+            "intercept": -19.40673368644764,
+            "Q": 1108.4163770253767,
+            "scatter": -1.790780342854733
+          },
+          "lapse": {
+            "intercept": -19.42253978327112,
+            "Q": 1103.8136746814196,
+            "scatter": -1.8848895906984546
+          },
+          "cpl": {
+            "intercept": -19.41080609745875,
+            "Q": 1103.7154151653408,
+            "scatter": -1.8868986559085483
+          }
+        },
+        "gains": {
+          "vacuum_minus_lapse": 4.602702343957162,
+          "vacuum_minus_cpl": 4.700961860035932,
+          "lapse_minus_cpl": 0.0982595160787696
+        }
+      },
+      "original": {
+        "models": {
+          "vacuum": {
+            "intercept": -19.41101174354352,
+            "Q": 1104.537099869093,
+            "scatter": -1.870098062766492
+          },
+          "lapse": {
+            "intercept": -19.426817840366994,
+            "Q": 1102.1085687253462,
+            "scatter": -1.9197530745886493
+          },
+          "cpl": {
+            "intercept": -19.415084154554627,
+            "Q": 1102.365432995452,
+            "scatter": -1.9145010940235105
+          }
+        },
+        "gains": {
+          "vacuum_minus_lapse": 2.4285311437467954,
+          "vacuum_minus_cpl": 2.1716668736410156,
+          "lapse_minus_cpl": -0.2568642701057797
+        }
+      }
+    }
+  }
+}
