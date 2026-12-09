@@ -15,3 +15,5 @@ A local weak derivative calculation needs frequencies simultaneously above backg
 | Formal E₂=H | 2.33×10¹⁰ | 1 | 4.50 |
 
 The ensuing homogeneous deceleration begins while this one channel still has a large hierarchy. Its asymptotic continuation to q=1/2 crosses the channel's validity limit. Flat ΛCDM with positive vacuum lacks this rolling mode. With the same stress and scalar characteristics, the matched scalar has the same leading derivative diagnostic. The strictly barotropic background counterpart requires a different perturbation model. There is no observation of future expansion in this comparison. Neither an independent predictive victory nor an origin for either physical scale follows. Local nonlinear constraint reduction, additional operators, a physically specified vacuum condition and verification of other stability channels are required for a stronger future prediction. [Reproduction](../experiments/restricted_future_window.py)
+
+[Independent reconstruction, prior art and scope of acceptance](../reviews/2026-12-09-transfer/restricted-nonlinear-window.md)
