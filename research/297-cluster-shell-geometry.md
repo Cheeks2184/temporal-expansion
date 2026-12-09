@@ -81,3 +81,5 @@ The [first shared-prior evaluator](../experiments/cluster_shared_integral.py) re
 ```sh
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python -m experiments.cluster_shared_integral /tmp/temporal-fgas-759723f --power 8 --seeds 316 317 318 319
 ```
+
+The [clean-archive replay](../reviews/2026-12-09-transfer/cluster-first-shared-integral.md) reproduced the finite normalized estimates and the jackknife calculation. At 256 points per scramble the largest estimated standard error was 1.323, and doubling from 128 points shifted one contrast by 0.830. The registered comparison remains unscored.
