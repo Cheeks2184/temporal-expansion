@@ -134,21 +134,31 @@ class LensMeasurement:
         self.inv_sigma_critical = 4*math.pi*distance/2.090e19
         self.z = z
 
-    def log_likelihood(self, log_mass, cal_evolution, scatter=0.17):
+    def scale_radius(self, log_mass):
         # The released r500 exponent is rounded. Preserve it for native replay.
-        radius = (3*math.exp(log_mass)/(4*math.pi*500*self.critical))**0.33333
-        rs = radius/self.c500
+        return (3*np.exp(log_mass)/(4*math.pi*500*self.critical))**0.33333 / self.c500
+
+    def aperture_log_ratio(self, rs):
         wl_mass = 4*math.pi*self.profile_density*rs**3*nfw_mass(self.aperture/rs)
-        cal = 0.95*(1 + self.z*cal_evolution)*(0.96 - 0.09*(self.z-0.4))
-        residual = (math.log(cal) - np.log(wl_mass/self.xray_mass))/scatter
+        return np.log(wl_mass/self.xray_mass)
+
+    def shear_chi2(self, rs):
         local, mean = projected_nfw(self.radii[None, :]/rs[:, None])
         weight = (2*rs*self.profile_density*self.inv_sigma_critical)[:, None]
         reduced = self.beta*weight*(mean-local)/(1 - self.beta2/self.beta*weight*local)
-        chi2 = np.sum(((reduced-self.shear)/self.sigma)**2, axis=1) + residual**2
+        return np.sum(((reduced-self.shear)/self.sigma)**2, axis=1)
+
+    def log_calibration(self, evolution):
+        return math.log(0.95*(1 + self.z*evolution)*(0.96 - 0.09*(self.z-0.4)))
+
+    def log_likelihood(self, log_mass, cal_evolution, scatter=0.17):
+        rs = self.scale_radius(log_mass)
+        residual = (self.log_calibration(cal_evolution) - self.aperture_log_ratio(rs))/scatter
+        chi2 = self.shear_chi2(rs) + residual**2
         return np.logaddexp.reduce(-chi2/2) - math.log(len(rs)*scatter)
 
 
-def reference(release, release_centers):
+def release_reader(release):
     manifest = json.loads(MANIFEST.read_text())['files']
 
     def read(name):
@@ -157,16 +167,14 @@ def reference(release, release_centers):
             raise ValueError(f'Unexpected release content in {name}')
         return data.decode()
 
-    ini = read('cosmomc/fgas.ini')
-    initial_masses = dict(re.findall(r'param\[fg_lnMwl_(\d+)\]\s*=\s*([\d.]+)', ini))
-    log_masses = [float(initial_masses[str(i)]) for i in range(1, 13)]
-    if not release_centers:
-        # The original native driver used different sixth and ninth masses.
-        log_masses[5], log_masses[8] = 34.2, 34.3
+    return manifest, read
+
+
+def catalog(release):
+    manifest, read = release_reader(release)
     header, *rows = read('data/fgas.dat').splitlines()
-    gas_sums = np.zeros(2)
-    lens_sums = np.zeros(2)
-    n_lens = 0
+    if int(header) != len(rows) or len(rows) != 44:
+        raise ValueError('Unexpected cluster catalog size')
     for row in rows:
         name, redshift, *values = row.split()
         z = float(redshift)
@@ -175,13 +183,28 @@ def reference(release, release_centers):
         if f'data/{name}.lens' in manifest:
             lens = LensMeasurement(z, gas, tables(read(f'data/{name}.xray')),
                                    tables(read(f'data/{name}.lens')))
+        yield name, z, gas, lens
+
+
+def reference(release, release_centers):
+    _, read = release_reader(release)
+    ini = read('cosmomc/fgas.ini')
+    initial_masses = dict(re.findall(r'param\[fg_lnMwl_(\d+)\]\s*=\s*([\d.]+)', ini))
+    log_masses = [float(initial_masses[str(i)]) for i in range(1, 13)]
+    if not release_centers:
+        # The original native driver used different sixth and ninth masses.
+        log_masses[5], log_masses[8] = 34.2, 34.3
+    gas_sums = np.zeros(2)
+    lens_sums = np.zeros(2)
+    n_lens = 0
+    for _, z, gas, lens in catalog(release):
         for i, (slope, evolution) in enumerate(((0., 0.), (0.15, 0.02))):
             gas_sums[i] += gas_log_likelihood(z, gas, slope, evolution)
             if lens is not None:
                 lens_sums[i] += lens.log_likelihood(log_masses[n_lens], evolution)
         if lens is not None:
             n_lens += 1
-    if int(header) != len(rows) or len(rows) != 44 or n_lens != len(log_masses):
+    if n_lens != 12 or n_lens != len(log_masses):
         raise ValueError('Unexpected cluster catalog or lens count')
     for i in range(2):
         print(f'point={i} gas={gas_sums[i]:.12f} lens={lens_sums[i]:.12f} '
