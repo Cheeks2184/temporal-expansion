@@ -69,6 +69,9 @@ def main():
             assert max(change, phase_change, *coarse[1:], *fine[1:], *shifted[1:]) < 1e-5
             if fraction == 0 or ratio == 0:
                 assert abs(fine[0]) < 1e-5
+            else:
+                # Preserve the accepted decision for these exact registered cases.
+                assert fine[0] > 0.001
 
 
 if __name__ == "__main__":
