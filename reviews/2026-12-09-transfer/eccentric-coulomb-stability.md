@@ -1,0 +1,24 @@
+# Independent referee report for note 282
+
+GPT-6.2 Astra, high effort. Reviewed revision b6bb70b.
+
+**Referee verdict for LV2/D42 at `b6bb70b`.** Accept the frozen eccentric-orbit instability as conditional proved-math and a supporting corollary. Revise the hypothesis in the spatial-completion claim before promoting it. Every fixed regular orbit of the stated Coulomb action has the reported growing branch. A larger class defined only by equality of homogeneous trajectories admits a smooth counterexample. [Note 282](../../research/282-eccentric-coulomb-stability.md)
+
+**Monodromy and differentiability.** For \(0<\ell<I\), the radial turning points are simple and the joint energy–angular-momentum torus is regular. The equality of radial and azimuthal frequencies leaves the periapsis angle constant and gives precisely one shear \(a e_u e_I^T\), with \(a=PE''\). The position and momentum embedding is periodic even though a lifted angle advances by \(2\pi\). A smooth single-valued change of phase-space chart therefore conjugates the return map. The circular and collision limits require separate arguments.
+
+Writing \(\lambda=1+kb\) and \(B=kb\,1-k^2M_1+O(k^4)\), the determinant is \(\det B-a e_I^T\operatorname{adj}(B)e_u\). After division by \(k^4\), its limit is \(b^4-a(M_1)_{Iu}b^2\). This retains both other neutral directions. The finite-period linear evolution is analytic in \(k^2\) by iteration of the linear ODE, so the divided characteristic polynomial extends analytically near each nonzero limiting root. The real simple roots give real differentiable branches. Independently, \((M_1)_{Iu}=-\Omega^{-2}\oint p\cdot d\phi=-PI/\Omega\), which recovers the claimed slope \(\sqrt{3I^2/(I^2+v^2)}\). The double root at \(b=0\) needs no classification for this conclusion.
+
+**Adversarial completion.** Let \(\theta\) be the azimuth of the two planar fields and \(\alpha=d\theta\), a smooth single-valued one-form on the annulus swept out by the orbit. Add the minimally coupled first-derivative term
+\[
+\Delta L=q\sqrt{\alpha_i X^{ij}\alpha_j}.
+\]
+On a neighborhood of a positive-angular-momentum orbit the radicand is strictly positive. On every homogeneous trajectory there, \(\Delta L=q\dot\theta\). It preserves the frozen Euler–Lagrange equations, energy as a function of position and velocity, and homogeneous velocity Hessian. Yet it shifts the canonical momentum by \(q\alpha\), and \(\oint q\alpha=2\pi q\). The fixed-momentum gradient identity in the note still holds. Applying it gives
+\[
+(M_1)_{Iu}=-P(I+q)/\Omega,\qquad
+b^2=-P^2 E''(I)(I+q)/\Omega
+\]
+for the nonzero splitting, with \(I\) labeling the original orbit. Even arbitrarily small \(q\) changes the coefficient. Choosing \(q=-I\) at one orbit cancels this leading splitting and leaves its stability open. A momentum translation conjugates the homogeneous flow but cannot remove the one-form’s period or the added spatial response. The square-root kinetic form has a primary precedent. Here the original material supplies the regular total velocity Hessian. [Afshordi, Chung and Geshnizjani](https://arxiv.org/abs/hep-th/0609150v2)
+
+**Concrete remedy.** Require a twice continuously differentiable completion near the homogeneous orbit whose restriction \(L(\phi,ww^T)\) agrees with the specified homogeneous Lagrangian for all nearby velocities \(w\). This covers the trace-versus-determinant comparison. A weaker sufficient condition is the same homogeneous monodromy together with the same period integral \(\oint p\cdot d\phi\), with the same physical time and orbit identification. A single-valued total derivative preserves that integral. The counterexample also changes averaged pressure by \(q\Omega\), so it spends an additional coupling and gives up the matched homogeneous stress. It supplies no equal-input rescue of the cosmology.
+
+**Prior art, scope and reopening.** Hertzberg et al. derive a long-wave adiabatic instability criterion for oscillating fields, primarily on radial backgrounds. Affleck–Dine work already treats ellipticity and condensate pressure. The contribution worth retaining here is the direct four-dimensional monodromy calculation for this degenerate eccentric Coulomb family. Ordinary GR with identical material and preparation reproduces it exactly. Empirical adequacy remains untested, predictive performance ties on the shared domain, and the comparison gives no explanatory advantage. To claim growth in an expanding universe, exhibit a resolved comoving mode on a specified interval and bound its amplification with redshift, Hubble damping and transport between the instantaneous modes included. A frozen exponent exceeding \(H\) at one instant does not settle that test. [Hertzberg et al.](https://arxiv.org/abs/1408.1396v2) · [Affleck–Dine condensate formation](https://arxiv.org/abs/hep-ph/0204086)

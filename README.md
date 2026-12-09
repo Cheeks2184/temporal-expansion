@@ -278,3 +278,7 @@ The [charged material wave calculation](research/210-charged-clock-waves.md) has
 Replay the [TDCOSMO-2026 main-plane geometry](research/226-lens-geometry-transfer.md) with `python3 -m experiments.restricted_lens_geometry`. It prints the two trained distance vectors and numerical refinement error using only the Python standard library.
 
 For the [three-particle periodic-cell comparison](research/245-three-particle-cell.md), run `python3 -m experiments.three_particle_cell`. The standard-library replay evaluates the finite-box secular equation and the separate analytic shape coefficient.
+
+Run `python3 -m experiments.coulomb_material` to reproduce the [regular-orbit action and averaged pressure](research/280-coulomb-action-stress.md) and [circular growth rate](research/281-circular-coulomb-stability.md). The standard-library calculation uses dimensionless units T=v=1.
+
+For the [eccentric stability test](research/282-eccentric-coulomb-stability.md), run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.coulomb_orbit_monodromy` with NumPy. It propagates the four Cartesian variations around one regular ellipse at two integration resolutions.
