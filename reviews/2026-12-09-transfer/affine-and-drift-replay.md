@@ -19,5 +19,3 @@ All **412 distinct local links** in the eight changed research and ledger Markdo
 The enclosing slice had `pids.max=2769`; its PID max-event counter remained `30487153` throughout, and OOM counters remained zero. Final available memory was about `9.7 GiB`, with `11 GiB` free on disk. No PID denial, OOM, or T3 execution block occurred.
 
 **Workspace qualification:** The requested T3 checkout was already dirty at the start. Its observed HEAD changed from `c220ff4` to `f2122a2b6f4a42bfe248a52504a45b0027760e68` during this verification; the final status showed a deleted review file. I did not edit that checkout. The results above come from the clean archive of the requested immutable `c220ff4` revision.
-
-
