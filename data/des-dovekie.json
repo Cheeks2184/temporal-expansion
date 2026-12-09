@@ -130,6 +130,25 @@
         1.0731132501,
         -0.165522741
       ]
+    },
+    "asymptotic_radiation_witness": {
+      "protocol_commit": "4fc7102",
+      "note": "research/181-asymptotic-radiation-witness.md",
+      "experiment": "experiments.asymptotic_radiation",
+      "radiation_to_matter": 0.0003,
+      "limiting_potential_to_present_matter": [
+        2.61853,
+        2.485924
+      ],
+      "slopes": [
+        0.75,
+        0.5
+      ],
+      "exponential_minus_restricted": [
+        1.0731133153,
+        -0.165522737
+      ],
+      "scientific_review": "pending"
     }
   }
 }
