@@ -30,7 +30,7 @@ double angular_distance(double from, double to) {
     return light_speed * dz * total / (3.0 * (1 + to));
 }
 
-void evaluate(const std::string& catalog, bool calibration, bool fractions) {
+void evaluate(const std::string& catalog, bool calibration, bool fractions, bool release_centers) {
     Clusters::Wrapper model;
     if (!model.init(angular_distance, "")) throw std::runtime_error("model initialization");
     model.set_data_options(calibration, fractions);
@@ -46,7 +46,7 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions) {
         background[count + i] = distance * std::pow(1 + z, 2);
         background[2 * count + i] = 2.77536627e11 * std::pow(expansion(z) / 100, 2);
     }
-    // Pure reference geometry, common composition, and the released ini centers.
+    // Pure reference geometry, common composition, and the archived reference point.
     // The final twelve entries are lens log masses in native catalog order.
     const double defaults[] = {
         .848, 0, 0, 0, .05, .390, 1.065, 0, .16, .24, -1, -1, -1,
@@ -54,6 +54,12 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions) {
         34.8, 34.9, 34.3, 34.4, 34.1, 34.2, 34.3, 34.2, 34.3, 33.8, 35., 33.9
     };
     std::vector<double> nuisance(defaults, defaults + sizeof(defaults) / sizeof(defaults[0]));
+    // Keep the archived control reproducible. Two lens-mass centers differ
+    // from the release; the remaining ten match its initialization.
+    if (release_centers) {
+        nuisance[19 + 5] = 33.8;
+        nuisance[19 + 8] = 34.2;
+    }
     for (int point = 0; point < 2; ++point) {
         if (point == 1) {
             nuisance[7] = .15;  // mass slope
@@ -69,14 +75,15 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions) {
 } // namespace
 
 int main(int argc, char** argv) {
-    if (argc != 2) {
-        std::cerr << "Pass the pinned upstream data/fgas.dat path\n";
+    const bool release_centers = argc == 3 && std::string(argv[2]) == "--release-centers";
+    if (argc != 2 && !release_centers) {
+        std::cerr << "Pass the pinned upstream data/fgas.dat path and optionally --release-centers\n";
         return 2;
     }
     std::cout << std::setprecision(14) << "point gas lens beta_ref lnL\n";
-    evaluate(argv[1], false, true);
-    evaluate(argv[1], true, false);
-    evaluate(argv[1], true, true);
+    evaluate(argv[1], false, true, release_centers);
+    evaluate(argv[1], true, false, release_centers);
+    evaluate(argv[1], true, true, release_centers);
     reference_beta = .8;
-    evaluate(argv[1], true, true);
+    evaluate(argv[1], true, true, release_centers);
 }

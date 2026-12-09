@@ -19,3 +19,7 @@ The [publication referee](reviews/2026-12-09-transfer/ring-stress-and-publicatio
 Doubling the gauge sector gives an isolated flat vacuum through a common flavor-mass change in the matched effective action. The proposed exchange symmetry fails a gravitational test for the minimal spectrum. Its anomaly supplies no estimate of the residual vacuum energy. [Exchange test](research/302-exchanged-gauge-vacua.md)
 
 In the collisionless version of the finite radiation experiment the angle-averaged curvature follows the local streaming susceptibility to 0.220% at the largest registered wave number. An independent angular-ray solver reproduces the complex response. [Preparation and limits](research/303-collisionless-crossing.md)
+
+A self-dual radius supplies a candidate scale in oscillator units. On the nonsupersymmetric heterotic circle, particles created by one slow passage cannot stabilize all sixteen Wilson lines against the one-loop vacuum curvature. The full-rank contribution from an inclined passage dilutes as a⁻⁷. [Scale-selection test](research/304-heterotic-particle-trapping.md)
+
+The native and independent implementations now agree on both gas and shear log likelihoods at the two auxiliary cluster points. Two lens masses in the original control differed from the released initialization. Both choices are reproducible. Marginalization at the two cosmological endpoints remains open. [Reference likelihoods](research/297-cluster-shell-geometry.md)
