@@ -1,0 +1,23 @@
+# 161. Could an unknown galaxy-age window amplify the lapse–vacuum difference?
+
+**D40, proposed design bound for review.** The [registered follow-up](../predictions/chronometer-window.md) asks whether unknown local masks could make the two frozen PR3 histories differ by more than 5% in their predicted inverse slopes. At the reported pivots the model differences are already known. Here no further age observations are used. The result concerns response to exact model ages with a common stack design. It leaves the observed finite-window likelihood unmeasured.
+
+**The estimator.** In velocity group g write t(z)=t_cosmic(z)−t_form,g. With fixed positive diagonal weights wᵢ and a separate intercept per group, minimize weighted squared residuals for a shared age slope −m. Let W_g be the sum of weights in g. On ordering within groups by redshift, the fitted positive m is
+
+    m = Σ_g Σ_{i<j} (wᵢ wⱼ/W_g)(zⱼ−zᵢ)[t(zᵢ)−t(zⱼ)]
+        / Σ_g Σ_{i<j} (wᵢ wⱼ/W_g)(zⱼ−zᵢ)².
+
+This follows by expanding the within-group centered covariance and variance. The denominator must be positive. All formation times cancel within the pairs. Every age difference in the numerator is the integral of 1/[(1+z)H(z)] between the two redshifts. Consequently m_vac/m_lapse is a positive weighted average of H_lapse/H_vac along those intervals: the underlying measure sums each pair weight times its redshift separation and the lapse age integrand. The two reported rates are 1/[(1+z_eff)m], so their lapse-to-vacuum ratio is precisely m_vac/m_lapse. The common pivot cancels. This comparison needs neither local pivot reconstructed in note 157. With freely chosen positive designs, two distinct redshifts arbitrarily close in a single group can approach any continuous pointwise ratio in the interior. [Source estimator, §§4.5 and 5.2](https://arxiv.org/html/2608.13178v2) · [Positive slope weighting in least squares](https://doi.org/10.1080/07350015.1996.10524677)
+
+**Continuous bound from the backgrounds.** Use squared H in units of (100 km s⁻¹ Mpc⁻¹)². Let h_v,h_l denote the two dimensionless Hubble constants and m_v,m_l the physical baryon-plus-cold densities ω_b+ω_c (distinct from the age slopes above). Set t=(1+z)³−1≥0. The shared photons, massless species and 0.06 eV thermal neutrino supply S(z), with S(z)≥S(0)≥0 for z≥0. The massive species keeps its full energy, since both CLASS inputs fix the same mass, temperature and distribution. Flat closure gives d_l=h_l²−m_l−S(0)>0 for the lapse dark component today. Its density factor F=[y₀+(1−y₀)(1+z)⁻³κ]⁻¹ᐟκ lies between 1 and A=y₀⁻¹ᐟκ. Write V and L for the two squared expansion rates. Then
+
+    V = h_v² + m_v t + S(z)−S(0)
+    L = h_l² + m_l t + S(z)−S(0) + d_l(F−1).
+
+For these fitted coordinates h_l<h_v and m_l<m_v. Dividing the second expression by the first gives a lower bound min(h_l²/h_v²,m_l/m_v,1), by termwise comparison. For an upper bound subtract the two expressions and discard the negative (m_l−m_v)t. Use d_l≤h_l²−m_l and V≥h_v². Hence
+
+    H_lapse/H_vac ≤ √[1 + max(0,(h_l²−m_l)(A−1)−(h_v²−h_l²))/h_v²].
+
+From the nominal PR3 coordinates, h_l/h_v=0.9781298750, √(m_l/m_v)=0.9985438146 and A=1.0833784831. The upper bound is 1.0057323761. Thus [0.97812,1.00574], rounded outwards, contains every rate ratio for the specified design. The inequalities hold for all nonnegative redshifts in the background model, including the prespecified [0,1.5] and the collaboration's reported data range 0.36–0.80. The two archived CLASS pivot ratios fall inside. No interpolation error enters the continuous bound. [Training coordinates](../data/primary-fits.json) · [Shared thermal sector](../experiments/primordial_growth.py) · [Background identity](103-mixed-bao.md) · [Pinned CLASS pivot evaluation](../data/chronometer-transfer.json)
+
+**Interpretation.** No common positive diagonal mask with freely fitted group intercepts can produce a 5% difference between these two noiseless inverse-slope rates on the registered domain. Unknown selection still affects absolute calibration and both inferred levels. Correlated age residuals can give signed weights; different selection in the two models, a redshift-dependent formation time, truncated intercept priors, or the mode of an inverse-slope posterior can also evade the argument. The result supplies neither the survey's missing local response nor its shared-systematics covariance. Empirical compatibility remains the marginal result of [note 157](157-local-galaxy-ages.md). Predictive superiority remains open, and both histories assume the same matter-clock and stellar-population physics. The design bound is a supporting corollary.
