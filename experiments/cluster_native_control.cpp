@@ -4,6 +4,7 @@
 #include <cmath>
 #include <iomanip>
 #include <iostream>
+#include <sstream>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -42,7 +43,8 @@ double angular_distance(double from, double to) {
     return light_speed * dz * total / (3.0 * (1 + to));
 }
 
-void evaluate(const std::string& catalog, bool calibration, bool fractions, bool release_centers) {
+void evaluate(const std::string& catalog, bool calibration, bool fractions, bool release_centers,
+              bool gas_queries = false) {
     Clusters::Wrapper model;
     if (!model.init(angular_distance, "")) throw std::runtime_error("model initialization");
     model.set_data_options(calibration, fractions);
@@ -76,6 +78,27 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions, bool
         nuisance[19 + 5] = 33.8;
         nuisance[19 + 8] = 34.2;
     }
+    if (gas_queries) {
+        // Each row supplies U0, A, gas evolution, scatter, the two slopes,
+        // mass trend, calibration and calibration evolution. The native
+        // nonthermal multiplier represents A only in this gas-only evaluation.
+        const int slots[] = {0, 13, 1, 4, 5, 6, 7, 14, 15};
+        std::string line;
+        while (std::getline(std::cin >> std::ws, line)) {
+            std::istringstream row(line);
+            for (int j = 0; j < 9; ++j)
+                if (!(row >> nuisance[slots[j]]) || !std::isfinite(nuisance[slots[j]]))
+                    throw std::runtime_error("invalid gas query");
+            std::string extra;
+            if (row >> extra || !model.load_parameters(nuisance))
+                throw std::runtime_error("invalid gas parameters");
+            const double value = model.lnP(background);
+            if (!std::isfinite(value)) throw std::runtime_error("nonfinite native gas response");
+            std::cout << std::setprecision(17) << value << '\n';
+        }
+        if (!std::cin.eof()) throw std::runtime_error("failed to read gas queries");
+        return;
+    }
     for (int point = 0; point < (all_nuisance_control ? 3 : 2); ++point) {
         if (point == 1) {
             nuisance[7] = .15;  // mass slope
@@ -99,6 +122,7 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions, bool
 
 int main(int argc, char** argv) {
     bool release_centers = false;
+    bool gas_queries = false;
     if (argc < 2) {
         std::cerr << "Pass the pinned data/fgas.dat path.\n";
         return 2;
@@ -108,6 +132,7 @@ int main(int argc, char** argv) {
         if (option == "--release-centers") release_centers = true;
         else if (option == "--all-nuisance-control") all_nuisance_control = true;
         else if (option == "--trained-background") trained = true;
+        else if (option == "--gas-queries") gas_queries = true;
         else throw std::runtime_error("unrecognized control option");
     }
     if (trained && (!(std::cin >> h0 >> physical_matter >> physical_radiation >> present_negative_w
@@ -117,6 +142,10 @@ int main(int argc, char** argv) {
                          baryon_fraction>0 && baryon_fraction<1 && helium_fraction>0 &&
                          helium_fraction<1)))
         throw std::runtime_error("invalid trained background inputs");
+    if (gas_queries) {
+        evaluate(argv[1], false, true, release_centers, true);
+        return 0;
+    }
     std::cout << std::setprecision(14) << "point gas lens beta_ref lnL\n";
     evaluate(argv[1], false, true, release_centers);
     evaluate(argv[1], true, false, release_centers);
