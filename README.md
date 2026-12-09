@@ -10,6 +10,7 @@ From the repository root, use Python 3.12. These commands run offline with the s
 
 ```sh
 python3 -m unittest discover -s tests -v
+python3 -m experiments.projected_material
 python3 -m experiments.compact_vacuum_scale
 python3 -m experiments.lensed_candle_geometry
 python3 -m experiments.restricted_subgiant_age
