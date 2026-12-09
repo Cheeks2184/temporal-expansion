@@ -1,4 +1,4 @@
-# State of the question after note 155
+# State of the question after note 156
 
 **Can a single principle account for acceleration, clocks and causal propagation?** The project has derived a dark-fluid expansion law and a wave speed from calibrated four-volume. A separate stationary gravitational scattering argument gives the inertial rate of a same-charge two-level clock. A common derivation for material clocks on the accelerating spacetime remains open. No observed clock or light cone yet selects the four-volume mechanism over a conventional model with matched matter dynamics. [Dark-fluid derivation](research/131-induced-volume.md) · [Inertial clock](research/135-soft-clock.md) · [Claim ledger](ledgers/claims.md)
 
@@ -14,4 +14,4 @@
 
 **The event-disjoint supernova test favors lapse by less than the registered threshold.** Across 1,197 corrected Pantheon+ light curves from 1,116 events outside the Dovekie training set, the fixed PR3 lapse cosmology gains 4.603 over flat ΛCDM. On the original magnitudes the gain is 2.429. Both are below six. Calibration and velocity systematics can still be shared. [Target scores](research/154-pantheon-transfer.md)
 
-**Next discriminants.** For B26, [three resonant endpoint pulses](research/155-string-rest-phase.md) give an ideal rest-gap fringe. Measuring the first fringe and a one-photon line predicts the second fringe in the specified string theory. Finite-packet visibility still depends on illumination, coherence and detection. For D3-E, a vacuum or flux selection premise must predict a density before fitting the observed expansion. The registered DESI five-year test awaits its release. [Research queue](ROADMAP.md)
+**Next discriminants.** For B26, [three resonant endpoint pulses](research/155-string-rest-phase.md) give an ideal rest-gap fringe. Measuring the first fringe and a one-photon line predicts the second fringe in the specified string theory. Finite-packet visibility still depends on illumination, coherence and detection. For D49, [two irrational membrane steps](research/156-membrane-access.md) can approach zero from every start in a positive density band exactly when its ceiling reaches the sum of the step sizes. First-passage probability and the observed density are open. The registered DESI five-year test awaits its release. [Research queue](ROADMAP.md)
