@@ -262,3 +262,5 @@ For the [three-bin growth comparison](research/186-radiation-witness-growth.md),
 For the preregistered [DEBASS anchor audit](predictions/debass-anchor-membership.md), run `python -m experiments.debass_anchor_membership SHERMAN_HTML DEBASS_TAR_GZ DOVEKIE_DIRECTORY` with Astropy installed. The [input manifest](data/debass-anchor-membership.json) identifies the two downloads and five training metadata products. The paper table supplies sky positions and selection membership.
 
 The registered [mobile-carrier stability test](predictions/current-clock-wave.md) uses NumPy. Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.current_clock_wave` for the occupied modes, controls, phase shifts and integration checks.
+
+Replay the initial Einstein constraints for [crossing clock compressions](research/202-crossing-clock-compressions.md) with NumPy using `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.crossing_clock_constraints`. The two grids check the homogeneous energy excess and the mixed response for parallel, orthogonal and oblique harmonics.
