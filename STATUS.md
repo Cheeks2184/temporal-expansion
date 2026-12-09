@@ -19,3 +19,5 @@
 **Registered growth comparison.** The [BOSS three-bin design](predictions/radiation-witness-growth-shape.md) asks whether growth can distinguish the two radiation-compatible distance competitors once the overall fluctuation amplitude is free. It fixes both calibration pairs, both truth directions, numerical controls and the covariance statistic before calculation.
 
 The [registered smooth-limit growth calculation](research/186-radiation-witness-growth.md) finds a maximum amplitude-profiled separation of 0.02108 noise widths for the four fixed BOSS comparisons. Full survey transfer and absolute agreement remain open. Scientific review is pending.
+
+A [plane dark compression](research/187-plane-dark-compression.md) tests the fixed-sector response while holding the radiation state fixed pointwise. Its initial winding derivative of second order distinguishes physical wavelengths. A localized travelling state and the connected response remain open. Scientific review is pending.
