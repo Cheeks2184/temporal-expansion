@@ -15,3 +15,11 @@
 **What would change LV1.** Derive the volume equality, a dimensionless transition ratio to an independently measured material or gravitational scale, or the density normalization from less independently supplied structure. Show the derivation remains valid after permissible counterterms and state selection. Ask the baseline reviewer to reproduce it using the same premises. An excellent joint fit could change LV3 while leaving LV1 open.
 
 **Compact shift.** Quantizing the homogeneous clock angle gives a spacing ℏ/(f√A) in the asymptotic total rolling energy for a complete compact slice. The clock period, possible boundary phase, charge sector and transition volume remain physical inputs. A mixture of adjacent sectors need not give an integer inferred from its mean stress. [Homogeneous derivation](../research/189-compact-clock-charge.md) · [Independent challenge](../reviews/2026-12-09-transfer/compact-clock-charge.md)
+
+### Microscopic and global principles
+
+| Construction | Derived output and physical inputs |
+| --- | --- |
+| Cubic fermion at finite filling | State counting and a mass-sensitive beat give the homogeneous clock shape across spectator histories. The target density and pressure occur in a mixed susceptibility. The total occupied gas has nonnegative pressure. Its mass, dispersion, filling and polarization remain inputs. [Calculation](../research/193-fermi-clock.md) |
+| Underconstrained oscillator | A positive soft frequency gives the clock and the actual negative-pressure energy of an occupied isotropic shell, with a sharp approximation error set by pinning/stiffness. Eight coordinates, a rest frame, a rank-three coupling, an occupation and shell preparation replace the microscopic assumption. Both dark scales remain adjustable. [Construction](../research/194-compatibility-clock.md) |
+| Normalized form clock | The mass shell and conserved form tension give an exact κ=2 clock and the reversed stress history. The normalized action cancels any common bulk vacuum shift, with residual curvature set by the complete boundary functional. [Derivation](../research/195-normalized-clock.md) |
