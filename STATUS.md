@@ -15,3 +15,5 @@
 **LV1 under review.** A [conserved material density](research/182-material-tension.md) can make the graph follow the restricted clock trajectory. The candidate calculation finds a pressure of the opposite sign for a pure tension and a material stability obstruction after reconstructing the energy density. Review must check the metric variation and both coupled sound modes before changing the LV1 assessment.
 
 **LV3 under review.** The [registered chronometer reach calculation](research/183-chronometer-resolution.md) bounds the separation of the two primary-fit histories using the release's independent statistical contributions. Its scope is the resolution of the BC03 design at its published redshift pivots.
+
+**Further LV1 challenge.** The [conserved-mixture and elasticity derivation](research/184-conserved-mixture.md) asks if relative-current inertia or isotropic rigidity can cure the instability. The candidate bounds apply to freely variable conserved densities or a single isotropic elastic solid. The original fixed-charge constraint restricts the allowed local density perturbation. Scientific review is pending.
