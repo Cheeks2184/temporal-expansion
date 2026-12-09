@@ -286,3 +286,5 @@ Run `python3 -m experiments.coulomb_material` to reproduce the [regular-orbit ac
 For the [eccentric stability test](research/282-eccentric-coulomb-stability.md), run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.coulomb_orbit_monodromy` with NumPy. It propagates the four Cartesian variations around one regular ellipse at two integration resolutions.
 
 To replay the [single-telescope supernova overlap](research/287-ps1-single-system-overlap.md), retrieve the three original tables pinned in the [manifest](data/ps1-single-system-overlap.json) and run `python3 -m experiments.ps1_single_system_overlap /path/to/Foundation_DR1.FITRES.TEXT /path/to/dovekie-directory`.
+
+Run `python3 -m experiments.expanding_coulomb_orbit` for the finite Einstein–material transfer in [note 292](research/292-expanding-orbit-transfer.md). The standard-library replay advances the background orbit, the radial and angular perturbations, and the Newtonian potential at three resolutions.
