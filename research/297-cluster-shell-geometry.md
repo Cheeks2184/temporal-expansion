@@ -69,3 +69,9 @@ python -m experiments.cluster_gas_normalization /tmp/temporal-fgas-759723f
 ```
 
 The [clean replay](../reviews/2026-12-09-transfer/tube-thermal-density-replay.md) records both interpolation resolutions, the per-lens worst cases and the two gas floor bounds. The ten remaining coordinates and the next endpoint controls are in the [decision program](../ROADMAP.md).
+
+## Calibration across the two trained geometries
+
+At the [registered all-parameter point](../predictions/restricted-cluster-gas.md), both implementations vary the gas evolution, scatter, two slopes and mass dependence, the shared calibration, its evolution and scatter, and both lens-systematic coefficients. The Python gas calculation uses the vectorized form intended for marginalization. Across gas, lens, and joint terms (including the second reference-efficiency setting) the maximum difference from the author's native code was 1.38×10⁻¹¹ in the vacuum geometry and 8.35×10⁻¹¹ in the restricted geometry. These are evaluations at fixed masses and nuisance parameters.
+
+At spacing 0.001 the accelerated conditional mass integral also passed all 108 registered controls in each trained geometry. The worst absolute errors in an individual log likelihood were 0.000112189 for vacuum and 0.000198536 for the restricted model, both in RX J1347.5−1145 at scatter 0.0001 and offset +0.2. The tolerance was 0.001. These grids sample the calibration responses. They do not bound every point of the ten-dimensional prior. The remaining evidence comparison needs two normalized full-prior evaluations, including uncertainty on their paired difference, the alternate depletion prior and both normalization widths. [Independent clean replay and commands](../reviews/2026-12-09-transfer/cluster-ten-parameter-control.md)

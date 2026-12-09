@@ -820,3 +820,5 @@ The [clean c220ff4 replay](../reviews/2026-12-09-transfer/affine-and-drift-repla
 **Note 315.** [Astra high at a862d3a](../reviews/2026-12-09-transfer/fixed-resolution-flux.md) accepted the fixed-resolution theorem after distinguishing strict and closed cuts and limiting the reference comparison to admitted floors. Both qualifications are incorporated. No numerical bound or localized spectrum follows.
 
 **Note 316 and synthesis.** The [independent Astra high report](../reviews/2026-12-09-transfer/attractor-and-publication.md) checked the matched exteriors at f46df96, the separate gauge couplings and the first-law readout. It recommends the scoped corollary for the ledger and a conditional material paper. Its proposed moving-threshold and kinetic tests are in the decision program.
+
+**Cluster calibration at 601c322.** The [Luna xhigh clean-archive replay](../reviews/2026-12-09-transfer/cluster-ten-parameter-control.md) passed 71 tests, the ten-parameter native comparison and all 216 trained single-lens controls. The remaining ten-dimensional marginal likelihood and the absolute-adequacy test are open.
