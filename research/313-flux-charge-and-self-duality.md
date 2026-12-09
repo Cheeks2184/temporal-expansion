@@ -1,0 +1,33 @@
+# Does the integrated D3 charge protect a flat flux vacuum?
+
+**LV1/D49.** A quantized flux compactification can fix a dimensionless shape and axiodilaton while yielding a flat classical spacetime. It offers a physical competitor to an adjustable constant in the four-dimensional action. The [registered change](../ROADMAP.md) at a211bb5 holds the tadpole and all localized source charges fixed. A failure of the supersymmetric vacuum equations alone would leave open a flat vacuum with broken supersymmetry. Test the necessary ten-dimensional condition for *either* type of static Minkowski solution. Compare the same compactification as matter in ordinary gravitational effective theory. [Flux example](https://arxiv.org/pdf/hep-th/0201028v2) · [Ten-dimensional Einstein and five-form constraints, Eqs. 2.26–2.32](https://arxiv.org/pdf/hep-th/0105097v2)
+
+## Two quantized assignments at the same charge
+
+Use the type IIB toroidal inversion orientifold with standard O3 planes, mobile D3 branes, constant axiodilaton S with Im S>0, closed three-forms, homogeneous positive unwarped internal metric and its allowed conformal warp factor. Take the classical two-derivative action. Express flux periods on the covering torus in units of (2π)²α′. Kachru, Schulz and Trivedi's Eq. 4.18 uses all-even integers and has N_flux=12 and ten mobile D3 branes. Their complex structure is τ=zI, with z²+z+1=0, Im z>0, and S=z in their original duality frame. A positive diagonal Kähler form satisfies primitivity. Transform the doublet by F_new=F_old, H_new=H_old−F_old and S_new=S_old/(1−S_old). This integral determinant-one change preserves the tadpole and the initial solution.
+
+In this frame the covering-space coefficient vectors (a⁰,a,b,b₀) and (c⁰,c,d,d₀) for flux matrices proportional to the identity are (2,0,0,2) and (0,−2,−2,−6). Define P_K(T) by integrating K against the holomorphic volume form for a general matrix T, with the common dimensional factor suppressed. The source's period basis gives
+
+    P_F(T)/2 = det T−1,        P_H(T)/2 = tr(cof T)+tr T+3.
+
+Change only b₀ from 2 to 0. Now P_F/2=det T, so the actual RR form is proportional to dx¹∧dx²∧dx³. The NS form is unchanged. Since the charge b₀c⁰−a⁰d₀+3(bc−ad) has c⁰=0, it remains 12. All covering fluxes are still even and the same ten mobile branes cancel the tadpole. This compares two assignments. It supplies neither a transition rate nor a wall worldvolume history.
+
+## A necessary Hodge-star test on all internal metrics
+
+A static Minkowski solution of the integrated Einstein and five-form equations with these BPS sources requires ⋆(F−SH)=i(F−SH). This includes non-supersymmetric imaginary self-dual flux. The internal star acting on three-forms in six dimensions is invariant under conformal rescaling. For constant S, closed F,H and imaginary self-duality, both forms are also co-closed. Hence their representatives are the harmonic constant forms on the unwarped flat covering torus, even if one initially allows exact parts. Write S=x+iy, y>0. Taking real and imaginary parts gives
+
+    ⋆F = −(x/y)F + [(x²+y²)/y]H.
+
+The star of a nonzero simple three-form (a wedge of three one-forms) for any oriented positive metric is another simple three-form, spanning its complementary cotangent plane in an orthonormal basis. Thus the real plane spanned by F and H must contain a simple form with nonzero H coefficient. This necessary condition is independent of the choice of homogeneous metric. It also follows from ⋆²=−1, which forbids a real eigenline.
+
+To test the entire plane, divide a putative second simple form by its H coefficient. Its period polynomial, up to the common factor of two, is
+
+    λ det T + tr(cof T) + tr T + 3.
+
+For a simple form the period polynomial is a determinant of a matrix affine in T. This follows by wedging its three one-forms with the three rows of dx+T dy and taking the resulting six-dimensional determinant. Since the constant term is 3, the intercept matrix is invertible, giving 3 det(I+MT) for a real matrix M, up to transposes of the indexing convention. Comparing the linear terms for all nine entries of T forces M=I/3. The quadratic coefficient would then be (1/3)tr(cof T), whereas the required coefficient is tr(cof T). No λ can change it. In this argument T is a polynomial variable; this comparison imposes no factorization ansatz on the physical metric. It proves there is only one real simple line in the flux plane, so the required self-duality is impossible. [Full period basis and flux potential, Eqs. 2.17–2.21 and 3.21](https://arxiv.org/pdf/hep-th/0201028v2)
+
+**Physical meaning.** The undeformed model supplies a genuine flat supersymmetric reference and fixes a dimensionless shape. In the deformed model even the weaker self-duality condition for static four-dimensional flatness fails throughout the specified finite, smooth domain. The imaginary anti-self-dual flux then has strictly positive norm at each such metric. This pointwise result gives no uniform positive energy bound at a degenerate modulus or infinite volume, and does not establish a de Sitter solution. Both the discrete charge constraint and the separate flux labels matter. Retaining the total tadpole alone cannot protect zero energy after this flux change. [Supersymmetry and the no-scale potential](https://arxiv.org/pdf/hep-th/0105097v2)
+
+The comparison shares the type IIB laws, string scale, orientifold, metric, five-form and warp equations, axiodilaton, flux integers, mobile branes and their state. Undetermined Kähler and brane-position data, corrections to the classical action, and the choice of a four-dimensional ordinary mass standard enter a physical calibration. The toroidal vacuum has no derived rolling lapse source or ordinary-matter threshold matching. In particular this change was a flux-sector choice, not a change in an ordinary matter mass at fixed fluxes. Empirical and predictive advantages for the cosmology remain open. The obstruction is an algebraic test of one proposed explanation of flatness. A new matter sector, changed localized sources or a new compactification would require a new test including its own costs.
+
+The [independent coframe calculation](../reviews/2026-12-09-transfer/remnant-and-flux-vacuum.md) fixes the putative second simple form directly from its three one-x coefficients. It predicts −1/3 for each two-x coefficient where the flux has −1. KST use their own orientation and star convention in Eq. 2.9 and footnote 3. The energy norm is the positive internal metric contraction; the magnitude of the tadpole and the simple-line test are convention independent.

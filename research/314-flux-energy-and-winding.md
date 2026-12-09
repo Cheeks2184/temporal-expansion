@@ -1,0 +1,31 @@
+# Can a nearly self-dual flux assignment give a controlled small curvature scale?
+
+**LV1/D49.** The [flux-plane test](313-flux-charge-and-self-duality.md) concerns an exact zero in the interior of metric space. The [boundary test](../ROADMAP.md) at 4c9f7e3 asks how much energy the failed assignment can shed and which physical standards survive. Compare the classical unwarped zero-mode potential with momentum and string-wrapping energies in the same fixed Einstein volume. This is an off-shell calculation on a named family of metrics. A cosmological history or an eigenvalue in a fully localized flux compactification requires additional equations. [Flux potential, Appendix A](https://arxiv.org/pdf/hep-th/0105097v2) · [IIB string tensions](https://arxiv.org/abs/hep-th/9508143)
+
+## Minimize over the physical axiodilaton
+
+In the deformed assignment of note 313 divide both forms by their common factor of two in covering-space flux units. Take unit-period coordinates along the six torus cycles, set a fixed length R, and use the string-duality invariant Einstein metric
+
+    dl²=R² Σᵢ [L² (dxᵢ)² + L⁻² (hᵢ)²],      hᵢ=dyᵢ−s dxᵢ,     L≥1.
+
+The volume of the covering space is R⁶. Changing s changes the metric on the marked torus. It is unnecessary to treat a fractional shear as an integral change of cycles. F is X=dx₁∧dx₂∧dx₃. In products below the forms are ordered by the index 1,2,3. The normalized NS form in the original coframe has coefficient −3 for three y factors, +1 on each monomial with one x, −1 on each with two x, and zero on X. After inserting dyᵢ=hᵢ+s dxᵢ, its coefficients for zero through three x factors are
+
+    −3,       1−3s,       −1+2s−3s²,       −3s+3s²−3s³.
+
+Let f=||F||², h=||H||², j=〈F,H〉 in the integrated positive internal norm, and Q=|∫F∧H|=3. For S=x+iy, the positive quadratic flux kinetic term in units of its common coefficient is (f−2xj+x²h)/y+yh. It reaches its minimum at x=j/h, y=√(fh−j²)/h. The tadpole subtraction leaves excess Δ=2(√(fh−j²)−Q), proportional to the imaginary anti-self-dual contribution in this orientation. These formulas restore a factor four if both original integral forms are used. Optimizing S here does not stabilize the metric or eliminate a separately chosen vacuum term.
+
+In the orthogonal coframe the squared norm of an individual monomial with k factors dx is L^(6−4k). Thus
+
+    fh−j² = 9 + 3(1−3s)² L⁻⁴ + 3(−1+2s−3s²)² L⁻⁸.
+
+The choice s=1/3 cancels the leading contamination. For any real s the magnitude of the last coefficient is at least 2/3; both positive terms attain their separate minima at s=1/3. This shear is optimal in the stated one-parameter class at every L. There h=9L⁶+(4/3)L⁻²+(49/81)L⁻⁶ and j=−(7/9)L⁻⁶. The excess is positive for finite L and equals (4/9)L⁻⁸ to leading order. Thus even at fixed Einstein six-volume there is no strictly positive lower bound on this classical flux excess over shapes and axiodilatons. The minimizing y is asymptotic to L⁻⁶/3 and x is of order L⁻¹². The cost is a degenerating shape and a coupling at the boundary of this duality frame.
+
+## Which mass units remain fixed?
+
+At fixed R, α′ and gravitational normalization, the four-dimensional Einstein Planck mass and the factor converting Δ to potential density in the unwarped reduction are constant along this family. Define H_V=√[V/(3M_Pl²)] only as the inverse length assigned to this energy. Then H_V scales as L⁻⁴. A scalar momentum on a long cycle has mass 2π/(RL). In fact the dual norm for integral momenta is proportional to L⁻²|n_x+s n_y|²+L²|n_y|²; at large L the first nonzero mode has n_y=0. An even cosine supplies the orientifold-even kinematic mode. The ratio H_V/m_KK therefore goes to zero in this estimate.
+
+A different result follows for winding. The local ten-dimensional Einstein-frame string tension is T_F |p+qS|/√y for coprime integral charges in a choice of sign for q, where T_F=1/(2πα′). The (0,1) charge has tension asymptotic to T_F L⁻³/√3. Since x/y→0, this also gives the leading shortest charge-vector tension: any q≠0 has |p+qS|≥|q|y and the q=0 primitive tension is T_F/√y. A marked unit y cycle at fixed x has proper length R/L. The corresponding classical wrapped-string energy is asymptotic to R T_F L⁻⁴/√3. Folding to the orientifold or including an image pair can change multiplicities or the finite factor. Along this particular family the ratio of H_V to this wrapping energy tends to a finite positive constant. Its size depends on the supplied volume and couplings; no choice of increasing L at fixed R drives it to zero. Mapping S to −1/S gives the same result in the weakly coupled string frame after accounting for the metric conversion. [Schwarz, tension and wrapped strings](https://arxiv.org/abs/hep-th/9508143)
+
+**Scope and next evidence.** A strictly positive flux cost at every smooth interior point and a zero infimum are compatible. The cost in units of the first nominal momentum gap can become small. The cost in curvature units relative to the indicated winding mass has no corresponding parametric separation. This is a comparison of the unwarped classical flux functional with probe tensions. The small cycle reaches the string scale in a weakly coupled description. Projection, brane endpoints, mixing or decay with localized sources, warping and string corrections would have to be computed to establish a light stable four-dimensional state. A wrapping estimate alone cannot exclude a controlled dual completion. No family of stationary vacua, measured positive constant, cosmological expansion law or technical naturalness bound has been derived. The same reduction in conventional Einstein gravity costs the same flux data, string tensions, volume, geometrical path, state and frame calibration.
+
+After duality the weak string-frame short length is proportional to R L^(−5/2). This makes explicit where a fixed-volume supergravity spectrum loses control. Projected multiplicities were computed for a different supersymmetric background by [Graña and Frey](https://arxiv.org/abs/hep-th/0208032v2). The [referee](../reviews/2026-12-09-transfer/remnant-and-flux-vacuum.md) identifies projection, D3 endpoints and possible residual discrete charge as concrete conditions for a physical wrapping measurement here.

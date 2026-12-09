@@ -84,4 +84,3 @@ These controls are implemented in `experiments/cluster_gas_normalization.py:80-1
 ## Outcome
 
 The d2174bf calibration-density check fails at spacing 0.01; the correction in 55f3cc4 passes at 0.001. The full 71-test suite passes at each tested revision. The 310/311 controls and the 3999c10 gas floor and normalization checks pass. Frozen DESI blobs match the 2238021 baseline. The only runtime qualification is CAMB 1.6.6 for the optional evaluator run.
-
