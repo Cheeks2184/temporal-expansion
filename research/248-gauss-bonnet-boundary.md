@@ -1,0 +1,34 @@
+# Does a Gauss–Bonnet bulk select the restricted expansion?
+
+**LV1/D47–D49.** The Gauss–Bonnet density is a curvature-squared invariant with second-order metric equations. Its independent length scale and its cubic extrinsic-curvature boundary term change the test in [note 246](246-bulk-junction-history.md). The discriminator is exact equality on an open interval for even one expanding spatially flat brane with conserved ordinary dust or radiation. Allow the bulk inputs to be chosen separately for every trial history. A solution would reopen the origin of the background. A match at one epoch would leave the question open. The [junction referee](../reviews/2026-12-09-transfer/vacuum-bulk-junctions.md) proposed this test before the calculation.
+
+## Necessary energy equation
+
+Use units ℏ=c=1. On each side supplement the Einstein bulk Lagrangian by αᵢ(R²−4RₐᵦRᵃᵇ+Rₐᵦ𝒸𝒹Rᵃᵇ𝒸𝒹), with its Dirichlet boundary term. Keep a common induced metric, a possible brane Einstein term, constant tension σ and minimally coupled ordinary fluids. The homogeneous model has a spacelike normal, flat three-dimensional group orbits shared on each side, continuous induced metric and no material flux through the brane. Write a for dimensionless material scale factor, t=1/a, X=H² in brane proper time, and d=d₃t³+d₄t⁴ with nonnegative abundances, at least one positive. M²>0 calibrates the target and need not equal the induced coefficient m₄²≥0. With the orientation convention of note 246 the necessary density equation is
+
+    3m₄² X − d − σ = Σᵢ εᵢ 3Mᵢ³ [1+bᵢ(X+Φᵢ/2)] √(X−Φᵢ),
+    bᵢ=8αᵢ/3,       Φᵢ+2αᵢΦᵢ²=Λᵢ/6+Cᵢt⁴.
+
+Here α has units of length squared, Φ and X of inverse length squared and each term in the first equation of energy density. In the usual two-sided construction the density variation adds the oriented boundary momenta of the two regions. On either side let q denote the signed isotropic spatial extrinsic curvature. Then q²=X−Φ and its contribution before orientation and normalization is q[1+4α(X−q²/3)]. This gives the stated coefficient even for unequal couplings. The temporal extrinsic curvature does not enter this energy constraint. One may also take any finite sum of these boundary momenta. Real radicands and a regular timelike brane are required on the interval. [Davis, boundary variation](https://arxiv.org/abs/hep-th/0208205v3) · [Kofinas, Maartens and Papantonopoulos, equations 9–14](https://arxiv.org/abs/hep-th/0307138)
+
+On a regular static bulk branch Cᵢ is its constant mass parameter. Both algebraic roots are admitted. The Einstein limit sets αᵢ=0 in the equations before taking the root. There is also a nonstatic exceptional family at Λᵢ=−3/(4αᵢ). On the regular coordinate patches of the Class I metric (13) of Charmousis and Dufaux, its areal radius R obeys (∇R)²=k+R²/(4αᵢ) even when R depends on time and space. For flat orbits, decomposing ∇R in the brane tangent and normal plane gives Φ=−(∇R)²/R²=−1/(4αᵢ), Cᵢ=0. The arbitrary bulk function therefore drops out of the necessary density test on these patches. This conclusion uses no staticity assumption on Class I. The reflected pure Gauss–Bonnet-corrected junction with no induced term at this tuning gives the familiar H² plus constant proportional to the two-thirds power of the total density. [Charmousis and Dufaux, equations 13 and 22 and the Class I limit](https://arxiv.org/abs/hep-th/0202107v3)
+
+## Why the cubic term cannot supply this history
+
+Suppose the junction holds on an open interval with the target
+
+    y²=1+v²t⁶,       X=(d+St³/y)/(3M²),       S,v>0.
+
+The irreducible target curve has six distinct points y=0. At each, t is finite and nonzero and X has a simple pole in local coordinate y. Each bulk root Φ is bounded there. For α≠0 it solves a monic quadratic after division by a constant, even if its two branches meet at that point. For α=0 it is polynomial. Work on the finite algebraic cover obtained by adjoining the chosen Φᵢ and the extrinsic square roots to the function field of the target. A real solution on an interval supplies an identity of germs on one component. Its compact normalization maps onto the target curve, so that same identity holds over each of the six poles. Real branch continuations through unphysical epochs are unnecessary.
+
+At each place over a pole, choose a local square root of X on a further double cover if needed. Each boundary term divided by its oriented constant has, up to a fixed local sign, the expansion
+
+    [1+b(X+Φ/2)]√(X−Φ) = b X√X + √X + O(1/√X).
+
+Indeed the −Φ/(2X) in √(1−Φ/X) cancels the bΦ/2 term exactly at order √X. Bounded Φ makes the remainder estimate valid even for ramified bulk roots. Thus the sum has the form A X√X+B√X+O(1/√X) with locally constant A and B. One must first have A=0. For m₄²>0 the left side then retains the unmatched term 3m₄²X. For m₄²=0 finiteness forces B=0. It follows that d(t)+σ vanishes at all six points, irrespective of the local signs. A nonzero polynomial of degree at most four cannot have those six distinct roots. This tests equality on every real open interval, including arbitrarily short ones. It gives no precision bound for an approximate fit.
+
+## Inputs and scope
+
+The common inputs are the dark target calibrations used to specify the comparison, the ordinary matter preparation, minimal induced-metric coupling, flat homogeneity and the definition of H. The brane proposal supplies a five-dimensional metric, diffeomorphism invariance, a bulk Planck scale, Λᵢ and αᵢ per side, the junction law and brane Einstein coefficient and tension. Each regular side has an embedding orientation, a mass datum and an algebraic branch. On a nondegenerate vacuum the pure metric Gauss–Bonnet term adds no higher-derivative graviton mode. At the exceptional coupling the linearized kinetic term can degenerate. The argument makes no perturbative health claim there. The admitted Class I bulk function cannot adjust the density identity. Four-dimensional GR with the prescribed constrained material can reproduce the target at the cost of the volume law and its state and scales. A baseline granted the same bulk action and preparations obeys the identical junction. A fixed spectator vacuum shift changes σ at fixed trajectory and bulk data, so this law also lacks invariance under arbitrary such shifts.
+
+Empirical adequacy against distances and rates and predictive gain over ΛCDM receive no score. The candidate explanatory verdict is unsupported for this exact origin under the stated junction and bulk hypotheses. The result is a target-specific corollary. It tests the higher-curvature mechanism before questions of clock readout, perturbations or laboratory gravity arise. No statement here covers general bulk waves, energy exchange or higher-dimensional operators outside the specified action. Independent review is pending.
