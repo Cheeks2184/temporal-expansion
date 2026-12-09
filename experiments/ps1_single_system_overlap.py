@@ -37,7 +37,8 @@ def audit(foundation_path, des_root):
         below = [row for row in parent_rows if float(row[coordinate]) < 0.015]
         print(f"{coordinate} below 0.015: {len(below)} in parent, "
               f"{sum(row['CID'] in overlap for row in below)} shared")
-    print(f"minimum intersection of a 175-event subset: {max(0, len(overlap)-(len(parent)-175))}")
+    for size in (174, 175):
+        print(f"minimum intersection of a {size}-event subset: {max(0, size-len(parent)+len(overlap))}")
 
 
 if __name__ == '__main__':

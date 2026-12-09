@@ -9,6 +9,23 @@
     "sha256": "c4134333e42af96998e2eb90fe0746672396ac95628dc8f2449748e90714f94b"
   },
   "training_manifest": "pantheon-membership.json",
-  "training_files": ["DES-Dovekie_HD.csv", "DES-Dovekie_Metadata.csv"],
-  "rights": "Public, citation requested by Foundation. No data-specific redistribution grant identified for the pinned FITRES or Dovekie tables. Retrieve originals from the authors. Only aggregate metadata and selected identifiers are recorded."
+  "training_files": [
+    "DES-Dovekie_HD.csv",
+    "DES-Dovekie_Metadata.csv"
+  ],
+  "rights": "Public, citation requested by Foundation. No data-specific redistribution grant identified for the pinned FITRES or Dovekie tables. Retrieve originals from the authors. Only aggregate metadata and selected identifiers are recorded.",
+  "referee_identity_sources": {
+    "Dovekie Foundation header": "See DES-SN5YR_Foundation_HEAD.FITS.gz in pantheon-membership.json",
+    "Foley Table 1": {
+      "url": "https://arxiv.org/src/1711.02474",
+      "member": "sample.tex",
+      "bytes": 41836,
+      "sha256": "af4c38e7afafcbe99d6c7f268be184b6bc0313008f6352cf6e78aad430aa0432"
+    },
+    "archived earlier product readme": {
+      "url": "https://archive.stsci.edu/hlsps/ps1cosmo/jones/hlsp_ps1cosmo_panstarrs_gpc1_all_multi_v1_readme.txt",
+      "bytes": 6788,
+      "sha256": "f88a0f7579edb3a74ebf0321745ba4e9e438fc79601f3fd50aad79241a7c678f"
+    }
+  }
 }
