@@ -1,5 +1,6 @@
 """Exact initial winding derivatives from dark energy conservation and the Einstein trace."""
 from fractions import Fraction as F
+from math import cos, expm1, fsum, log1p, tau
 
 
 def volume_jet(theta, k_prime, shear_norm_squared=0):
@@ -32,6 +33,19 @@ def volume_jet(theta, k_prime, shear_norm_squared=0):
     return 4*log_measure_dot, 4*(log_measure_ddot+log_measure_dot**2)
 
 
+def curved_entropy_difference(amplitude, z):
+    """Integrate (S-S0)/S0 for at-rest radiation on one conformal period."""
+    points = [cos(tau*i/256) for i in range(256)]
+    normalization = (fsum((1+amplitude*c)**6 for c in points)/len(points))**(-1/6)
+    terms = []
+    for c in points:
+        psi = normalization*(1+amplitude*c)
+        # M² R/(2 E0) follows from the conformal Laplacian of psi.
+        energy_contrast = 4*z*normalization*amplitude*c/psi**5
+        terms.append(psi**6*expm1(0.75*log1p(energy_contrast)))
+    return fsum(terms)/len(terms)
+
+
 def main():
     # These periodic quadrature samples integrate the first two moments of ε cos(x)
     # exactly, including the squared norm of a transverse cosine shear.
@@ -61,6 +75,14 @@ def main():
             assert excess == 0 and energy_excess < 0
     print("Excess winding derivatives per proper volume:", first, second)
     print("Compensating change in multiplier log-rate derivative:", shift)
+    # Equal entropy lies between these signs. Test the expansion against the
+    # full nonlinear integral, independently of the rational flat-slice checks.
+    epsilon = 0.001
+    for z in (1, 3):
+        scaled = curved_entropy_difference(epsilon, z)/epsilon**2
+        expected = 0.75*z*(2-z)
+        assert abs(scaled-expected) < 0.001
+        print("Curved slice z, entropy contrast divided by amplitude squared:", z, scaled)
 
 
 if __name__ == "__main__":
