@@ -13,11 +13,13 @@ from .cluster_reference_likelihood import release_reader, released_mass_centers,
 def build_pair(release, stage):
     """Compile the same native sources twice; change only the removable-singularity patch."""
     src = release / "src"
-    _, read = release_reader(release)
+    manifest, read = release_reader(release)
     names = ("clusters", "fgas", "lensing", "wrapper", "xray", "ConfigFile")
     sources = [src / (name + ".cpp") for name in names]
-    for path in sorted(src.glob("*.hpp")) + [src / "ConfigFile.h"] + sources:
-        read("src/" + path.name)
+    # The native binary opens the catalog and per-lens measurements directly.
+    # Verify their bytes along with every other fingerprint before compiling.
+    for name in manifest:
+        read(name)
     original = sources[0].read_text()
     # The native functions expose different normalizations for local and excess
     # surface density. No mass, redshift, calibration or quadrature code changes.
