@@ -1,0 +1,37 @@
+# 278. Can a quantum constraint select a scale while the vacuum stays flat?
+
+**LV1/D49.** The [scale-threshold referee](../reviews/2026-12-09-transfer/induced-gravity-spectator-splitting.md) proposed a confined supersymmetric material with a quantum-deformed constraint. Change a massive flavor while holding the ultraviolet holomorphic coupling and other matching fixed. Require an isolated regular hidden vacuum with a selected condensate and vanishing gravitating energy on each side. Then ask what part of the condensate is measurable without supplying its unknown kinetic normalization. This is a conditional test of a scale and vacuum premise, before coupling a rolling clock to it. [Seiberg on quantum moduli](https://arxiv.org/abs/hep-th/9402044) · [Intriligator and Pouliot on symplectic gauge theory](https://arxiv.org/abs/hep-th/9505006)
+
+## Confined degrees of freedom and flatness
+
+Use four-dimensional N=1 supersymmetric SU(2) with four massless fundamental chiral doublets. Its six holomorphic mesons Mᵢⱼ=εQᵢQⱼ have mass dimension two. In the conventional holomorphic normalization the exact constraint is Pf M=Λₗ⁴. The singlet couplings below are tree deformations of the confined superpotential in this scheme. Fix a symplectic flavor form J, Pf J=1. Write M=XJ+∑zₐTₐ where the five Tₐ span the primitive antisymmetric representation of Sp(4), orthogonal to J in the Pfaffian bilinear. Add five gauge-singlet chiral fields Sₐ in that representation. On the stated branch the superpotential is
+
+    Wₕ = λ ∑ Sₐ zₐ,         λ ≠ 0.
+
+The five F equations for S force z=0. Therefore X²=Λₗ⁴ and X=±Λₗ². Locally Pf M=X²+q₂(z) for a quadratic form q₂. Its derivative with respect to X is nonzero at either solution, so the five z are independent coordinates and ∂X/∂z vanishes there. The z equations give S=0. On each branch the holomorphic Hessian in (z,S) has invertible off-diagonal block λI. With nonsingular positive Kähler metric all ten complex directions are massive, although their individual masses are not fixed by holomorphy. This proves local isolation within the confined theory. Adding a sixth singlet with an independent F equation X=0 instead conflicts with the quantum constraint. The six-singlet supersymmetry-breaking theory and the use of strong condensates with an R-invariant flat vacuum have direct precedents. [Izawa and Yanagida](https://arxiv.org/abs/hep-th/9602180) · [Intriligator and Thomas](https://arxiv.org/abs/hep-th/9603158) · [R-invariant dilaton fixing](https://doi.org/10.1143/PTP.101.171)
+
+Take the two-derivative supergravity embedding with fixed positive Planck mass, no other supersymmetry breaking or D sources, and all gauge D terms zero. At the displayed vacuum W=∂W=0, so DᵢW=0 and the supergravity potential vanishes for every smooth positive Kähler metric there. The Hessian gives positive scalar mass squared in the massive chiral directions. A superpotential constant must be absent. Assigning R(Q)=0, R(S)=2 gives the superpotential charge two and forbids a constant if the R symmetry is respected. The mixed hidden SU(2) anomaly coefficient is 2+4(1/2)(−1)=0. This is a hidden effective-theory symmetry assumption. Consistency with quantum gravity, gravitational anomalies and the ordinary sector still requires a completion. There is no cancellation of an arbitrary independently added ordinary vacuum energy. The vacua preserve R locally; selecting one of two discrete condensate phases is boundary data.
+
+## Changing an independent mass
+
+Start with six doublets and give the extra pair a supersymmetric mass m_H. Assign the two heavy fields charge one under R, so the mass is neutral and the mixed gauge anomaly remains zero. The high and low holomorphic beta coefficients are 3 and 4. At fixed ultraviolet holomorphic scale Λₕ and in a common matching convention the decoupling law is
+
+    Λₗ⁴ = m_H Λₕ³,            X² = m_H Λₕ³.
+
+The same relation follows by varying the heavy-pair meson in the three-flavor confined Pfaffian superpotential with a mass deformation, at vanishing mixed mesons, with phases absorbed into Λₕ. Use nonzero masses, regular low-energy vacua and scales where gravitational corrections to the confined superpotential can be neglected. This comparison gives a flat vacuum for a continuous range of supersymmetric thresholds while changing the condensate. Its mass dimension, phase and heavy-flavor response are fixed. Its absolute value still spends the ultraviolet gauge coupling, its reference scale and m_H. It supplies no cosmological density or volume.
+
+## A readout independent of the probe wavefunction at its zero
+
+Add two weak gauge-singlet chiral probes P and P̄ of opposite conserved probe charges, each of R charge one. Specify the Wilsonian probe interaction and a real tunable mass η (use real positive m_HΛₕ³, g and M_* for this comparison):
+
+    Wₚ = (η + g X/M_*) P P̄ .
+
+The coupling g is dimensionless and M_* a supplied matching scale. No other source of the probe bilinear is included. Stay on P=P̄=0. Neither the hidden solution nor W at the vacuum changes for any η. The only charged fermion mass block there is proportional to η+gX/M_*. In two-derivative supergravity its canonical mass magnitude is exp(K/(2M_P²)) |η+gX/M_*|/√(Z_P Z_P̄), where Z_P,Z_P̄ are the positive finite diagonal kinetic coefficients at the vacuum. This follows since W and its gradient vanish and the probe charge forbids kinetic mixing with neutral fields. The magnitude at a generic η requires these calibrations. Its zero can be located by the disappearance of the charged mass gap in the supersymmetric probe sector. An arbitrary finite nonsingular change of probe-field normalization preserves this zero.
+
+At fixed branch η_c=−gX/M_*. For any two allowed heavy masses, with the same holomorphic units, matched probe couplings and phase choice,
+
+    η_c(m₂)² / η_c(m₁)² = m₂/m₁ .
+
+This ratio removes g/M_* and the unknown value of Λₕ. On the positive X branch a signed η dial must include negative values. One could instead use the separation between the two critical dial settings when both branches are prepared. The protected statement is a locus in matched parameter space. Converting an experimental knob or a physical heavy pole mass to these parameters can introduce wavefunction factors. At the zero the charged probe becomes massless, so isolation of the full vacuum including the probes only applies away from that point. The isolated neutral-sector solution persists on the P=P̄=0 branch. Adding an independent holomorphic bilinear function of X, symmetry breaking, singular kinetic terms or confinement of the probe charge can change this readout.
+
+**Judgments.** A specified quantum material produces both a condensate response and a stationary zero vacuum across the named supersymmetric threshold. It gives a conditional relation between two probe gap-closing settings with no extra adjustment of a vacuum counterterm. Conventional supergravity with the same gauge group, fields, moduli constraint, flavor couplings, R symmetry, Kähler data, branch and matching derives all three results. These are partial theoretical outputs in that material. Explanatory superiority for the restricted cosmology remains open. In particular, a rolling finite-density state would break the vacuum assumptions, and its complete gravitational stress, sound cone and ordinary-sector vacuum response remain undetermined. No measured event, universal clock or independently calibrated dark scale follows.
