@@ -1,0 +1,18 @@
+{
+  "source": "https://arxiv.org/html/2610.14781v2#S3.T3",
+  "table": "III, lens and source redshift (dimensionless), printed precision",
+  "license": "arXiv non-exclusive distribution license for manuscript. Only factual redshift pairs transcribed. No likelihood distributed.",
+  "lenses": {
+    "DES J0408-5354": [0.597, 2.375],
+    "HE 0435-1223": [0.455, 1.693],
+    "HE 1104-1805": [0.729, 2.319],
+    "PG 1115+080": [0.310, 1.727],
+    "RX J1131-1231": [0.295, 0.657],
+    "SDSS J1206+4332": [0.745, 1.789],
+    "SDSS J1433+6007": [0.407, 2.737],
+    "J1537-3010": [0.590, 1.721],
+    "B1608+656": [0.630, 1.394],
+    "WFI 2033-4723": [0.657, 1.662],
+    "WGD 2038-4008": [0.228, 0.777]
+  }
+}

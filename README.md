@@ -270,3 +270,5 @@ The registered [mobile-carrier stability test](predictions/current-clock-wave.md
 Replay the initial Einstein constraints for [crossing clock compressions](research/202-crossing-clock-compressions.md) with NumPy using `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.crossing_clock_constraints`. The two grids check the homogeneous energy excess and the mixed response for parallel, orthogonal and oblique harmonics.
 
 The [charged material wave calculation](research/210-charged-clock-waves.md) has a NumPy replay. Run `OPENBLAS_NUM_THREADS=1 python3 -m experiments.charged_clock_waves` from the repository root.
+
+Replay the [TDCOSMO-2026 main-plane geometry](research/226-lens-geometry-transfer.md) with `python3 -m experiments.restricted_lens_geometry`. It prints the two trained distance vectors and numerical refinement error using only the Python standard library.
