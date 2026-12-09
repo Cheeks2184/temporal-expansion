@@ -2,14 +2,19 @@
 from math import cos, fsum, isclose, pi, sin, sqrt
 
 
-def response(mode, count=1024):
+def sinusoid(phase):
+    return cos(phase), -sin(phase), -cos(phase)
+
+
+def response(mode, count=1024, profile=sinusoid):
     # Fixed A=b=M=s_mean=1, radiation E=3 and Q/V=2.
     def mean(values):
         return fsum(values)/count
 
     q = float(mode)  # proper x period 2π
     phase = [2*pi*mode*i/count for i in range(count)]
-    s = [1+.12*cos(x) for x in phase]
+    samples = [profile(x) for x in phase]
+    s = [1+.12*value for value, _, _ in samples]
     lapse = [sqrt(1+v*v) for v in s]
     multiplier = -2/mean(n*n/v for n, v in zip(lapse, s))
     rho = [-multiplier*n/v for n, v in zip(lapse, s)]
@@ -19,9 +24,9 @@ def response(mode, count=1024):
     denom = mean(v*n*n for v, n in zip(s, lapse))
     rate = -2*mean(v*n*t for v, n, t in zip(s, lapse, trace))/denom
     direct, by_parts, total, momentum_xx = [], [], [], []
-    for x, v, n, r, t in zip(phase, s, lapse, rho, trace):
-        ds = -.12*q*sin(x)
-        dds = -.12*q*q*cos(x)
+    for (_, first, second), v, n, r, t in zip(samples, s, lapse, rho, trace):
+        ds = .12*q*first
+        dds = .12*q*q*second
         grad = v*ds/n
         laplacian = ds*ds/n**3 + v*dds/n
         direct.append(2*v*n*laplacian)
