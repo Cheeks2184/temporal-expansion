@@ -1,0 +1,83 @@
+{
+  "membership_sha256": "48998f6eea2e9a13f24be1ebd510ef9cf74a76c8e5e7a44fc01c10fc66200571",
+  "training_sha256": "7ae8ed8ad8eb5ea3c0c4bf51be48c2296ab97185c49b539f477a675f0082c7f7",
+  "class_sha256": "40ac1cb0def17c654fb30c7e77ae0b350c5d6fa3635727569ad00e0d7514b61b",
+  "N": 1197,
+  "dof": 1196,
+  "results": {
+    "nominal": {
+      "projected_induced_vacuum_norm": 1.7809139415659039,
+      "corrected": {
+        "models": {
+          "vacuum": {
+            "intercept": -19.406763956780818,
+            "Q": 1108.4110797836274,
+            "scatter": -1.790888653016768
+          },
+          "induced": {
+            "intercept": -19.424063780267517,
+            "Q": 1103.6455301291644,
+            "scatter": -1.8883275617335638
+          }
+        },
+        "gains": {
+          "vacuum_minus_induced": 4.76554965446303
+        }
+      },
+      "original": {
+        "models": {
+          "vacuum": {
+            "intercept": -19.411042013876695,
+            "Q": 1104.5329855300301,
+            "scatter": -1.8701821866844963
+          },
+          "induced": {
+            "intercept": -19.428341837363394,
+            "Q": 1101.6291786266697,
+            "scatter": -1.9295549340700482
+          }
+        },
+        "gains": {
+          "vacuum_minus_induced": 2.903806903360419
+        }
+      }
+    },
+    "refined": {
+      "projected_induced_vacuum_norm": 1.7809139044298947,
+      "corrected": {
+        "models": {
+          "vacuum": {
+            "intercept": -19.406763961039402,
+            "Q": 1108.4110793769669,
+            "scatter": -1.7908886613315613
+          },
+          "induced": {
+            "intercept": -19.424063779523507,
+            "Q": 1103.6455300587768,
+            "scatter": -1.8883275631727454
+          }
+        },
+        "gains": {
+          "vacuum_minus_induced": 4.7655493181900965
+        }
+      },
+      "original": {
+        "models": {
+          "vacuum": {
+            "intercept": -19.411042018135277,
+            "Q": 1104.5329852906516,
+            "scatter": -1.870182191578955
+          },
+          "induced": {
+            "intercept": -19.42834183661939,
+            "Q": 1101.6291786344057,
+            "scatter": -1.9295549339118752
+          }
+        },
+        "gains": {
+          "vacuum_minus_induced": 2.9038066562459335
+        }
+      }
+    }
+  }
+}

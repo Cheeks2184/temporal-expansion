@@ -1,0 +1,16 @@
+# 233. Does the fixed κ=2 prediction transfer to the event-disjoint supernovae?
+
+**LV3/D40.** The calibrated volume law trained on PR3, DESI DR2 and DES-Dovekie predicts a different distance curve from both ΛCDM and the previously transferred free-shape model. The [decision rule](../predictions/restricted-pantheon-transfer.md) was committed at aa5206c before calculating the fixed-model result. The sample and earlier comparisons were known. Both trained cosmologies stay fixed, with a single nuisance magnitude fitted separately on the same retained target rows. The statistic is the difference in profiled quadratic residuals. The target measures standardized brightness and redshift, which become a distance under the shared light-curve, photon-propagation and calibration assumptions.
+
+| Target and precision | ΛCDM Q | Fixed κ=2 Q | Vacuum minus κ=2 |
+| --- | ---: | ---: | ---: |
+| Hoyt-corrected, refined distances | 1108.41108 | 1103.64553 | +4.76555 |
+| Published original, refined distances | 1104.53299 | 1101.62918 | +2.90381 |
+
+The corrected score favors the fixed model by 4.766, short of the six-unit threshold by 1.234. Using the original magnitudes changes the gain by 1.862. Refining the background integration changes the corrected gain by 0.00000034. The whitened difference after profiling the intercept has norm 1.78091; with fixed predictions and the specified Gaussian target covariance the standard deviation of the gain is 3.56183. Correlations with the training calibration are unmodeled in that diagnostic.
+
+**Absolute agreement.** The corrected scatter statistics relative to 1,196 nominal degrees of freedom are −1.791 for ΛCDM and −1.888 for κ=2. Both are within the registered three-unit diagnostic band. The original pair also pass. These checks apply to the intercept-profiled event-disjoint shape, without an absolute magnitude or an independent Hubble-scale measurement. The corrected intercepts are −19.40676 and −19.42406, respectively. The 1,197 retained measurements include repeat light curves with their covariance. The membership freeze removes shared training events and leaves common photometric standards, velocities and light-curve systematics as possible dependencies.
+
+**Judgments.** Both fixed histories pass the specified absolute scatter check. Predictive superiority remains unresolved under the registered ±6 rule. The target was previously examined for related candidates, and the correction is a same-sample sensitivity. Calibrating the volume law or deriving its scales does not follow from these residuals. The constrained GR comparator gives the identical fixed distance prediction, its calibration and its score.
+
+**Replay.** In the primary-likelihood Python environment use one numerical thread and run `python -m experiments.pantheon_transfer CLASS INPUT_DIRECTORY --restricted`. The scorer verifies the pinned training archive, CLASS binary and target data files, selects the retained covariance rows and columns before inversion, and outputs both precision settings and intercepts. [Numerical archive](../data/restricted-pantheon-transfer.json) · [Original data identities, correction and frozen event list](../data/pantheon-membership.json) · [Source and covariance provenance](154-pantheon-transfer.md)

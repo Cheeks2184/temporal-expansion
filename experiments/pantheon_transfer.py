@@ -54,11 +54,27 @@ def profile(chol, constant, residual):
     return float(intercept), float(centered @ centered)
 
 
-def score(binary, root, membership):
+def score(binary, root, membership, *, restricted=False):
     mask = json.loads(membership.read_text())
-    fits = DATA / "primary-fits.json"
+    fits = DATA / ("induced-primary-fits.json" if restricted else "primary-fits.json")
     training = json.loads(fits.read_text())
-    if digest(binary) != training["nominal_binary_sha256"]:
+    if restricted:
+        if digest(fits) != "7ae8ed8ad8eb5ea3c0c4bf51be48c2296ab97185c49b539f477a675f0082c7f7":
+            raise ValueError("Restricted endpoints differ from the frozen transfer registration")
+        endpoints = training["sets"]["refined"]["models"]
+        # The original Boltzmann interface takes both shape parameters explicitly.
+        points = {"vacuum": ("vacuum", endpoints["vacuum"]["params"][:-1]),
+                  "induced": ("lapse", [*endpoints["induced"]["params"][:-1], 2.0])}
+        comparisons = [("vacuum", "induced")]
+        candidate = "induced"
+        binary_hash = training["binary_sha256"]
+    else:
+        endpoints = training["sets"]["nominal"]["models"]
+        points = {m: (m, endpoints[m]["params"][:-1]) for m in MODELS}
+        comparisons = [("vacuum", "lapse"), ("vacuum", "cpl"), ("lapse", "cpl")]
+        candidate = "lapse"
+        binary_hash = training["nominal_binary_sha256"]
+    if digest(binary) != binary_hash:
         raise ValueError("CLASS binary differs from the archived PR3 fit")
     for name in (COVARIANCE, PANTHEON, HOYT):
         if digest(root / name) != mask["source_files"][name]["sha256"]:
@@ -98,19 +114,18 @@ def score(binary, root, membership):
     results = {}
     for precision in ("nominal", "refined"):
         prediction = {}
-        for model in MODELS:
-            point = training["sets"]["nominal"]["models"][model]["params"][:-1]
-            dm = distances(binary, model, point, helium, zhd, precision == "refined")
+        for model, (solver_model, point) in points.items():
+            dm = distances(binary, solver_model, point, helium, zhd, precision == "refined")
             prediction[model] = 25 + 5 * np.log10((1 + zhel) * dm)
-        _, separation_sq = profile(chol, constant, prediction["lapse"] - prediction["vacuum"])
-        comparison = {"projected_lapse_vacuum_norm": separation_sq ** 0.5}
+        _, separation_sq = profile(chol, constant, prediction[candidate] - prediction["vacuum"])
+        comparison = {f"projected_{candidate}_vacuum_norm": separation_sq ** 0.5}
         for version, measured in magnitudes.items():
             scores = {}
-            for model in MODELS:
+            for model in points:
                 offset, q = profile(chol, constant, measured - prediction[model])
                 scores[model] = dict(intercept=offset, Q=q, scatter=(q - nu) / (2 * nu) ** 0.5)
             gains = {f"{a}_minus_{b}": scores[a]["Q"] - scores[b]["Q"]
-                     for a, b in (("vacuum", "lapse"), ("vacuum", "cpl"), ("lapse", "cpl"))}
+                     for a, b in comparisons}
             comparison[version] = dict(models=scores, gains=gains)
         results[precision] = comparison
     return dict(membership_sha256=digest(membership), training_sha256=digest(fits),
@@ -121,6 +136,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("binary", type=Path)
     parser.add_argument("input_directory", type=Path)
+    parser.add_argument("--restricted", action="store_true", help="score the registered fixed κ=2 endpoints")
     args = parser.parse_args()
-    print(json.dumps(score(args.binary.resolve(), args.input_directory, DATA / "pantheon-membership.json"),
+    print(json.dumps(score(args.binary.resolve(), args.input_directory, DATA / "pantheon-membership.json",
+                           restricted=args.restricted),
                      indent=2, allow_nan=False))
