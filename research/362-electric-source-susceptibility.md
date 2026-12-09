@@ -11,7 +11,7 @@ Use minimally coupled planar Einstein gravity with a static source-free radial e
 Here h₀ is a constant collecting the tension and reference curvature. An independently variable ordinary sector must include this empty limit. For the target take H²=h₁+h_* x/√(1+x²), h_*>0 with units of inverse length squared. A separate constant or a granted radiation-like term M/a⁴ has no effect on the following electric susceptibility. In the required mass subtract h₀, multiply by a⁴ and differentiate. Since a dx/da=−3x, the necessary bulk energy is
 
     ε(D) = constant + (3h_*/(2κ₅²)) h(x),
-    h(x) = (4−3x d/dx acting on the target shape) = x(1+4x²)/(1+x²)^(3/2).
+    h(x) = x(1+4x²)/(1+x²)^(3/2).
 
 More precisely the differential operator in this expression is (4−3x d/dx) applied to x/√(1+x²). Adding M to m drops out of m′. The constant in ε can absorb a constant reference shift but leaves all response derivatives unchanged. Conversely this mass equation recovers the target on the interval up to the free radiation-like integration term. Fixing that term for an exact match is another boundary condition. This is reconstruction from the target and grants the proposal more than an independent constitutive derivation would supply.
 
