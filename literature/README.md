@@ -338,3 +338,5 @@ The [Gauss–Bonnet boundary test](../research/248-gauss-bonnet-boundary.md) use
 The [boundary referee](../reviews/2026-12-09-transfer/gauss-bonnet-boundary.md) checks the asymmetric momentum against [Padilla](https://arxiv.org/pdf/hep-th/0406157v3) and uses the [Maeda–Nozawa vacuum mass identity](https://arxiv.org/pdf/0709.1199v4) across regular coordinate degeneracies.
 
 The [second-measure test](../research/250-two-measure-pressure.md) uses [Guendelman, Nissimov and Pacheva, equations 40–44](https://doi.org/10.1140/epjc/s10052-015-3699-8) for the independent measure, constrained scalar and metric-only potential. The pressure-derivative comparison is analytic.
+
+The [four-plane shear design](../research/249-four-plane-shear.md) uses the [Bernstein–Jain cross-correlation geometry](https://arxiv.org/abs/astro-ph/0309332) and the existing archived primary-fit parameters. The inputs are ideal redshifts. No survey shear vector or covariance was downloaded.

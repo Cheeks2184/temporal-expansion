@@ -14,6 +14,7 @@ python3 -m experiments.compact_winding_response
 python3 -m experiments.plane_winding_compression
 python3 -m experiments.remote_plane_curvature
 python3 -m experiments.bounded_curvature_source
+python3 -m experiments.shear_cross_ratio
 python3 -m experiments.localized_lapse_action
 python3 -m experiments.microscopic_volume_clocks
 python3 -m experiments.normalized_clock_boundary
