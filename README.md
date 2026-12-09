@@ -272,3 +272,5 @@ Replay the initial Einstein constraints for [crossing clock compressions](resear
 The [charged material wave calculation](research/210-charged-clock-waves.md) has a NumPy replay. Run `OPENBLAS_NUM_THREADS=1 python3 -m experiments.charged_clock_waves` from the repository root.
 
 Replay the [TDCOSMO-2026 main-plane geometry](research/226-lens-geometry-transfer.md) with `python3 -m experiments.restricted_lens_geometry`. It prints the two trained distance vectors and numerical refinement error using only the Python standard library.
+
+For the [three-particle periodic-cell comparison](research/245-three-particle-cell.md), run `python3 -m experiments.three_particle_cell`. The standard-library replay evaluates the finite-box secular equation and the separate analytic shape coefficient.
