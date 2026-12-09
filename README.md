@@ -1,8 +1,8 @@
 # Temporal expansion and emergent causality
 
-Can a physical relation between time and space derive anything relativity and cosmology take as an independent input? The project compares the assumptions needed to explain clocks, causal propagation and acceleration, tests whether each candidate reproduces established observations, and records any genuinely new predictions.
+Can the geometrically restricted κ=2 lapse–volume cosmology compete with ΛCDM on physical consistency, explanatory economy and independent prediction? The program compares the theories on shared data and records the assumptions needed for each result.
 
-Start with [the current findings](STATUS.md), [the research queue](ROADMAP.md) and [the claim ledger](ledgers/claims.md). The [independent review of 8 December 2026](reviews/2026-12-08-independent-review.md) assesses the first 84 notes and sets the current direction. The [research charter](AGENTS.md) specifies how to open and review a pass. The repository borrows scoped claims, independent review, replayable evidence and preservation of negative results from the [Lonely Runner project](https://github.com/Cheeks2184/lonely-runner-formalization).
+Start with [the current findings](STATUS.md), [the research queue](ROADMAP.md) and [the claim ledger](ledgers/claims.md). The [independent review of 8 December 2026](reviews/2026-12-08-independent-review.md) assesses the first 84 notes and records the earlier redirection. The [research charter](AGENTS.md) specifies how to open and review a pass. The repository borrows scoped claims, independent review, replayable evidence and preservation of negative results from the [Lonely Runner project](https://github.com/Cheeks2184/lonely-runner-formalization).
 
 ## Reproduce the experiments
 

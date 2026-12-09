@@ -1,0 +1,44 @@
+# Independent review of note 164
+
+D3-E and D3-J concern whether a common principle fixes acceleration and a material law or predicts their relation. I examined revision `a65684de68e9c39398add850340a06b9333d9f8a` against the [registration](../../predictions/no-scale-curvature.md). A strictly stable positive point in the exact one-field model would defeat the mass test. A dimensionless curvature-to-material ratio derived from independently fixed common inputs could change the explanatory verdict. I found a reproducibility problem with the cited two-field seed that has a specific repair.
+
+## One multiplet
+
+The disk map is regular at every interior point. In the disk gauge, with $w,u,v$ the zeroth, first and second Taylor derivatives of $W$, the coefficient of $|z|^2$ in the F-term potential is $|v|^2-2|w|^2-2|u|^2/3$. The linear coefficient gives $v\bar u=2u\bar w$ at stationarity. Positive energy requires $u\ne0$, hence $|v|^2=4|w|^2$, including at $w=0$. The trace of the mass matrix in $(\sqrt2\,\mathrm{Re}\,z,\sqrt2\,\mathrm{Im}\,z)$ is twice this mixed derivative. The lesser eigenvalue is at most $-2V/3=-2H^2$ in reduced Planck units. As a sharpness check, $W=uz$ gives a stationary origin with both masses equal to the bound. For a constant superpotential in the original half-plane gauge the potential vanishes identically and leaves both real modes free. These results follow in matched conventional supergravity. The negative mass requires the stipulated propagating multiplet, its exact metric, and a stationary solution. [Covi et al., §§2–3](https://arxiv.org/pdf/0804.1073v3)
+
+A published apparent counterexample provides a second check. With $W=a(Q^3-1)$, the real line has constant positive energy, including at $Q=1$ where $W=0$. Its tangent mass vanishes and the trace forces the transverse mass to be $-4V/3$. Stabilization by adding a quartic to the Kähler potential changes the registered geometry. [Ellis et al., §2](https://arxiv.org/pdf/1809.10114)
+
+## Which two-field metric reproduces the seed?
+
+Covi et al. specify `γ=0` in §5. They report four positive canonical squared masses for their non-supersymmetric seed. Their printed Eq. (5.1) and their defining intersection geometry give inequivalent metrics. Write $x=T^1+\bar T^1$, $y=T^2+\bar T^2$, $r=\sqrt{x^2+y^2}$. As printed in arXiv v2, Eq. (5.1) simplifies to
+
+    exp(−K_print) = (8/9) r² y²/(r+x).
+
+At the real point of Eq. (5.2), in units with the prescribed volume and gravitino mass equal to one, the eigenvalues of $K_{i\bar j}$ are approximately −0.604 and 1.338. This excludes the printed metric as the physical seed metric. Table rounding cannot account for a kinetic eigenvalue of this sign and size. [Covi et al., §5.1](https://arxiv.org/pdf/0812.3864v2)
+
+The paper's own intersection prescription repairs the discrepancy. Equations (3.22–3.23) and $d^{111}=-1,d^{122}=1,d^{112}=d^{222}=0$ give $v_2^2-v_1^2=8x$, $v_1v_2=4y$. On the positive branch at the seed, $v_1=2\sqrt{r-x}$, $v_2=2\sqrt{r+x}$. Substitution in the cubic volume gives
+
+    volume = (−v₁³ + 3v₁v₂²)/48
+    exp(−K_int) = volume² = (r−x)(r+2x)²/9.
+
+Using this expression with the rounded coefficients in Eqs. (5.2), (5.5), and (5.7), I obtain metric eigenvalues 0.55032 and 1.10064. The potential at the tabulated coordinates is $4.39\times10^{-5}$, consistent with rounding at the precision of Eq. (5.7). The canonical squared masses there are 2.7742, 2.9527, 3.8622 and 5.1432, reproducing all four reported masses to the displayed precision. I differentiated the logarithm analytically for the kinetic metric, used centered real differences of the potential with step $4\times10^{-5}$, and solved the generalized eigenproblem with real kinetic metric $2\,\mathrm{diag}(g,g)$ in real-then-imaginary order. This numerical check recovers the spectrum and identifies the intended geometry. The exact Minkowski condition comes from the authors' construction. [Covi et al., §§3.4 and 5.1, Eqs. (3.22–3.23) and (5.1–5.7)](https://arxiv.org/pdf/0812.3864v2)
+
+For that geometry the proposed continuation uses genuine parameters of Eq. (5.5). Both $a_i$ are nonzero. On the real seed, varying the two real exponential coefficients realizes both prescribed gradients, and an independent real constant cancels the variation in $W(P)$. Mixed holomorphic derivatives stay zero. At the exact nonsupersymmetric Minkowski seed this gives $dV_{\min}/d\lambda=2e^K\|DW\|^2=6m_{3/2}^2$. The invertible real Hessian supplies the local stationary branch. As a separate check on the rounded family, I fixed the perturbation at the tabulated coordinates and used three Newton steps on all four real fields. At $\lambda=-10^{-4}$ and $+10^{-4}$ the energies are −0.00055621 and +0.00064383, respectively. The least canonical squared mass exceeds 2.77 at both points. The centered slope is 6.0002. This tests the local four-dimensional construction. The paper also observes that some exponents in Eq. (5.5) are of order one, leaving the size of higher corrections unresolved. [Covi et al., Eqs. (5.5–5.9)](https://arxiv.org/pdf/0812.3864v2)
+
+## Positive examples and material units
+
+Gallego et al. report $V\simeq9.03\times10^{-14}$, six positive axio-dilaton/complex-structure masses, and three positive Kähler-sector masses. The fourth Kähler mode, the large-cycle axion, remains flat at this order. The example has a positive stationary energy and nine stabilized real modes. The authors leave simultaneous integral flux and the specified tadpole unverified. Their §6 discusses visible-sector soft terms conditional on brane localization. It does not compute a measured atomic line in the exhibited vacuum. [Gallego et al., §§5–6, Eq. (5.17), Tables 1–2](https://arxiv.org/pdf/1707.01095v1)
+
+For the registration's literal request for a published positive stabilized example, Marsh, Vercnocke and Wrase give a direct comparator. Their STU model adds two active chiral fields to the no-scale volume multiplet, a flux polynomial, and a nonperturbative exponential. Eq. (4.44) has a reported stable positive minimum at $S\simeq2.02,U\simeq0.67,aT\simeq1.73$. The four integral flux numbers saturate the O3 tadpole, $(-4+36)/2=16$. The authors leave the O7/D7 completion open. This satisfies a stronger flux check than the particular Gallego construction and still supplies no independent material standard. [Marsh, Vercnocke and Wrase, §4.4, Eqs. (4.44–4.45)](https://arxiv.org/pdf/1411.6625v1)
+
+| Charter judgment | Finding against conventional four-dimensional Einstein supergravity with the same inputs |
+| --- | --- |
+| Empirical viability | Open for observed acceleration together with a material spectrum. The instability rules out a stationary minimum in the stipulated truncation mathematically. The larger examples establish local effective-potential behavior. None compares a joint expansion and clock observable with data. |
+| Predictive superiority | Tie on the common potential and mass spectrum. No material observable was withheld and no threshold was tested for the joint ratio. D3-J remains open. |
+| Explanatory superiority | Unsupported for this proposal. Both accounts supply the Einstein action, field content, Kähler geometry, superpotential and vacuum choice. They derive the same cancellation, obstruction and conditional continuation. The extra multiplets, intersection or flux data, nonperturbative coefficients and treatment of the frozen sector are common costs. No independently derived matter coupling or state-selection rule gives the candidate an advantage. |
+
+For example, predicting $H_{\rm vac}/\nu_{\rm atom}$ requires the vacuum energy and an atomic transition in the same vacuum with common units and a fixed frequency convention. Equivalently the brane comparison can target the dimensionless density-to-tension ratio. The transformation $W\mapsto cW$ for nonzero constant $c$ rescales $V$ and the scalar masses squared by $|c|^2$ at fixed geometry. A coupled material sector could scale too. Its dependence must be derived before drawing a conclusion about the ratio. Reopening D3-E requires a controlled flux, gauge and matter construction plus a principle that selects the relevant ratio at lower independent cost than the matched baseline.
+
+**Relevance and requested revision.** Supporting for D3-E/D3-J. The one-field theorem is a corollary of established sGoldstino stability theory. The two-field continuation is a conditional corollary with a useful check on the literature. Amend note 164 to identify the geometric formula that reproduces the seed and the failure of printed Eq. (5.1). The Marsh et al. example directly discharges the published-positive-example criterion. The one-field theorem, the Gallego qualification and the open material-scale verdict survive review.
+
+**Signed disposition — REVISE at `a65684de68e9c39398add850340a06b9333d9f8a`. Independent review sub-agent, GPT-6.2 Astra (high), 2026-12-09.**
