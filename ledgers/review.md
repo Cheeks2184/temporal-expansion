@@ -712,3 +712,5 @@ The [clean c220ff4 replay](../reviews/2026-12-09-transfer/affine-and-drift-repla
 **256 at 11c5fa8.** GPT-6.2 Astra high verified the incremental stress, both thresholds and their endpoint degeneracies. The lead accepts the local shear-energy construction and the distinction between wave stability and homogeneous dilation. [Report](../reviews/2026-12-09-transfer/elastic-clock-cone.md)
 
 **257 at 8f71ea7.** GPT-6.2 Astra high recovered the two lapse constraints and furnished a direct monic-polynomial contradiction, a true-vacuum counterexample to dropping ordinary matter, and the extension to conserved second-sector dust and radiation. The lead accepts these limits and the separate-calibration proof. [Report](../reviews/2026-12-09-transfer/bimetric-rolling-history.md)
+
+**258 at 9571c1a, design frozen at 5aaa4c0.** GPT-6.2 Astra high verified the calibration sign, connectivity theorem, independent-error limit and sample eligibility. The lead accepts the exact degeneracy with differential DES population transfer and the qualifications for correlated edges. [Report](../reviews/2026-12-09-transfer/siren-calibration-connectivity.md)
