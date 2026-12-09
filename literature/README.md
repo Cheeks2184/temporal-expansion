@@ -220,3 +220,5 @@ The [restricted drift reach calculation](../research/166-restricted-redshift-dri
 The [homogeneous BBN source bound](../research/167-restricted-bbn-expansion.md) uses the local photon temperature and ideal photon energy as a conservative denominator. [Pitrou et al., PRIMAT](https://arxiv.org/abs/1801.08023) supplies the baseline for a later reaction-network calculation. No abundance data enter the bound.
 
 The [restricted deuterium transfer](../research/168-restricted-deuterium.md) uses the single combined abundance from [Cooke, Pettini and Steidel](https://doi.org/10.3847/1538-4357/aaab53) and the PArthENoPE and PRIMAT author grids distributed with [CAMB 1.6.6](https://pypi.org/project/camb/1.6.6/). Both tables are versioned by SHA-256 in the experiment. No original spectra or table files are redistributed.
+
+The [spectator threshold test](../research/169-restricted-vacuum-threshold.md) uses the scalar heat-kernel expansion in [Markkanen et al. v3, §2.2](https://arxiv.org/abs/1804.02020v3) and the [transient Chaplygin history](https://arxiv.org/abs/astro-ph/0507717v2). Only the low-curvature local coefficients and the classical homogeneous stress enter.
