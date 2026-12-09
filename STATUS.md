@@ -15,3 +15,5 @@
 The [publication referee](reviews/2026-12-09-transfer/ring-stress-and-publication.md) supports this conditional paper judgment and found a finite test of the ring obstruction. Two increasing gaps below the seed mass at circumferences separated by tm imply a decrease in the fixed-population energy across that same step.
 
 **Since the synthesis.** A fixed gravitational contact in the one-flavor supersymmetric gauge theory permits flatness at at most three flavor masses. Protected wall differences survive. The independently derived threshold test leaves the conditional publication judgment in place. [Finite bound and equal-input comparison](research/301-gauge-vacuum-threshold.md)
+
+Doubling the gauge sector gives an isolated flat vacuum through a common flavor-mass change in the matched effective action. The proposed exchange symmetry fails a gravitational test for the minimal spectrum. Its anomaly supplies no estimate of the residual vacuum energy. [Exchange test](research/302-exchanged-gauge-vacua.md)
