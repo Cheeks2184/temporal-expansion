@@ -1,5 +1,5 @@
 """Check the finite-slab residual against dust and the positive soft frequency."""
-from math import isclose, sqrt
+from math import asin, isclose, pi, sin, sqrt
 from experiments.microscopic_volume_clocks import oscillator_roots
 
 
@@ -25,11 +25,32 @@ def residual_root(density, initial, final, bins):
     return (low+high)/2
 
 
+def dust_boundary_threshold(initial, final, bins):
+    """Minimum c/J for strictly expanding constant-frequency clock slabs."""
+    # At the final turning point, substitute V = Vf - span*z². The
+    # resulting four-volume measure is proportional to sqrt(V) dz for dust.
+    weighted_density = 0.
+    weight_sum = 0.
+    for j in range(bins):
+        z = (j + 0.5) / bins
+        volume = final - (final - initial) * z**2
+        weight = sqrt(volume)
+        weight_sum += weight
+        weighted_density += weight / volume
+    return 1 - 2 * weight_sum / (final * weighted_density)
+
+
 def main():
     # One unit of dust energy; one soft shell with m=1, pinning 0.1,
     # J=10 and transition volume one in the oscillator comparison.
     initial = 1.
     for final in (2., 8., 32.):
+        t = asin(sqrt(initial / final))
+        exact_threshold = -sin(2 * t) / (pi - 2 * t)
+        threshold = dust_boundary_threshold(initial, final, 8192)
+        assert isclose(threshold, exact_threshold, abs_tol=1e-6)
+        print(f"Vf={final:g} dust c/J threshold={threshold:.9f}")
+
         dust = residual_root(lambda v: 1/v, initial, final, 4096)
         assert isclose(dust, 1/(initial+final), rel_tol=1e-6)
 
