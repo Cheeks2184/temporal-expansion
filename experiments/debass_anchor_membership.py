@@ -62,8 +62,10 @@ def release(path):
                 if key == 'OBS':
                     times.append(float(rest.split()[mjd_index]))
             cid = values['SNID']
-            assert times and cid not in events
-            events[cid] = (float(values['RA']), float(values['DECL']), min(times), max(times))
+            assert cid not in events
+            # A released header can have a sky position and no observation epochs.
+            events[cid] = (float(values['RA']), float(values['DECL']),
+                           min(times, default=None), max(times, default=None))
         bbc = fit_metadata(archive.extractfile(root+'DEBASS.FITRES').read())
         prefits = fit_metadata(gzip.decompress(archive.extractfile(root+'FITOPT000.FITRES.gz').read()))
     return events, bbc, prefits
@@ -126,23 +128,37 @@ def audit(paper, archive, root, members=False):
         differences = [(abs(z-pub[mapping[cid]][2]), cid, mapping[cid])
                        for cid, (_, z) in fit.items() if cid in mapping]
         print(label, "largest absolute zCMB difference to Table 5", max(differences))
+    inverse = {name: cid for cid, name in mapping.items()}
     nearest, candidates, aliases = {}, [], []
+    nearest_peak = None
+    missing_peak = []
     for name, entry in pub.items():
         obj = sky(*entry[:2])
         distances = []
+        peak = prefits[inverse[name]][0] if inverse.get(name) in prefits else None
+        if name in selected and peak is None:
+            missing_peak.append(name)
         for cid,(other,alias,_) in train.items():
             arcsec = obj.difference(other)[0]
             distances.append((arcsec,cid))
+            dt = None if peak is None else abs(peak - other.peak)
+            if name in selected and dt is not None:
+                pair = (dt, name, cid, arcsec)
+                if nearest_peak is None or pair < nearest_peak:
+                    nearest_peak = pair
             if arcsec <= 10:
-                candidates.append((name,cid,arcsec,other.peak))
+                candidates.append((name,cid,arcsec,dt))
             if name_key(name) in (name_key(cid), alias):
                 aliases.append((name,cid))
         nearest[name] = min(distances)
     print("nearest training sky arcsec, all and selected", min(nearest.values()),
           min(nearest[name] for name in selected))
     print("angular candidates", candidates, "IAU links to training CID/IAUC", aliases)
+    print("selected nearest peak difference days, name, training CID, arcsec", nearest_peak,
+          "selected missing fit epoch", sorted(missing_peak))
     print("latest training peak", max(row[0].peak for row in train.values()),
-          "earliest DEBASS observation", min(row[2] for row in events.values()),
+          "earliest DEBASS observation", min(row[2] for row in events.values() if row[2] is not None),
+          "DEBASS headers without observation epochs", sorted(cid for cid, row in events.items() if row[2] is None),
           "earliest DEBASS prefit peak", min(row[0] for row in prefits.values()))
     for cid in sorted(set(events) & set(train)):
         obj, _, train_z = train[cid]
