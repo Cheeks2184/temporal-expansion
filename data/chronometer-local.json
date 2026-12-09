@@ -1,0 +1,12 @@
+{
+  "source": "https://arxiv.org/pdf/2608.13178v2",
+  "source_bytes": 4300789,
+  "source_sha256": "7202f376eeddd7995c153417181d9445b9f033b2994aa781546bc994ab894285",
+  "location": "Alvarez et al., section 5.2, page 10, immediately below equation 16",
+  "units": "km/s/Mpc",
+  "release_revision": "b380d40ad6da8900be94e2c7f3aec174f431eb01",
+  "rows": [
+    {"velocity_dispersion_km_s": [200, 280], "z_eff": 0.57, "mode": 103.5, "stat_minus": 8.2, "stat_plus": 13.0, "all_systematics": 28.0},
+    {"velocity_dispersion_km_s": [280, 355], "z_eff": 0.64, "mode": 87.5, "stat_minus": 7.2, "stat_plus": 11.4, "all_systematics": 14.3}
+  ]
+}
