@@ -1,4 +1,4 @@
-# Restricted lapse–volume cosmology through note 167
+# Restricted lapse–volume cosmology through note 169
 
 **Standing against ΛCDM.** The geometric constraint fixes κ=2 and the dark rest speed cₛ²=−w. It still supplies the physical volume premise, a transition scale and a density normalization. Its conventional constrained description reproduces these results with the same inputs. Explanatory superiority and independent predictive superiority remain open. [Derivation and converse](research/131-induced-volume.md) · [Assumption comparison](research/130-covariant-family.md)
 
@@ -12,4 +12,6 @@
 
 **Nucleosynthesis.** For every accelerating-today member in the registered flat domain, the direct fractional change in the expansion rate relative to a matched ΛCDM state is below 4.51×10⁻²⁷ at photon temperatures of 10 keV or more and H₀≤100 km/s/Mpc. The comparison holds all ordinary energy densities fixed. Nuclear yields, the self-consistent thermal history and the independently inferred baryon densities need separate tests. [Derivation and SI verification](research/167-restricted-bbn-expansion.md)
 
-**Decisions ahead.** Establish the scalar’s nonlinear range at fixed charge, propagate the baryon-density inference to primordial deuterium with shared nuclear uncertainties, and seek an independent premise selecting the physical density or transition. The [active roadmap](ROADMAP.md) gives the comparison framework, publication criteria and conditions for reopening earlier work.
+**Deuterium and future acceleration.** At the two fitted baryon densities, the predicted primordial D/H values differ by 0.217 observational standard deviations. Switching nuclear networks reverses which fit lies closer to the observed mean. A minimally coupled massive field also requires a renormalized vacuum coefficient. On the expanding flat branch a positive offset leads to eventual de Sitter expansion and can still allow a finite decelerating interval. [Abundance comparison](research/168-restricted-deuterium.md) · [Vacuum threshold](research/169-restricted-vacuum-threshold.md)
+
+**Decisions ahead.** Establish the scalar’s nonlinear range at fixed charge, obtain model-specific baryon-density distributions and shared nuclear uncertainties for deuterium, and seek an independent premise selecting the physical density or transition. The [active roadmap](ROADMAP.md) gives the comparison framework, publication criteria and conditions for reopening earlier work.
