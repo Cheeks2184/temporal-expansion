@@ -9,6 +9,7 @@ import scipy
 from scipy.special import logsumexp, ndtri
 from scipy.stats import qmc
 
+from .restricted_cluster_geometry import MANIFEST
 from .cluster_shared_integral import (
     ClusterIntegrand, DEPLETIONS, SHARED, WIDTHS, priors, transform,
 )
@@ -49,7 +50,7 @@ def fit_proposal(release):
         return dict(effective_points=float(1 / (w @ w)), largest_weight=float(w.max()))
 
     return dict(
-        release_revision="759723f", parameters=SHARED, pilot_seed=seed,
+        release_revision=json.loads(MANIFEST.read_text())["revision"], parameters=SHARED, pilot_seed=seed,
         pilot_points=len(unit), density_spacing=spacing, normal_fraction=0.25,
         student_df=5, student_location=mean.tolist(), student_scale=scale.tolist(),
         pooled=concentration(weights),
