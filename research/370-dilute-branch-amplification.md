@@ -1,0 +1,18 @@
+# 370. Can the attractive condensate amplify a perturbation without bound during expansion?
+
+**LV2/D47.** Note 348 already derived the phase-frequency mismatch and the negative static compressibility of the virtual trimer branch. The question at 086d9e8 concerns its time in the unstable band. A local three-body coupling at zero pair scattering is also accessible through few-body spectroscopy. Use the leading lossless effective interaction energy density g₃n³/6 with g₃<0 and retain the atom's positive gradient energy. The result applies to this specified effective equation in a prescribed matter era. [Trimer branch](348-virtual-trimer-binding.md) · [Three-body scattering hypervolume](https://doi.org/10.1103/PhysRevA.78.013636) · [Expanding condensate perturbations](https://arxiv.org/abs/1103.2698)
+
+In proper time τ≥τᵢ>0 normalize aᵢ=1 and set a=(τ/τᵢ)²ᐟ³, n=nᵢ/a³. Take a cold comoving condensate in a flat periodic box, zero background velocity, particle mass m, no loss, gravitational potential perturbation or higher contact operators. Work in ℏ=c=1 units. This test uses momenta within the nonrelativistic and effective-action range and nᵢ sufficiently dilute for the leading interaction. Remove homogeneous dilution and the background phase from the field by writing ψ=√n exp(−i∫μ dτ)(1+u+iv), with μ=m+g₃n²/2. Then δn/n=2u and v is the phase perturbation. For a real spatial harmonic of comoving wave number k, linearization gives
+
+    u̇=εv,       v̇=−(ε+2b)u,
+    ε=k²/(2ma²),       b=n dμ/dn=g₃n².
+
+Consequently ü+2Hu̇+ε(ε+2b)u=0. The k⁴ term is quantum pressure. A frozen mode has a negative squared frequency when k/a<2√(m|g₃|)n. The physical edge scales as a⁻³, faster than the redshift of any fixed nonzero k. An initially unstable mode exits by a=[4m|g₃|nᵢ²/k²]¹ᐟ⁴. In a cubic periodic cell of initial proper side L, the whole nonzero spectrum is outside this band from the start if (2π/L)²≥4m|g₃|nᵢ². This is a condition on the instantaneous spectrum; a varying frequency still changes amplitudes.
+
+For the Euclidean amplitude R²=u²+v², differentiation gives (R²)̇=−4buv≤2|b|R². The kinetic term cancels exactly, regardless of how rapidly a mode changes its phase. Integration gives a uniform bound for every supported mode and any initial density/phase mixture,
+
+    R(τ)/R(τᵢ) ≤ exp[(|g₃| nᵢ² τᵢ/3)(1−(τᵢ/τ)³)].
+
+The same bound holds for the summed spatial L² norm by Parseval. It is a bound on amplification relative to the initial *two-component* perturbation. A pure initial phase can generate density from zero, so no ratio bound with initial density alone follows. In physical units the exponent divides by ℏ when b is an energy. A tiny initial amplitude remains uniformly tiny in this linear experiment at fixed finite parameters. Diluteness |g₃|nᵢ²≪m does not imply |g₃|nᵢ²τᵢ≪1. A finite upper bound can still allow a very large transient. Instability of the frozen thermodynamic limit and an unbounded growing solution in the expanding experiment are therefore separate tests.
+
+**Comparison.** This qualifies the dynamical reach of the static lowering direction in the specified late-time matter background. It provides no nonlinear lifetime, no protection from gravity-driven density growth and no control over the earlier dense phase. The range of validity, kinetic term, expansion history, density and fixed charge, clock phase convention, absent pair interaction and lossless attractive three-body coupling are common inputs to an ordinary gravitating material. No absolute cosmological prediction changes. The original leading clock mismatch and lack of a derived vacuum scale persist.
