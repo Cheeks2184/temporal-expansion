@@ -62,6 +62,9 @@ def compare(amplitude, wave_number):
     real_rates = roots.real[np.abs(roots.imag) < 1e-9]
     observed = max([0.0, *real_rates])
     np.testing.assert_allclose(observed, rate, rtol=2e-8, atol=1e-9)
+    if secular(0.0) > 0.0:
+        # The conserved positive energy also rules out oscillatory growth.
+        assert np.max(roots.real) < 1e-9
     return secular(0.0), rate, observed
 
 
