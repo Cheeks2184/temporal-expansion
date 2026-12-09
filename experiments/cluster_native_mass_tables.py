@@ -29,13 +29,20 @@ def native_output(native, release, background, mode, queries):
     return result.stdout.splitlines()
 
 
-def native_controls(native, release, background):
+def clipped_rule(order, panels):
+    """Nodes and weights on [-1,1] for equal panels of a clipped draw interval."""
+    nodes, weights = rule(order)
+    offsets = 2*np.arange(panels)[:, None]
+    return ((offsets+nodes+1)/panels-1).ravel(), np.tile(weights/panels, panels)
+
+
+def native_controls(native, release, background, mesh, rules):
     queries = [released_mass_centers(release)]
     for offset, scatter in HOLDOUTS:
-        for order in (48, 96):
-            nodes_weights = np.column_stack(rule(order)).ravel()
-            queries.append((offset, scatter, order, *nodes_weights))
-    table = native_output(native, release, background, '--lens-mass-tables', [(256,)])
+        for nodes, weights in rules:
+            nodes_weights = np.column_stack((nodes, weights)).ravel()
+            queries.append((offset, scatter, len(nodes), *nodes_weights))
+    table = native_output(native, release, background, '--lens-mass-tables', [(mesh,)])
     names, rows = table[0].split(), np.loadtxt(table[1:])
     # The native draw-query mode returns 12 two-column center checks before the
     # holdouts, so parse its two rectangular blocks separately.
@@ -46,18 +53,18 @@ def native_controls(native, release, background):
             or not np.isfinite(centers).all() or np.max(abs(np.diff(centers))) >= 1e-6
             or logs.shape != (8, 12) or not np.isfinite(logs).all()):
         raise ArithmeticError('Invalid direct native controls')
-    return rows, logs.reshape(4, 2, 12)
+    return names, rows, logs.reshape(4, 2, 12)
 
 
-def table_integrals(rows, stride):
-    grid = np.linspace(LOW, HIGH, 257)[::stride]
-    nodes, weights = rule(96)
+def table_integrals(rows, stride, mesh, mass_rule):
+    grid = np.linspace(LOW, HIGH, mesh+1)[::stride]
+    nodes, weights = mass_rule
     sums = defaultdict(list)
     for row in rows:
         lens, draw, center = row[:3]
         if lens != int(lens) or not 0 <= lens < 12 or draw != len(sums[lens]):
             raise ArithmeticError('Unexpected native draw index')
-        ratio, chi2 = row[3:].reshape(257, 2)[::stride].T
+        ratio, chi2 = row[3:].reshape(mesh+1, 2)[::stride].T
         if (not np.isfinite(row).all() or not np.all(np.diff(ratio) > 0)
                 or np.min(chi2) < 0):
             raise ArithmeticError('Invalid native mass or shear response')
@@ -88,16 +95,21 @@ def table_integrals(rows, stride):
     return np.log(means)
 
 
-def controls(release, native):
+def controls(release, native, refined):
+    mesh = 1024 if refined else 256
+    rules = [clipped_rule(n, 8) for n in (16, 32)] if refined else [rule(n) for n in (48, 96)]
     worst = 0.
     for endpoint in ('vacuum', 'induced'):
-        rows, direct = native_controls(native, release, trained_background(endpoint))
-        coarse = table_integrals(rows, 2)
-        fine = table_integrals(rows, 1)
+        names, rows, direct = native_controls(native, release, trained_background(endpoint), mesh, rules)
+        coarse = table_integrals(rows, 2, mesh, rules[1])
+        fine = table_integrals(rows, 1, mesh, rules[1])
         for i, holdout in enumerate(HOLDOUTS):
             differences = (direct[i, 1]-direct[i, 0], fine[i]-coarse[i], fine[i]-direct[i, 1])
             errors = [(float(max(abs(d))), abs(float(d.sum()))) for d in differences]
             print(f'{endpoint} {holdout} direct / mesh / agreement (max, sum) {errors}', flush=True)
+            if max(max(pair) for pair in errors) >= 1e-4:
+                print("largest individual errors (direct, mesh, agreement)",
+                      [names[int(np.argmax(abs(d)))] for d in differences], flush=True)
             worst = max(worst, *(max(pair) for pair in errors))
     if not math.isfinite(worst) or worst >= 1e-4:
         raise ArithmeticError(f'Registered off-center gate failed: {worst}')
@@ -107,5 +119,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('release', type=Path)
     parser.add_argument('native', type=Path)
+    parser.add_argument('--refined', action='store_true', help='use the registered 512/1024-panel refinement')
     args = parser.parse_args()
-    controls(args.release, args.native)
+    controls(args.release, args.native, args.refined)

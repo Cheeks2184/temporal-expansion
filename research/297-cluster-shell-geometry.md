@@ -124,3 +124,5 @@ The [independent production-coordinate replay](../reviews/2026-12-09-transfer/pr
 | Induced | 0.319 | 0.71 | 0.00198348 | 0.00091161 | 0.00035064 |
 
 All eight joint controls failed. At both broad scatters even the un-interpolated single-panel quadrature missed its refinement criterion. The lens response has no scoring authority over the shared priors. Reproduce with the native build above and one numerical thread using `python -m experiments.cluster_native_mass_tables /path/to/fgas-cosmo /path/to/native-control`. The process exits with an arithmetic error after printing all eight rows.
+
+The [registered composite refinement](356-native-lens-holdouts.md) subsequently passed all eight cases at the original tolerance. Full shared-prior integration and absolute adequacy remain open.
