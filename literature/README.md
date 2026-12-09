@@ -206,3 +206,5 @@ The [hydrogen binding test](../research/160-hydrogen-binding.md) uses the [Parth
 The [worldline drift bound](../research/159-membrane-drift.md) applies the exact same-parent Neumann action of [Liu, Padilla and Pedro v1](https://arxiv.org/pdf/2303.17723v1), with an explicit prefactor condition. [Huang et al., Proposition 1](https://arxiv.org/pdf/1806.06683v2) establish the corresponding event-count tail order for bounded supermartingale differences.
 
 The [causal-brane bound](../research/162-causal-brane-binding.md) combines the electric-axis characteristics with the original hydrogen measurement. [Kruglov v3](https://arxiv.org/pdf/1612.04195v3) gives the power-law family used in the [independent sharpness check](../reviews/2026-12-09-transfer/causal-brane-binding.md).
+
+The [age-window calculation](../research/161-age-window.md) uses the collaboration’s [local regression and data limits](https://arxiv.org/html/2608.13178v2) and the frozen thermal backgrounds. [Yitzhaki](https://doi.org/10.1080/07350015.1996.10524677) gives related positive weighting of regression slopes. No target spectra or new age likelihood enter this bound.
