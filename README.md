@@ -290,3 +290,5 @@ To replay the [single-telescope supernova overlap](research/287-ps1-single-syste
 Run `python3 -m experiments.expanding_coulomb_orbit` for the finite Einstein–material transfer in [note 292](research/292-expanding-orbit-transfer.md). The standard-library replay advances the background orbit, the radial and angular perturbations, and the Newtonian potential at three resolutions.
 
 For the [finite linear sound-speed crossing](research/296-linear-speed-crossing.md), run `python3 -m experiments.rolling_sound_crossing`. For the [cluster-shell geometry](research/297-cluster-shell-geometry.md), run `python3 -m experiments.restricted_cluster_geometry /path/to/fgas-cosmo/data/fgas.dat` with the source revision pinned in the [manifest](data/restricted-cluster-inputs.json).
+
+Replay [collisionless radiation at the crossing](research/303-collisionless-crossing.md) with NumPy installed using `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.collisionless_crossing`. The program varies time resolution and angular cutoff separately and reports the complex curvature response and metric slip.
