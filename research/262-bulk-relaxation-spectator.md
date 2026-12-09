@@ -1,6 +1,6 @@
 # Can a relaxing bulk pressure select the restricted history?
 
-**LV1/D47 and LV2.** Relativistic bulk viscosity gives a fluid an independent relaxation time. Expansion can then produce negative pressure without putting negative pressure into its equilibrium equation of state. Test whether this mechanism can reproduce the restricted metric stress under an independent change of ordinary radiation at fixed preparation of the dark material. The discriminator is the proper expansion rate at the same physical volume. A universal transport law passing this test could proceed to the acoustic cone and clock readout. The full bulk transport equation predates this application. [Zimdahl, Bulk viscous cosmology](https://arxiv.org/abs/astro-ph/9601189) · [Cruz and Lepe, Eq. 8](https://doi.org/10.1016/j.physletb.2005.06.021)
+**LV1/D47 and LV2.** Relativistic bulk viscosity gives a fluid an independent relaxation time. Expansion can then produce negative pressure without putting negative pressure into its equilibrium equation of state. Test whether this mechanism can reproduce the restricted metric stress under an independent change of ordinary radiation at fixed preparation of the dark material. The discriminator is the proper expansion rate at the same physical volume. A universal transport law passing this test could proceed to the acoustic cone and clock readout. The full bulk transport equation predates this application. [Zimdahl, equations 11 and 13](https://arxiv.org/pdf/astro-ph/9601189)
 
 ## Conservation and the time available for relaxation
 
