@@ -242,3 +242,9 @@ The [extremal graph test](../research/173-extremal-induced-volume.md) compares t
 Buchert's [averaged equations for irrotational perfect fluids](https://arxiv.org/abs/gr-qc/0102049v2) retain the lapse acceleration in Raychaudhuri's equation. [Note 187](../research/187-plane-dark-compression.md) uses this local identity with the calibrated winding measure and an exactly constrained plane compression.
 
 [Tanimura on circle quantization](https://arxiv.org/abs/hep-th/9306098) and [Kikuchi and Tanizaki on the circle topological term](https://doi.org/10.1093/ptep/ptx148) supply the quantization and boundary-phase comparison in [note 189](../research/189-compact-clock-charge.md). The project application concerns the full homogeneous clock charge, including its label contribution.
+
+### Foundational constructions, notes 193–196
+
+- The [two-flavor critical fermion calculation](https://arxiv.org/abs/1204.2246) motivates testing a cubic kinetic operator and documents corrections that matter for lower-derivative terms. The Fermi-surface phase and mixed stress in note 193 are project calculations.
+- [Kane and Lubensky](https://arxiv.org/abs/1308.0554) derive the relation between mechanical constraints and zero modes. The proposed rank-three restoring force, pinning, cosmological state and frequency-error bound are specific to note 194.
+- [Bergshoeff, London and Townsend](https://arxiv.org/abs/hep-th/9206026v1) develop tension as a world-volume-form momentum. [Davidson and Rubin](https://arxiv.org/abs/0905.0661v3) and [Gabadadze and Yu](https://arxiv.org/abs/1611.05833) treat normalized gravity and cosmological sources. The finite-slab boundary and shell tests specify their own action and boundary ensemble.
