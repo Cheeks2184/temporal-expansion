@@ -336,3 +336,5 @@ The [delayed ordinary-pressure comparison](../research/247-delayed-ordinary-pres
 The [Gauss–Bonnet boundary test](../research/248-gauss-bonnet-boundary.md) uses [Davis's boundary variation](https://arxiv.org/abs/hep-th/0208205v3), [Kofinas et al., equations 9–14](https://arxiv.org/abs/hep-th/0307138) and [Charmousis and Dufaux, Class I metric (13)](https://arxiv.org/abs/hep-th/0202107v3). The source inputs are published equations. The pole calculation uses no data product or parameter scan.
 
 The [boundary referee](../reviews/2026-12-09-transfer/gauss-bonnet-boundary.md) checks the asymmetric momentum against [Padilla](https://arxiv.org/pdf/hep-th/0406157v3) and uses the [Maeda–Nozawa vacuum mass identity](https://arxiv.org/pdf/0709.1199v4) across regular coordinate degeneracies.
+
+The [second-measure test](../research/250-two-measure-pressure.md) uses [Guendelman, Nissimov and Pacheva, equations 40–44](https://doi.org/10.1140/epjc/s10052-015-3699-8) for the independent measure, constrained scalar and metric-only potential. The pressure-derivative comparison is analytic.
