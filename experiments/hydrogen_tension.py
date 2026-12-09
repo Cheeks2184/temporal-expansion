@@ -22,6 +22,12 @@ def compare():
     observed = planck * line["frequency_Hz"]
     energy_ratio = observed / (2 * self_energy)
 
+    # With stable bending and subluminal electric waves, the limiting field can
+    # be as large as sqrt(2) times the determinant scale. Bound the entire pair.
+    causal_field_limit = sqrt(2) * field_limit
+    causal_radius = sqrt(charge / (4 * pi * permittivity * causal_field_limit))
+    causal_gap = (8 / 3) * charge * causal_field_limit * causal_radius
+
     # The self energy varies as tension^(1/4), while charge normalization stays fixed.
     return {
         "field_limit_V_m": field_limit,
@@ -32,6 +38,8 @@ def compare():
         "observed_to_max_gap": energy_ratio,
         "necessary_tension_J_m3": tension * energy_ratio**4,
         "guarded_tension_over_ceiling": (energy_ratio / 2) ** 4,
+        "causal_brane_max_gap_eV": causal_gap / charge,
+        "causal_brane_guarded_tension_over_ceiling": (observed / (2 * causal_gap)) ** 4,
     }
 
 
