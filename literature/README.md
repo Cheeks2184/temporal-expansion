@@ -293,4 +293,6 @@ For the [rotating phase test](../research/227-rotating-clock-enthalpy.md), [Boyl
 
 The [conical vacuum response](../research/228-conical-vacuum-response.md) uses [Garriga and Porrati](https://arxiv.org/abs/hep-th/0406158) for conserved-flux reduction, [Vinet and Cline](https://arxiv.org/abs/hep-th/0406141) for defects with internal structure, and [Niedermann and Schneider](https://doi.org/10.1007/JHEP02(2016)025) for the distinction between localized flux and tension in a different six-dimensional theory. No external data enter.
 
+For note 228, [Nilles, Papazoglou and Tasinato, §§3.3 and 4.1](https://arxiv.org/pdf/hep-th/0309042v3) already derive the flat compactification's tension-dependent Planck scale and analyze it in fixed gravitational units. Attribution of these results is established prior art.
+
 The [coherent gauge test](../research/229-coherent-gauge-volume.md) starts from the isotropic SU(2) ansatz, gauge action and stress in [Maleknejad and Sheikh-Jabbari, equations 8–11](https://arxiv.org/pdf/1102.1513). The arbitrary pseudoscalar interaction and spectator-family test are project derivations. No numerical validation product enters.
