@@ -304,3 +304,5 @@ python -m experiments.cluster_reference_likelihood "$release" --endpoint "$endpo
 python -m experiments.cluster_reference_likelihood "$release" --endpoint "$endpoint" --print-native-background > "$scratch/background.txt"
 "$native_control" "$release/data/fgas.dat" --release-centers --trained-background < "$scratch/background.txt"
 ```
+
+The [finite quantum dimer check](research/349-quantum-dimer-reference.md) runs offline with `python3 -m experiments.dimer_strain_replay`. For the independent cluster [off-center lens controls](research/356-native-lens-holdouts.md), use the same native build and scientific Python environment as above, with numerical libraries set to one thread. Run `python -m experiments.cluster_native_mass_tables "$release" "$native_control" --refined` for the registered refinement. Without the switch the experiment reproduces the initial failed resolution and returns a failing status.
