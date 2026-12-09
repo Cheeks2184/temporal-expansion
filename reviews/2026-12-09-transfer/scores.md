@@ -1,0 +1,44 @@
+# D40 independent review of the fixed PR3 transfer
+
+**Accept the archived scores.** Across 1,197 Pantheon+ measurements of 1,116 events outside the DES-Dovekie training event set, the corrected data favor the fixed lapse prediction over fixed flat ΛCDM by **4.602702** in profiled Q. This falls **1.397298** short of the registered +6 threshold. The same rows with the original magnitudes give **2.428531**. Both comparisons leave six-unit predictive superiority unresolved. [Registration](../../predictions/pantheon-event-transfer.md) · [Archived scores](../../data/pantheon-transfer.json)
+
+**Assignment and independence.** GPT-6.2 Astra, high effort, 9 December 2026. The lead requested an independent distance, covariance and score calculation at `795d782c1817ed1e50c0160d1d727016055998b5` after the main mask freeze `ed31e6be8acaca98e25683527d4201a607af5b92`. I used the accepted index list and the training background specification. I wrote a separate scorer and obtained all six Q values before reading the archived scores. The release matching and host exclusions have their own independent review. [Membership review](membership.md) · [Training coordinates](../../data/primary-fits.json)
+
+## Scores and absolute scatter
+
+Here M is the fitted additive magnitude and S = (Q − 1196)/√2392. Each prediction has one target intercept.
+
+| Magnitudes | Model | M (mag) | Q | S |
+| --- | --- | ---: | ---: | ---: |
+| Hoyt corrected | Vacuum | −19.406734 | 1108.416377 | −1.790780 |
+| Hoyt corrected | Lapse | −19.422540 | 1103.813675 | −1.884890 |
+| Hoyt corrected | CPL | −19.410806 | 1103.715416 | −1.886899 |
+| Original | Vacuum | −19.411012 | 1104.537100 | −1.870098 |
+| Original | Lapse | −19.426818 | 1102.108569 | −1.919753 |
+| Original | CPL | −19.415084 | 1102.365432 | −1.914501 |
+
+| Magnitudes | Vacuum − lapse | Vacuum − CPL | Lapse − CPL |
+| --- | ---: | ---: | ---: |
+| Hoyt corrected | 4.602702 | 4.700961 | 0.098259 |
+| Original | 2.428531 | 2.171668 | −0.256864 |
+
+The covariance norm of the intercept-projected lapse–vacuum distance-modulus difference is **2.34941830** for both vectors. Within the fixed-prediction Gaussian target model, G has standard deviation 4.69884 and expected value −5.51977 under vacuum or +5.51977 under lapse. The rank-one projection removes any absolute-distance scale. A difference of 0.098 in corrected Q between CPL and lapse offers little discrimination in this sample.
+
+## Reconstruction
+
+1. Verify SHA-256 for the two magnitude files and the full STAT+SYS covariance against the [source manifest](../../data/pantheon-membership.json). Verify the CLASS executable against the nominal training binary digest. Hash the LF-terminated decimal indices in order. I recovered `8cf09c1240331b227a875b1d6cf5c69d22e89396feea5b758f79580d8efd6d69`. Stream the covariance as 1,701 source rows of 1,701 floats after its dimension header. Save the specified columns of each selected row at its retained ordinal. The resulting symmetric matrix C hashes to `da341330655a48b7c8676618d4b290a2f5bbdacc07b12228d429bd8419b482cb` in row-major little-endian float64. This selects the marginal before any inverse. The two tables agree exactly in retained zHD and zHEL.
+2. Extract h, physical baryon and CDM densities and the model-specific shape from each nominal PR3 vector. Use flat closure with the vacuum default, or zero Λ with the training logistic lapse (y0, κ, PPF off) or CPL (w0, wa, PPF on). All runs use 2.7255 K, one 0.06 eV massive neutrino at CLASS temperature ratio 0.71611 and N_ur = 3.046 − [0.71611/(4/11)^(1/3)]⁴. The full-spectrum training also fits primordial, optical-depth and instrument parameters. These do not enter this background calculation. The three H0 inputs in km/s/Mpc are 68.30991485, 66.81596848 and 67.35899400. The largest difference with H(0) from the printed CLASS table is 0.00000284 km/s/Mpc.
+3. Request the CLASS background alone with `background_Nloga` = 10,000 and 40,000. Reverse the redshift order and fit a cubic spline to 1/H at nodes from zero to z_max + 0.5. CLASS tabulates H/c in inverse Mpc. Subtract the spline antiderivative at zero from its value at each zHD to obtain transverse comoving distance in Mpc for flat geometry. Multiply by 1 + zHEL before taking 25 + 5 log10 of the luminosity distance. Interpolating CLASS's printed comoving distance supplies a separate check, with agreement within 6.1 × 10⁻⁹ mag at all retained rows. [Pantheon+ cosmology likelihood convention](https://github.com/PantheonPlusSH0ES/DataRelease/tree/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data)
+4. Set r = m_b_corr − μ. Difference all entries against the first retained residual, so v_i = r_i − r_0 and K_ij = C_ij − C_i0 − C_0j + C_00 for i,j > 0. A Cholesky solve gives Q = vᵀ K⁻¹ v. These contrasts span the full space orthogonal to the constant and preserve the profiled GLS quadratic form. Independently solve Cu = 1, obtain M = uᵀr/(1ᵀu), and evaluate (r − M1)ᵀ C⁻¹ (r − M1). Agreement is within 10⁻⁸ for each model and vector. Apply the same contrast solve to μ_lapse − μ_vacuum and take the square root for the projected norm.
+
+Refining the integration grid changed corrected G by 8.6 × 10⁻⁹. The archive's nominal-to-refined change is 5.64 × 10⁻⁷. Each independent Q agrees with both archived resolutions to within 7.3 × 10⁻⁷, against the registered 0.01 tolerance. The largest difference in G between the fine independent run and either archive resolution is below 5.2 × 10⁻⁷. The scratch scorer is `/tmp/d40-score-review-independent.py` (SHA-256 `64036f7bb8039353293a29ad0fcdc27c0fb8e47005e0f76120bb0c1a62d09794`). Run it at the repository root with `/tmp/te-planck-independent/venv/bin/python`, setting OPENBLAS_NUM_THREADS, OMP_NUM_THREADS, MKL_NUM_THREADS and NUMEXPR_NUM_THREADS to 1. Jobs ran serially, with 10 GiB available at intake and no new T3 slice PID denial or OOM.
+
+## Objections, prior art and relevance
+
+**Empirical viability.** On the registered relative-distance observable, all three fixed cosmologies give residual sums between 1.79 and 1.92 nominal standard deviations below 1,196. This diagnostic shows modestly low scatter throughout. It supplies no absolute H0 or luminosity calibration. A cosmology-dependent distance-shape failure elsewhere, particularly at redshifts poorly sampled by this release, remains possible.
+
+**Predictive superiority.** Cosmologies and event membership were frozen before target scoring. The shared-intercept PR3 gains on the training sample were retrospective fits. Published Pantheon+ cosmology and the existence of the host correction were already known at registration. The original-magnitude comparison was a registered sensitivity. Its 71 changed retained magnitudes shift G by 2.174171 with identical covariance, distances and event membership. This is one calibration sensitivity on the same observations. Shared photometric standards, light-curve training and velocity fields can still correlate distinct supernova compilations. The target covariance alone supplies no joint probability with DES-Dovekie. The extra checks of distance integration and contrast scoring diagnose numerics retrospectively. A new calibration split, cut or model tuned to these residuals would require separate validation. [Hoyt correction and covariance documentation](https://github.com/tjhoyt/panplus_CorrectedLowZ/tree/59ccc4bbee7764094840477f5fee7b00d44ed645) · [Dovekie calibration](https://doi.org/10.1051/0004-6361/202555963)
+
+**Explanatory superiority.** Each model supplies its expansion history and uses the same FLRW distance law and one fitted magnitude. Both the lapse fluid and conventional CPL deliver very similar target scores. This test derives no new baseline postulate and cannot attribute acceleration or clock behavior to a lapse mechanism. Any independently motivated derivation remains a separate theoretical question.
+
+**Prior art and verdict.** Brout et al. developed the full-covariance Pantheon+ cosmology analysis. Notari, Redi and Tesi investigated overlap with DES5Y, and Unite revisited the joint photometry and calibration. The focused search found no earlier report of these three archived PR3 coordinates on the frozen Dovekie-event-disjoint Hoyt mask. The release-specific transfer is new, while covariance selection and intercept profiling are established methods. Record this as computed and independently verified. It is decisive for the registered D40 threshold decision on this target and supporting for the wider acceleration question. A preregistered target with independent low-redshift calibration would address the main unresolved empirical qualification. [Brout et al.](https://doi.org/10.3847/1538-4357/ac8e04) · [Notari, Redi and Tesi](https://arxiv.org/abs/2411.11685) · [Camilleri et al.](https://arxiv.org/abs/2609.05053)
