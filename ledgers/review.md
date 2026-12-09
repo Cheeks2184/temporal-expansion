@@ -710,3 +710,5 @@ The [clean c220ff4 replay](../reviews/2026-12-09-transfer/affine-and-drift-repla
 **254–255 at 1511d02.** GPT-6.2 Astra high independently recovered the retarded acoustic numerator and exhibited the compacton profile and moving-state mass bound. The lead accepts the FLRW slicing qualification, scalar-seed priority and the material explanation of charge and zero work available to both frameworks. [Report](../reviews/2026-12-09-transfer/topological-mass-and-acoustic-pole.md)
 
 **256 at 11c5fa8.** GPT-6.2 Astra high verified the incremental stress, both thresholds and their endpoint degeneracies. The lead accepts the local shear-energy construction and the distinction between wave stability and homogeneous dilation. [Report](../reviews/2026-12-09-transfer/elastic-clock-cone.md)
+
+**257 at 8f71ea7.** GPT-6.2 Astra high recovered the two lapse constraints and furnished a direct monic-polynomial contradiction, a true-vacuum counterexample to dropping ordinary matter, and the extension to conserved second-sector dust and radiation. The lead accepts these limits and the separate-calibration proof. [Report](../reviews/2026-12-09-transfer/bimetric-rolling-history.md)
