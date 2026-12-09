@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from experiments.pantheon_membership import METADATA, TRAINING, digest, projection
+from experiments.pantheon_membership import METADATA, TRAINING, digest, name_key, projection
 
 DATA = Path(__file__).resolve().parents[1] / 'data'
 
@@ -29,6 +29,10 @@ def audit(foundation_path, des_root):
                  for row in projection(des_root / METADATA, 'IDSURVEY CID PKMJD')
                  if row['IDSURVEY'] == '150'}
     assert '2016afk' in overlap
+    # Each published sample count excludes at most six parent events. At least
+    # one of these seven independently checked international names must survive.
+    witnesses = {'2016grz', '2017cii', '2017cjv', '2017ckx', '2017coa', '2017cpu', '2017hn'}
+    assert witnesses <= {name_key(cid) for cid in overlap}
     print(f"DR1 parent {len(parent)}, training Foundation {len(science)}, shared {len(overlap)}")
     print(f"largest peak-date difference {max(abs(parent[c]-fit_dates[c]) for c in overlap):.4f} d")
     print(f"2016afk fitted peaks {parent['2016afk']:.4f} and {fit_dates['2016afk']:.4f} MJD")
