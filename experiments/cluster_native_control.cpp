@@ -1,0 +1,82 @@
+// Fixed-point control for the pinned Mantz et al. likelihood (note 297).
+// Link to the upstream sources listed in the reproduction instructions.
+#include "wrapper.hpp"
+#include <cmath>
+#include <iomanip>
+#include <iostream>
+#include <stdexcept>
+#include <string>
+#include <vector>
+
+namespace {
+const double light_speed = 299792.458; // km/s
+double reference_beta = 1.0;
+
+double expansion(double z) {
+    return 70.0 * std::sqrt(0.3 * std::pow(1 + z, 3) + 0.7);
+}
+
+double angular_distance(double from, double to) {
+    // Only the ratio of these two sentinel values is used. Its arbitrary
+    // positive normalization must cancel in the native reduced shear.
+    if (to == 1.0e12) return from == 0.0 ? 1.0 : reference_beta;
+    const int panels = 128;
+    const double dz = (to - from) / panels;
+    double total = 0.0;
+    for (int i = 0; i <= panels; ++i) {
+        const int weight = (i == 0 || i == panels) ? 1 : (i % 2 ? 4 : 2);
+        total += weight / expansion(from + i * dz);
+    }
+    return light_speed * dz * total / (3.0 * (1 + to));
+}
+
+void evaluate(const std::string& catalog, bool calibration, bool fractions) {
+    Clusters::Wrapper model;
+    if (!model.init(angular_distance, "")) throw std::runtime_error("model initialization");
+    model.set_data_options(calibration, fractions);
+    model.set_massPivot(3.0e14);
+    if (!model.load_data(catalog) || model.num_clusters() != 44)
+        throw std::runtime_error("expected the pinned 44-cluster sample");
+    const int count = model.num_clusters();
+    std::vector<double> background(3 * count);
+    for (int i = 0; i < count; ++i) {
+        const double z = model.get_redshift(0, i);
+        const double distance = angular_distance(0, z);
+        background[i] = distance;                        // Mpc
+        background[count + i] = distance * std::pow(1 + z, 2);
+        background[2 * count + i] = 2.77536627e11 * std::pow(expansion(z) / 100, 2);
+    }
+    // Pure reference geometry, common composition, and the released ini centers.
+    // The final twelve entries are lens log masses in native catalog order.
+    const double defaults[] = {
+        .848, 0, 0, 0, .05, .390, 1.065, 0, .16, .24, -1, -1, -1,
+        1, .95, 0, .17, .96, -.09,
+        34.8, 34.9, 34.3, 34.4, 34.1, 34.2, 34.3, 34.2, 34.3, 33.8, 35., 33.9
+    };
+    std::vector<double> nuisance(defaults, defaults + sizeof(defaults) / sizeof(defaults[0]));
+    for (int point = 0; point < 2; ++point) {
+        if (point == 1) {
+            nuisance[7] = .15;  // mass slope
+            nuisance[15] = .02; // mass calibration evolution
+        }
+        if (!model.load_parameters(nuisance)) throw std::runtime_error("invalid nuisance point");
+        const double value = model.lnP(background);
+        if (!std::isfinite(value)) throw std::runtime_error("nonfinite log likelihood");
+        std::cout << point << ' ' << fractions << ' ' << calibration << ' '
+                  << reference_beta << ' ' << value << '\n';
+    }
+}
+} // namespace
+
+int main(int argc, char** argv) {
+    if (argc != 2) {
+        std::cerr << "Pass the pinned upstream data/fgas.dat path\n";
+        return 2;
+    }
+    std::cout << std::setprecision(14) << "point gas lens beta_ref lnL\n";
+    evaluate(argv[1], false, true);
+    evaluate(argv[1], true, false);
+    evaluate(argv[1], true, true);
+    reference_beta = .8;
+    evaluate(argv[1], true, true);
+}

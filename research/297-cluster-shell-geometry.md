@@ -21,3 +21,14 @@ The [replay](../experiments/restricted_cluster_geometry.py) reads only identifie
 **Decision.** The geometry fixes the size and sign of a possible signal. No individual gas fraction, shear residual or marginalized likelihood contributes to these numbers. Empirical adequacy and predictive superiority remain open. Equal-input GR with the same expansion and cluster model gives the same transfer. A joint score now has an identified public source. Reproduce the native C++ likelihood including source distance ratios, the twelve latent lens masses and correlated X-ray masses. Check its value against an independent evaluator at common points before two independent nuisance integrations. The shape sensitivity still needs an explicit proper normalization prior fixed before scoring.
 
 The [independent referee](../reviews/2026-12-09-transfer/sound-and-cluster-transfers.md) checked all input fingerprints and reproduced the extrema by Simpson integration in scale factor. Appendix B of the paper gives an original gas-depletion normalization prior uniform on [0.71,0.87], whereas the pinned configuration uses [0.763,0.932]. This changes the definition of the absolute marginal likelihood. Both cancel from the geometry above. The registered scoring procedure now carries both specifications separately.
+
+## Native likelihood reference points
+
+The [control driver](../experiments/cluster_native_control.cpp) runs the unmodified upstream library in an auxiliary flat h=0.7, Ω_m=0.3, Ω_Λ=0.7 reference geometry, cosmic baryon fraction 0.16 and helium mass fraction 0.24. These inputs test the interface and do not represent either trained endpoint. From the project root set FGSRC to the pinned release's src directory and run in Bash:
+
+```sh
+g++ -O2 -std=gnu++98 -I"$FGSRC" experiments/cluster_native_control.cpp "$FGSRC"/{clusters,fgas,lensing,wrapper,xray,ConfigFile}.cpp -o /tmp/te-cluster-control
+/tmp/te-cluster-control "$FGSRC/../data/fgas.dat"
+```
+
+The legacy stream return in the native reader requires the pre-C++11 conversion when building from these unmodified files. At the released initial nuisance values the native gas and lens log terms are 51.5462173942 and −67.0921174247. The joint term is −15.5459000305. Setting the mass slope to 0.15 and calibration evolution to 0.02 gives 33.2385947964, −66.9561658380 and −33.7175710416. Changing the common infinite-source efficiency from 1 to 0.8 leaves the joint log terms identical at the printed precision. No parameter-prior density enters these log values. Their absolute additive conventions belong to the native library. Matching them in an independent implementation precedes marginalization.
