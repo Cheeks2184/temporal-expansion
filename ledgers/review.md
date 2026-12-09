@@ -782,3 +782,5 @@ The [clean c220ff4 replay](../reviews/2026-12-09-transfer/affine-and-drift-repla
 **295 at 04527d3.** The [Astra high referee](../reviews/2026-12-09-transfer/massive-ring-clock.md) reproduced the sign reversal, checked boundary sectors and parity, and extended the active-mass obstruction to a linear shift of the seed vacuum. Readout and homogeneous averaging remain physical assumptions.
 
 **296–297 at 8f1d49b.** The [Astra high referee](../reviews/2026-12-09-transfer/sound-and-cluster-transfers.md) verified both the acoustic projection and the 44-object shell calculation, and identified a paper/code depletion-prior discrepancy. The [Luna xhigh replay](../reviews/2026-12-09-transfer/linear-speed-crossing-replay.md) independently solved the finite mode system. The lead recorded both priors before any marginalized scoring.
+
+**298 at 84a35fd.** The [Astra high referee](../reviews/2026-12-09-transfer/photon-crossing-opacity.md) independently derived both crossing epochs and the optical-depth upper bound. The lead specified the common 2.7255 K background calibration.
