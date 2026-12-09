@@ -16,6 +16,8 @@ Varying the lapse at fixed coordinate velocities gives −Aσ²+(2/3)CΘ²+BR⁽
 
 On a connected compact torus the smooth real scalar potential and positive L give a simple lowest eigenvalue λ₀ and a strictly positive periodic eigenfunction. Normalize its spatial mean to one, a choice of the remaining time coordinate. Positivity of N requires precisely this eigenvalue. With H=±√(−λ₀/(6C)) and N=u² both periodic constraints hold pointwise. A constant trial function gives λ₀≤−Aε²/2, with strict inequality at ε≠0 since the potential is nonconstant. The lower potential bound gives λ₀>−Aε². In particular an exactly static mean geometry cannot carry this prescribed wave, even with an arbitrary smooth positive lapse, and the correction increases the required magnitude of H over the quadratic estimate. Translational symmetries and simplicity allow u to depend on x¹ alone.
 
+A direct check uses the unweighted spatial mean of the original constraint. The divergence integrates to zero, leaving 6CH²=Aε²/2+L⟨|∇ln N|²⟩ exactly. The strict increase comes from a spatially varying lapse. Pure Einstein gravity without this operator has no lapse-gradient term to balance the local wave profile at fixed flat metric and constant H. The equal-input comparison includes the same preferred-foliation operators.
+
 For Aε²≪Lk², the first periodic harmonic of the correction and its feedback into the eigenvalue are
 
     u = 1 + [Aε²/(32Lk²)] cos(2kx¹) + O((Aε²/Lk²)²),
