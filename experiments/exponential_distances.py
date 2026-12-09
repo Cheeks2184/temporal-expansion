@@ -7,6 +7,7 @@ from scipy.integrate import solve_ivp
 from scipy.optimize import minimize
 from scipy.stats import chi2
 
+from experiments.induced_distances import compare as restricted_controls
 from experiments.lowz_calibration import TwoIntercepts
 from experiments.mixed_bao import DistanceFit, MODELS
 from experiments.mixed_supernova import SupernovaFit, fit_joint, verify_inputs
@@ -57,9 +58,12 @@ def compare(directory):
     for extra in (0, 1):
         calibrated = split if extra else sn
         vacuum = fit_joint(calibrated, bao, "vacuum", True)
-        for model, point in (("vacuum", vacuum), ("cpl", fit_joint(calibrated, bao, "cpl", True))):
-            print(extra, model, point, calibrated.evaluate(model, point), bao.evaluate(model, point),
-                  flush=True)
+        _, restricted_score = restricted_controls(calibrated, bao, extra)
+        cpl = fit_joint(calibrated, bao, "cpl", True)
+        cpl_sn = calibrated.evaluate("cpl", cpl)
+        cpl_bao, cpl_ruler = bao.evaluate("cpl", cpl)
+        print(extra, "CPL", cpl, "SN", cpl_sn, "BAO", cpl_bao, "total", cpl_sn+cpl_bao,
+              "ruler", cpl_ruler, flush=True)
 
         def components(point, tolerance):
             matter, slope, fraction = point
@@ -81,7 +85,7 @@ def compare(directory):
         np.testing.assert_allclose([sn0, bao0], [calibrated.evaluate("vacuum", vacuum),
                                                  bao.evaluate("vacuum", vacuum)[0]], atol=1e-6, rtol=0)
         starts = [endpoint, (.24, .45, -.5), (.36, 1.3, .7), (.30, 3.6, -.8),
-                  (.42, 2.5, .28), (.29, .8, .4)]
+                  (.42, 2.5, .28), (.29, .8, .4), (.22, .3, .25), (.38, 1., .58)]
         ceiling = 4.
         while True:
             best_previous = None
@@ -92,17 +96,17 @@ def compare(directory):
 
                 solutions = []
                 for start in starts:
-                    result = minimize(objective, start, method="L-BFGS-B",
+                    result = minimize(objective, start, method="L-BFGS-B", jac="3-point",
                                       bounds=(MODELS["vacuum"][0], (0., ceiling), (-1., 1.)),
-                                      options={"ftol": 3e-15, "gtol": 1e-5, "eps": 1e-7})
+                                      options={"ftol": 3e-15, "gtol": 1e-5, "finite_diff_rel_step": 2e-5, "maxls": 40})
                     if result.success:
                         solutions.append((result.fun, result.x))
                     else:
                         print("unconverged start", start, result.message, flush=True)
                 solutions.sort(key=lambda entry: entry[0])
-                if len(solutions) < 2 or solutions[1][0]-solutions[0][0] > .01:
-                    raise RuntimeError("Separated scalar starts did not reproduce the minimum")
                 total, best = min([*solutions, (objective(endpoint), endpoint)], key=lambda x: x[0])
+                if len(solutions) < 2 or solutions[1][0]-total > .01:
+                    raise RuntimeError(f"Separated starts disagree at tolerance {tol}: {solutions}")
                 if best_previous is not None and abs(best_previous-total) > .01:
                     raise RuntimeError("Unstable minimum at refined integration tolerance")
                 best_previous = total
@@ -110,6 +114,7 @@ def compare(directory):
                 dof = len(z)-5-extra
                 print(extra, "ceiling", ceiling, "rtol", tol, "Om,lambda,fraction", best,
                       "s", speed, "SN", s, "BAO", b, "ruler", ruler, "total", total,
+                      "exponential minus restricted", total-restricted_score,
                       "tails", chi2.cdf(total, dof), chi2.sf(total, dof),
                       "start totals", [round(x[0], 5) for x in solutions], flush=True)
             if ceiling == 8. or best[1] < ceiling-1e-5:
