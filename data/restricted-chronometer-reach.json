@@ -1,0 +1,14 @@
+{
+  "registration": "predictions/restricted-chronometer-reach.md at a242b3f",
+  "provider": "Michele Moresco, Cosmic chronometers covariance estimate",
+  "release": "https://gitlab.com/mmoresco/CCcovariance/-/tree/881413330a7f1e1e5203607d6964db49b4c6c461",
+  "revision": "881413330a7f1e1e5203607d6964db49b4c6c461",
+  "license": "No license file in the pinned repository tree. Use the original release for inputs. No upstream table or notebook is redistributed.",
+  "inputs": [
+    {"path": "data/HzTable_MM_BC03.dat", "bytes": 791, "sha256": "32ce92caf251cb60a7a837c71f1856bea2b44fa5c1041f85410d11cb8164da98"},
+    {"path": "examples/CC_covariance.ipynb", "bytes": 65492, "sha256": "bea181a885f76ce479c226a4504758bcec9901386fcb2c9ef4000e8ecc696e30"},
+    {"path": "README.md", "bytes": 3926, "sha256": "7332d192b2a663e44e1d19a402152bc1d70d1c70628ad93353644caa7c7942d5"}
+  ],
+  "models": "data/induced-primary-fits.json, sets.refined.models.vacuum and induced",
+  "uses": "All 15 rows in release order. Table columns z, errHz and stat_contr, plus the covariance construction in the notebook. Point-redshift design calculation without observed residuals."
+}

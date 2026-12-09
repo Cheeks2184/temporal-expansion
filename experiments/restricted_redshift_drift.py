@@ -10,14 +10,18 @@ OMEGA_NU = 0.000644866570625114
 OMEGA_RAD = 2.47298e-5 * (1 + 7 / 8 * (4 / 11) ** (4 / 3) * (2 * 3.044 / 3))
 
 
-def velocity(params, y0, z):
+def expansion_rate(params, y0, z):
+    """Late-time H(z) in km/s/Mpc under the archived dust-limit neutrino convention."""
     h, baryons, cdm = params[:3]
     matter = baryons + cdm + OMEGA_NU
     dark = h**2 - matter - OMEGA_RAD
     ratio = 1 + z
     dark_growth = 1 / sqrt(y0 + (1 - y0) / ratio**6)
-    rate = sqrt(matter * ratio**3 + OMEGA_RAD * ratio**4 + dark * dark_growth)
-    return VELOCITY_SCALE * (h - rate / ratio)
+    return 100 * sqrt(matter * ratio**3 + OMEGA_RAD * ratio**4 + dark * dark_growth)
+
+
+def velocity(params, y0, z):
+    return VELOCITY_SCALE * (params[0] - expansion_rate(params, y0, z) / (100 * (1 + z)))
 
 
 def forecast():
