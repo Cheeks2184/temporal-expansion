@@ -822,3 +822,5 @@ The [clean c220ff4 replay](../reviews/2026-12-09-transfer/affine-and-drift-repla
 **Note 316 and synthesis.** The [independent Astra high report](../reviews/2026-12-09-transfer/attractor-and-publication.md) checked the matched exteriors at f46df96, the separate gauge couplings and the first-law readout. It recommends the scoped corollary for the ledger and a conditional material paper. Its proposed moving-threshold and kinetic tests are in the decision program.
 
 **Cluster calibration at 601c322.** The [Luna xhigh clean-archive replay](../reviews/2026-12-09-transfer/cluster-ten-parameter-control.md) passed 71 tests, the ten-parameter native comparison and all 216 trained single-lens controls. The remaining ten-dimensional marginal likelihood and the absolute-adequacy test are open.
+
+**317–318 at e3edb3b.** The [independent Astra high review](../reviews/2026-12-09-transfer/kinetic-capture-and-holonomy.md) accepted the conditional kinetic theorem and the charge-resolved one-loop trace. The referee supplied the unused-plane instability for every matched angle. Global kinetic existence through mass crossings remains open.
