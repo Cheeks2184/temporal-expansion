@@ -14,7 +14,7 @@ from experiments.mixed_supernova import SupernovaFit, verify_inputs
 RATIO = .0003
 
 
-def forward(z, slope, amplitude, initial, tol):
+def forward(z, slope, amplitude, initial, tol, initial_speed=0.):
     # In units of today's matter density, closure follows from the integration.
     def rhs(t, state):
         p, log_v, _ = state
@@ -22,7 +22,7 @@ def forward(z, slope, amplitude, initial, tol):
         e = np.sqrt(np.exp(-3*t) + RATIO*np.exp(-4*t) + p*p + v)
         return -3*p + np.sqrt(1.5)*slope*v/e, -np.sqrt(6)*slope*p/e, np.exp(-t)/e
 
-    sol = solve_ivp(rhs, (np.log(initial), 0.), (0., np.log(amplitude), 0.),
+    sol = solve_ivp(rhs, (np.log(initial), 0.), (initial_speed, np.log(amplitude), 0.),
                     method="DOP853", dense_output=True, rtol=tol, atol=tol*1e-3)
     if not sol.success:
         raise RuntimeError(sol.message)
@@ -34,6 +34,17 @@ def forward(z, slope, amplitude, initial, tol):
     return 1/h, (path0-path)/np.sqrt(om), om, q
 
 
+def distance_scores(sn, bao, split, radial, distance):
+    n = len(bao.z)
+    b, ruler = bao.score_distances(radial[:n], distance[:n])
+    shape = distance[n:]/sn.z
+    common = sn.distance_chi2(shape)
+    residual = sn.constant + 5*np.log10(shape)
+    residual -= sn.precision_sum@residual/sn.precision_sum.sum()
+    separate = common-(split.weight@residual)**2/split.information
+    return np.array([common, separate]), b, ruler
+
+
 def run(directory):
     verify_inputs(directory, False)
     summary = []
@@ -41,18 +52,8 @@ def run(directory):
         sn, bao = SupernovaFit(directory, order=order), DistanceFit(order=2*order)
         split = TwoIntercepts(sn, (sn.z < .1).astype(float))
         z = np.r_[bao.z, sn.z]
-        n = len(bao.z)
         nodes, weights = np.polynomial.legendre.leggauss(order)
         quadrature_z = z[:, None]*(1+nodes)/2
-
-        def scores(radial, distance):
-            b, ruler = bao.score_distances(radial[:n], distance[:n])
-            shape = distance[n:]/sn.z
-            common = sn.distance_chi2(shape)
-            residual = sn.constant + 5*np.log10(shape)
-            residual -= sn.precision_sum@residual/sn.precision_sum.sum()
-            separate = common-(split.weight@residual)**2/split.information
-            return np.array([common, separate]), b, ruler
 
         def restricted(point):
             om, y = point
@@ -63,7 +64,7 @@ def run(directory):
                 return (om*scale**3 + RATIO*om*scale**4 +
                         ox/np.sqrt(y+(1-y)/scale**6))**-.5
 
-            return scores(inverse(z), z*(inverse(quadrature_z)@(weights/2)))
+            return distance_scores(sn, bao, split, inverse(z), z*(inverse(quadrature_z)@(weights/2)))
 
         def acceleration(point):
             om, y = point
@@ -72,7 +73,7 @@ def run(directory):
         @lru_cache(maxsize=512)
         def trial(slope, amplitude, initial):
             radial, dist, om, q = forward(z, slope, amplitude, initial, tol)
-            sn_scores, b, ruler = scores(radial, dist)
+            sn_scores, b, ruler = distance_scores(sn, bao, split, radial, dist)
             return sn_scores, b, ruler, om, q
 
         stage = []
