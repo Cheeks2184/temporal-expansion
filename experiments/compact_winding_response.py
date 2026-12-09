@@ -2,7 +2,7 @@
 from fractions import Fraction as F
 
 
-def volume_jet(theta, k_prime):
+def volume_jet(theta, k_prime, shear_norm_squared=0):
     # Choose b=M_Pl=1, A=9, N=5. Initial s=4, K=-1 and rho=5/4.
     # Reconstruct s from the energy density rather than evolving the winding equation.
     lapse, coefficient, density = F(5), F(-1), F(5, 4)
@@ -11,7 +11,10 @@ def volume_jet(theta, k_prime):
     k = -2*9*expansion0/lapse
     coefficient_dot = k*coefficient
     coefficient_ddot = (k_prime+k**2)*coefficient
-    theta_dot = lapse*(-2*theta**2/3 + (density-3*pressure)/2)
+    # Use the normal-frame Hamiltonian constraint and the radiation's zero trace.
+    radiation_energy = theta**2/3 - F(1, 2)*shear_norm_squared - density
+    ricci_normal = (density+3*pressure)/2 + radiation_energy
+    theta_dot = -lapse*(theta**2/3 + shear_norm_squared + ricci_normal)
     density_dot = -lapse*theta*(density+pressure)
     pressure_dot = pressure*(2*k-density_dot/density)
 
@@ -31,7 +34,7 @@ def volume_jet(theta, k_prime):
 
 def main():
     # These periodic quadrature samples integrate the first two moments of ε cos(x)
-    # exactly. All time derivatives in this initial-data comparison depend only on θ.
+    # exactly, including the squared norm of a transverse cosine shear.
     amplitude = F(1, 8)
     samples = [amplitude, F(0), -amplitude, F(0)]
     variance = sum(x*x for x in samples)/len(samples)
@@ -45,6 +48,17 @@ def main():
     shift = -F(9, 25)*coefficient*variance
     adjusted = [volume_jet(3+x, common_k_prime+shift)[1] for x in samples]
     assert sum(adjusted)/len(adjusted) == control[1]
+    # Each ratio is the squared shear norm divided by the squared trace perturbation.
+    # Test vanishing initial energy difference and vanishing winding response separately.
+    for shear_ratio in (F(2, 3), coefficient/25):
+        sheared = [volume_jet(3+x, common_k_prime, shear_ratio*x*x) for x in samples]
+        excess = sum(row[1] for row in sheared)/len(samples)-control[1]
+        energy_excess = (F(1, 3)-shear_ratio/2)*variance
+        assert excess == 4*((4*25-18)*variance+50*energy_excess)
+        if shear_ratio == F(2, 3):
+            assert energy_excess == 0 and excess > 0
+        else:
+            assert excess == 0 and energy_excess < 0
     print("Excess winding derivatives per proper volume:", first, second)
     print("Compensating change in multiplier log-rate derivative:", shift)
 

@@ -17,3 +17,5 @@
 **LV3 under review.** The [registered chronometer reach calculation](research/183-chronometer-resolution.md) bounds the separation of the two primary-fit histories using the release's independent statistical contributions. Its scope is the resolution of the BC03 design at its published redshift pivots.
 
 **Further LV1 challenge.** The [conserved-mixture and elasticity derivation](research/184-conserved-mixture.md) asks if relative-current inertia or isotropic rigidity can cure the instability. The candidate bounds apply to freely variable conserved densities or a single isotropic elastic solid. The original fixed-charge constraint restricts the allowed local density perturbation. Scientific review is pending.
+
+**LV2 under review.** On a flat initial slice gravitational shear can reverse the winding response when the radiation preparation is free. The [entropy comparison](research/185-shear-and-radiation-entropy.md) gives a positive response for any nonzero compensated trace at the same thermal radiation entropy as the homogeneous control. The next test needs spatial curvature and a lapse perturbation tied to an incoming dark mode.
