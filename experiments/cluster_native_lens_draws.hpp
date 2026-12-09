@@ -48,6 +48,30 @@ struct Draw {
     }
 };
 
+// Each row preserves one released mass/concentration pair. The calibration
+// center comes from the native model and is kept separate from the mass ratio.
+void mass_tables(Clusters::ClusterVector& lenses) {
+    int panels;
+    if (!(std::cin >> panels) || panels < 2 || panels > 2048)
+        throw std::runtime_error("invalid mass mesh");
+    for (size_t i=0; i<lenses.size(); ++i) {
+        Clusters::Cluster& lens = *lenses[i];
+        for (size_t d=0; 10*d<lens.xray.mass.size(); ++d) {
+            Draw draw(lens, d);
+            std::cout << i << ' ' << d << ' ' << lens.for_integrals.lncalibration;
+            for (int j=0; j<=panels; ++j) {
+                Clusters::NFWmodel model;
+                const double ratio = draw.ratio(30.+9.*j/panels, model);
+                const double chi2 = lens.lensing.chisq(model);
+                if (!(chi2 >= 0 && std::isfinite(chi2)))
+                    throw std::runtime_error("invalid native shear on mass table");
+                std::cout << ' ' << ratio << ' ' << chi2;
+            }
+            std::cout << '\n';
+        }
+    }
+}
+
 void evaluate(Clusters::ClusterVector& lenses) {
     std::vector<std::vector<Draw> > draws(lenses.size());
     std::cout << std::setprecision(17);

@@ -109,3 +109,18 @@ The [archived pilot proposal](../data/cluster-importance-pilot.json) uses all 1,
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python -m experiments.cluster_importance_draws /tmp/temporal-fgas-759723f
 
 The [independent production-coordinate replay](../reviews/2026-12-09-transfer/production-coordinate-replay.md) recovered a full seed bit for bit and checked all bounded Gaussian coordinates against bracketed log-tail roots. Stored endpoint-near physical coordinates agree within 2.22×10⁻¹⁶ in physical units; converting the closest interior coordinate back to a log probability loses about 0.043. Importance weights use the original normal coordinate.
+
+**Native mass-table holdouts at e68cd27.** For each of 12 lenses in each geometry the [independent driver](../experiments/cluster_native_mass_tables.py) constructed shape-preserving interpolants of the original per-pair aperture ratio and shear χ² in uniform log mass. All 49 pinned release inputs matched their SHA-256 values before building the native control. The table below gives the larger absolute error across the per-lens logs and twelve-lens sum. Each entry must be below 0.0001. The direct column changes quadrature order 48 to 96, the mesh column changes 128 to 256 panels, and agreement compares the fine mesh and order-96 native output.
+
+| Geometry | Log offset | Scatter | Direct | Mesh | Agreement |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Vacuum | −0.137 | 0.0003 | 4.36e−12 | 0.00031426 | 0.00002319 |
+| Vacuum | 0.083 | 0.031 | 3.64e−12 | 0.00033930 | 0.00002821 |
+| Vacuum | −0.271 | 0.29 | 0.00067805 | 0.00085178 | 0.00025960 |
+| Vacuum | 0.319 | 0.71 | 0.00194352 | 0.00088190 | 0.00032632 |
+| Induced | −0.137 | 0.0003 | 4.43e−12 | 0.00031923 | 0.00002645 |
+| Induced | 0.083 | 0.031 | 3.34e−12 | 0.00034661 | 0.00002847 |
+| Induced | −0.271 | 0.29 | 0.00060514 | 0.00101704 | 0.00026749 |
+| Induced | 0.319 | 0.71 | 0.00198348 | 0.00091161 | 0.00035064 |
+
+All eight joint controls failed. At both broad scatters even the un-interpolated single-panel quadrature missed its refinement criterion. The lens response has no scoring authority over the shared priors. Reproduce with the native build above and one numerical thread using `python -m experiments.cluster_native_mass_tables /path/to/fgas-cosmo /path/to/native-control`. The process exits with an arithmetic error after printing all eight rows.
