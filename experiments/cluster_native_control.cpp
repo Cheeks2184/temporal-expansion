@@ -170,6 +170,17 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions, bool
 } // namespace
 
 int main(int argc, char** argv) {
+    if (argc == 2 && std::string(argv[1]) == "--projection-endpoints") {
+        // Isolate the release's binary64 projection from geometry and mass conversion.
+        double x;
+        std::cout << std::setprecision(17);
+        while (std::cin >> x) {
+            if (!(x > 0 && std::isfinite(x))) return 2;
+            std::cout << Clusters::NFWmodel::unn_kappa(x) << ' '
+                      << Clusters::NFWmodel::unn_shear(x) << '\n';
+        }
+        return std::cin.eof() ? 0 : 2;
+    }
     bool release_centers = false;
     bool gas_queries = false, lens_queries = false, draw_queries = false, mass_tables = false;
     if (argc < 2) {
