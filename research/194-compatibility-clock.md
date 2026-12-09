@@ -15,7 +15,7 @@ For each momentum write d=|D(p)|. Six tensor polarizations have frequency m. The
     T=m²+d²+Ω²,       ω²±=(T±√(T²−4m²Ω²))/2,
     ω₋=mΩ/ω₊,         ω₀=Ω/√(1+d²/m²).
 
-The stiff eigenvalue lies between m²+d² and m²+d²+Ω² by positivity of the added rank-one pinning term and the trace. Thus (1+Ω²/(m²+d²))⁻¹ᐟ² ≤ ω₋/ω₀ ≤ 1. Every frequency is real and positive at finite momentum. The upper-branch admixture gives a prediction for deviations. Writing y=ω₋²/Ω² and x=d/m, the exact identity is x²=(1−y)(1/y−Ω²/m²). The geometric law would have x²=1/y−1. At finite nonzero Ω/m they disagree between the endpoints.
+The stiff eigenvalue lies between m²+d² and m²+d²+Ω² by positivity of the added rank-one pinning term and the trace. Thus (1+Ω²/(m²+d²))⁻¹ᐟ² ≤ ω₋/ω₀ ≤ 1. Every frequency is real and positive at finite momentum. The upper-branch admixture gives a prediction for deviations. Writing y=ω₋²/Ω² and x=d/m, the exact identity is x²=(1−y)(1/y−Ω²/m²). The geometric law would have x²=1/y−1. At finite nonzero Ω/m they disagree between the endpoints. The largest relative frequency deficit over all momenta is 1−√(1−Ω²/(4m²)). To see this set t=Ω²/m², s₁=1/(1+x²) and u₁=ω₊²/(m²+d²). The characteristic equation becomes u₁²−(1+t s₁)u₁+t s₁²=0. Its interior extremum requires u₁=2s₁, yielding x²=1−t/2. The endpoint ratios are both one. This gives a uniform spectral error bound without fitting an expansion history. [Numerical regression](../experiments/microscopic_volume_clocks.py)
 
 ## Clock, pressure and preparation
 
