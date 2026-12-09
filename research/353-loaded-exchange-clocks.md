@@ -1,0 +1,25 @@
+# Can a finite population carry its own exchange clock?
+
+**LV1/D47.** The [test registered at 04e3867](../ROADMAP.md) keeps the [reversible exchange reaction](352-reversible-exchange-clock.md). That derivation measures an external bath with a trace probe. A material that carries its own clock stores the conserved charge in the probes as well. The discriminant is the normalized mean rate as a function of *total* physical charge density, with arbitrary constant rate and volume calibration. Counting is in proper time in the same local quasistatic and isothermal domain.
+
+## Equilibrium including detector charge
+
+Work in the thermodynamic ideal-mixture limit with fixed positive total charge Q and fixed number D of identical detectors per comoving cell. Q and D denote extensive counts. Carriers can be created in neutral pairs. Let n=Q/V, d=D/V=ηn with η=D/Q>0, z=z(T_c)>0 and x=μ/T_c. At common chemical equilibrium the carriers store charge density 2z sinh x. The two equiprobable-at-neutrality detector levels differ in charge by two and have mean charge tanh x. Their contribution to the grand potential, per specified independent detector, includes −T_c ln(2 cosh x). Any equal charge-independent rest energy and translational free energy are additional. Therefore
+
+    n = 2z sinh x + d tanh x,        R/R(0) = sech x.
+
+The first equation has exactly one real x for every n>0 since its right side at fixed d has positive derivative and spans the real line. Detailed balance still gives the second equation for a tagged counter in the equilibrium bath. Write u=n/(2z) and y=sinh x. Then u=y+ηu y/√(1+y²). Near zero the implicit solution is analytic with y=u−ηu²+O(u³), so
+
+    R/R(0) = 1 − u²/2 + ηu³ + O(u⁴).
+
+A constant normalization fits neutrality and a constant density scale fits the quadratic term. Every curve of the form 1/√(1+c²u²) has zero cubic coefficient. The strictly positive derivative with respect to x gives analytic continuation along the whole positive density axis in this ideal model. Equality even on an interior open interval would imply equality near zero and is impossible for η>0. This comparison describes constant preparation ratios, and does not require a physical isothermal history extending all the way to n=0. Reversing the sign of total charge while keeping a positive detector abundance uses d=η|n|. The odd power on the positive branch is compatible with charge conjugation.
+
+A nonperturbative check is that x is smaller than the carrier-only value asinh u at every n>0, hence R exceeds the trace-probe rate at the same total density. If η>1 then x tends to artanh(1/η) in the formal large-density limit. The detectors can store essentially the entire charge and the normalized mean rate retains a positive limit. That limit is a check of the model equation rather than a reliable dilute extrapolation.
+
+## What a clock population measures
+
+At fixed T and independently measured *carrier* charge density one still recovers the original rate. That quantity changes as detectors exchange charge, so the original relation n=Q/V for a known conserved comoving charge no longer applies to carriers alone. The complete system requires both Q and D. The choice η→0 at fixed n recovers the original curve. An arbitrarily large sample volume can simultaneously contain many trace counters; the obstruction concerns exact shape at a specified finite abundance.
+
+For independent stationary records in a bath large enough to neglect their mutual fluctuations, M detectors observed for duration τ give a long-record fractional counting standard deviation approximately √[F/(M R τ)], where F=(r₊²+r₋²)/(r₊+r₋)². The law follows from the variance and mean of an individual renewal time and assumes many cycles and negligible macroscopic drift. In a small closed cell the detectors also compete for finite carriers. Then their counts can be correlated, and the local equilibrium thermodynamic curve alone cannot establish that precision. Maintaining a physical record, the detectors' rest energy, and a mechanism keeping their spatial distribution homogeneous each carry a cost. The exact heat budget of a loaded detector gas depends on its translational and internal entropy. The failure of the rate curve already occurs when the most favorable constant-temperature preparation is granted.
+
+**Assessment.** This supplies a mathematical qualification to a material-specific clock. A finite abundance of equipotent exchange probes prevents an exact restricted rate as a function of conserved total charge per volume, even with no detector interactions beyond ideal chemical exchange. No empirical cosmology score follows. Equal-input Einstein gravity derives the same modified rate for the same charges, collision coefficients, two-state levels and equilibrium preparation. Neither the dark pressure nor the response to a separate spectator vacuum is determined by this readout. Reopen this particular obstruction with a detector that records the requisite two collision times while storing no mean conserved charge, and check the energy and detailed balance of any proposed recorder.
