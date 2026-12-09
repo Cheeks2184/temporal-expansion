@@ -18,6 +18,7 @@ python3 -m experiments.normalized_clock_boundary
 python3 -m experiments.current_clock
 python3 -m experiments.ztf_lowz_shape
 python3 -m experiments.restricted_redshift_drift
+python3 -m experiments.restricted_radio_drift
 python3 -m experiments.restricted_future_window
 python3 -m experiments.restricted_early_interactions
 python3 -m experiments.determinant_tension
