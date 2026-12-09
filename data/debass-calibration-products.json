@@ -1,0 +1,64 @@
+{
+  "registration": "2095833",
+  "scope": "Names, sizes, configuration, and metadata schema only. Response rows and cosmological chains excluded.",
+  "trees": [
+    {
+      "repository": "DEBASSCollaboration/DEBASS-DR0.5",
+      "commit": "cf0a4f097965f2c88592e5602b20981d1e8498f5",
+      "url": "https://api.github.com/repos/DEBASSCollaboration/DEBASS-DR0.5/git/trees/cf0a4f097965f2c88592e5602b20981d1e8498f5?recursive=1",
+      "tree_sha": "cf0a4f097965f2c88592e5602b20981d1e8498f5",
+      "blobs": 83,
+      "bytes_as_served": 21486,
+      "sha256_as_served": "3788c7bf748396b3c68d1a4751e563812aaf0d82ab5a416d0eecd54dd45c7a40"
+    },
+    {
+      "repository": "des-science/DES-SN5YR",
+      "commit": "c9a4fcafc4cbd19bd750dee47fc76194a45c181f",
+      "url": "https://api.github.com/repos/des-science/DES-SN5YR/git/trees/c9a4fcafc4cbd19bd750dee47fc76194a45c181f?recursive=1",
+      "tree_sha": "c9a4fcafc4cbd19bd750dee47fc76194a45c181f",
+      "blobs": 745,
+      "bytes_as_served": 257693,
+      "sha256_as_served": "33af376fb2c178e3ea2de7971f32ec663226fbeb99141fc368ca6918faa954f6"
+    },
+    {
+      "repository": "bap37/Dovekie",
+      "commit": "15ed670a1e8b7a08734d2827a29364f77813fbda",
+      "url": "https://api.github.com/repos/bap37/Dovekie/git/trees/15ed670a1e8b7a08734d2827a29364f77813fbda?recursive=1",
+      "tree_sha": "15ed670a1e8b7a08734d2827a29364f77813fbda",
+      "blobs": 889,
+      "bytes_as_served": 234902,
+      "sha256_as_served": "5a9addcdb3ebe8a820d381a4d1330a08462a8b495b48831cfdc3c256397e5342"
+    }
+  ],
+  "checked_source_bytes": {
+    "2_LCFIT_MODEL_README.md": {
+      "bytes": 1042,
+      "sha256": "dc78955bf5548f326369962e8b5bd0d859a3f8f6c93968a0f9c0e281d7e7c298"
+    },
+    "4_DISTANCES_COVMAT_DES-Dovekie_Metadata.csv": {
+      "bytes": 900,
+      "sha256": "1d28d4ae37d35ac58c17c1c2bb1b1a428612b6311bae095499c4d4b16dfdeb3d"
+    },
+    "4_DISTANCES_COVMAT_SingleSYS_CovMatrix_README.md": {
+      "bytes": 1942,
+      "sha256": "7ee657e066b0ac0e96654de3d7193777adf747bce5daa260d34e3518cbd2b287"
+    },
+    "7_PIPPIN_FILES_D5yr_analysis.yml": {
+      "bytes": 12478,
+      "sha256": "9d0b533d11afa0e7e24772307fc2dc4d444713c20ca82eb35275c26a5c680754"
+    },
+    "DEBASS.nml": {
+      "bytes": 2205,
+      "sha256": "fdb29c670b9805ada1a0b8c95c378f838cec9aa165c4cc56d6f71d83f5d25f41"
+    },
+    "DEBASS_analysis.yml": {
+      "bytes": 4641,
+      "sha256": "4add2466e94ebcd83f3c426e4d8268de70edafdbb747c7521fdbd9f124cd1ae7"
+    },
+    "README.md": {
+      "bytes": 60,
+      "sha256": "9a5e6bde688ec49363e3947f5b6dfe990f8592c67bdf48c0828f6f81e061099e"
+    }
+  },
+  "rights": "Inventory and checksums only. No survey photometry, training surfaces or fitted distances redistributed. The pinned DEBASS and DES release terms are described in data/debass-anchor-membership.json and data/des-dovekie.json. No data-specific reuse grant is inferred for the auxiliary calibration files."
+}
