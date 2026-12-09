@@ -63,5 +63,67 @@
     "fixed_kappa": 2,
     "gain_common_magnitude": 7.16642326,
     "gain_separate_magnitudes": 0.22476821
+  },
+  "restricted_exponential_comparisons": {
+    "provenance": "Project inferences from the two hash-checked DES inputs above and the DESI DR2 manifest. Zero assumed cross-release covariance.",
+    "calibration_order": [
+      "one common magnitude",
+      "one additional intercept for zHD < 0.1"
+    ],
+    "retrospective_distance_fit": {
+      "registration": "9c2dbe1",
+      "note": "research/174-exponential-distances.md",
+      "experiment": "experiments.exponential_distances",
+      "matter": [
+        0.30077054,
+        0.28875292
+      ],
+      "slope": [
+        1.06091201,
+        0.62354449
+      ],
+      "signed_speed": [
+        0.2294791013773498,
+        0.16239018248876907
+      ],
+      "exponential_minus_restricted": [
+        -0.0843318672,
+        -0.2524548235
+      ]
+    },
+    "endpoint_radiation_screen": {
+      "registration": "6d168b3",
+      "note": "research/176-exponential-radiation.md",
+      "experiment": "experiments.exponential_radiation",
+      "radiation_fractions": [
+        6e-05,
+        9e-05,
+        0.00012
+      ],
+      "scale_factors": [
+        0.0001,
+        1e-09
+      ]
+    },
+    "radiation_compatible_witness": {
+      "registration": "d65fa1c",
+      "note": "research/177-radiation-regular-witness.md",
+      "experiment": "experiments.radiation_distance_witness",
+      "radiation_to_matter": 0.0003,
+      "initial_scale": 1e-09,
+      "initial_velocity": 0,
+      "slope": [
+        0.75,
+        0.5
+      ],
+      "initial_potential_to_present_matter": [
+        2.6185296523831165,
+        2.4859237602532644
+      ],
+      "exponential_minus_restricted": [
+        1.0731132501,
+        -0.165522741
+      ]
+    }
   }
 }
