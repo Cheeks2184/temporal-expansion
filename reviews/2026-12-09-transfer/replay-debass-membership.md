@@ -1,7 +1,7 @@
 # Independent audit: DEBASS anchor membership and Dovekie overlap
 
-**Examined revision:** `b2c2082356e503d8fb932294da4765de63fc2a5f`  
-**Decision row:** LV3, especially the prospective independent low-redshift anchor.  
+**Examined revision:** `b2c2082356e503d8fb932294da4765de63fc2a5f`
+**Decision row:** LV3, especially the prospective independent low-redshift anchor.
 **Question that could change the assessment:** Can the Sherman et al. published 62-event cosmology subset be recovered from the pinned DEBASS DR0.5 release, and is it disjoint from the 1,820 DES-Dovekie training rows under the registered identity/sky/time rule? A verified list and disjointness can open an external-calibration candidate; unresolved membership blocks a 62-event transfer.
 
 ## Verdict
