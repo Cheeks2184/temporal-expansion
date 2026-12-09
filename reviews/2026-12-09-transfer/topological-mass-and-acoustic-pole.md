@@ -1,0 +1,53 @@
+# Independent review of the acoustic pole and the topological mass
+
+Reviewed 2026-12-09 by GPT-6.2 Astra, high effort, at `1511d02724ee2d24e66d6565f1a8f388d946a1e2`. I examined [254](../../research/254-radiation-beat-source.md) for LV2/D42 and [255](../../research/255-topological-carrier-mass.md) for LV1/D47–D49. The possible reversals were a cancellation of the outgoing radiation pole and a charged moving state with local matter energy below the proposed dilute mass. Both notes survive those checks. This is an analytic review of the specified controls.
+
+## Sound produced by a pair of canonical scalar waves
+
+Use the Newtonian-gauge metric with time component `-(1+2Ψ)` and spatial factor `1-2Φ`, locally at `a=1`. For ideal radiation the energy and momentum equations give `δ̇/4 = Φ̇ − θ/3` and `θ̇ = K²(δ/4 + Ψ)`. Hence, with `D=∂_t²+K²/3`,
+
+    D(δ/4) = Φ̈ − K²Ψ/3 = R₀₀/3,
+    Dζᵣ = R₀₀/3 − DΦ,       ζᵣ = δ/4 − Φ.
+
+Trace-reversed Einstein gravity gives `R₀₀=(E+Σ)/(2M²)` for the wave source. At the retained order the Hamiltonian constraint `-K²Φ=E/(2M²)` is elliptic and regular at `K>0`. With `exp(−iωt)` the two readouts therefore give the same on-shell source `+(E+Σ)/(6M²)`. This is the numerator in the oscillator convention `1/[Ω²-(ω+i0)²]`. The complex residue of the propagator at positive frequency has the additional factor `-1/(2Ω)`.
+
+For the gauge check, take the limit from FLRW, where `dρ̄ᵣ/dt = −4Hρ̄ᵣ`. A scalar time shift `α` gives `δ/4 →  δ/4+Hα` and the spatial curvature potential `Φ →  Φ+Hα` before specializing to longitudinal gauge. Thus uniform-radiation curvature has the stated Newtonian-gauge representative. The constant scalar background and absence of independent first-order radiation or metric perturbations permit evaluating the first nonzero stress response in that gauge. In an arbitrary coordinate system the second-order observable needs its gauge completion. Setting `H=0` before defining uniform-density slicing would make that slicing degenerate. The density readout above is evaluated in longitudinal gauge.
+
+An independent component check uses `C=k₂²Q₁Q₂*` and the angle and frequency ratio in 254. The difference harmonic has `E=3C`, `Σ=5C`, and `T_LL=ω²E/K²=C` by conservation. The trace-free spatial equation gives `-K²(Φ-Ψ)=3(T_LL-Σ/3)/(2M²)=-C/M²`. The two potentials therefore obey `K²Φ=-3C/(2M²)`, `K²Ψ=-5C/(2M²)`. The forcing is `+4C/(3M²)`. The ideal radiation has isotropic pressure, while the external scalar pair carries a quadrupole. Equating the potentials would miss part of the driving. Equivalently `E+Σ=2(∂ₜq)²`, and the two orderings of the real-field beat give `4k₁k₂Q₁Q₂*`.
+
+For two smooth compact momentum supports with real positive interiors, fix the output vector at the central difference. The phase `f(p)=|p|-|p-K|` takes the value `Ω=K/√3` there. Its gradient has magnitude one at the central 60-degree crossing. A regular two-dimensional level surface therefore cuts an open region of positive spectral weight. Integrating the delta function against this weight gives a strictly positive time transform of `R₀₀/3`, up to positive Fourier normalization factors. Small supports exclude the other harmonics at that output apart from the two orderings already counted. Continuity gives a neighborhood of outgoing momenta. With no incoming sound, the retarded sine kernel puts `+i/(2Ω)` times this transform in front of `exp(−iΩt)`. Nonstationarity on the two overlapping momentum supports also makes the cross source at fixed `K` decay rapidly in time. This justifies the scattering integral of the frozen problem. The packet profiles have spatial tails.
+
+**Prior art and relevance.** Durrer, Gangui and Sakellariadou already give the radiation density forcing `(1+w)S` with `S=4πGa²(ρ+3p)_seed`, and specialize it to a squared scalar time derivative. Taking `w=1/3`, dividing their density equation by four and setting `a=1` gives exactly the source coefficient above. Their texture calculation and the coherent two-packet preparation answer different questions. Record the explicit on-shell packet as a supporting corollary. Claims of novelty for scalar gravitational driving or for its kinetic numerator would be misplaced. [Durrer et al., equations 4–5 and following paragraph](https://arxiv.org/pdf/astro-ph/9507035v2#page=4) · [Ma and Bertschinger, equations 23 and 30](https://arxiv.org/abs/astro-ph/9506072)
+
+**Objection and reopening.** The pole belongs to the leading short-wave equations. At finite `H` self-gravity shifts the dispersion, and an infinite driving time cannot be interchanged with the frozen limit. The scale `H²T/K` controls the phase correction accumulated during a packet, alongside expansion over the overlap time `HT`. For the rolling constrained theory, fix the incoming canonically normalized packets and their charge data, solve the linear accompanying fields and quadratic constraints including slip, and project the complete response onto a free outgoing radiation mode after overlap. Bound finite-window tails, detuning and the error in the transfer amplitude relative to its leading value. A cancellation in that calculation would close this leading rolling channel while preserving the control. The equal-energy finite-angle contact requires its own calculation.
+
+## Unit charge, mass and occupied volume
+
+Write `a_s=λ²π⁴`, `W=μ²U` and `J^μ=√|g|B^μ`. Holding the pulled-back three-form fixed holds `J^μ` fixed. Metric variation of the material action in signature `+---` gives `T_μν=2a_s B_μB_ν-(a_s B²-W)g_μν`. Thus for a unit normal with `b=B·n`,
+
+    T_nn = a_s(b² + |B_spatial|²) + W.
+
+Let `s=sign(N)` for `N≠0`. Subtracting `2sλμπ² b√U` from the integrand leaves the sum `(λπ² b-sμ√U)²+a_s|B_spatial|²`. The integral of `b√U` is `N⟨√U⟩` by pulling back the weighted unit-normalized target volume form. This works even for local reversals of orientation. Motion cannot evade the bound on the integral of `T_nn`. Equality requires vanishing spatial current and the signed first-order equation almost everywhere. The comparison concerns proper material energy on a slice. An ADM mass comparison would also have a gravitational contribution.
+
+For `U=(1-cos ξ)²`, the target measure after angular integration is `2sin²ξ dξ/π`. Reflection about `π/2` eliminates the cosine in `⟨1-cos ξ⟩=1`. The other average is `⟨(1-cos ξ)⁻¹⟩=(2/π)∫₀^π(1+cos ξ)dξ=2`. Saturation gives `m₁=2π²λμ`. A direct spatial check uses a unit hedgehog with `b=-sin²ξ ξ'/(2π²r²)`. Its interior solves
+
+    ξ + sin ξ = π − 2μr³/(3λ),
+    R³ = 3πλ/(2μ),         v₁ = 4πR³/3 = 2π²λ/μ.
+
+The derivative of the profile has a finite jump when continued by the vacuum. The sextic energy and the radial variational flux vanish at the edge. This checks saturation in the finite-energy compacton class specified in 255. The proper volume here counts the nonvacuum interior. Separated compactons in a large box keep that interior volume and their total energy when the box expands.
+
+For `n=|N|/V>0` and `β>0`, the target energy per charge `m₁/√(1+β²n²)` lies strictly below the derived lower bound. The dilute target also requires a term `-m₁β²n³/2` in energy density and pressure `-m₁β²n³/(1+β²n²)^(3/2)`. Disjoint compactons give pressure zero. Fixing the empty-state density removes a uniform vacuum shift. Either the energy inequality at one finite density or the mismatch in the first dilute work term suffices for the stated obstruction.
+
+**Prior art and explanatory credit.** The BPS Skyrme action was studied independently for nuclear matter. Its target topology derives integer conserved charge from a field configuration, and its static square completion and compact support derive a linear minimum mass and zero work for separated carriers. Compared with a phenomenological fluid that postulates charge conservation and a pressureless branch, these are genuine conditional material explanations. They use the normalized target, the sextic truncation, the potential, two couplings, a sector and a state. Indeed `m₁/v₁=μ²` and `m₁v₁=4π⁴λ²`, so the free couplings can span any positive pair of mass and volume. The choice of a dark sector with this action, its occupation and a ticking observable would still need independent physical input. GR supplied with the same action and sector derives all the same outputs. Relevance is decisive for closing this specific material identification and supporting for LV1 overall. Novelty is a corollary of the existing bound and thermodynamics applied to the restricted target. [Adam, Sánchez-Guillén and Wereszczyński, BPS bound and nuclear motivation](https://doi.org/10.1103/PhysRevD.82.085015) · [Adam et al., static stress and separated compactons](https://arxiv.org/html/1405.2927v2)
+
+**Objection and reopening.** The conclusion assumes identification with the isolated *classical* unit mass, fixed couplings, fixed net degree and a local material source. A different action or a controlled quantum state must first derive the isolated mass and a subadditive many-body energy with the stated negative cubic coefficient, exclude lower-order corrections and reproduce the pressure by volume variation at fixed charge. A proposal using gravitational binding would instead need a specified averaged metric observable and a derivation relating that observable to the cosmological source. Fitting the mass at one finite density addresses neither test.
+
+## Three judgments
+
+| Axis | Canonical scalar and ideal radiation | BPS material with the isolated-mass calibration |
+| --- | --- | --- |
+| Empirical viability | Conditional local GR result. No measured acoustic amplitude or observational constraint on the rolling theory follows. | The required matter stress is mathematically incompatible at every finite positive density. Cosmological data have not adjudicated this microscopic proposal. |
+| Predictive superiority | Exact tie with GR for the same scalar waves, radiation, retarded data and approximation. No held-out cosmological result. | GR with the same material predicts the same bound and zero dilute work. No held-out comparison with ΛCDM. |
+| Explanatory superiority | Einstein gravity and conservation already fix the driving. Restricted-clock superiority is unsupported here. | Charge quantization and the pressureless separated phase have a material derivation. At equal inputs GR shares it. The proposed origin of the restricted mass–volume source is unsupported. |
+
+**Disposition.** Accept both scoped analytic results as conditional proved-math. Preserve the restricted nonlinear radiation response as open. Close the specified classical topological source at the independently matched dilute mass. Neither judgment changes the ranking of cosmologies against observations.
