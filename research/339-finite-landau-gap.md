@@ -10,7 +10,7 @@ With covariant momenta Π=−i∂−A, translating by L in x or y shifts A by d(
 
     H = Πₓ²+Πᵧ² + α(Πᵤ²+Πᵥ²−B) − μ²,     α>0 .
 
-At frozen x,y the internal ground energy is set to zero; the gap in the Hessian is Δ=2αB, in inverse length squared. The subtraction defines the measured bare coefficient μ at constant twists. It does not supply a gravitational vacuum subtraction. Varying the positive internal stiffness α leaves the ground eigenvectors and their Berry curvature fixed.
+At frozen x,y the internal ground energy is set to zero. The gap in the Hessian is Δ=2αB, in inverse length squared. The subtraction defines the measured bare coefficient μ at constant twists. It does not supply a gravitational vacuum subtraction. Varying the positive internal stiffness α leaves the ground eigenvectors and their Berry curvature fixed.
 
 ## Exact lowest eigenvalue on the compact product
 
@@ -25,6 +25,6 @@ Consequently the lowest eigenvalue and its unique zero as a function of positive
     E_min = √[(αB)²+4αB b] − αB − μ²,
     b_c = (μ²/2)(1+μ²/Δ),       L_c²=4π/[μ²(1+μ²/Δ)] .
 
-A positive quartic does not affect this linear onset. For b<b_c the zero-order-parameter state has a negative quadratic direction. The large-gap result of note 338 is recovered as Δ/μ²→∞. At fixed b the expansion above −μ² is 2b−4b²/Δ+O(b³/Δ²); the first correction lowers the projected eigenvalue as required by the variational principle. The relative change in the critical field from its projected value is exactly μ²/Δ. Thus an accuracy target δ in this field requires Δ≥μ²/δ for this microscopic realization. Three identical independent copies with paired spatial twists give the same simultaneous threshold, if all longitudinal zero modes are allowed.
+A positive quartic does not affect this linear onset. For b<b_c the zero-order-parameter state has a negative quadratic direction. The large-gap result of note 338 is recovered as Δ/μ²→∞. At fixed b the expansion above −μ² is 2b−4b²/Δ+O(b³/Δ²). The first correction lowers the projected eigenvalue as required by the variational principle. The relative change in the critical field from its projected value is exactly μ²/Δ. Thus an accuracy target δ in this field requires Δ≥μ²/δ for this microscopic realization. Three identical independent copies with paired spatial twists give the same simultaneous threshold, if all longitudinal zero modes are allowed.
 
 **Scope and comparison.** This provides a finite-gap prediction against the projected probe for identical bare μ and twist winding. An independently measured gap would make the change in onset testable in this material. Neither the compact topology nor the Chern number fixes Δ. The result assumes the product kinetic operator, chosen constant gap offset and external phase texture, unit filling, both torus metrics and the specific Hilbert bundle. Interactions, backreaction on the phases, relativistic time dynamics and other internal multiplets remain open. The ordinary gauged quantum system supplied to Einstein gravity gives the same spectrum. No cosmological observation, independent vacuum cancellation or full rolling stress follows. The [independent review](../reviews/2026-12-09-transfer/face-spectrum-vacuum-and-publication.md) confirms the spectrum and the volume correction (1+μ²/Δ)⁻³ᐟ² relative to the projected critical volume.

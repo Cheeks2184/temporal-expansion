@@ -6,7 +6,7 @@ For block a write qₐ for its vector of quaternions, Rₐ=|qₐ|, and d=1−ΣR
 
     ρ_grad = (f²/2) Σₖ ( |Dₖq|²/d + |q†Dₖq|²/d² ).
 
-Here k runs over an orthonormal spatial frame and Dq=dq−iAₐq on each block. The coordinate q and μ are dimensionless. The constant f has mass dimension one and fixes the kinetic normalization; a local supergravity embedding also fixes its relation to the Planck scale in a chosen convention. The ball metric follows by lifting (q,1)/√d to the unit negative hyperboloid and projecting its derivative orthogonal to the entire negative quaternionic line. The moment maps follow by projecting each compact generator onto that line. [Boyer et al., sections 1 and 8.2](https://arxiv.org/abs/math/0311145v1)
+Here k runs over an orthonormal spatial frame and Dq=dq−iAₐq on each block. The coordinate q and μ are dimensionless. The constant f has mass dimension one and fixes the kinetic normalization. A local supergravity embedding also fixes its relation to the Planck scale in a chosen convention. The ball metric follows by lifting (q,1)/√d to the unit negative hyperboloid and projecting its derivative orthogonal to the entire negative quaternionic line. The moment maps follow by projecting each compact generator onto that line. [Boyer et al., sections 1 and 8.2](https://arxiv.org/abs/math/0311145v1)
 
 ## A lower bound independent of the gauge connection
 
