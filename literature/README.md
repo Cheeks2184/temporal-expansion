@@ -342,3 +342,5 @@ The [second-measure test](../research/250-two-measure-pressure.md) uses [Guendel
 The [four-plane shear design](../research/249-four-plane-shear.md) uses the [Bernstein–Jain cross-correlation geometry](https://arxiv.org/abs/astro-ph/0309332) and the existing archived primary-fit parameters. The inputs are ideal redshifts. No survey shear vector or covariance was downloaded.
 
 The [R-symmetric threshold test](../research/251-r-symmetric-threshold.md) uses [Sun](https://arxiv.org/abs/1109.6421v3) for the zero-superpotential vacuum condition, [Shih](https://arxiv.org/abs/hep-th/0703196v3) for the O'Raifeartaigh sector and one-loop supertrace, and the two-derivative supergravity potential of [Covi et al.](https://arxiv.org/abs/0804.1073v3). The mass expansion is local and uses no observed supersymmetry-breaking scale.
+
+The [short-wave radiation response](../research/252-forced-radiation-wave.md) specializes the linear Einstein and fluid equations in [Ma and Bertschinger](https://arxiv.org/abs/astro-ph/9506072) to ideal radiation with no shear stress or free incoming sound wave. Its numerical scale is an analytic evaluation at note 171's design frequency.
