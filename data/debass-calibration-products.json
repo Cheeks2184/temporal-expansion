@@ -60,5 +60,62 @@
       "sha256": "9a5e6bde688ec49363e3947f5b6dfe990f8592c67bdf48c0828f6f81e061099e"
     }
   },
-  "rights": "Inventory and checksums only. No survey photometry, training surfaces or fitted distances redistributed. The pinned DEBASS and DES release terms are described in data/debass-anchor-membership.json and data/des-dovekie.json. No data-specific reuse grant is inferred for the auxiliary calibration files."
+  "rights": "Inventory and checksums only. No survey photometry, training surfaces or fitted distances redistributed. The pinned DEBASS and DES release terms are described in data/debass-anchor-membership.json and data/des-dovekie.json. No data-specific reuse grant is inferred for the auxiliary calibration files.",
+  "des_surface_metadata": [
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV0UNC/SALT3.INFO",
+      "bytes": 3387,
+      "git_blob_sha1": "1c04d10a7a7ca5e733e83e17803f94382bfadac0"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV1UNC/SALT3.INFO",
+      "bytes": 3391,
+      "git_blob_sha1": "3048da91aba3ead484d94f3e863f67748dabf24c"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV2UNC/SALT3.INFO",
+      "bytes": 3389,
+      "git_blob_sha1": "5612f8233aa0c5294e5703dc9da6566d06a94cbc"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV3UNC/SALT3.INFO",
+      "bytes": 3396,
+      "git_blob_sha1": "cee07c6a8fe0a10e69e82a91bbd11d82edc76408"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV4UNC/SALT3.INFO",
+      "bytes": 3402,
+      "git_blob_sha1": "d53a57d89326407a87328ba6acf367cf9e87c466"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV5UNC/SALT3.INFO",
+      "bytes": 3391,
+      "git_blob_sha1": "ee69b563c033b0d3f56642f1a1d7dc03af9a4f51"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV6UNC/SALT3.INFO",
+      "bytes": 3387,
+      "git_blob_sha1": "56240ab49813e448f4858a64d4bdb47ab01ba9a2"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV7UNC/SALT3.INFO",
+      "bytes": 3398,
+      "git_blob_sha1": "c71908e5d67206bf460f856ab4f6130f3dc0d663"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV8UNC/SALT3.INFO",
+      "bytes": 3392,
+      "git_blob_sha1": "6d606ec9d22859711409404864451b53576a7fee"
+    },
+    {
+      "path": "2_LCFIT_MODEL/SALT3.DOVEKIE-SYS/SALT3.DOV9UNC/SALT3.INFO",
+      "bytes": 3400,
+      "git_blob_sha1": "5dd8acfe5cd83911b7939710d9a2a81c11e7dfcd"
+    },
+    {
+      "path": "7_PIPPIN_FILES/base_files/lcfit/fitopts.yml",
+      "bytes": 1209,
+      "git_blob_sha1": "e77a9d5f4897ae438e434a580fb5532c28eff1f3"
+    }
+  ]
 }
