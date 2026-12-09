@@ -18,7 +18,7 @@ def response(mode, count=1024):
     trace = [3*hubble + (r-mean_density)/(2*hubble) for r in rho]
     denom = mean(v*n*n for v, n in zip(s, lapse))
     rate = -2*mean(v*n*t for v, n, t in zip(s, lapse, trace))/denom
-    direct, by_parts, total = [], [], []
+    direct, by_parts, total, momentum_xx = [], [], [], []
     for x, v, n, r, t in zip(phase, s, lapse, rho, trace):
         ds = -.12*q*sin(x)
         dds = -.12*q*q*cos(x)
@@ -29,12 +29,16 @@ def response(mode, count=1024):
         pressure = multiplier*v/n
         normal_ricci = (r+3*pressure)/2 + 3
         eigen_x = t-2*hubble
+        momentum_xx.append(t-eigen_x)
         assert isclose(3*hubble**2+2*hubble*(eigen_x-hubble), r+3)
         trace_dot = laplacian - n*(eigen_x**2+2*hubble**2+normal_ricci)
         n_dot = v*v*(n*rate+t)
         measure_rate = n*n*rate+2*n*t
         total.append(v*(measure_rate**2+(2*n*rate+2*t)*n_dot+2*n*trace_dot))
 
+    # The only x derivative in the momentum constraint acts on this entry.
+    # The xy and xz entries vanish identically for the diagonal data.
+    assert all(isclose(value, 2*hubble, rel_tol=1e-13) for value in momentum_xx)
     assert isclose(mean(direct), mean(by_parts), rel_tol=1e-12)
     return mean(total), mean(by_parts), denom, rate
 
