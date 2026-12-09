@@ -1,0 +1,508 @@
+{
+  "prediction_revision": "cc7065779001fa17880c390519cce5d8cf1ae25f",
+  "status": "proposed_pre_score_for_independent_review",
+  "index_definition": "Zero-based in original Pantheon+ data order, excluding the header. Apply to both covariance axes.",
+  "rule": {
+    "target_zHD": "strictly greater than 0.01",
+    "core_matching": "great-circle separation <= 3 arcsec and fit peak difference <= 10 days and absolute heliocentric redshift difference <= 0.005",
+    "redshift_exception": "DES 1304442. The DES3YR header gives the same sky position as the DES FITS, as well as the SN and host redshifts adopted separately by the two catalogs.",
+    "review_candidates": "all catalog name/IAUC links plus separation <= 60 arcsec and peak difference <= 120 days across every input survey",
+    "ambiguous_exclusion": "exclude unreconciled name/IAUC links or a reviewed pair with peak difference <= 30 days and either separation <= 10 arcsec or absolute heliocentric redshift difference <= 0.005",
+    "event_propagation": "expand overlap, potential overlap and Cepheid host exclusion to every target row in the same physical identity component. Use native covariance marginal, retaining every surviving repeat row."
+  },
+  "source_files": {
+    "Pantheon+SH0ES.dat": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES.dat",
+      "bytes": 579283,
+      "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+      "git_blob": "cce857db0c15e9ce7a0e0ce77452b6ff62af969a"
+    },
+    "Pantheon+SH0ES_STAT+SYS.cov": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/Pantheon%2BSH0ES_STAT%2BSYS.cov",
+      "bytes": 33284960,
+      "sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+      "git_blob": "d1a1498154e7ba826df14bdbef35ebcb7f5efba1"
+    },
+    "pantheon-distances-readme.txt": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/4_DISTANCES_AND_COVAR/README",
+      "bytes": 4056,
+      "sha256": "e2b0d262757f01c1794a938c78d32600a21e289b2a0320e5c660c4c6fc9aa87e",
+      "git_blob": "8d2d0b9af0633573b4d1c190e44adcd135bbec85"
+    },
+    "all_redshifts_PVs.csv": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/1_DATA/all_redshifts_PVs.csv",
+      "bytes": 279184,
+      "sha256": "06641b9d3a54fc8ad1ce5a58dd11c6dce84af37e2f312326d2be0ca881a37d8a",
+      "git_blob": "3a88178ebd9e26d3a2b61d735245b58e34332ca0"
+    },
+    "hoyt-original.dat": {
+      "url": "https://raw.githubusercontent.com/tjhoyt/panplus_CorrectedLowZ/59ccc4bbee7764094840477f5fee7b00d44ed645/Pantheon%2BSH0ES.dat",
+      "bytes": 579283,
+      "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+      "git_blob": "cce857db0c15e9ce7a0e0ce77452b6ff62af969a"
+    },
+    "Pantheon+SH0ES_HoytFixLowZbiasCorr.dat": {
+      "url": "https://raw.githubusercontent.com/tjhoyt/panplus_CorrectedLowZ/59ccc4bbee7764094840477f5fee7b00d44ed645/Pantheon%2BSH0ES_HoytFixLowZbiasCorr.dat",
+      "bytes": 590500,
+      "sha256": "9df8095e11d33541b95aebce2dfce9ddd95da970b7ed8bc403835cfce517128b",
+      "git_blob": "178015dbe26b9346894a0fab835e0295fb99ecb9"
+    },
+    "hoyt-readme.md": {
+      "url": "https://raw.githubusercontent.com/tjhoyt/panplus_CorrectedLowZ/59ccc4bbee7764094840477f5fee7b00d44ed645/README.md",
+      "bytes": 7797,
+      "sha256": "fd4f1a55af37cc69fd2c41cf8aa9101f0545044e18a476042a445794c0b20273",
+      "git_blob": "5240d56b11092673b078749d81f67c2971efd625"
+    },
+    "hoyt-verify-covariance.py": {
+      "url": "https://raw.githubusercontent.com/tjhoyt/panplus_CorrectedLowZ/59ccc4bbee7764094840477f5fee7b00d44ed645/verify_covariance_unchanged.py",
+      "bytes": 3192,
+      "sha256": "bff876d87b85fcfc06c5eff32cd34f9ded58efca8a7939758c2d9bd68a36ae79",
+      "git_blob": "e539c3f678cf25c162105b69f717cf1475b0915c"
+    },
+    "DES-Dovekie_Metadata.csv": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/DES-Dovekie_Metadata.csv",
+      "bytes": 1269831,
+      "sha256": "45ad71f8470eaecfe2b386699ef66b26b0717c50f445d5f32941988d32c75388",
+      "git_blob": "807d484e2f5060e5ce6c00cfe169c5d25a4a575f"
+    },
+    "des-distances-readme.md": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/README.md",
+      "bytes": 1680,
+      "sha256": "7afa1b4c11f465d90eeb0352eb4ca0721f2baa856f545e16ac24af9aa067cf7e",
+      "git_blob": "d5900bc1a4a2ce345012c878c929204cef5b5c52"
+    },
+    "DES_classification.csv": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/3_CLASSIFICATION/DES_classification.csv",
+      "bytes": 266032,
+      "sha256": "aa24ea897f7e76d4046d4c54037d793150acf7d6603fded860fa5b7d298e61c5",
+      "git_blob": "9620011c7dab410964e3bba0aed97281ae0759f0"
+    },
+    "DES-Dovekie_HD.csv": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/4_DISTANCES_COVMAT/DES-Dovekie_HD.csv",
+      "bytes": 148002,
+      "sha256": "2f57019d783eaa976df80a41b0054171a2d994ee9808d715ce850c2df5720aaf",
+      "git_blob": "f80ec4e2795edcbf3442f460c539bea56226027a"
+    },
+    "des-data-readme.md": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/0_DATA/README.md",
+      "bytes": 4618,
+      "sha256": "60a21d8e6805c38b63546601d1c9161ad956d175eccb3fe48b6149f5583e1753",
+      "git_blob": "fc2881ad945e01e29224cfdbc900503b4c30e830"
+    },
+    "DES-SN5YR_DES_HEAD.FITS.gz": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/0_DATA/DES-SN5YR_DES/DES-SN5YR_DES_HEAD.FITS.gz",
+      "bytes": 3249096,
+      "sha256": "4396d427c1a1f064be4f9cb81669d0179bbbbaacca0b009391ab2e0aaccdbfb5",
+      "git_blob": "4ee66262f80e43f0586a18f62be2676d00c3f864"
+    },
+    "DES-SN5YR_Foundation_HEAD.FITS.gz": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/0_DATA/DES-SN5YR_Foundation/DES-SN5YR_Foundation_HEAD.FITS.gz",
+      "bytes": 19307,
+      "sha256": "ea94aec20cc181d8972a5974d8fd01eeb81a00ebaf4ac1e5dd6dc12569799ff1",
+      "git_blob": "57eedbc4779d0fa5abd851efdd5b828cb1ec25d9"
+    },
+    "DES-SN5YR_LOWZ_HEAD.FITS.gz": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/0_DATA/DES-SN5YR_LOWZ/DES-SN5YR_LOWZ_HEAD.FITS.gz",
+      "bytes": 36819,
+      "sha256": "ffac027fdab606fe5a0a34cd42abd22d749e70edf62b9e22f777315900aa3e4f",
+      "git_blob": "4b7a02a7783cbcba9ffd5bb64e32322f8be964fe"
+    },
+    "DES-SN5YR-v1.2-HD.csv": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/95cf14c8e057ef3c2d6bf72ae22cf0d5ee796e1c/4_DISTANCES_COVMAT/DES-SN5YR_HD.csv",
+      "bytes": 91860,
+      "sha256": "95ab1e9f5460a056de37d2b4e28df73ce0c7fd471baba9fb37f1667f41b7901c",
+      "git_blob": "15ea34bd50958cb628e38072076d43d2545f46f5"
+    },
+    "hoyt-corrections.dat": {
+      "url": "https://raw.githubusercontent.com/tjhoyt/panplus_CorrectedLowZ/59ccc4bbee7764094840477f5fee7b00d44ed645/Pantheon%2BSH0ES_HoytLowZbiasCorr_corrections.dat",
+      "bytes": 10286,
+      "sha256": "fc5d2d76b8e04ef84bf73fe23beabbe2b690e6be5683e13f38225ac03ed02e40",
+      "git_blob": "c861aa704b38d33eea1a38b34dd7be8d360e3336"
+    },
+    "pantheon-release-likelihood.py": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/5_COSMOLOGY/cosmosis_likelihoods/Pantheon%2B_only_cosmosis_likelihood.py",
+      "bytes": 4000,
+      "sha256": "7bc222fedc11a3d496ef4c5c18b2e111842dcef4d2bb65d22e9597eb9be191a4",
+      "git_blob": "07d4ae5f24ae97b3416e12b17c666904b117156f"
+    },
+    "pantheon-readme.md": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/README.md",
+      "bytes": 148,
+      "sha256": "aebbe5d60292a548f008173b122073622f1f1c113af65ee988d29c53f51aa677",
+      "git_blob": "d3f1562c1d2575c3c412af026940117b65091d1a"
+    },
+    "shoes-readme.md": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/SH0ES_Data/README.md",
+      "bytes": 2671,
+      "sha256": "cb83b871c7f8b68a6c1a949399e6dd1ce3d31ad9268028579d384cd264281054",
+      "git_blob": "5d0aee97b198686aa170c4a91e06ed232aa18744"
+    },
+    "shoes-host-data.dat": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/SH0ES_Data/host_data_wJWST.dat",
+      "bytes": 26366,
+      "sha256": "aa951130c08cbafa9de7551ce13ca2577a5cd645930946823a57779b61ff0304",
+      "git_blob": "8c6c5c11a1efee17f8c5815ce0fd34228d01c6e9"
+    },
+    "shoes-table2-readme.txt": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/SH0ES_Data/table2.README",
+      "bytes": 815,
+      "sha256": "3747acd166dcb77eab2e6145a17116bc04f1d7283e972ec2db0ff823bcfcb8bf",
+      "git_blob": "a52d978732ac2ca34f9b3b937c75bb8de3996d8f"
+    },
+    "des-release-readme.md": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/c9a4fcafc4cbd19bd750dee47fc76194a45c181f/README.md",
+      "bytes": 4289,
+      "sha256": "bfa32d98836226a028f0591949d848e534c0eb0575549d7a9e3e6e226d8727b0",
+      "git_blob": "5bcd518c20f2f45960127f08c23c6aa366677092"
+    },
+    "des_real_01261579.dat": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/1_DATA/photometry/DES3YR_DES_COMBINED_TEXT/des_real_01261579.dat",
+      "bytes": 8103,
+      "sha256": "8eb4021bc12be79194c60bc837d7eefb55a828e356ba94b92ffb78af7f6e8d7f",
+      "git_blob": "8d602782bdc377dff13b54f1a5bd9424e3c2fbc0"
+    },
+    "PS1_PSc560121.txt": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/1_DATA/photometry/Pantheon_PS1MD/PS1_PSc560121.txt",
+      "bytes": 3101,
+      "sha256": "7bca5bf53d8d15c42b1ef79fb9b187c90bf4844d3d1a27bf677edab61e3697f0",
+      "git_blob": "91f96da9e922ac5b4b3204d9b12f68dffc5a4221"
+    },
+    "PS1_PSc580104.txt": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/1_DATA/photometry/Pantheon_PS1MD/PS1_PSc580104.txt",
+      "bytes": 2616,
+      "sha256": "1017366eba1ff9dd763b88c03f40faed0bf901f91688cf359e6427f0be527bc8",
+      "git_blob": "79ae0db596bb29ab5ff25dbef22b60572ca16a86"
+    },
+    "PS1_PSc580275.txt": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/1_DATA/photometry/Pantheon_PS1MD/PS1_PSc580275.txt",
+      "bytes": 2068,
+      "sha256": "bca9f9157ed5ef55fcef397c10b3d289ceee61691e02a8abd657509c63c499be",
+      "git_blob": "efed8845ffe44233474042b90153d7e6c7e34eeb"
+    },
+    "PS1_PSc580276.txt": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/1_DATA/photometry/Pantheon_PS1MD/PS1_PSc580276.txt",
+      "bytes": 2038,
+      "sha256": "3151aecf69de94326389f6355dcf7ade860112a72d09ab6a9431d545aeb18682",
+      "git_blob": "651d1f722c26227fa914a603edfb13a1c7f4720c"
+    },
+    "DES-SN5YR-v1.3-HD.csv": {
+      "url": "https://raw.githubusercontent.com/des-science/DES-SN5YR/e3493cb3b9505fc1f3f392d887364b50dae21439/4_DISTANCES_COVMAT/DES-SN5YR_HD.csv",
+      "bytes": 91860,
+      "sha256": "95ab1e9f5460a056de37d2b4e28df73ce0c7fd471baba9fb37f1667f41b7901c",
+      "git_blob": "15ea34bd50958cb628e38072076d43d2545f46f5"
+    },
+    "des_real_01304442.dat": {
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/82af1443540fa9e046c317545c9b93cbbad573f8/Pantheon%2B_Data/1_DATA/photometry/DES3YR_DES_COMBINED_TEXT/des_real_01304442.dat",
+      "bytes": 4724,
+      "sha256": "d62c328bc12f5ba7fee5c84ee5989c2232cc2374c68662a9b6fff32ee2853411",
+      "git_blob": "4953a3587820e3c52c90c76136d63bf6b3dc9fa4"
+    }
+  },
+  "target_row_key_sha256": "8bff9174f1303828cadeadfb27520ba73d6a2406a1c703c7c7dc02f37820f657",
+  "hoyt_row_key_sha256": "bd28ffef9f43f6682bcf86a2c05582d54c528bfc576cfd414cdb0bfadbfbd6bd",
+  "retained_row_key_sha256": "7a5a4267573ce379fe695ac826f12fab995a2ac508c610b37fd5e65b9bf27731",
+  "retained_row_indices_sha256": "8cf09c1240331b227a875b1d6cf5c69d22e89396feea5b758f79580d8efd6d69",
+  "training_row_key_sha256": "f724404341bd1a5ee582ca411b18339e6933a81682004a125addd4500ab4b50e",
+  "sha256_canonical_row_format": "UTF-8 CID TAB IDSURVEY LF per key in original release order. Index checksum uses one zero-based decimal index followed by LF per line.",
+  "summary": {
+    "target_rows": 1701,
+    "target_distinct_cids": 1543,
+    "target_physical_components": 1533,
+    "target_repeat_multiplicities": {
+      "1": 1396,
+      "2": 108,
+      "3": 27,
+      "4": 2
+    },
+    "target_internal_alias_groups": {
+      "15": [
+        "2005df",
+        "2005df_ANU"
+      ],
+      "31": [
+        "2016coj",
+        "SN2016coj"
+      ],
+      "145": [
+        "2017cfd",
+        "AT2017cfd"
+      ],
+      "253": [
+        "2016ffh",
+        "ATLAS16cpu"
+      ],
+      "274": [
+        "2016hpw",
+        "ATLAS16dqf"
+      ],
+      "387": [
+        "2012bh",
+        "370356"
+      ],
+      "552": [
+        "2016fbk",
+        "AT2016fbk"
+      ],
+      "714": [
+        "2005ir",
+        "7876"
+      ],
+      "721": [
+        "17186",
+        "2007hx"
+      ],
+      "1262": [
+        "1261579",
+        "580104"
+      ]
+    },
+    "hoyt_renamed_rows": [
+      [
+        4,
+        "1994DRichmond",
+        "1994D",
+        "50"
+      ],
+      [
+        16,
+        "2005df_ANU",
+        "2005df",
+        "50"
+      ],
+      [
+        123,
+        "2008fv_comb",
+        "2008fv",
+        "50"
+      ]
+    ],
+    "hoyt_distinct_row_keys": 1700,
+    "training_rows": 1820,
+    "training_by_survey": {
+      "10": 1623,
+      "150": 117,
+      "5": 8,
+      "63": 16,
+      "64": 31,
+      "65": 22,
+      "66": 3
+    },
+    "training_rows_with_first_detection_mjd": 1620,
+    "training_header_peak_seed_diff_ge_0.001_days": 178,
+    "training_max_header_peak_to_fit_seed_days": 45.843781249997846,
+    "target_rows_per_survey": {
+      "1": 321,
+      "10": 203,
+      "100": 16,
+      "101": 6,
+      "106": 8,
+      "15": 269,
+      "150": 179,
+      "18": 15,
+      "4": 160,
+      "5": 89,
+      "50": 46,
+      "51": 48,
+      "56": 57,
+      "57": 105,
+      "61": 13,
+      "62": 24,
+      "63": 34,
+      "64": 58,
+      "65": 38,
+      "66": 12
+    },
+    "shared_target_rows": 383,
+    "shared_physical_events": 342,
+    "shared_training_by_survey": {
+      "10": 151,
+      "150": 117,
+      "5": 7,
+      "63": 15,
+      "64": 28,
+      "65": 21,
+      "66": 3
+    },
+    "same_name_only_training_events": 339,
+    "same_name_only_target_rows": 378,
+    "rows_excluded_as_ambiguous": 0,
+    "rows_at_or_below_redshift_cut": 111,
+    "rows_in_calibrator_hosts": 77,
+    "physical_calibrator_events": 42,
+    "rows_passing_only_redshift_and_calibrator_cuts": 1580,
+    "retained_target_rows": 1197,
+    "retained_physical_events": 1116,
+    "retained_repeat_multiplicities": {
+      "1": 1046,
+      "2": 60,
+      "3": 9,
+      "4": 1
+    },
+    "by_target_survey": {
+      "1": {
+        "all": 321,
+        "shared_with_training": 1,
+        "retained": 320
+      },
+      "4": {
+        "all": 160,
+        "shared_with_training": 0,
+        "retained": 160
+      },
+      "5": {
+        "all": 89,
+        "shared_with_training": 25,
+        "retained": 49
+      },
+      "10": {
+        "all": 203,
+        "shared_with_training": 148,
+        "retained": 55
+      },
+      "15": {
+        "all": 269,
+        "shared_with_training": 4,
+        "retained": 265
+      },
+      "18": {
+        "all": 15,
+        "shared_with_training": 0,
+        "retained": 11
+      },
+      "50": {
+        "all": 46,
+        "shared_with_training": 0,
+        "retained": 27
+      },
+      "51": {
+        "all": 48,
+        "shared_with_training": 6,
+        "retained": 32
+      },
+      "56": {
+        "all": 57,
+        "shared_with_training": 2,
+        "retained": 34
+      },
+      "57": {
+        "all": 105,
+        "shared_with_training": 15,
+        "retained": 70
+      },
+      "61": {
+        "all": 13,
+        "shared_with_training": 0,
+        "retained": 8
+      },
+      "62": {
+        "all": 24,
+        "shared_with_training": 0,
+        "retained": 18
+      },
+      "63": {
+        "all": 34,
+        "shared_with_training": 15,
+        "retained": 13
+      },
+      "64": {
+        "all": 58,
+        "shared_with_training": 26,
+        "retained": 27
+      },
+      "65": {
+        "all": 38,
+        "shared_with_training": 21,
+        "retained": 14
+      },
+      "66": {
+        "all": 12,
+        "shared_with_training": 3,
+        "retained": 8
+      },
+      "100": {
+        "all": 16,
+        "shared_with_training": 0,
+        "retained": 16
+      },
+      "101": {
+        "all": 6,
+        "shared_with_training": 0,
+        "retained": 6
+      },
+      "106": {
+        "all": 8,
+        "shared_with_training": 0,
+        "retained": 8
+      },
+      "150": {
+        "all": 179,
+        "shared_with_training": 117,
+        "retained": 56
+      }
+    },
+    "calibrator_host_audit": {
+      "flagged_names_with_named_carr_host": 42,
+      "distinct_normalized_calibrator_host_names": 37,
+      "same_named_host_with_unflagged_event": []
+    },
+    "published_overlap_domains": {
+      "roy_choudhury_dovekie_redshift_0.0232_to_0.151": {
+        "training": 220,
+        "shared": 196,
+        "shared_des": 5
+      },
+      "original_des_sn5yr": {
+        "same_cid_events": 335,
+        "same_cid_target_rows": 375,
+        "same_cid_same_survey_events": 332,
+        "same_cid_same_survey_by_survey": {
+          "10": 145,
+          "150": 118,
+          "5": 7,
+          "63": 14,
+          "64": 27,
+          "65": 18,
+          "66": 3
+        },
+        "extra_legacy_events_from_confirmed_current_aliases": [
+          "1255735",
+          "1262131",
+          "1262135"
+        ],
+        "training_release_intersection": 1718
+      }
+    },
+    "covariance_checks": {
+      "shape": [
+        1701,
+        1701
+      ],
+      "sequential_row_major_entries": 2893401,
+      "max_abs_asymmetry_mag2": 3.0000000000038676e-08,
+      "off_diagonal_pair_count_for_same_event": 201,
+      "median_same_event_correlation": 0.40128593879108426,
+      "median_shifted_same_event_correlation": 0.007422409152249123,
+      "diag_uncertainty_correlation_with_table": 0.7830401358679124,
+      "max_diagonal_uncertainty_abs_difference_mag": 1.3379655610965662
+    },
+    "candidate_table_sha256": "c5d534f1fcfb9b55c322ba407dac364296b53a6b0b331956114ef1f429a516ec",
+    "shared_event_table_sha256": "bfc440ff860a186c0d1f41f51cae75fa3a903c5530cd27034cf885f2dfe404f2",
+    "training_close_distinct_id_pairs": [
+      [
+        "1336693",
+        "1339102",
+        5.205863,
+        16.793,
+        0.0
+      ]
+    ],
+    "target_internal_ambiguous_different_groups": []
+  },
+  "exclude_rows_by_reason": {
+    "shared_training_event": [379, 380, 381, 382, 383, 384, 386, 389, 390, 394, 395, 396, 397, 399, 401, 402, 403, 404, 408, 411, 412, 416, 417, 418, 420, 421, 422, 423, 424, 432, 433, 434, 435, 436, 437, 439, 440, 441, 442, 443, 444, 445, 449, 450, 452, 454, 455, 456, 457, 461, 462, 463, 465, 466, 468, 469, 470, 471, 472, 473, 475, 478, 479, 489, 491, 492, 493, 498, 499, 501, 506, 507, 509, 512, 513, 514, 515, 516, 517, 518, 519, 520, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 533, 534, 536, 537, 538, 540, 542, 543, 544, 546, 547, 549, 550, 551, 556, 558, 559, 560, 561, 565, 567, 569, 570, 571, 572, 573, 574, 575, 576, 578, 579, 580, 581, 584, 585, 586, 587, 588, 591, 592, 593, 594, 595, 596, 597, 598, 602, 604, 605, 606, 607, 608, 609, 610, 611, 613, 614, 619, 620, 621, 622, 623, 624, 625, 626, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 639, 641, 642, 644, 646, 647, 648, 649, 651, 652, 653, 654, 658, 659, 660, 661, 662, 663, 664, 665, 667, 668, 669, 670, 672, 673, 674, 675, 676, 678, 679, 680, 681, 684, 686, 687, 688, 689, 691, 692, 693, 694, 695, 696, 698, 699, 700, 701, 702, 704, 705, 706, 708, 710, 711, 713, 714, 715, 717, 719, 720, 725, 732, 734, 789, 808, 815, 817, 821, 843, 863, 886, 896, 899, 902, 905, 909, 918, 929, 934, 935, 964, 966, 978, 986, 994, 995, 998, 999, 1009, 1013, 1015, 1021, 1022, 1033, 1034, 1036, 1038, 1041, 1042, 1050, 1076, 1099, 1108, 1109, 1110, 1117, 1134, 1136, 1146, 1155, 1174, 1175, 1179, 1182, 1186, 1187, 1200, 1213, 1218, 1219, 1226, 1229, 1234, 1238, 1239, 1240, 1241, 1243, 1244, 1253, 1262, 1263, 1269, 1270, 1275, 1276, 1278, 1281, 1284, 1293, 1295, 1296, 1299, 1300, 1304, 1306, 1307, 1311, 1314, 1321, 1328, 1336, 1341, 1346, 1347, 1348, 1351, 1354, 1355, 1365, 1370, 1371, 1377, 1380, 1381, 1382, 1384, 1390, 1396, 1400, 1401, 1402, 1406, 1409, 1414, 1418, 1420, 1425, 1426, 1427, 1428, 1440, 1441, 1447, 1460, 1461, 1463, 1464, 1472, 1486, 1487, 1488, 1493, 1497, 1498, 1508, 1515, 1520, 1521, 1529, 1532, 1542, 1543, 1545, 1546, 1547, 1554, 1573, 1575, 1594, 1596, 1601, 1605, 1607, 1632],
+    "ambiguous_training_event": [],
+    "cepheid_calibrator_host": [0, 1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 24, 27, 28, 33, 34, 36, 38, 39, 40, 43, 44, 45, 46, 52, 53, 56, 58, 59, 60, 62, 63, 64, 65, 66, 67, 68, 69, 73, 74, 76, 77, 78, 84, 85, 86, 91, 95, 96, 97, 99, 100, 101, 102, 108, 109, 110, 116, 118, 119, 120, 122, 123, 147, 148, 217, 218],
+    "zHD_at_or_below_0.01": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110]
+  },
+  "retain_rows": [111, 112, 113, 114, 115, 117, 121, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 385, 387, 388, 391, 392, 393, 398, 400, 405, 406, 407, 409, 410, 413, 414, 415, 419, 425, 426, 427, 428, 429, 430, 431, 438, 446, 447, 448, 451, 453, 458, 459, 460, 464, 467, 474, 476, 477, 480, 481, 482, 483, 484, 485, 486, 487, 488, 490, 494, 495, 496, 497, 500, 502, 503, 504, 505, 508, 510, 511, 521, 532, 535, 539, 541, 545, 548, 552, 553, 554, 555, 557, 562, 563, 564, 566, 568, 577, 582, 583, 589, 590, 599, 600, 601, 603, 612, 615, 616, 617, 618, 627, 638, 640, 643, 645, 650, 655, 656, 657, 666, 671, 677, 682, 683, 685, 690, 697, 703, 707, 709, 712, 716, 718, 721, 722, 723, 724, 726, 727, 728, 729, 730, 731, 733, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 809, 810, 811, 812, 813, 814, 816, 818, 819, 820, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 887, 888, 889, 890, 891, 892, 893, 894, 895, 897, 898, 900, 901, 903, 904, 906, 907, 908, 910, 911, 912, 913, 914, 915, 916, 917, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 930, 931, 932, 933, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 965, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 979, 980, 981, 982, 983, 984, 985, 987, 988, 989, 990, 991, 992, 993, 996, 997, 1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1010, 1011, 1012, 1014, 1016, 1017, 1018, 1019, 1020, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1035, 1037, 1039, 1040, 1043, 1044, 1045, 1046, 1047, 1048, 1049, 1051, 1052, 1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1066, 1067, 1068, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086, 1087, 1088, 1089, 1090, 1091, 1092, 1093, 1094, 1095, 1096, 1097, 1098, 1100, 1101, 1102, 1103, 1104, 1105, 1106, 1107, 1111, 1112, 1113, 1114, 1115, 1116, 1118, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126, 1127, 1128, 1129, 1130, 1131, 1132, 1133, 1135, 1137, 1138, 1139, 1140, 1141, 1142, 1143, 1144, 1145, 1147, 1148, 1149, 1150, 1151, 1152, 1153, 1154, 1156, 1157, 1158, 1159, 1160, 1161, 1162, 1163, 1164, 1165, 1166, 1167, 1168, 1169, 1170, 1171, 1172, 1173, 1176, 1177, 1178, 1180, 1181, 1183, 1184, 1185, 1188, 1189, 1190, 1191, 1192, 1193, 1194, 1195, 1196, 1197, 1198, 1199, 1201, 1202, 1203, 1204, 1205, 1206, 1207, 1208, 1209, 1210, 1211, 1212, 1214, 1215, 1216, 1217, 1220, 1221, 1222, 1223, 1224, 1225, 1227, 1228, 1230, 1231, 1232, 1233, 1235, 1236, 1237, 1242, 1245, 1246, 1247, 1248, 1249, 1250, 1251, 1252, 1254, 1255, 1256, 1257, 1258, 1259, 1260, 1261, 1264, 1265, 1266, 1267, 1268, 1271, 1272, 1273, 1274, 1277, 1279, 1280, 1282, 1283, 1285, 1286, 1287, 1288, 1289, 1290, 1291, 1292, 1294, 1297, 1298, 1301, 1302, 1303, 1305, 1308, 1309, 1310, 1312, 1313, 1315, 1316, 1317, 1318, 1319, 1320, 1322, 1323, 1324, 1325, 1326, 1327, 1329, 1330, 1331, 1332, 1333, 1334, 1335, 1337, 1338, 1339, 1340, 1342, 1343, 1344, 1345, 1349, 1350, 1352, 1353, 1356, 1357, 1358, 1359, 1360, 1361, 1362, 1363, 1364, 1366, 1367, 1368, 1369, 1372, 1373, 1374, 1375, 1376, 1378, 1379, 1383, 1385, 1386, 1387, 1388, 1389, 1391, 1392, 1393, 1394, 1395, 1397, 1398, 1399, 1403, 1404, 1405, 1407, 1408, 1410, 1411, 1412, 1413, 1415, 1416, 1417, 1419, 1421, 1422, 1423, 1424, 1429, 1430, 1431, 1432, 1433, 1434, 1435, 1436, 1437, 1438, 1439, 1442, 1443, 1444, 1445, 1446, 1448, 1449, 1450, 1451, 1452, 1453, 1454, 1455, 1456, 1457, 1458, 1459, 1462, 1465, 1466, 1467, 1468, 1469, 1470, 1471, 1473, 1474, 1475, 1476, 1477, 1478, 1479, 1480, 1481, 1482, 1483, 1484, 1485, 1489, 1490, 1491, 1492, 1494, 1495, 1496, 1499, 1500, 1501, 1502, 1503, 1504, 1505, 1506, 1507, 1509, 1510, 1511, 1512, 1513, 1514, 1516, 1517, 1518, 1519, 1522, 1523, 1524, 1525, 1526, 1527, 1528, 1530, 1531, 1533, 1534, 1535, 1536, 1537, 1538, 1539, 1540, 1541, 1544, 1548, 1549, 1550, 1551, 1552, 1553, 1555, 1556, 1557, 1558, 1559, 1560, 1561, 1562, 1563, 1564, 1565, 1566, 1567, 1568, 1569, 1570, 1571, 1572, 1574, 1576, 1577, 1578, 1579, 1580, 1581, 1582, 1583, 1584, 1585, 1586, 1587, 1588, 1589, 1590, 1591, 1592, 1593, 1595, 1597, 1598, 1599, 1600, 1602, 1603, 1604, 1606, 1608, 1609, 1610, 1611, 1612, 1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1624, 1625, 1626, 1627, 1628, 1629, 1630, 1631, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1646, 1647, 1648, 1649, 1650, 1651, 1652, 1653, 1654, 1655, 1656, 1657, 1658, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1666, 1667, 1668, 1669, 1670, 1671, 1672, 1673, 1674, 1675, 1676, 1677, 1678, 1679, 1680, 1681, 1682, 1683, 1684, 1685, 1686, 1687, 1688, 1689, 1690, 1691, 1692, 1693, 1694, 1695, 1696, 1697, 1698, 1699, 1700]
+}
