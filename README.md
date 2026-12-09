@@ -15,6 +15,7 @@ python3 -m experiments.plane_winding_compression
 python3 -m experiments.localized_lapse_action
 python3 -m experiments.microscopic_volume_clocks
 python3 -m experiments.normalized_clock_boundary
+python3 -m experiments.current_clock
 python3 -m experiments.restricted_redshift_drift
 python3 -m experiments.restricted_future_window
 python3 -m experiments.restricted_early_interactions
