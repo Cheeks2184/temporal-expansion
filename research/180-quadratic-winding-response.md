@@ -18,7 +18,7 @@ After subtraction, the constant terms cancel and the linear terms integrate to z
     ΔI = ΔI′ = 0,
     ΔI″ = s [(14/3)N²−2A] ∫ f² dV > 0   (f nonzero).
 
-The bracket is positive everywhere on the regular branch. Both configurations also match the initial dark charge. This is a necessary local-in-time comparison for smooth developments. The initially vanishing normal acceleration does not imply it stays zero later. [Original constrained action](https://arxiv.org/abs/2011.06521v1) · [Compact charge and winding](175-compact-scalar-lift.md) · [Einstein–matter constraints](https://arxiv.org/abs/2106.15027v2)
+An [exact rational regression](../experiments/compact_winding_response.py) differentiates the density and reconstructs the lapse and volume from the stress, with a compensated cosine trace. The bracket is positive everywhere on the regular branch. Both configurations also match the initial dark charge. This is a necessary local-in-time comparison for smooth developments. The initially vanishing normal acceleration does not imply it stays zero later. [Original constrained action](https://arxiv.org/abs/2011.06521v1) · [Compact charge and winding](175-compact-scalar-lift.md) · [Einstein–matter constraints](https://arxiv.org/abs/2106.15027v2)
 
 **Response at fixed winding.** If a smooth constrained evolution exists for the perturbed data, K and k initially agree with the homogeneous values. Differentiating its exact constraint I=W twice forces a different rate derivative,
 
