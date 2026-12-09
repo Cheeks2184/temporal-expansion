@@ -12,6 +12,7 @@ From the repository root, use Python 3.12. These commands run offline with the s
 python3 -m unittest discover -s tests -v
 python3 -m experiments.compact_winding_response
 python3 -m experiments.plane_winding_compression
+python3 -m experiments.localized_lapse_action
 python3 -m experiments.restricted_redshift_drift
 python3 -m experiments.restricted_future_window
 python3 -m experiments.restricted_early_interactions
