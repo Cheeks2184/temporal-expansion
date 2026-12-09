@@ -1,4 +1,4 @@
-# Restricted lapse–volume cosmology through note 166
+# Restricted lapse–volume cosmology through note 167
 
 **Standing against ΛCDM.** The geometric constraint fixes κ=2 and the dark rest speed cₛ²=−w. It still supplies the physical volume premise, a transition scale and a density normalization. Its conventional constrained description reproduces these results with the same inputs. Explanatory superiority and independent predictive superiority remain open. [Derivation and converse](research/131-induced-volume.md) · [Assumption comparison](research/130-covariant-family.md)
 
@@ -10,4 +10,6 @@
 
 **Prospective redshift drift.** For the two restricted PR3 training endpoints (κ=2 and ΛCDM), a published five-bin, 20-year high-redshift design gives a noise-weighted separation of 0.447. An unknown common velocity offset leaves 0.014. This design lacks the leverage to select either endpoint. Lower-redshift observations and growth or lensing with controlled systematics remain live. [Forecast and independent check](research/166-restricted-redshift-drift.md)
 
-**Decisions ahead.** Establish the scalar’s nonlinear range at fixed charge, test the early expansion at fixed thermal state, and seek an independent premise selecting the physical density or transition. The [active roadmap](ROADMAP.md) gives the comparison framework, publication criteria and specific conditions for reopening earlier work.
+**Nucleosynthesis.** For every accelerating-today member in the registered flat domain, the direct fractional change in the expansion rate relative to a matched ΛCDM state is below 4.51×10⁻²⁷ at photon temperatures of 10 keV or more and H₀≤100 km/s/Mpc. The comparison holds all ordinary energy densities fixed. Nuclear yields, the self-consistent thermal history and the independently inferred baryon densities need separate tests. [Derivation and SI verification](research/167-restricted-bbn-expansion.md)
+
+**Decisions ahead.** Establish the scalar’s nonlinear range at fixed charge, propagate the baryon-density inference to primordial deuterium with shared nuclear uncertainties, and seek an independent premise selecting the physical density or transition. The [active roadmap](ROADMAP.md) gives the comparison framework, publication criteria and conditions for reopening earlier work.

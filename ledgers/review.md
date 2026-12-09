@@ -582,3 +582,5 @@ GPT-6 Luna xhigh [replayed c43b801 from a clean archive](../reviews/2026-12-09-t
 **Replay through 164 and charter shift.** The [independent clean replay](../reviews/2026-12-09-transfer/replay-164.md) verifies revision 56e904c, including 71 tests, 105 experiments, the local links in scope, and byte identity of the frozen DESI forecast.
 
 **165–166 · first restricted tests.** The [independent Astra high review](../reviews/2026-12-09-transfer/restricted-frontier.md) examined 8abaa1f. It accepted the derivative channel and requested the canonical scalar control, now included with its identical leading potential derivative. It accepted the weak drift reach after a separate thermal neutrino integration. The lead accepts the conditional derivation and fixed-endpoint forecast. Both broad viability and observational superiority remain open.
+
+**167 · homogeneous BBN source.** An [independent Astra high review](../reviews/2026-12-09-transfer/restricted-bbn.md) of c4cb8d1 reproduced the numerical ceiling in SI units. Accepted for matched ordinary energy density; neither the full plasma response nor an abundance likelihood was tested.
