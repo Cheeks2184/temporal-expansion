@@ -296,3 +296,5 @@ The [conical vacuum response](../research/228-conical-vacuum-response.md) uses [
 For note 228, [Nilles, Papazoglou and Tasinato, §§3.3 and 4.1](https://arxiv.org/pdf/hep-th/0309042v3) already derive the flat compactification's tension-dependent Planck scale and analyze it in fixed gravitational units. Attribution of these results is established prior art.
 
 The [coherent gauge test](../research/229-coherent-gauge-volume.md) starts from the isotropic SU(2) ansatz, gauge action and stress in [Maleknejad and Sheikh-Jabbari, equations 8–11](https://arxiv.org/pdf/1102.1513). The arbitrary pseudoscalar interaction and spectator-family test are project derivations. No numerical validation product enters.
+
+For note 229, [Davydov, equations 24–26 and 31](https://arxiv.org/pdf/1112.3289v1) gives the prior general pseudoscalar stress and [Mehrabi, Maleknejad and Kamali](https://arxiv.org/abs/1510.00838v3) apply the quartic interaction to late acceleration. The [referee](../reviews/2026-12-09-transfer/coherent-gauge-volume.md) distinguishes the independent-radiation test from both results.
