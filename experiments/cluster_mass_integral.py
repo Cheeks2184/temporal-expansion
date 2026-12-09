@@ -45,9 +45,9 @@ def invert_ratio(lens, target, ends):
     raise ArithmeticError('Aperture ratio inversion failed')
 
 
-def probability_integral(lens, scatter, order):
+def probability_integral(lens, scatter, order, calibration_offset=0.):
     nodes, weights = rule(order)
-    cal = lens.log_calibration(0.)
+    cal = lens.log_calibration(0.) + calibration_offset
     ends = (lens.aperture_log_ratio(lens.scale_radius(LOW)),
             lens.aperture_log_ratio(lens.scale_radius(HIGH)))
     lo, hi = ((endpoint-cal)/scatter for endpoint in ends)
