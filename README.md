@@ -296,3 +296,11 @@ Replay [collisionless radiation at the crossing](research/303-collisionless-cros
 For the [cluster likelihood reference points](research/297-cluster-shell-geometry.md), run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.cluster_reference_likelihood /path/to/fgas-cosmo` with NumPy installed. Add `--release-centers` to this or the native control to use the published initialization for lens masses six and nine. The default reproduces the archived reference point.
 
 To integrate the twelve cluster lens masses at fixed calibration in the auxiliary geometry, run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.cluster_mass_integral /path/to/fgas-cosmo`. The output compares quadratures at reference scatter and checks refinement at the released lower limit. [Calculation and normalization](research/297-cluster-shell-geometry.md)
+
+To check the two trained cluster geometries, build the native control as in [note 297](research/297-cluster-shell-geometry.md) and use an environment with CAMB 1.6.6 and NumPy. For each endpoint (`vacuum` and `induced`), run the commands below with numerical-library threads set to one. The native control reads the same six background and composition inputs and computes distances independently. Both commands use the twelve released lens-mass centers.
+
+```sh
+python -m experiments.cluster_reference_likelihood "$release" --endpoint "$endpoint" --release-centers
+python -m experiments.cluster_reference_likelihood "$release" --endpoint "$endpoint" --print-native-background > "$scratch/background.txt"
+"$native_control" "$release/data/fgas.dat" --release-centers --trained-background < "$scratch/background.txt"
+```
