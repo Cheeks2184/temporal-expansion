@@ -208,3 +208,5 @@ The [worldline drift bound](../research/159-membrane-drift.md) applies the exact
 The [causal-brane bound](../research/162-causal-brane-binding.md) combines the electric-axis characteristics with the original hydrogen measurement. [Kruglov v3](https://arxiv.org/pdf/1612.04195v3) gives the power-law family used in the [independent sharpness check](../reviews/2026-12-09-transfer/causal-brane-binding.md).
 
 The [age-window calculation](../research/161-age-window.md) uses the collaboration’s [local regression and data limits](https://arxiv.org/html/2608.13178v2) and the frozen thermal backgrounds. [Yitzhaki](https://doi.org/10.1080/07350015.1996.10524677) gives related positive weighting of regression slopes. No target spectra or new age likelihood enter this bound.
+
+The [vacuum-offset comparison](../research/163-brane-vacuum-offset.md) uses the bulk charge and Einstein constraints of [GKP v2](https://arxiv.org/pdf/hep-th/0105097v2) and the probe action in [Aharony et al. v1](https://arxiv.org/pdf/hep-th/0508080v1). Their no-force branch requires bulk field equations as well as charge cancellation.
