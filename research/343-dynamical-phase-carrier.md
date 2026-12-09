@@ -16,7 +16,7 @@ For a Fourier momentum k=2πj/L the two squared frequencies in canonical relativ
 
     q² < 2λv²/(6−1/n²) = m_R²/(6−1/n²).
 
-At equality an additional mode is marginal. The formula covers arbitrary three-dimensional periodic perturbations of each of the three carriers at this background. A large box containing many identical cells admits a longer mode than a one-cell calculation. The same finite-circumference instability is known in Ginzburg–Landau rings; a measured superconducting ring has a gauge field, a different time evolution and a physical temperature. [Vodolazov and Peeters and related finite-ring results](https://doi.org/10.1103/PhysRevB.79.184521) · [Petković et al.](https://doi.org/10.1038/ncomms13551)
+At equality an additional mode is marginal. The formula covers arbitrary three-dimensional periodic perturbations of each of the three carriers at this background. A large box containing many identical cells admits a longer mode than a one-cell calculation. The same finite-circumference instability is known in Ginzburg–Landau rings; a measured superconducting ring has a gauge field, a different time evolution and a physical temperature. [Lu-Dac and Kabanov](https://doi.org/10.1103/PhysRevB.79.184521) · [Petković et al.](https://doi.org/10.1038/ncomms13551)
 
 The internal twists wind n times on each transverse cycle. In the oscillator calculation of note 339 the twist slope is multiplied by n, so the local synthetic field is b=2πn²/L²=q²/(2π). The compact bundle cocycles remain integral, and the same lowering argument computes the lowest energy independent of its degeneracy. The probe changes sign at q²=πμ²(1+μ²/Δ). A linearly stable phase carrier can therefore support that measured onset only if
 
