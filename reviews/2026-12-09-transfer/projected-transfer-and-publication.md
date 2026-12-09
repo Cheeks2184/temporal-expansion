@@ -49,5 +49,3 @@ Sen and Scherrer already identified the transient generalized Chaplygin branch. 
 **Disposition.** Retain note 284 as a supporting analytic bound. A leading-alternative claim remains unresolved on empirical, predictive and explanatory grounds. This eight-note audit leaves specific questions capable of changing that judgment, including expansion of the orbital mode, a physically specified nonbarotropic response, independent selection of a calibrated scale, and differential supernova calibration. The scope of this review supports continuing the program.
 
 I reviewed the named commit read-only and ran the numerical check serially. The enclosing T3 slice began at 919 of 2769 PIDs. Its denial counter did not increase and its OOM counters remained zero.
-
-
