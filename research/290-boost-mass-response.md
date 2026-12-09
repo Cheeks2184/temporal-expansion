@@ -1,0 +1,31 @@
+# Can a boost calibrate the material that carries the rolling energy?
+
+**LV1/D49.** The [flux experiment](289-flux-insertion-energy.md) cannot count filled bands from their crystal momentum shift. A continuum gas has a stronger kinematic input. Its total momentum equals its mass current under Galilean boosts. Grant an independently calibrated inertial mass per particle. Can one recover the absolute number, its identification with winding, and the restricted density dependence of the proper energy? The [registered comparison](../ROADMAP.md) holds the masses and populations fixed between microscopic gases with different relative-coordinate interactions. The ordinary gravity baseline receives the same gas and calibrations. No cosmological likelihood enters.
+
+## A number-sensitive measurement
+
+In units ℏ=c=1 put N identical spinless bosons of positive inertial mass m on a three-dimensional torus of side L, with a translationally invariant potential of their relative positions. Introduce a prescribed uniform number connection A_x=α/L in momentum units and unit particle-number charge. The periodic Hamiltonian is H(α)=Σ_i (p_i−α e_x/L)²/(2m)+U. Since the canonical total momentum P_x commutes with H(0), each joint eigenstate remains an eigenstate, with energy
+
+    E(α) = E(0) − α P_x/(mL) + N α²/(2mL²).
+
+Thus mL² times the energy curvature in α is the absolute particle count, including any particles present in the chosen state. Calibrating the source amplitude, its unit charge, m, box length and energy standard is part of this measurement. Equivalently the curvature with respect to the imposed common velocity α/(mL) is Nm. The integrated number current is (P_x−Nα/L)/m; at zero source its mass multiple is the momentum. This is a local-in-twist statement about following an eigenbranch. The full ground-state envelope can undergo crossings and is periodic in α with period 2π. The expression assumes common charge-to-mass ratio and no pinned neutral support or momentum-dependent potential. A single twist of a mobile component generally fails to boost an entire mixture. The probe is external and imposes no Gauss neutrality. [Son and Wingate](https://arxiv.org/abs/cond-mat/0509786v2) · [Sütő](https://arxiv.org/abs/1312.3467v3)
+
+## Same curvature with two different gravitational sources
+
+Compare the zero-momentum ground states of a free gas and a gas with a repulsive hard core of scattering length a>0. The hard-core exclusion acts only on particle separations, so both have exactly the curvature above on a finite torus where allowed configurations exist. Grant a common relativistic matching of isolated rest energy to m and a common vacuum subtraction. Write n=N/V for the proper rest density. The free gas has energy density mn. For the hard-core gas the thermodynamic limit at fixed n followed by the dilute limit na³→0 gives
+
+    ρ_hc = mn + (2πa/m)n²[1+o(1)].
+
+This coefficient is the three-dimensional dilute Bose gas theorem for repulsive interactions. The energy theorem suffices here without differentiating its remainder to infer pressure. In the zero-temperature homogeneous rest state the proper-time Hamiltonian determines the lapse source upon minimal gravitational coupling. This is a local material comparison with negligible gravitational self-binding. [Lieb and Yngvason](https://arxiv.org/abs/cond-mat/9712138v2)
+
+Even if an independent identification supplies one energy-bearing particle per unit winding and the isolated mass, the target is ρ_R=mn/√(1+β²n²) for an independently fixed volume β>0. Its first correction is −mβ²n³/2. The free source lacks that term and the hard-core source already differs at order n². Both counterexamples obey the same boost identity. Galilean symmetry alone also permits an additive single-particle internal energy in the nonrelativistic Hamiltonian. The curvature measures inertia; converting it to a relativistic proper rest energy uses the isolated matching just granted. A neutral threshold −Λ∫vol_g leaves the twist untouched and shifts the gravitational equation.
+
+## Which inertia would the rolling stress predict?
+
+A separate, conditional diagnostic uses a single relativistic perfect fluid with conserved current Jᵘ=nuᵘ and isentropic proper energy ρ(n). Give it an infinitesimal uniform velocity v relative to a local inertial observer while fixing the observer's J⁰=n_lab. This prepares n=n_lab/γ. The measured T⁰⁰=(ρ+p)γ²−p with p=nρ′−ρ then has expansion
+
+    T⁰⁰(v) = ρ(n_lab) + ½[ρ(n_lab)+p(n_lab)] v² + O(v⁴).
+
+For the specified target the curvature per laboratory particle is m(1+β²n_lab²)^(−3/2). Its ratio to the dilute inertia is 1/(2√2) at β n_lab=1. The velocity here is the matter four-velocity in a preparation at fixed laboratory count and volume. It is not a derivative of the flux-twisted relativistic ground-state envelope. Holding proper density fixed would double the quadratic coefficient of the energy increment relative to the enthalpy term. A finite closed vessel also carries wall stress. The Galilean boost theorem only applies to its stated nonrelativistic regime; a large deviation at the transition is a matching target for a relativistic completion, not a violation of that theorem. Identifying the original clock displacements, label currents and their relative motion with this one-fluid preparation requires an additional derivation.
+
+**Assessment.** The continuum boost and a calibrated uniform source supply an operational absolute number in the single-species class. Which number is the rolling Vj−ηW₀, the state selecting it, the parameters ℓ and b, and the conversion from winding to cell count still require an independent matching. The matter symmetry permits different scattering lengths and a neutral vacuum term. Ordinary GR with the very same mass, statistics, interaction, count, separately supplied rest coupling and vacuum coefficient makes all the same predictions. Explanatory superiority from this identity alone is unsupported. The two gases are counterexamples to uniqueness and neither is proposed as a fit. Empirical viability and predictive superiority of the restricted cosmology against ΛCDM remain open. A productive extension needs a microscopic prescription tying motion, charge assignment and the varied metric stress to the same state.
