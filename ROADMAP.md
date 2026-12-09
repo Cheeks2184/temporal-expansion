@@ -10,7 +10,7 @@ The [nearby-supernova calibration result](research/124-lowz-calibration.md) sets
 
 **Next measurement · D40.** The [frozen Pantheon+ transfer](research/154-pantheon-transfer.md) yields a gain of 4.603 on corrected magnitudes, inside the six-unit thresholds. Keep the registered future DESI test separate. The Unite paper reports 2,884 objects and shared-calibration modeling. The public project repository and raw main-branch README returned HTTP 404 on 8 December 2026; its current preprint describes release upon acceptance. Reopen Unite with the authors’ identified measured vector, ordering, covariance and event identities. [Release statement](https://arxiv.org/pdf/2609.05053v2)
 
-**Next derivation · B26.** Can a sequence of physical endpoint drives deliver an internal rest-phase observable? Require simultaneous on-shell intermediate states, zero final recoil, a nonzero matrix element on physical states, and an interference measurement that selects the rest gap. Test both the free-level baseline and a conventional string with the same endpoints.
+**B26 clock readout.** The [three-pulse construction](research/155-string-rest-phase.md) gives an ideal rest-phase harmonic and an independently testable relation among three frequencies. An effective linear mass-squared ladder reproduces the frequency relation, and conventional string theory reproduces the couplings too. Reopen finite visibility with specified source and detected modes and a controlled lower bound on their overlap including spectral leakage. The link to gravity needs an independently specified coupling to the expanding background.
 
 ## Queue after that question
 
