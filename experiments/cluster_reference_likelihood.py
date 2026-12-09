@@ -12,17 +12,45 @@ from statistics import NormalDist
 import numpy as np
 
 from .restricted_cluster_geometry import MANIFEST
+from .restricted_redshift_drift import FITS, OMEGA_NU, OMEGA_RAD, expansion_rate
 
 _NODES, _WEIGHTS = np.polynomial.legendre.leggauss(24)
 
 
-def hubble(z):
-    return 70 * math.sqrt(0.3*(1 + z)**3 + 0.7)
+@dataclass(frozen=True)
+class ClusterBackground:
+    params: tuple = ()
+    y0: float = 1.
+    baryon_fraction: float = 0.16
+    helium_fraction: float = 0.24
+
+    def hubble(self, z):
+        if self.params:
+            return expansion_rate(self.params, self.y0, z)
+        return 70 * math.sqrt(0.3*(1 + z)**3 + 0.7)
+
+    @lru_cache(maxsize=None)
+    def comoving(self, z):
+        return (z/2)*sum(w*299792.458/self.hubble((z/2)*(x+1))
+                         for x, w in zip(_NODES, _WEIGHTS))
 
 
-@lru_cache(maxsize=None)
-def comoving(z):
-    return (z/2)*sum(w*299792.458/hubble((z/2)*(x+1)) for x, w in zip(_NODES, _WEIGHTS))
+AUXILIARY = ClusterBackground()
+
+
+def trained_background(endpoint):
+    from camb import bbn
+    from .restricted_deuterium import TABLES
+
+    grid, _, digest = TABLES[0]
+    path = Path(bbn.__file__).parent / grid
+    if hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+        raise ValueError('BBN grid differs from the pinned training table')
+    params = tuple(json.loads(FITS.read_text())['sets']['refined']['models'][endpoint]['params'])
+    baryons, cdm = params[1:3]
+    helium = float(bbn.get_predictor(grid).Y_He(baryons, .002))
+    y0 = params[6] if endpoint == 'induced' else 1.
+    return ClusterBackground(params, y0, baryons/(baryons + cdm + OMEGA_NU), helium)
 
 
 def nfw_mass(x):
@@ -88,17 +116,18 @@ class GasMeasurement:
     ref_gravity_density: float
 
 
-def geometry(z, gas):
+def geometry(z, gas, background=AUXILIARY):
     helium_mass = 6.64465620 / 1.67262158
-    helium_number = 0.24 / (0.76*helium_mass)
+    helium = background.helium_fraction
+    helium_number = helium / ((1 - helium)*helium_mass)
     electrons = 1 + 2*helium_number
     particles_per_electron = 1 + (1 + helium_number)/electrons
     mu = (1 + helium_mass*helium_number)/(electrons*particles_per_electron)
-    distance = comoving(z)/(1 + z)
+    distance = background.comoving(z)/(1 + z)
     size = gas.pixel*distance
     proton = 8.4089e-58
     gravity = 5.340e43 * proton * mu
-    critical = 2.77536627e11*(hubble(z)/100)**2
+    critical = 2.77536627e11*(background.hubble(z)/100)**2
     mass_conversion = gravity/size
     gas_conversion = (1 + z)/(2e7 * math.sqrt(3.0857e24**5 * math.pi*electrons*size**3)
                                * particles_per_electron*mu*proton*distance*(1 + z)**2)
@@ -106,9 +135,9 @@ def geometry(z, gas):
     return distance, critical, mass_conversion, gas_conversion, aperture
 
 
-def gas_log_likelihood(z, gas, mass_slope, cal_evolution):
-    _, _, mtot, mgas, aperture = geometry(z, gas)
-    depletion = max(0.001, 0.848*0.16*aperture**0.390)
+def gas_log_likelihood(z, gas, mass_slope, cal_evolution, background=AUXILIARY):
+    _, _, mtot, mgas, aperture = geometry(z, gas, background)
+    depletion = max(0.001, 0.848*background.baryon_fraction*aperture**0.390)
     expected = (depletion*0.95*(1 + z*cal_evolution)*mgas/mtot
                 * (gas.mass/(mtot*3e14*aperture**1.065))**mass_slope)
     variance = (0.05**2 + gas.fraction_error**2 + (mass_slope*gas.mass_error)**2
@@ -117,8 +146,8 @@ def gas_log_likelihood(z, gas, mass_slope, cal_evolution):
 
 
 class LensMeasurement:
-    def __init__(self, z, gas, xray, lensing):
-        distance, self.critical, mtot, _, _ = geometry(z, gas)
+    def __init__(self, z, gas, xray, lensing, background=AUXILIARY):
+        distance, self.critical, mtot, _, _ = geometry(z, gas, background)
         rs_pixel, potential, aperture = xray['nfw'][::10].T
         self.xray_mass = rs_pixel*potential*nfw_mass(aperture/rs_pixel)/mtot
         self.aperture = aperture*gas.pixel*distance
@@ -128,7 +157,7 @@ class LensMeasurement:
         self.radii = distance*np.deg2rad(angles/60)
         zs, counts = lensing['zhisto'].T
         # Foreground objects contribute zero efficiency and retain their weight.
-        beta = np.array([1-comoving(z)/comoving(s) if s > z else 0 for s in zs])
+        beta = np.array([1-background.comoving(z)/background.comoving(s) if s > z else 0 for s in zs])
         self.beta = np.average(beta, weights=counts)
         self.beta2 = np.average(beta**2, weights=counts)
         self.inv_sigma_critical = 4*math.pi*distance/2.090e19
@@ -170,7 +199,7 @@ def release_reader(release):
     return manifest, read
 
 
-def catalog(release):
+def catalog(release, background=AUXILIARY):
     manifest, read = release_reader(release)
     header, *rows = read('data/fgas.dat').splitlines()
     if int(header) != len(rows) or len(rows) != 44:
@@ -182,11 +211,11 @@ def catalog(release):
         lens = None
         if f'data/{name}.lens' in manifest:
             lens = LensMeasurement(z, gas, tables(read(f'data/{name}.xray')),
-                                   tables(read(f'data/{name}.lens')))
+                                   tables(read(f'data/{name}.lens')), background)
         yield name, z, gas, lens
 
 
-def reference(release, release_centers):
+def reference(release, release_centers, background=AUXILIARY):
     _, read = release_reader(release)
     ini = read('cosmomc/fgas.ini')
     initial_masses = dict(re.findall(r'param\[fg_lnMwl_(\d+)\]\s*=\s*([\d.]+)', ini))
@@ -197,9 +226,9 @@ def reference(release, release_centers):
     gas_sums = np.zeros(2)
     lens_sums = np.zeros(2)
     n_lens = 0
-    for _, z, gas, lens in catalog(release):
+    for _, z, gas, lens in catalog(release, background):
         for i, (slope, evolution) in enumerate(((0., 0.), (0.15, 0.02))):
-            gas_sums[i] += gas_log_likelihood(z, gas, slope, evolution)
+            gas_sums[i] += gas_log_likelihood(z, gas, slope, evolution, background)
             if lens is not None:
                 lens_sums[i] += lens.log_likelihood(log_masses[n_lens], evolution)
         if lens is not None:
@@ -217,5 +246,16 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('release', type=Path)
     parser.add_argument('--release-centers', action='store_true')
+    parser.add_argument('--endpoint', choices=('vacuum', 'induced'))
+    parser.add_argument('--print-native-background', action='store_true',
+                        help='Print the six physical inputs for the native control on stdin')
     args = parser.parse_args()
-    reference(args.release, args.release_centers)
+    if args.print_native_background and not args.endpoint:
+        parser.error('--print-native-background requires --endpoint')
+    background = trained_background(args.endpoint) if args.endpoint else AUXILIARY
+    if args.print_native_background:
+        h, baryons, cdm = background.params[:3]
+        print(h, baryons + cdm + OMEGA_NU, OMEGA_RAD, background.y0,
+              background.baryon_fraction, background.helium_fraction)
+    else:
+        reference(args.release, args.release_centers, background)

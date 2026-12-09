@@ -12,7 +12,18 @@ namespace {
 const double light_speed = 299792.458; // km/s
 double reference_beta = 1.0;
 
+// Physical densities are in units of the critical density for h=1.
+bool trained = false;
+double h0, physical_matter, physical_radiation, y0, baryon_fraction, helium_fraction;
+
 double expansion(double z) {
+    if (trained) {
+        const double ratio = 1 + z;
+        const double dark = h0*h0 - physical_matter - physical_radiation;
+        return 100*std::sqrt(physical_matter*std::pow(ratio, 3)
+                             + physical_radiation*std::pow(ratio, 4)
+                             + dark/std::sqrt(y0 + (1-y0)/std::pow(ratio, 6)));
+    }
     return 70.0 * std::sqrt(0.3 * std::pow(1 + z, 3) + 0.7);
 }
 
@@ -20,7 +31,7 @@ double angular_distance(double from, double to) {
     // Only the ratio of these two sentinel values is used. Its arbitrary
     // positive normalization must cancel in the native reduced shear.
     if (to == 1.0e12) return from == 0.0 ? 1.0 : reference_beta;
-    const int panels = 128;
+    const int panels = trained ? 512 : 128;
     const double dz = (to - from) / panels;
     double total = 0.0;
     for (int i = 0; i <= panels; ++i) {
@@ -54,6 +65,10 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions, bool
         34.8, 34.9, 34.3, 34.4, 34.1, 34.2, 34.3, 34.2, 34.3, 33.8, 35., 33.9
     };
     std::vector<double> nuisance(defaults, defaults + sizeof(defaults) / sizeof(defaults[0]));
+    if (trained) {
+        nuisance[8] = baryon_fraction;
+        nuisance[9] = helium_fraction;
+    }
     // Keep the archived control reproducible. Two lens-mass centers differ
     // from the release; the remaining ten match its initialization.
     if (release_centers) {
@@ -75,11 +90,24 @@ void evaluate(const std::string& catalog, bool calibration, bool fractions, bool
 } // namespace
 
 int main(int argc, char** argv) {
-    const bool release_centers = argc == 3 && std::string(argv[2]) == "--release-centers";
-    if (argc != 2 && !release_centers) {
-        std::cerr << "Pass the pinned upstream data/fgas.dat path and optionally --release-centers\n";
+    bool release_centers = false;
+    if (argc < 2) {
+        std::cerr << "Pass the pinned data/fgas.dat path.\n";
         return 2;
     }
+    for (int i=2; i<argc; ++i) {
+        const std::string option(argv[i]);
+        if (option == "--release-centers") release_centers = true;
+        else if (option == "--trained-background") trained = true;
+        else throw std::runtime_error("unrecognized control option");
+    }
+    if (trained && (!(std::cin >> h0 >> physical_matter >> physical_radiation >> y0
+                              >> baryon_fraction >> helium_fraction)
+                    || !(h0>0 && physical_matter>0 && physical_radiation>=0 &&
+                         h0*h0>physical_matter+physical_radiation && y0>0 && y0<=1 &&
+                         baryon_fraction>0 && baryon_fraction<1 && helium_fraction>0 &&
+                         helium_fraction<1)))
+        throw std::runtime_error("invalid trained background inputs");
     std::cout << std::setprecision(14) << "point gas lens beta_ref lnL\n";
     evaluate(argv[1], false, true, release_centers);
     evaluate(argv[1], true, false, release_centers);
