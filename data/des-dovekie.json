@@ -75,21 +75,27 @@
       "note": "research/174-exponential-distances.md",
       "experiment": "experiments.exponential_distances",
       "matter": [
-        0.30077054,
+        0.26511561,
         0.28875292
       ],
       "slope": [
-        1.06091201,
+        0.92608825,
         0.62354449
       ],
       "signed_speed": [
-        0.2294791013773498,
+        0.2577539,
         0.16239018248876907
       ],
       "exponential_minus_restricted": [
-        -0.0843318672,
+        -0.15036295,
         -0.2524548235
-      ]
+      ],
+      "superseded_shared_local_minimum": {
+        "matter": 0.30077054,
+        "slope": 1.06091201,
+        "signed_speed": 0.2294791013773498,
+        "exponential_minus_restricted": -0.0843318672
+      }
     },
     "endpoint_radiation_screen": {
       "registration": "6d168b3",

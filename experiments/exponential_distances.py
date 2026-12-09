@@ -86,6 +86,9 @@ def compare(directory):
                                                  bao.evaluate("vacuum", vacuum)[0]], atol=1e-6, rtol=0)
         starts = [endpoint, (.24, .45, -.5), (.36, 1.3, .7), (.30, 3.6, -.8),
                   (.42, 2.5, .28), (.29, .8, .4), (.22, .3, .25), (.38, 1., .58)]
+        # The independent likelihood search found another shared-intercept basin.
+        starts.extend([(.27, .92, .18/np.sqrt((2/3-.27)/2)),
+                       (.25, .97, .59), (.275, .90, .56)])
         ceiling = 4.
         while True:
             best_previous = None
