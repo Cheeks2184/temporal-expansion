@@ -1,0 +1,15 @@
+{
+  "source": "Parthey et al., arXiv:1107.3101v1, abstract and final hyperfine-centroid result",
+  "pdf_url": "https://arxiv.org/pdf/1107.3101v1",
+  "pdf_bytes": 277783,
+  "pdf_sha256": "1dafa322b45a9626c65cdfbb134c6b5dc057df5d5f4dfb06c02759e05f368a65",
+  "source_license": "https://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+  "redistributed": "Factual transition frequency and published uncertainty only",
+  "frequency_Hz": 2466061413187035,
+  "uncertainty_Hz": 10,
+  "bound_levels": "https://physics.nist.gov/PhysRefData/Handbook/Tables/hydrogentable5.htm",
+  "elementary_charge_C_exact": 1.602176634e-19,
+  "planck_J_s_exact": 6.62607015e-34,
+  "tension_ceiling_J_m3": 1.6882e-9,
+  "ceiling_source": "predictions/born-infeld-hydrogen.md, rounded conservative allowance from research/142-one-tension.md"
+}
