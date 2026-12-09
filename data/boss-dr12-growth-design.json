@@ -1,0 +1,13 @@
+{
+  "source": "Alam et al., BOSS DR12 final consensus BAO+FS, Tables 7 and 8",
+  "paper": "https://doi.org/10.1093/mnras/stx721",
+  "release_paper": "https://doi.org/10.1088/0067-0049/219/1/12",
+  "archive": "https://data.sdss.org/sas/dr12/boss/papers/clustering/ALAM_ET_AL_2016_consensus_and_individual_Gaussian_constraints.tar.gz",
+  "archive_bytes": 5044,
+  "archive_sha256": "23c82f1b17279176167d7de62dac197be36f41c135fa38116f43abec771aac32",
+  "member": "COMBINEDDR12_final_consensus_dM_Hz/final_consensus_covtot_dM_Hz_fsig.txt",
+  "member_sha256": "dea6d8d4893d2b84772f9b83d0653bf7d4ee81a0aeb63ce04859e20d0ad3a289",
+  "use": "Marginal covariance submatrix at zero-based indices 2, 5, 8, total statistical and systematic contributions. No central values used.",
+  "rights": "Archive fetched separately. SDSS describes public-release data as public domain and requests the release-specific acknowledgments and technical citations. No standalone license file is included in this analysis archive.",
+  "acknowledgments": "https://sdss.org/collaboration"
+}

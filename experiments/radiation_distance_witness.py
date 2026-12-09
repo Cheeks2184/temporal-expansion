@@ -14,7 +14,7 @@ from experiments.mixed_supernova import SupernovaFit, verify_inputs
 RATIO = .0003
 
 
-def forward(z, slope, amplitude, initial, tol, initial_speed=0.):
+def background_solution(slope, amplitude, initial, tol, initial_speed=0.):
     # In units of today's matter density, closure follows from the integration.
     def rhs(t, state):
         p, log_v, _ = state
@@ -26,6 +26,11 @@ def forward(z, slope, amplitude, initial, tol, initial_speed=0.):
                     method="DOP853", dense_output=True, rtol=tol, atol=tol*1e-3)
     if not sol.success:
         raise RuntimeError(sol.message)
+    return sol
+
+
+def forward(z, slope, amplitude, initial, tol, initial_speed=0.):
+    sol = background_solution(slope, amplitude, initial, tol, initial_speed)
     p0, lv0, path0 = sol.y[:, -1]
     om = 1/(1+RATIO+p0*p0+np.exp(lv0))
     q = -1 + om*(1.5 + 2*RATIO + 3*p0*p0)

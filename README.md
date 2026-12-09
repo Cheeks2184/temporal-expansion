@@ -251,3 +251,5 @@ For the [canonical exponential distance comparison](research/174-exponential-dis
 Use the same pinned environment and cache with `python -m experiments.asymptotic_radiation /path/to/Dovekie-cache` for the [asymptotic radiation witnesses](research/181-asymptotic-radiation-witness.md).
 
 For the [BC03 chronometer resolution bound](research/183-chronometer-resolution.md), obtain the 791-byte BC03 table from the [versioned upstream release](https://gitlab.com/mmoresco/CCcovariance/-/raw/881413330a7f1e1e5203607d6964db49b4c6c461/data/HzTable_MM_BC03.dat). Run `python3 -m experiments.restricted_chronometer_reach /path/to/HzTable_MM_BC03.dat`. The program verifies the table checksum and uses only redshifts and error columns.
+
+For the [three-bin growth comparison](research/186-radiation-witness-growth.md), fetch the 5,044-byte collaboration archive in the [BOSS manifest](data/boss-dr12-growth-design.json) and run `python -m experiments.radiation_witness_growth /path/to/ALAM_ET_AL_2016_consensus_and_individual_Gaussian_constraints.tar.gz` with the same one-thread NumPy/SciPy environment.
