@@ -1,5 +1,6 @@
 """Enclose the analytic NFW projections at frozen binary64 inputs near x=1."""
 import argparse
+from decimal import Decimal, localcontext
 from fractions import Fraction
 import math
 from pathlib import Path
@@ -71,11 +72,20 @@ def run(release, native):
     for (label, x), line in zip(points, result.stdout.splitlines(), strict=True):
         literal = list(map(float, line.split()))
         widths, deviations = [], []
+        if x == 1.:
+            (kappa, error_kappa), (shear, error_shear) = projection_bounds(x)
+            # Decimal.ln is correctly rounded to nearest. Use a conservative
+            # absolute error for 4*ln(2) at this independent 70-digit check.
+            with localcontext() as ctx:
+                ctx.prec = 70
+                limit = Fraction(10, 3) - 4*Fraction(Decimal(2).ln())
+            if kappa != Fraction(1, 3) or error_kappa or abs(shear-limit) + Fraction(1, 10**68) > error_shear:
+                raise ArithmeticError("Continuous unit-radius limits failed")
         for approx, (center, error) in zip(literal, projection_bounds(x), strict=True):
             width = 2*error
             if width >= Fraction(1, 10**20):
                 raise ArithmeticError(f"Projection width exceeded at {label}")
-            widths.append(float(width))
+            widths.append(Decimal(width.numerator) / Decimal(width.denominator))
             # Absolute error is enclosed by distance to the midpoint plus/minus
             # the rational remainder. Report its upper endpoint for comparison.
             deviations.append(float(abs(Fraction(approx)-center) + error))
