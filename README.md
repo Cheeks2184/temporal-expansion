@@ -284,3 +284,5 @@ For the [three-particle periodic-cell comparison](research/245-three-particle-ce
 Run `python3 -m experiments.coulomb_material` to reproduce the [regular-orbit action and averaged pressure](research/280-coulomb-action-stress.md) and [circular growth rate](research/281-circular-coulomb-stability.md). The standard-library calculation uses dimensionless units T=v=1.
 
 For the [eccentric stability test](research/282-eccentric-coulomb-stability.md), run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 -m experiments.coulomb_orbit_monodromy` with NumPy. It propagates the four Cartesian variations around one regular ellipse at two integration resolutions.
+
+To replay the [single-telescope supernova overlap](research/287-ps1-single-system-overlap.md), retrieve the three original tables pinned in the [manifest](data/ps1-single-system-overlap.json) and run `python3 -m experiments.ps1_single_system_overlap /path/to/Foundation_DR1.FITRES.TEXT /path/to/dovekie-directory`.

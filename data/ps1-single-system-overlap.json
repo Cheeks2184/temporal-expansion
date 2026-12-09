@@ -1,0 +1,14 @@
+{
+  "authors": "D. O. Jones et al. (Foundation DR1) and DES Collaboration (DES-Dovekie)",
+  "registration": "4d32308",
+  "paper": "https://arxiv.org/abs/1811.09286v2",
+  "foundation": {
+    "filename": "Foundation_DR1.FITRES.TEXT",
+    "url": "https://raw.githubusercontent.com/djones1040/Foundation_DR1/3ad68999ea2b5360dbe8617281c1947e9dbd05e9/Foundation_DR1.FITRES.TEXT",
+    "bytes": 56775,
+    "sha256": "c4134333e42af96998e2eb90fe0746672396ac95628dc8f2449748e90714f94b"
+  },
+  "training_manifest": "pantheon-membership.json",
+  "training_files": ["DES-Dovekie_HD.csv", "DES-Dovekie_Metadata.csv"],
+  "rights": "Public, citation requested by Foundation. No data-specific redistribution grant identified for the pinned FITRES or Dovekie tables. Retrieve originals from the authors. Only aggregate metadata and selected identifiers are recorded."
+}
