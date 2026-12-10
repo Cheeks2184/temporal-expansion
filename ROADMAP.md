@@ -542,3 +542,5 @@ For P4 the [gapped clock pole](research/456-gapped-clock-pole.md) gives explicit
 For P4/P1 the [dynamical volume amplitude](research/457-dynamical-volume-amplitude.md) provides an exactly aligned covariant extension with a closed, metric-coupled rest-pressure equation. Test both a matched amplitude and a regular independent incoming amplitude against a radiation-density event. Check whether early regularity alone eliminates the second preparation.
 
 For P1/P4 [the extra regular amplitude](research/458-regular-amplitude-radiation.md) survives the early linear regularity condition in the proposed extension and changes a finite radiation-density event. Bound its initial gradient/occupation relative to a named physical preparation or test the adiabatic forced solution before attributing a thermal error budget to the completion.
+
+For P2/O1 [the external-force neutrino calculation](research/459-neutrino-plane-force.md) passes its two-harmonic source budget for a homogeneous finite launch. Bound self-gravitating neutrino deflections and survey-mode coupling; include incoming neutrino transfer before drawing observational conclusions.

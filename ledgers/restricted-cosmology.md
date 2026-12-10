@@ -362,3 +362,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Positive amplitude.** The [covariant amplitude action](../research/457-dynamical-volume-amplitude.md) adds a positive scalar, constant kinetic normalization, kinetic-coordinate choice and its initial position and velocity. z=√(Q/W), ż=0 retains the original background at finite gap without refitting or selecting a particular ordinary expansion. The gap remains an input.
 
 **Extra initial state.** The [finite-gap radiation calculation](../research/458-regular-amplitude-radiation.md) retains a free regular Uᵢ beyond the original adiabatic mode. Its mean gradient energy imposes a gap- and scale-dependent boundary cost if required to be a small fraction of the dark plateau.
+
+**Test-neutrino nonlinear response.** Matched Einstein gravity with the same expansion, applied cold wave, thermal mass and phase-space preparation has the [same nonlinear deflection](../research/459-neutrino-plane-force.md). This check supplies no calibration of nonlinear cold matter or incoming neutrino waves.

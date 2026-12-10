@@ -288,3 +288,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 [Dynamical volume amplitude](../research/457-dynamical-volume-amplitude.md) uses symbolic action variations and characteristic polynomials without external data. [SymPy replay](../experiments/dynamical_volume_amplitude.py).
 
 [Regular additional amplitude](../research/458-regular-amplitude-radiation.md) uses the fixed synthetic radiation background and four gap choices in its [registered replay](../experiments/regular_amplitude_radiation.py). No observational likelihood data enter.
+
+[Plane-force neutrino response](neutrino-plane-force.csv) is generated from the [specified late-time potential history](../research/459-neutrino-plane-force.md) and checksum-pinned nominal fits. It contains fractional Weyl-source errors at two harmonics plus numerical refinements at each input.

@@ -1004,3 +1004,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Notes 454 and 455.** [Independent GPT-6.2 Astra high review at 738b360](../reviews/2026-12-10-transfer/finite-clock-and-weyl-sources.md) accepts both registered conclusions. It supplies the energy-constraint propagation and independently measures the species shear and velocity at selected points. The two CLASS output routes differ by up to 3.55×10⁻⁶ of Weyl, above the internal refinement change and below the registered allowance. Accepted for pointwise linear sources only.
 
 **Note 458.** GPT-6.2 Astra high derived and evolved the regular incoming amplitude after registration c012653. Independent scientific challenge pending on indicial data, early energy comparison and scaled metric normalization.
+
+**Note 459.** GPT-6.2 Astra high originated the two-harmonic calculation after registration 88143da; the analytic linear response and finite-amplitude phase-space evolution use separate projection methods. Independent scientific challenge pending.
