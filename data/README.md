@@ -270,3 +270,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **ACT–unWISE support.** The [checksums](unwise-support-inputs.json) and [derived weights](unwise-angular-support.csv) specify the ACT v1.0 auxiliary windows, redshift tables, transfers and HEALPix pixel window used in [note 448](../research/448-unwise-angular-support.md). Distances use the original nominal fit record. Credit Farren et al. (2024a,b). Measured spectra and covariance were unopened.
 
 **Weak freeze-out.** [Note 449](../research/449-energy-compensated-weak-freezeout.md) reports a conditional computation with synthetic patch distributions, laboratory-scale inputs fixed in the registration and an ideal photon–electron plasma. The driver prints the rates' calibration controls, four events and a finite spatial-mean counterexample.
+
+**Collisionless clock margin.** [Note 450](../research/450-collisionless-clock-margin.md) constructs a synthetic radiation mode. Its rational coefficient checks use no measured state or spectrum.
