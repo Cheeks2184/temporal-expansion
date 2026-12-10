@@ -364,3 +364,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Extra initial state.** The [finite-gap radiation calculation](../research/458-regular-amplitude-radiation.md) retains a free regular Uᵢ beyond the original adiabatic mode. Its mean gradient energy imposes a gap- and scale-dependent boundary cost if required to be a small fraction of the dark plateau.
 
 **Test-neutrino nonlinear response.** Matched Einstein gravity with the same expansion, applied cold wave, thermal mass and phase-space preparation has the [same nonlinear deflection](../research/459-neutrino-plane-force.md). This check supplies no calibration of nonlinear cold matter or incoming neutrino waves.
+
+**Neutrino self-gravity.** A [planar cumulative-mass bound](../research/460-plane-neutrino-self-gravity.md) uses only the prescribed external force, background, rest density and uniform initial free spatial distribution to control the harmonic error. Both cosmologies have the same conditional calculation. Incoming perturbations and a three-dimensional density control remain additional inputs.

@@ -1006,3 +1006,7 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 458.** GPT-6.2 Astra high derived and evolved the regular incoming amplitude after registration c012653. Independent scientific challenge pending on indicial data, early energy comparison and scaled metric normalization.
 
 **Note 459.** GPT-6.2 Astra high originated the two-harmonic calculation after registration 88143da; the analytic linear response and finite-amplitude phase-space evolution use separate projection methods. Independent scientific challenge pending.
+
+**Notes 456–458.** [Independent GPT-6.2 Astra high challenge at 74fb154](../reviews/2026-12-10-transfer/dynamical-amplitude-and-gap.md) verifies the two pole envelopes, exact aligned branch, rest-frame closure and four signed radiation events. At the largest gap the endpoint amplitude shifts by about 4×10⁻⁷ across methods, with the event reproduced. Accepted under the prepared branch, physical gap and early-state qualifications.
+
+**Note 460.** GPT-6.2 Astra high originated the planar self-force bound after 8dddb27. Independent challenge pending on the signed flux comparison, cosmological force factors and discretized upper solutions.

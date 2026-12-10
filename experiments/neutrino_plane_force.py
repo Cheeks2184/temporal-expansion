@@ -38,7 +38,7 @@ def expansion(binary, model):
     return PchipInterpolator(time, n), time[-1], temperature_mass, rho_mass
 
 
-def force_curve(model, k, n_of_t):
+def weyl_curve(model, k):
     path = Path(__file__).resolve().parents[1]/"data/unwise-linear-transfer.csv"
     label = "rolling" if model == "lapse" else "vacuum"
     with path.open() as stream:
@@ -48,11 +48,15 @@ def force_curve(model, k, n_of_t):
     z, power, cross = np.array([[float(r[key]) for key in ("z", "Pcc_Mpc3", "PWc_Mpc")]
                                 for r in entries]).T
     signed_weyl = cross / np.sqrt(power*power[-1])
-    transfer = CubicSpline(-np.log1p(z), signed_weyl)
+    return CubicSpline(-np.log1p(z), signed_weyl), abs(signed_weyl[-1])
+
+
+def force_curve(model, k, n_of_t):
+    transfer, normalization = weyl_curve(model, k)
     def force(t):
         n = n_of_t(t)
         return -np.exp(2*n)*transfer(n)
-    return force, abs(signed_weyl[-1])
+    return force, normalization
 
 
 def response_integral(k, temp_mass, duration, force):

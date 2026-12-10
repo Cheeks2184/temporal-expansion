@@ -290,3 +290,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 [Regular additional amplitude](../research/458-regular-amplitude-radiation.md) uses the fixed synthetic radiation background and four gap choices in its [registered replay](../experiments/regular_amplitude_radiation.py). No observational likelihood data enter.
 
 [Plane-force neutrino response](neutrino-plane-force.csv) is generated from the [specified late-time potential history](../research/459-neutrino-plane-force.md) and checksum-pinned nominal fits. It contains fractional Weyl-source errors at two harmonics plus numerical refinements at each input.
+
+[Plane neutrino self-gravity bounds](neutrino-plane-self-gravity.csv) give 64- and 1024-interval upper comparisons on the same synthetic histories, SHA-256 0c1292bbe1a0eab2ddbd432ed2e62a9c02d27cc998e98b604bbe44198caf898c. [Derivation, domain and reproduction](../research/460-plane-neutrino-self-gravity.md).
