@@ -13,13 +13,18 @@ from experiments.kids_response import selected_covariance, verified
 VECTOR_SHA = "f1c2ab99f5317d49c610aff6835441f166d0ee27a85234792e1f338da5896287"
 
 
-def run(archive):
+def archived_table():
     path = Path(__file__).resolve().parents[1] / "data/kids-finite-band-vectors.txt"
     table = np.loadtxt(BytesIO(verified(path.read_bytes(), VECTOR_SHA)))
     expected = [(i, j, n) for i, j in combinations_with_replacement(range(1, 6), 2)
                 for n in range(1, 6)]
     if table.shape != (75, 6) or not np.array_equal(table[:, :3], expected):
         raise ValueError("Theory coordinates differ from the selected covariance")
+    return table
+
+
+def run(archive):
+    table = archived_table()
     covariance, _ = selected_covariance(archive)
     covariance = (covariance + covariance.T) / 2
     signal = 0.1 * table[:, 3]

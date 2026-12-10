@@ -302,3 +302,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Retarded local response.** A [finite-duration potential](../research/422-retarded-local-clock.md) and the initial acoustic amplitude are independent state inputs. The stationary density profile alone supplies neither. The constrained-GR comparator with the same histories gives the identical local response.
 
 **Clock acceleration.** With the same proper standards, geometry, Q, W and minimally coupled matter, GR plus the same [acceleration coefficient](../research/423-clock-acceleration-matching.md) inherits the finite-mode response. Neither homogeneous nor tensor propagation fixes this matching input.
+
+**Source-calibrated tides and shear design.** The [short-time tidal coefficient](../research/425-conserved-source-tide.md) depends on the rolling enthalpy and specified initial rest preparation. GR with the same materials and conserved source inherits it. The [five-template KiDS weights](../research/424-kids-split-band-design.md) require fixed input power, source distributions, alignment and covariance. Neither result eliminates an independent parameter of ΛCDM.

@@ -29,14 +29,14 @@ def cosmology(zmax, transfer_kmax):
     return result, spectrum
 
 
-def angular_spectra(nodes, hist, shifts, result, spectrum, nell, nz, ell_max):
+def angular_spectra(nodes, hist, shifts, result, spectrum, nell, nz, ell_max, cuts=CUTS):
     z = np.linspace(0, nodes[-1], nz + 1)
     z[0] = 0.0001
     chi = result.comoving_radial_distance(z)
     dz_dr = result.hubble_parameter(z) / 299792.458
     ell = np.geomspace(1, ell_max, nell + 1)
     k = (ell[:, None] + 0.5) / chi
-    valid = k <= max(CUTS)
+    valid = k <= max(cuts)
     if k[valid].min() < spectrum.kmin or k[valid].max() > spectrum.kmax:
         raise ValueError("Requested wavenumber outside power grid")
     if z[0] < spectrum.zmin or z[-1] > spectrum.zmax:
@@ -45,7 +45,7 @@ def angular_spectra(nodes, hist, shifts, result, spectrum, nell, nz, ell_max):
     pk[valid] = spectrum.P(np.broadcast_to(z, k.shape)[valid], k[valid], grid=False)
     return ell, [tomography.independent_projection(
         z, nodes, hist, shifts, True, chi, dz_dr, np.where(k <= cut, pk, 0)
-    ) for cut in CUTS]
+    ) for cut in cuts]
 
 
 def harmonic_filter(ell_max, order, spacing, roots, norms):
@@ -67,17 +67,26 @@ def harmonic_filter(ell_max, order, spacing, roots, norms):
     return ell, window
 
 
-def vectors(spectra, filters):
+def vectors(spectra, filters, cuts=CUTS):
     ell, windows = filters
     support, powers = spectra
     weights = windows * (ell / (2 * np.pi))[:, None]
     weights[[0, -1]] *= 0.5
     values = []
-    for cut, power in zip(CUTS, powers):
+    for cut, power in zip(cuts, powers):
         dense = CubicSpline(np.log(support), power, axis=1)(np.log(ell))
-        dense[:, ell > cut * (support[-1] / max(CUTS)) - 0.5] = 0
+        dense[:, ell > cut * (support[-1] / max(cuts)) - 0.5] = 0
         values.append((dense @ weights * (ell[1] - ell[0])).ravel())
     return np.array(values)
+
+
+def filter_tables(root_path, norm_path):
+    root_rows = release.verified(root_path.read_bytes(), release.ROOTS_SHA).decode().splitlines()
+    roots = [np.fromstring(line, sep=" ") for line in root_rows if line.strip()][:5]
+    norms = np.loadtxt(io.BytesIO(release.verified(norm_path.read_bytes(), release.NORMS_SHA)))[:5]
+    if len(roots) != 5 or len(norms) != 5:
+        raise ValueError("Expected five filter modes")
+    return roots, norms
 
 
 def run(archive, calibration, root_path, norm_path, output, transfer_kmax):
@@ -90,11 +99,7 @@ def run(archive, calibration, root_path, norm_path, output, transfer_kmax):
     def distance(a, b):
         return np.linalg.norm(solve_triangular(chol, a - b, lower=True))
 
-    root_rows = release.verified(root_path.read_bytes(), release.ROOTS_SHA).decode().splitlines()
-    roots = [np.fromstring(line, sep=" ") for line in root_rows if line.strip()][:5]
-    norms = np.loadtxt(io.BytesIO(release.verified(norm_path.read_bytes(), release.NORMS_SHA)))[:5]
-    if len(roots) != 5 or len(norms) != 5:
-        raise ValueError("Expected five filter modes")
+    roots, norms = filter_tables(root_path, norm_path)
 
     result, spectrum = cosmology(nodes[-1], transfer_kmax)
     ell_max = 5 * result.comoving_radial_distance(nodes[-1])
