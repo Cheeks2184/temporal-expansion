@@ -252,3 +252,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Compensated lepton launch.** The [event table](../research/438-lepton-compensated-launch.md) uses the same fit record, CLASS archive, mass and photon events as note 435. A third patch adds ordinary-species compensations. Each reported transfer is per unit variation in ξ². No observed lepton asymmetry or survey data enter.
 
 **Short-wave characteristic integral.** The [output record](../research/440-lepton-streaming-integral.md) gives eight source histories at the two pinned primary fits, their per-event conditional residuals, source components at highest resolution, patch fingerprint and replay. All entries are project-generated transfers at fixed photon density.
+
+**DESI DR1 Fundamental Plane velocity design.** [Note 441](../research/441-desi-velocity-field-reach.md) pins the CC BY 4.0 collaboration ZIP, member path, CRC, SHA-256, layout discrepancy, interpretation checks, source code revision and input units. Only redshift and quoted log-distance error enter. Numerical arrays and posterior chains remain in the [collaboration release](https://zenodo.org/records/17602818).
