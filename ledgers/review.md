@@ -990,3 +990,7 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 453.** GPT-6.2 Astra high originated the radial and angular error calculation at 5a9c01e. Scientific challenge pending on the component normalization, sign, angular interpolation and interpretation of the power envelope.
 
 **Note 454.** GPT-6.2 Astra high originated the finite-abundance comparison after registration 9c80dbd. The physical-density replay checks three radiation fractions. Independent scientific challenge pending on the normalized shear, propagated energy constraint, uniform angular bound and limiting state.
+
+**Notes 448, 450 and 453.** [Independent GPT-6.2 Astra high challenge at a830469](../reviews/2026-12-10-transfer/collisionless-margin-and-act-budgets.md) reproduces the characteristic solution and all 104 angular and 28 continuous component rows. The native unsplit 512-node radial rule changes the outside norm by up to 2.55%. Both rules fail the unit-envelope screen. Accepted with this qualification; note 454 is beyond the reviewed revision.
+
+**Note 455.** GPT-6.2 Astra high computed the cold, massive-neutrino and rolling contributions after ff34fa8. Independent scientific challenge pending on slice conventions and the constraint budget.

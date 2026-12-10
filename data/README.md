@@ -280,3 +280,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Projected cross-band error.** [The 28 derived component rows](unwise-projected-error.csv) use the same auxiliary manifest and the nominal ΛCDM fit. [Note 453](../research/453-unwise-projected-power-error.md) records units, kernel assumptions, hashes, source attribution and refinement.
 
 [Finite-gravity collisionless clock](../research/454-finite-collisionless-clock.md) uses dimensionless synthetic radiation and rolling clock data only. The standard-library [replay](../experiments/finite_collisionless_clock.py) fixes the endpoint, angular orders, initial condition and step refinements.
+
+[Signed late-time Weyl-source table](restricted-weyl-source.csv) gives the 60 model/redshift/wavenumber rows from the [pinned nominal cosmologies and CLASS replay](../research/455-restricted-weyl-source.md). Fractional columns use the signed native Weyl amplitude; the first transfer ratio is in inverse Mpc squared. No survey residuals enter.

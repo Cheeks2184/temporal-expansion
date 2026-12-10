@@ -354,3 +354,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Projection error allowance.** [Reference component budgets](../research/453-unwise-projected-power-error.md) require shape, bias, magnification and power calibration before a physical allowance can be quoted for either cosmology. The synthetic unit envelope counts only as a sensitivity test.
 
 **Regular clock at finite abundance with shear.** The fixed charge, transition, radiation normalization, free-streaming fraction, early potential and regular adiabatic state specify the [finite-gravity comparison](../research/454-finite-collisionless-clock.md). GR with identical material has the same error bound. No independent shear closure or empirical calibration is derived.
+
+**Late-time lensing source.** The massive-neutrino comoving transfer is an explicit input to a [full-grid 0.25% source reconstruction](../research/455-restricted-weyl-source.md) for both fits. The rolling contribution is calculated from its calibrated action and same early mode. A nonlinear continuation remains open.
