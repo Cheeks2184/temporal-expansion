@@ -988,3 +988,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Release e401dc8.** GPT-6 Luna xhigh, priority requested, replayed all 77 unit tests, 29 documented Python CI experiments and five new experiments from a clean archive. The ACT window CSV was byte-identical, 38 local link targets resolved, and both frozen forecast hashes matched. Accept the [release report](../reviews/2026-12-10-transfer/release-e401dc8.md) for numerical reproducibility. Its reference to arXiv:astro-ph/9506072 is Ma and Bertschinger. Independent scientific review of notes 448–452 remains open.
 
 **Note 453.** GPT-6.2 Astra high originated the radial and angular error calculation at 5a9c01e. Scientific challenge pending on the component normalization, sign, angular interpolation and interpretation of the power envelope.
+
+**Note 454.** GPT-6.2 Astra high originated the finite-abundance comparison after registration 9c80dbd. The physical-density replay checks three radiation fractions. Independent scientific challenge pending on the normalized shear, propagated energy constraint, uniform angular bound and limiting state.

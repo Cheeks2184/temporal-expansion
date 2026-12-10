@@ -157,3 +157,5 @@ Even exact electron spectra and a relativistic trace allow a [positive charge-ne
 A [charge-symmetric refractive plasma](../research/452-refractive-weak-readout.md) exposes that vacuum-null mass distribution in six static weak-rate readings. The finite local response alone does not bound the cosmological preparation.
 
 The [ΛCDM cross-band reference](../research/453-unwise-projected-power-error.md) quantifies how much off-grid power error each density and magnification component can tolerate. Applying those targets to the restricted cosmology requires a calibrated nonlinear density–Weyl response and survey nuisance model.
+
+For the regular adiabatic mode, finite dark gravitation changes the normalized rest-density reading by at most 10(R+x)|Ψᵢ| on the early x,R≤0.0001 band through radiation-only horizon entry. The estimate includes all massless free-streaming fractions and requires a specified regular incoming state. Its nonlinear and survey consequences remain open. [Derivation and constraint replay](../research/454-finite-collisionless-clock.md)

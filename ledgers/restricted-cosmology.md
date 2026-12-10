@@ -352,3 +352,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Refractive weak input.** With the standard thermal electron potential the same mass-diagonal state affects [both charged-current rates](../research/452-refractive-weak-readout.md) on a specified time window. Both cosmologies supply the same mixing, external bath and boundary state.
 
 **Projection error allowance.** [Reference component budgets](../research/453-unwise-projected-power-error.md) require shape, bias, magnification and power calibration before a physical allowance can be quoted for either cosmology. The synthetic unit envelope counts only as a sensitivity test.
+
+**Regular clock at finite abundance with shear.** The fixed charge, transition, radiation normalization, free-streaming fraction, early potential and regular adiabatic state specify the [finite-gravity comparison](../research/454-finite-collisionless-clock.md). GR with identical material has the same error bound. No independent shear closure or empirical calibration is derived.
