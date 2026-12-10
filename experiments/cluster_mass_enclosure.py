@@ -89,7 +89,8 @@ def shear_bounds(left, right, observations, beta, moment_ratio):
     return (arb(0) if has_pole else (-max_chi/2).exp(), (-min_chi/2).exp())
 
 
-def draw_bounds(fields, observations, cal, moments, constants, *, refinement=None, splits=12):
+def draw_bounds(fields, observations, cal, moments, constants, *, refinement=None,
+                splits=12, stop_width=None):
     critical, c200, c500, aperture, xray, check_t, check_chi = fields
     beta, moment_ratio, sigma_crit = moments
     native_pi, exponent, sqrt_two, normalizer, far_tail = constants
@@ -148,17 +149,26 @@ def draw_bounds(fields, observations, cal, moments, constants, *, refinement=Non
 
     bins = [bin_bounds(30+9*i/8, 30+9*(i+1)/8) for i in range(8)]
     heapq.heapify(bins)
-    for _ in range(splits):
+    def totals():
+        return [(sum(b[3][i][0] for b in bins), sum(b[3][i][1] for b in bins))
+                for i in range(len(cal))]
+
+    for iteration in range(1, splits+1):
         _, a, b, _ = heapq.heappop(bins)
         mid = (a+b)/2
         for lo, hi in ((a, mid), (mid, b)):
             heapq.heappush(bins, bin_bounds(lo, hi))
-    return [(sum(b[3][i][0] for b in bins), sum(b[3][i][1] for b in bins))
-            for i in range(len(cal))], errors
+        if stop_width is not None and iteration % 8 == 0:
+            bounds = totals()
+            if all(lo > 0 and (hi/lo).log() < stop_width for lo, hi in bounds):
+                return bounds, errors
+    return totals(), errors
 
 
-def native_lenses(release, binary, endpoint):
-    lines = iter(native_output(binary, release, trained_background(endpoint), "--lens-geometry", []))
+def native_lenses(release, binary, endpoint, *, rows=None):
+    if rows is None:
+        rows = native_output(binary, release, trained_background(endpoint), "--lens-geometry", [])
+    lines = iter(rows)
     names = next(lines).split()
     if len(set(names)) != 12 or len(names) != 12:
         raise ValueError("Expected twelve catalog lenses")
