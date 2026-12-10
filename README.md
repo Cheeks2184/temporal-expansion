@@ -322,3 +322,5 @@ Run the registered all-draw control with `python -m experiments.cluster_hermite_
 The [integrated theoretical synthesis](manuscript/theoretical-synthesis.md) compares the historical mechanisms and gives three candidate constructions. Run `python3 -m experiments.integrated_gap_response` to check the normalized-clock residual and the coupled gap and clock dispersion at representative finite volumes.
 
 The [registered lensing–velocity check](research/402-lensing-velocity-comparison.md) runs offline with `python3 -m experiments.restricted_eg`.
+
+Run `python3 -m experiments.hard_exchange` for the exact conserved-source contraction in the [four-wave and radiation calculation](research/403-hard-einstein-radiation-response.md).
