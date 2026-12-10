@@ -998,3 +998,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Release through 455.** [Independent Luna xhigh replay at 100c261](../reviews/2026-12-10-transfer/release-100c261.md) passed 77 tests, 29 workflow experiments, Lean build and four checkers, both new drivers, byte-level source reproduction and both frozen artifact hashes.
 
 **Note 456.** GPT-6.2 Astra high derived the spectral intervals at registration 82b2172. The 738 matrix checks are regression evidence. Independent scientific review remains open.
+
+**Note 457.** GPT-6.2 Astra high originated the aligned auxiliary-amplitude extension after registration 326c0c6. Independent challenge pending on the λ and label constraints, variation at fixed clock slice, gap and coupled pressure law.
