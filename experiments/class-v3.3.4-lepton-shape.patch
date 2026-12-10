@@ -1,0 +1,47 @@
+--- a/include/precisions.h
++++ b/include/precisions.h
+@@ -381,6 +381,7 @@
+  * relics) fluid approximation
+  */
+ class_precision_parameter(ur_fluid_trigger_tau_over_tau_k,double,30.0)
++class_precision_parameter(lepton_spectral_ic,int,0) /**< opt-in pure spectral residual in the NID basis slot */
+ class_precision_parameter(ncdm_fluid_approximation,int,ncdmfa_CLASS) /**< method for non-cold dark matter fluid approximation */
+ /**
+  * when to switch off ncdm (massive neutrinos / non-cold
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -5361,6 +5361,34 @@
+
+   a_prime_over_a = ppw->pvecback[pba->index_bg_H]*a;
+
++  /* Isolate the difference of two preparations on the same initial slice.
++     CLASS stores Psi=delta f/f0 and the q quadrature already includes f0. */
++  if (_scalars_ && ppr->lepton_spectral_ic && ppt->has_nid && index_ic == ppt->index_ic_nid) {
++    double chemical = 0., thermal = 0., match;
++    class_test(ppt->gauge != synchronous || pba->N_ncdm != 1 ||
++               pba->ksi_ncdm[0] != 0. || pba->got_files[0],
++               ppt->error_message,"Spectral residual requires synchronous gauge and one uncharged FD pair.");
++    for (index_q=0; index_q < ppw->pv->q_size_ncdm[0]; index_q++) {
++      q = pba->q_ncdm[0][index_q];
++      double f = exp(-q)/(1.+exp(-q));
++      double weight = q*q*q*pba->w_ncdm[0][index_q]*(1.-f);
++      chemical += weight*(0.5-f);
++      thermal += weight*q;
++    }
++    match = chemical/thermal;
++    class_test(fabs(match-15./(14.*_PI_*_PI_)) > 1.e-6, ppt->error_message,
++               "Relativistic energy projection is inaccurate: t=%g",match);
++    memset(ppw->pv->y,0,ppw->pv->pt_size*sizeof(double));
++    idx = ppw->pv->index_pt_psi0_ncdm1;
++    for (index_q=0; index_q < ppw->pv->q_size_ncdm[0]; index_q++) {
++      q = pba->q_ncdm[0][index_q];
++      double f = exp(-q)/(1.+exp(-q));
++      ppw->pv->y[idx] = (1.-f)*(0.5-f-match*q);
++      idx += ppw->pv->l_max_ncdm[0]+1;
++    }
++    return _SUCCESS_;
++  }
++
+   /** --> For scalars */
+
+   if (_scalars_) {
