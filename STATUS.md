@@ -19,3 +19,5 @@ A [single-boundary preparation test](research/383-compact-preparation-of-referen
 With [Einstein backreaction](research/384-gravitating-winding-cap.md) the free complex scalar gives a smooth toroidal cap. Requiring equal principal curvatures at its boundary fixes an amplitude in Planck units. The volume stays free and the scalar normal momentum obstructs a real source-free turning surface. This derivation awaits independent review.
 
 For the same two fixed fluxes, an [existence argument at arbitrary finite transition volume](research/385-global-fixed-flux-return.md) finds at least one larger positive rolling charge that restores zero residual. It uses the winding of the two constraint errors on a finite rectangle and does not assume a single smooth family of finite-charge solutions. Independent review is pending.
+
+A [quantized magnetic vortex](research/386-quantized-vortex-cell.md) gives a lower area set by its Higgs and gauge scales. The real turning prescription requires the electric and scalar normal momenta to vanish together. The proposed obstruction to that junction awaits independent review.
