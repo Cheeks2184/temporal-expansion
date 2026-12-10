@@ -1,0 +1,42 @@
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -5386,5 +5386,39 @@
+       ppw->pv->y[idx] = (1.-f)*(0.5-f-match*q);
+       idx += ppw->pv->l_max_ncdm[0]+1;
+     }
++    if (ppr->lepton_spectral_ic > 1) {
++      /* Balance the finite-mass density on this very slice, with the same
++         quadrature and summation order as perturbations_total_stress_energy. */
++      int basis_only = ppr->lepton_spectral_ic >= 5;
++      int mode = ppr->lepton_spectral_ic - (basis_only ? 3 : 0);
++      double density = 0., photon_share, photon, radiation, residual;
++      class_test((mode < 2 || mode > 4 || !pba->has_ur), ppt->error_message,
++                 "Compensated spectral launch requires modes 2-7 and massless radiation.");
++      idx = ppw->pv->index_pt_psi0_ncdm1;
++      for (index_q=0; index_q < ppw->pv->q_size_ncdm[0]; index_q++) {
++        q = pba->q_ncdm[0][index_q];
++        double q2 = q*q;
++        double eps = sqrt(q2+pba->M_ncdm[0]*pba->M_ncdm[0]*(a*a));
++        density += q2*eps*pba->w_ncdm[0][index_q]*ppw->pv->y[idx];
++        idx += ppw->pv->l_max_ncdm[0]+1;
++      }
++      density *= pba->factor_ncdm[0]/pow(a,4);
++      photon_share = mode == 2 ? 1. : (mode == 3 ? 0. : 0.5);
++      photon = ppw->pvecback[pba->index_bg_rho_g];
++      radiation = ppw->pvecback[pba->index_bg_rho_ur];
++      ppw->pv->y[ppw->pv->index_pt_delta_g] = -photon_share*density/photon;
++      ppw->pv->y[ppw->pv->index_pt_delta_ur] = -(1.-photon_share)*density/radiation;
++      residual = density + photon*ppw->pv->y[ppw->pv->index_pt_delta_g]
++                         + radiation*ppw->pv->y[ppw->pv->index_pt_delta_ur];
++      printf("spectral_launch %.17g %.17g %.17g %.17g\n", k, a, density/photon,
++             density == 0. ? 0. : residual/fabs(density));
++      if (basis_only) {
++        /* Unit ordinary-radiation column in photon background density units.
++           Multiply the output by density/photon and add the spectral column. */
++        memset(ppw->pv->y,0,ppw->pv->pt_size*sizeof(double));
++        ppw->pv->y[ppw->pv->index_pt_delta_g] = -photon_share;
++        ppw->pv->y[ppw->pv->index_pt_delta_ur] = -(1.-photon_share)*photon/radiation;
++      }
++    }
+     return _SUCCESS_;
+   }

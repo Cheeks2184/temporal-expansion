@@ -29,12 +29,12 @@ def homogeneous(params, mass):
             np.sum(q**4 * 2*f / (3*eps), axis=1) / energy)
 
 
-def solve(binary, model, mass, fine, overrides=None):
+def solve(binary, model, mass, fine, overrides=None, *, modes=MODES, inspect_launch=None):
     params = nominal_inputs(model)
     reference, eos = homogeneous(params, mass)
     with TemporaryDirectory(prefix="te-lepton-event-") as tmp:
         params.update(root=Path(tmp) / "shape_", ic="nid", output="dTk",
-                      k_output_values=",".join(map(str, MODES)), m_ncdm=mass,
+                      k_output_values=",".join(map(str, modes)), m_ncdm=mass,
                       gauge="synchronous", lepton_spectral_ic=1,
                       ncdm_quadrature_strategy=1, ncdm_N_momentum_bins=40 if fine else 24,
                       l_max_ncdm=24 if fine else 12, ncdm_fluid_approximation=3,
@@ -44,9 +44,11 @@ def solve(binary, model, mass, fine, overrides=None):
                       tol_perturbations_integration=1e-4 if mass < 1e-6 else 2e-8)
         params["P_k_max_1/Mpc"] = 0.0001
         params.update(overrides or {})
-        run_class(binary, tmp, params)
+        output = run_class(binary, tmp, params)
+        if inspect_launch is not None:
+            inspect_launch(output)
         rows = []
-        for index, k in enumerate(MODES):
+        for index, k in enumerate(modes):
             path, = Path(tmp).glob(f"*perturbations_k{index}_s.dat")
             with path.open() as stream:
                 if float(stream.readline().split("=")[1].split()[0]) != k:

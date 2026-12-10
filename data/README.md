@@ -248,3 +248,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Bulk-velocity covariance.** The [registered velocity design](../predictions/velocity-covariance-reach.md) uses the nominal entries of the project [primary fit file](induced-primary-fits.json), with the note 429 thermal prescription and CLASS build. Its [two-grid output and units](../research/436-velocity-covariance-reach.md) use theory transfers only.
 
 **Full clock Hessian insertion.** [Note 437](../research/437-combined-clock-radiation.md) records the two-fluid synthetic inputs, six signed derivatives, original pole check and comparison with zero coupling. No survey files enter this calculation.
+
+**Compensated lepton launch.** The [event table](../research/438-lepton-compensated-launch.md) uses the same fit record, CLASS archive, mass and photon events as note 435. A third patch adds ordinary-species compensations. Each reported transfer is per unit variation in ξ². No observed lepton asymmetry or survey data enter.
