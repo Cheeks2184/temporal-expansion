@@ -338,3 +338,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Planck temperature–lensing cross signal.** Both fixed backgrounds use the same survey response, conditional covariance and estimator, with their respective primary-trained gains and physical spectra. The [absolute seven-band check](../research/444-planck-isw-conditional.md) removes no scale, law, state or calibration input.
 
 **Gravitating lepton transfer.** The collisionless stress representation improves numerical resolution of a specified state at both backgrounds. Its spectrum, compensation, physical amplitude and correlations remain inputs in both descriptions. [Note 445](../research/445-gravitating-lepton-stress.md)
+
+**Signed galaxy–Weyl power.** The [common linear transfer interface](../research/446-unwise-signed-transfer.md) retains each fit's primordial amplitude, physical densities and the ordinary metric. Both descriptions need tracer calibration and a nonlinear prescription for the survey projection.

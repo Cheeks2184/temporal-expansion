@@ -2,7 +2,6 @@
 
 import argparse
 import io
-import re
 from pathlib import Path
 from statistics import NormalDist
 from tempfile import TemporaryDirectory
@@ -15,20 +14,9 @@ from scipy.linalg import solve_triangular
 from experiments import kids_response as release
 from experiments import kids_tomography as survey
 from experiments.kids_finite_band_vector import filter_tables, harmonic_filter
+from experiments.class_columns import class_columns
 from experiments.primordial_growth import run_class
 from experiments.restricted_primary_entropy import nominal_inputs
-
-
-def class_columns(path, names):
-    with path.open() as stream:
-        for line in stream:
-            if not line.startswith("#"):
-                break
-            fields = re.findall(r'(\d+):(.+?)(?=\s+\d+:|\s*$)', line)
-            if fields:
-                indices = {title.strip(): int(index) - 1 for index, title in fields}
-                return np.loadtxt(path, usecols=[indices[name] for name in names], unpack=True)
-    raise ValueError(f"Missing CLASS column labels in {path}")
 
 
 def transfer_grid(binary, params, zmax, fine):
