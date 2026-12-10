@@ -21,9 +21,9 @@ Divide by the three incident amplitudes throughout. This quadrature removes a fr
 
 The remaining arm carries frequency (1−b)E. Iterating the cubic force gives C_pair=(g²/E²) Σ average[exp(ibz) R(z)] on [0,N]. The constant terms sum to −1/2+1+1=3/2. There is no free internal frequency equal to its driving frequency. Both signs of the transient appear in the error. Using |average exp(iuz)|≤2/(N|u|) gives
 
-    |C_pair E²/g² − 3/2| ≤ (4+3/√2)/N.
+    |C_pair E²/g² − 3/2| ≤ (2+3/√2)/N.
 
-Each static pair contributes at most 2/N with this bound. For the sum, split the cosine and sine into the two free carriers. Their bound is [|1+b/d|/|b−d|+|1−b/d|/|b+d|]/(N|d²−b²|). Thus the coherent exchange adds to the contact with relative coefficient +4/h² at leading order, with an absolute complex endpoint error bounded by (8/3)(4+3/√2)/(Nh²) in that ratio. The limit here is a many-cycle estimate inside the hierarchy, not a limit of infinite proper duration at a fixed expanding epoch.
+For each static pair the endpoint is exactly −sin(N)/N, so its magnitude is bounded by 1/N. For the sum, split the cosine and sine into the two free carriers. Their bound is [|1+b/d|/|b−d|+|1−b/d|/|b+d|]/(N|d²−b²|). Thus the coherent exchange adds to the contact with relative coefficient +4/h² at leading order, with an absolute complex endpoint error bounded by (8/3)(2+3/√2)/(Nh²) in that ratio. The limit here is a many-cycle estimate inside the hierarchy, not a limit of infinite proper duration at a fixed expanding epoch.
 
 ### Where the inverse enthalpy goes in the stress
 
@@ -38,3 +38,5 @@ The finite-time scalar control retains its large contact even with the freely ge
 Empirical viability at thermal epochs remains open. The calculation supplies no test against withheld observations. Its field coefficients and retarded preparation are also available to Einstein gravity with the identical reconstructed material and supplied history. Flat ΛCDM has no rolling dark incident mode. The test removes no independent physical input and earns no explanatory advantage.
 
 [Quartet and domain](401-early-tensor-exchange.md) · [Einstein and first radiation response](403-hard-einstein-radiation-response.md) · [Noncanonical stress perturbations, Garriga and Mukhanov](https://arxiv.org/abs/hep-th/9904176)
+
+[Independent finite-time replay and sharper endpoint bound](../reviews/2026-12-09-transfer/retarded-dark-pair.md) · [Offline replay](../experiments/retarded_dark_pair.py)

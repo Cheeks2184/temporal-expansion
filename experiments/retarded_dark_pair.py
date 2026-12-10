@@ -29,6 +29,6 @@ def quartet(duration):
 if __name__ == "__main__":
     for duration in (10, 50, 100):
         measured = quartet(duration)
-        bound = (4 + 3 / sqrt(2)) / duration
+        bound = (2 + 3 / sqrt(2)) / duration
         print(f"ET={duration}: coefficient={measured:.8f}, "
               f"|coefficient - 3/2|={abs(measured - 1.5):.8f}, bound={bound:.8f}")

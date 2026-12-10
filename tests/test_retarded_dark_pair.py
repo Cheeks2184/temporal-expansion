@@ -22,4 +22,4 @@ class RetardedDarkPairTest(unittest.TestCase):
     def test_many_cycle_estimate(self):
         for duration in (10, 30, 100, 1000):
             self.assertLess(abs(quartet(duration) - 1.5),
-                            (4 + 3 / math.sqrt(2)) / duration)
+                            (2 + 3 / math.sqrt(2)) / duration)
