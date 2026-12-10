@@ -246,3 +246,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **KiDS split-band design.** The [six cumulative spectra projections](kids-split-band-vectors.txt) contain project-generated E-mode predictions at 0.3, √0.3, 1, √5, 5 and 10/Mpc. [Note 424](../research/424-kids-split-band-design.md) identifies the input releases, versions, constraints, refinements and replay. The archive supplies the covariance under the original survey terms.
 
 **Bulk-velocity covariance.** The [registered velocity design](../predictions/velocity-covariance-reach.md) uses the nominal entries of the project [primary fit file](induced-primary-fits.json), with the note 429 thermal prescription and CLASS build. Its [two-grid output and units](../research/436-velocity-covariance-reach.md) use theory transfers only.
+
+**Full clock Hessian insertion.** [Note 437](../research/437-combined-clock-radiation.md) records the two-fluid synthetic inputs, six signed derivatives, original pole check and comparison with zero coupling. No survey files enter this calculation.
