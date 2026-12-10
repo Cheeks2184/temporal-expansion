@@ -340,3 +340,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Gravitating lepton transfer.** The collisionless stress representation improves numerical resolution of a specified state at both backgrounds. Its spectrum, compensation, physical amplitude and correlations remain inputs in both descriptions. [Note 445](../research/445-gravitating-lepton-stress.md)
 
 **Signed galaxy–Weyl power.** The [common linear transfer interface](../research/446-unwise-signed-transfer.md) retains each fit's primordial amplitude, physical densities and the ordinary metric. Both descriptions need tracer calibration and a nonlinear prescription for the survey projection.
+
+**Temperature and chemical-potential calibration.** Both descriptions need the reference neutrino temperature and a physical allowance for composition fluctuations. The [energy-compensated direction](../research/447-lepton-energy-amplitude.md) survives arbitrarily precise relativistic energy measurement if the local temperature may correlate with the charge.

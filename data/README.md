@@ -264,3 +264,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Gravitating spectral stress.** [Note 445](../research/445-gravitating-lepton-stress.md) documents the pinned CLASS source, patch and binary hashes, two synthetic launch surfaces, three photon events at each fixed cosmology, signed readings and absolute changes on every registered refinement. The [replay](../experiments/lepton_free_stress.py) constructs both phase-space quadratures using background expansion alone.
 
 **ACT–unWISE theory inputs.** The [signed linear power grid](unwise-linear-transfer.csv) is a synthetic product of the two fixed cosmologies. [Note 446](../research/446-unwise-signed-transfer.md) records the pinned release interface, units, checksum, independent vacuum-solver errors and remaining survey inputs. The measured vectors were unopened.
+
+**Finite lepton preparation.** [Note 447](../research/447-lepton-energy-amplitude.md) uses a synthetic mean pair-energy allowance and chemical-potential cap. Its [phase optimization and kinetic checks](../experiments/lepton_energy_amplitude.py) use no measured radiation or abundance data.
