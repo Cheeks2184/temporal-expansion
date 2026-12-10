@@ -58,7 +58,7 @@ def budget_certificates(signal, nuisance, allowance=0.25):
     return lower, upper
 
 
-def run(archive, calibration, root_path, norm_path, output):
+def run(archive, calibration, root_path, norm_path, output, inspect_grid=None):
     nodes, hist = tomography.sources(archive)
     raw = release.verified(calibration.read_bytes(), tomography.CALIBRATION_SHA)
     shifts = np.linalg.cholesky(np.loadtxt(io.BytesIO(raw))) @ tomography.CENTERS
@@ -96,6 +96,8 @@ def run(archive, calibration, root_path, norm_path, output):
                fmt=["%d"] * 3 + ["%.16e"] * len(CUTS),
                header="bin1 bin2 mode followed by cumulative fiducial entries at " +
                " ".join(str(cut) for cut in CUTS) + " /Mpc")
+    if inspect_grid is not None:
+        inspect_grid("base", reference)
     print("base: old worst bias, four-null, five-null, budget lower and upper", diagnostics)
     # A convergence failure is a retained numerical result. Report each refinement.
     def decisions(values):
@@ -110,6 +112,8 @@ def run(archive, calibration, root_path, norm_path, output):
             power = spectra(2048, 480)
         window = filters(4096, 0.5) if name == "window" else base_window
         _, white, values = measure(power, window)
+        if inspect_grid is not None:
+            inspect_grid(name, white)
         errors = np.linalg.norm(white - reference, axis=0)
         archive_errors = np.linalg.norm(white[:, [0, 2, 4]] - old, axis=0)
         print(name, "cumulative differences", errors, "archive differences",
