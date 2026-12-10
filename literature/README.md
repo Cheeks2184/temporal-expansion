@@ -541,4 +541,8 @@ The [dust crossing calculation](../research/390-dust-crossing-and-curvature.md) 
 
 **Relative polarization in the exchange action.** [Martin, equations 3.1–3.2](https://arxiv.org/pdf/hep-ph/0111209v2) gives the real scalar determinant. [Buchbinder, Kirillova and Pletnev](https://arxiv.org/abs/0806.3505) treat massive forms with constant mass. [Note 397](../research/397-exchange-polarization-running.md) uses a canonically quantized local scalar in a slowly varying background. It redistributes no source data.
 
-**Boundary pointer.** [Brown, Lau and York on Hamilton–Jacobi endpoint energy](https://arxiv.org/abs/gr-qc/9504026v3) supplies the action derivative used with a cyclic pointer in [note 398](../research/398-boundary-lag-pointer.md). The upper bound on accumulated rolling lag is a project derivation.
+**Boundary pointer.** [Lau on Hamilton–Jacobi endpoint energy](https://arxiv.org/abs/gr-qc/9504026v3) supplies the action derivative used with a cyclic pointer in [note 398](../research/398-boundary-lag-pointer.md). The upper bound on accumulated rolling lag is a project derivation.
+
+**Oscillating boundary data.** [Zwirner](https://www.numdam.org/item/RSMUP_1946__15__132_0/) proves the continuous rectangle zero theorem used in [note 399](../research/399-oscillating-boundary-pointer.md). The endpoint existence and strict lag excess are project results. [Independent replay](../reviews/2026-12-09-transfer/oscillating-boundary-regulator.md)
+
+**Quantum normalization and readout.** [Gabadadze and Yu, v2](https://arxiv.org/abs/1611.05833v2) explain the effective action quantum and a different ordering for ordinary matter. [Note 400](../research/400-quantum-pointer-resolution.md) tests the single external slab with an ordinary Hilbert-space oscillator and a fixed numerator budget. No measured data enter.

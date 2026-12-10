@@ -1,0 +1,36 @@
+# Independent referee report on the quantum boundary pointer
+
+**Revision examined.** `fe63fd5fa5acf6a4f16619c4946144fd4b48ecba`, notes 399 and 400. GPT-6.2 Astra, high effort, independent analytic review. The LV1/D49 and LV2 question is whether the classical outer-lag construction admits a normalized finite-budget oscillator with a nonvanishing chance of registering an absolute position in a fixed bin. A sequence of such states on the specified external slabs would refute the proposed obstruction.
+
+**Disposition.** Accept the conditional bound. Its use of a numerator-energy budget is an additional physical hypothesis. A two-state example below shows why that qualification must accompany any ledger entry. The conclusion addresses an instrument on a prescribed slab. Quantum selection of the slab remains open.
+
+## Canonical variables and the energy budget
+
+With positive constant slab weight \(q=\Omega_0/\Omega\), the symplectic potential is \(qp\,dx\). In the Schrödinger representation on \(L^2(\mathbb R,dx)\), \(P=-i\hbar\partial_x=qp\) gives \([x,p]=i\hbar/q=i\epsilon\) on Schwartz functions. The proper-time Hamiltonian is
+\[
+H=P^2/(2qI)+qI\omega^2x^2/2=qE .
+\]
+For an arbitrary position unit \(X\), \([p]=[\hbar]/X\), \([I]=[\mathrm{energy}]\,[\mathrm{time}]^2/X^2\), and \(\omega\) is an angular frequency. Thus \(\epsilon\omega\) is an energy and \(\ell=\sqrt{\epsilon/(I\omega)}\) is a position. Note 399 takes dimensionless \(x\) and natural units. The displayed probability bound is dimensionless with either convention.
+
+Put \(y=x/\ell\). The numerator operator becomes \(E=(\epsilon\omega/2)(-\partial_y^2+y^2)\). Its Hermite basis gives \(E_n=\epsilon\omega(n+1/2)\) and \(H_n=\hbar\omega(n+1/2)\). This distinction is material since the frequency timed by free oscillations stays fixed. For a spectral cap or a cap on the ordinary mean of \(E\), every normalized state costs at least \(\epsilon\omega/2\). At equality only the ground state fits. Above \(\Omega/\Omega_0=2A/(\hbar\omega)\) no state fits. The classical charge relation \(A=D+mJ\) comes from varying note 399's numerator at fixed lag. Turning it into an ordinary quantum preparation budget requires a prescription for the quantum endpoint.
+
+## Probability for mixed states
+
+Grant the slab-dependent subtraction and let \(E_{\rm exc}=\epsilon\omega N\). The operator inequality \(N\ge 1-\Pi_0\) gives excited weight \(r=1-\langle0|\rho|0\rangle\le A/(\epsilon\omega)\), including coherences and arbitrarily high occupied levels. For an independent check write any density operator as a countable mixture of normalized pure states. The trace distance of a pure component from the ground state is the square root of its excited weight, by diagonalizing their difference on the two-dimensional span. Convexity of the trace norm followed by concavity of the square root gives \(\tfrac12\|\rho-\Pi_0\|_1\le\sqrt r\). Consequently any single outcome probability differs from its vacuum value by at most \(\sqrt r\). This argument covers reduced states of entangled pointers. [Fuchs and van de Graaf on distinguishability inequalities](https://arxiv.org/abs/quant-ph/9712042)
+
+The normalized vacuum density is \(e^{-x^2/\ell^2}/(\sqrt\pi\ell)\). Among intervals of width \(d\), centering at zero maximizes its integral, yielding \(\mathrm{erf}(d/(2\ell))\le d/(\sqrt\pi\ell)\). Hence
+\[
+\sup_{|B|=d}\Pr_\rho(x\in B)
+\le d\sqrt{I\omega/(\pi\epsilon)}+\sqrt{A/(\epsilon\omega)} .
+\]
+Here the supremum is over positions of the readout interval. The bound decays as \(\Omega^{-1/2}\) at fixed apparatus constants and budget. The vacuum achieves that order in a centered bin even at zero excitation budget. Free evolution commutes with \(N\), so the estimate applies to either unconditioned endpoint. Conditioning on a first sharp position reading requires specifying the preparation of the resulting state. The ideal classical datum \(x_i=0\) itself has no normalized position eigenstate on the line.
+
+## Endpoint weights, normalization and a comparison of quantization orders
+
+At fixed \(q\) and fixed endpoint states, set \(K(T)=\langle f|U(T)|i\rangle\). Wherever \(K\ne0\), \((i\hbar/q)\partial_T\log K=\langle f|EU(T)|i\rangle/K\). For example take \(U(T)|i\rangle=(|0\rangle+|1\rangle)/\sqrt2\) and \(|f\rangle=(3|0\rangle-|1\rangle)/\sqrt{10}\). The ratio vanishes because \(E_1=3E_0\), yet the incoming mean is \(\epsilon\omega\) and the postselection succeeds with probability \(1/5\). This counterexample to inferring a preparation budget from an endpoint derivative already works at finite success probability. Its postselection is a superposition of levels. It supplies no localized absolute position reading. When a gravitational variation changes \(q\), the total derivative also includes the dependence of the propagator and any specified endpoint states on \(q\). A normalized density matrix and an explicit readout law are essential for the probability claim. [Aharonov, Albert and Vaidman on postselected operator values](https://doi.org/10.1103/PhysRevLett.60.1351)
+
+The canonical integration measure uses \(dx\,dP/(2\pi\hbar)=dx\,dp/(2\pi\epsilon)\). An overall kernel normalization cannot narrow a normalized position density. A canonical rescaling \(x'=\sqrt q\,x\) makes the vacuum width constant in the new units, but carries the same physical bin into width \(\sqrt q\,d\). Ground-energy subtraction contributes a phase \(+\omega T/2\) in the fixed-slab propagator exponent's phase angle. That phase cancels from single-slab probabilities and has a nonzero duration derivative in a boundary variation. A microscopic model using this subtraction must supply its endpoint contribution.
+
+Applying ordinary matter quantization first gives the isolated pointer a vacuum length \(\sqrt{\hbar/(I\omega)}\) independent of slab volume. Its vacuum then has constant probability in a fixed centered bin. To decide if that order realizes the lag measurement requires the effective action, the boundary variation and the apparatus coupling. Gabadadze and Yu distinguish the large volume-enhanced gravitational loop parameter in the single-volume quotient from their two-volume construction retaining ordinary matter quantization. Their inflaton discussion explicitly uses ordinary \(\hbar\). The expanding effective action quantum is prior art, and their construction supplies no proof that a physical detector must use it. [Gabadadze and Yu, Eqs. (1.1)–(1.2) and Sec. 5](https://arxiv.org/pdf/1611.05833v2)
+
+**Relevance and novelty.** Supporting, corollary, conditional proved-math. The application closes a specific finite-resolution preparation for note 399. Its ingredients are the canonical oscillator, positivity of the number operator and the trace-distance inequality. Empirical viability of the cosmology receives no new test. Predictively, normalized Einstein gravity with identical slab geometry and measure, reference volume, charges, quantization order, oscillator, subtraction, budget and detector yields identical outcome probabilities. Explanatory superiority is unsupported for this comparison. Neither description derives the instrument's quantization rule, its physical stress or the endpoint ensemble. A joint matter–gravity prescription deriving the state and its boundary variation would warrant reopening the physical question.

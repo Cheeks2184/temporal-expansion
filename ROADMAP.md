@@ -4,7 +4,7 @@ The candidate is Einstein gravity with minimally coupled matter and a calibrated
 
 ## Current priority — integrated explanations
 
-For A, [the cyclic pointer](research/398-boundary-lag-pointer.md) has bounded momentum times lag. Test whether a bounded periodic pointer accumulates sufficient interior action over many cycles, and whether its endpoint lag can be prepared independently.
+For A, [the cyclic pointer](research/398-boundary-lag-pointer.md) has bounded momentum times lag. The [periodic pointer](research/399-oscillating-boundary-pointer.md) admits varying-lag regulators, and [finite-budget quantum readings](research/400-quantum-pointer-resolution.md) become diffuse under quantization after normalization. Next derive the endpoint variation and stress when a normalized quantum matter amplitude is formed before the gravitational quotient. Fix the apparatus and reference action independently and check whether that rule permits a localized reading and a vanishing residual on the same sequence.
 
 For the [exchange polarization](research/397-exchange-polarization-running.md), the [independent audit](reviews/2026-12-09-transfer/lag-pointer-and-four-readings.md) verified the material-only choice of four volumes that cancels the single finite matching coefficient. Test sensitivity to volume calibration and to additional allowed operators before assigning it observational weight.
 
