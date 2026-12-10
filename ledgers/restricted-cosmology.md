@@ -332,3 +332,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Catalogue velocity reach.** A change of integration variable tightens the discrimination ceiling without spending a cosmological parameter. It bounds an ideal low-band covariance comparison conditional on DESI FP redshifts and independent quoted noise. It supplies no new cosmological preference or calibration. [Fixed design and experiment](../research/441-desi-velocity-field-reach.md)
 
 **Initial density specification.** The [compact material inversion](../research/442-density-shape-winding.md) counts the absolute density scale once through the charge. It restricts admissible density shapes for both equivalent descriptions. The initial shape, compact sector and cosmological perturbation preparation still require independent input.
+
+**Growing-mode data.** The [regular-mode margin](../research/443-adiabatic-clock-margin.md) uses the finite regular radiation branch, no independent dark entropy, a specified potential amplitude and a particular nonlinear material completion. Equal-input GR inherits those conditions and the margin.

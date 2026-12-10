@@ -256,3 +256,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **DESI DR1 Fundamental Plane velocity design.** [Note 441](../research/441-desi-velocity-field-reach.md) pins the CC BY 4.0 collaboration ZIP, member path, CRC, SHA-256, layout discrepancy, interpretation checks, source code revision and input units. Only redshift and quoted log-distance error enter. Numerical arrays and posterior chains remain in the [collaboration release](https://zenodo.org/records/17602818).
 
 **Nonlinear clock-density shape.** [Note 442](../research/442-density-shape-winding.md) uses a synthetic three-harmonic density and tensor Gaussian quadrature, with [self-contained replay](../experiments/clock_density_shape.py). No catalogue, external data file or fitted parameter enters.
+
+**Regular adiabatic clock margin.** [Note 443](../research/443-adiabatic-clock-margin.md) uses synthetic horizon, abundance and potential normalizations. The [explicit radiation evolution](../experiments/adiabatic_clock_margin.py) checks the analytic bound and both gravitational constraints. No likelihood data enter.
