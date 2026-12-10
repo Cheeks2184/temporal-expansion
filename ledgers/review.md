@@ -994,3 +994,7 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Notes 448, 450 and 453.** [Independent GPT-6.2 Astra high challenge at a830469](../reviews/2026-12-10-transfer/collisionless-margin-and-act-budgets.md) reproduces the characteristic solution and all 104 angular and 28 continuous component rows. The native unsplit 512-node radial rule changes the outside norm by up to 2.55%. Both rules fail the unit-envelope screen. Accepted with this qualification; note 454 is beyond the reviewed revision.
 
 **Note 455.** GPT-6.2 Astra high computed the cold, massive-neutrino and rolling contributions after ff34fa8. Independent scientific challenge pending on slice conventions and the constraint budget.
+
+**Release through 455.** [Independent Luna xhigh replay at 100c261](../reviews/2026-12-10-transfer/release-100c261.md) passed 77 tests, 29 workflow experiments, Lean build and four checkers, both new drivers, byte-level source reproduction and both frozen artifact hashes.
+
+**Note 456.** GPT-6.2 Astra high derived the spectral intervals at registration 82b2172. The 738 matrix checks are regression evidence. Independent scientific review remains open.

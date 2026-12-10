@@ -282,3 +282,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 [Finite-gravity collisionless clock](../research/454-finite-collisionless-clock.md) uses dimensionless synthetic radiation and rolling clock data only. The standard-library [replay](../experiments/finite_collisionless_clock.py) fixes the endpoint, angular orders, initial condition and step refinements.
 
 [Signed late-time Weyl-source table](restricted-weyl-source.csv) gives the 60 model/redshift/wavenumber rows from the [pinned nominal cosmologies and CLASS replay](../research/455-restricted-weyl-source.md). Fractional columns use the signed native Weyl amplitude; the first transfer ratio is in inverse Mpc squared. No survey residuals enter.
+
+[Gapped clock poles](../research/456-gapped-clock-pole.md) use dimensionless deterministic generated quadratic pencils at seed 456 and extremal matrices. [Python replay](../experiments/gapped_clock_pole.py).
