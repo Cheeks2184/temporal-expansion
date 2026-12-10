@@ -44,3 +44,5 @@ g++ -std=gnu++17 -O2 -I. "$repo/experiments/kids_native_filter.cc" \
     "${modules[@]/%/.cc}" -lgsl -lgslcblas -lm -o kids_native_filter
 ./kids_native_filter "$native/weights" "$scratch"
 ```
+
+**Independent verification.** The [compiled replay review](../reviews/2026-12-09-transfer/kids-compiled-harmonic.md) rebuilt the driver, audited transitive headers and reproduced all five error ratios. It also checked that the released redshift matrix is a covariance with non-unit diagonal. The likelihood applies its Cholesky factor to independent nuisance coordinates before shifting the source distributions. The signs, input priors, source projection and transfer through the full likelihood remain part of the next benchmark.
