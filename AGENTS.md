@@ -4,6 +4,8 @@ Determine whether the geometrically restricted κ=2 lapse–volume cosmology can
 
 Use the active [decision program](ROADMAP.md) to select work. Inventory symmetries, fields, equations, scale and charge normalizations, matter couplings, boundaries, initial conditions and adjustable functions in equivalent descriptions. Give independent reasons for any extension before using it to address a failure. Check early perturbative control, nonlinear and quantum consistency, local gravity and the fate of acceleration before extrapolating a fit. Track empirical coverage from nucleosynthesis through structure and distance measurements. Compare equivalent predictions once. Register prospective tests, covariance, calibrations, physical domains and decision criteria before inspecting validation data. Preserve the existing five-year DESI forecast.
 
+Prioritize physical and mathematical consistency (about 65% of effort), observational validation (25%) and foundations (10%). Comparable performance with flat ΛCDM on the declared domain is the immediate objective. Use the roadmap completion gates to decide when to return to deriving the geometric premise, scales and vacuum prescription. Preserve the integrated constructions and distinguish a failure of the base dynamics from one of its approximations or proposed realizations.
+
 ## How to evaluate a candidate
 
 Record three separate judgments for each consequential comparison. Name the baseline and domain for each. An outstanding question on one axis can coexist with a result on another.
