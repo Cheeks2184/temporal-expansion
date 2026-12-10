@@ -366,3 +366,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Test-neutrino nonlinear response.** Matched Einstein gravity with the same expansion, applied cold wave, thermal mass and phase-space preparation has the [same nonlinear deflection](../research/459-neutrino-plane-force.md). This check supplies no calibration of nonlinear cold matter or incoming neutrino waves.
 
 **Neutrino self-gravity.** A [planar cumulative-mass bound](../research/460-plane-neutrino-self-gravity.md) uses only the prescribed external force, background, rest density and uniform initial free spatial distribution to control the harmonic error. Both cosmologies have the same conditional calculation. Incoming perturbations and a three-dimensional density control remain additional inputs.
+
+**Thermal collision launch.** Full weak collision matrices, the shared radiation clock, masses, mixing and common charge-symmetric density matrix give the same [electron cancellation and mass-rate convergence failure](../research/461-native-collision-launch.md) in equal-input gravity. Neither the later massive moment nor its incoming amplitude is derived.

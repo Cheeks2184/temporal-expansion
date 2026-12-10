@@ -1012,3 +1012,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 460.** GPT-6.2 Astra high originated the planar self-force bound after 8dddb27. Independent challenge pending on the signed flux comparison, cosmological force factors and discretized upper solutions.
 
 **Notes 459–460.** [Independent planar review](../reviews/2026-12-10-transfer/plane-vlasov-sources.md) at 833b731 (GPT-6.2 Astra high) verifies the planar cut bound, harmonic convention and conservative 0.057405% ceiling. The Cartesian thermal marginal resolves a subtraction error in small fundamental residuals, including a factor of about three at k=0.1/Mpc and A=0.1. Accepted for homogeneous incoming distributions and the prescribed five-point splines. Three-dimensional cold response and survey accuracy remain open.
+
+**Note 461.** Lead calculation of the native 3 MeV launch after abf5451. Independent challenge should check the flavor projection, native equilibrium control and finite-grid sign reversal.

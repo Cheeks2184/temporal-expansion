@@ -546,3 +546,5 @@ For P1/P4 [the extra regular amplitude](research/458-regular-amplitude-radiation
 For P2/O1 [the external-force neutrino calculation](research/459-neutrino-plane-force.md) passes its two-harmonic source budget for a homogeneous finite launch. Bound self-gravitating neutrino deflections and survey-mode coupling; include incoming neutrino transfer before drawing observational conclusions.
 
 For P2/O1 [the one-dimensional self-gravity bound](research/460-plane-neutrino-self-gravity.md) passes the source allowance without excluding stream crossing for initially homogeneous neutrinos. A physical extension needs the incoming phase-space perturbation, self-consistent cold trajectories and a three-dimensional tidal or density control. The ACT discrete projection and nuisance model remain separate survey requirements.
+
+For P1 the [native collision launch](research/461-native-collision-launch.md) fails its registered signed mass-rate refinement. Separate interpolation of the fourth momentum from quadrature and cutoff errors using the exactly known launch spectrum. Preserve the failed screen and seek a converged physical derivative before evolving that preparation.
