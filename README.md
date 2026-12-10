@@ -332,3 +332,5 @@ Run `python3 -m experiments.retarded_dark_pair` for the finite-duration complex 
 With SciPy installed, run `python3 -m experiments.radiation_matching` for the radiation-era horizon crossing and homogeneous analytic controls in [note 407](research/407-compensated-radiation-metric.md).
 
 Run `python3 -m experiments.finite_abundance_matching` to replay the two compensated horizon-entry columns of [note 409](research/409-finite-abundance-matching.md) with Python's standard library.
+
+Run `python3 -m experiments.compensated_neutrino_transfer` for the preregistered two-column collisionless trajectory, Hamiltonian check and resolution changes in [note 411](research/411-compensated-neutrino-transfer.md). The [KiDS tomography replay](research/412-kids-tomographic-projection.md) uses the five released source distributions, two pinned likelihood files and CAMB on the registered linear power band.
