@@ -1,0 +1,32 @@
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -3218,1 +3218,10 @@
++    /* Include the exact initial source for the independent characteristic integral. */
++    if (index_interval == 0 && perhaps_print_variables != NULL &&
++        ppr->lepton_spectral_ic && ppt->get_perturbations_in_current_gauge) {
++      class_call(perturbations_derivs(interval_limit[0], ppw->pv->y, ppw->pv->dy,
++                                      &ppaw, ppt->error_message), ppt->error_message, ppt->error_message);
++      class_call(perturbations_print_variables(interval_limit[0], ppw->pv->y, ppw->pv->dy,
++                                               &ppaw, ppt->error_message), ppt->error_message, ppt->error_message);
++    }
++
+     /** - --> (d) integrate the perturbations over the current interval. */
+@@ -3307,2 +3316,6 @@
+       class_store_columntitle(ppt->scalar_titles,"a",_TRUE_);
++      if (ppt->gauge == synchronous && ppt->get_perturbations_in_current_gauge) {
++        class_store_columntitle(ppt->scalar_titles,"sync_h_prime",_TRUE_);
++        class_store_columntitle(ppt->scalar_titles,"sync_eta_prime",_TRUE_);
++      }
+       class_store_columntitle(ppt->scalar_titles,"delta_g",_TRUE_);
+@@ -5378,2 +5391,4 @@
+     match = chemical/thermal;
++    if (ppt->get_perturbations_in_current_gauge)
++      printf("line_launch %.17g %.17g %.17g %.17g\n", k, a, tau, match);
+     class_test(fabs(match-15./(14.*_PI_*_PI_)) > 1.e-6, ppt->error_message,
+@@ -8558,2 +8573,6 @@
+     class_store_double(dataptr, pvecback[pba->index_bg_a], _TRUE_, storeidx);
++    if (ppt->gauge == synchronous && ppt->get_perturbations_in_current_gauge) {
++      class_store_double(dataptr, pvecmetric[ppw->index_mt_h_prime], _TRUE_, storeidx);
++      class_store_double(dataptr, pvecmetric[ppw->index_mt_eta_prime], _TRUE_, storeidx);
++    }
+     class_store_double(dataptr, delta_g, _TRUE_, storeidx);

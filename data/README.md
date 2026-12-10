@@ -250,3 +250,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Full clock Hessian insertion.** [Note 437](../research/437-combined-clock-radiation.md) records the two-fluid synthetic inputs, six signed derivatives, original pole check and comparison with zero coupling. No survey files enter this calculation.
 
 **Compensated lepton launch.** The [event table](../research/438-lepton-compensated-launch.md) uses the same fit record, CLASS archive, mass and photon events as note 435. A third patch adds ordinary-species compensations. Each reported transfer is per unit variation in ξ². No observed lepton asymmetry or survey data enter.
+
+**Short-wave characteristic integral.** The [output record](../research/440-lepton-streaming-integral.md) gives eight source histories at the two pinned primary fits, their per-event conditional residuals, source components at highest resolution, patch fingerprint and replay. All entries are project-generated transfers at fixed photon density.
