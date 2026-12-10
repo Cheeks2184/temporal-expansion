@@ -326,3 +326,5 @@ The [registered lensing–velocity check](research/402-lensing-velocity-comparis
 Run `python3 -m experiments.hard_exchange` for the exact conserved-source contraction in the [four-wave and radiation calculation](research/403-hard-einstein-radiation-response.md).
 
 Run `python3 -m experiments.retarded_dark_pair` for the finite-duration complex exchange coefficient and the analytic endpoint bound in [note 404](research/404-retarded-rolling-pair.md).
+
+[KiDS-1000 response replay](research/405-kids-covariance-and-filters.md) includes pinned data retrieval and the optional Astropy/NumPy/SciPy command for the registered synthetic sky.
