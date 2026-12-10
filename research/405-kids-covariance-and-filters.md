@@ -41,3 +41,5 @@ done
 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 -m experiments.kids_response \
     "$scratch/release.tgz" "$scratch/Root_0.50-300.00.table" "$scratch/Normalization_0.50-300.00.table"
 ```
+
+[Independent covariance ordering, angular replay and root-precision audit](../reviews/2026-12-09-transfer/kids-covariance-and-angular-response.md)
