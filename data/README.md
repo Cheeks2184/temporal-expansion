@@ -260,3 +260,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Regular adiabatic clock margin.** [Note 443](../research/443-adiabatic-clock-margin.md) uses synthetic horizon, abundance and potential normalizations. The [explicit radiation evolution](../experiments/adiabatic_clock_margin.py) checks the analytic bound and both gravitational constraints. No likelihood data enter.
 
 **Planck ISW–lensing.** [Note 444](../research/444-planck-isw-conditional.md) records the native likelihood revision, Git tree, release and coordinate checksums, package terms, two dependency compatibility changes, units and primary-fit transfer settings. The measured arrays remain with the authors.
+
+**Gravitating spectral stress.** [Note 445](../research/445-gravitating-lepton-stress.md) documents the pinned CLASS source, patch and binary hashes, two synthetic launch surfaces, three photon events at each fixed cosmology, signed readings and absolute changes on every registered refinement. The [replay](../experiments/lepton_free_stress.py) constructs both phase-space quadratures using background expansion alone.

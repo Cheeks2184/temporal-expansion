@@ -1,0 +1,86 @@
+--- a/include/perturbations.h
++++ b/include/perturbations.h
+@@ -536,4 +536,8 @@
+ struct perturbations_workspace
+ {
++  /* Free stress table for the registered single-mode spectral experiment. */
++  double * spectral_stress;
++  int spectral_rows;
++  double spectral_log_launch;
+
+   /** @name - all possible useful indices for those metric
+--- a/source/perturbations.c
++++ b/source/perturbations.c
+@@ -28,4 +28,20 @@
+ #include "parallel.h"
+
++
++/* Density, pressure, momentum divergence and scalar shear in native
++   comoving phase-space units. Factor/a^4 is applied by the caller. */
++static void add_free_stress(struct perturbations_workspace *pw, double a, double k,
++                            double *rho, double *pressure, double *flux, double *shear) {
++  if (pw->spectral_stress == NULL) return;
++  double t = (1.-log(a)/pw->spectral_log_launch)*(pw->spectral_rows-1);
++  t = fmax(0.,fmin(t,pw->spectral_rows-1.));
++  int i = (int)fmin(floor(t),pw->spectral_rows-2);
++  double *lo = pw->spectral_stress + 4*i;
++  double f = t-i;
++  *rho += (1.-f)*lo[0]+f*lo[4];
++  *pressure += 3.*((1.-f)*lo[1]+f*lo[5]);
++  *flux += ((1.-f)*lo[2]+f*lo[6])/k;
++  *shear += 1.5*((1.-f)*lo[3]+f*lo[7]);
++}
+
+ /**
+@@ -2679,4 +2695,5 @@
+   /** - define local variables */
+
++  ppw->spectral_stress = NULL;
+   int index_mt=0;
+   int index_ap;
+@@ -2850,4 +2867,5 @@
+                                   ) {
+
++  free(ppw->spectral_stress);
+   free(ppw->s_l);
+   free(ppw->pvecback);
+@@ -5395,4 +5413,25 @@
+                "Relativistic energy projection is inaccurate: t=%g",match);
+     memset(ppw->pv->y,0,ppw->pv->pt_size*sizeof(double));
++    /* Mode 8 replaces only the requested k's initial distribution.
++       All ordinary initial data and the driven massive hierarchy start at zero. */
++    if (ppr->lepton_spectral_ic == 8 && fabs(k/0.02-1.) < 1.e-10) {
++      FILE * fp = fopen("free-stress.dat","r");
++      double file_k, launch, mass;
++      class_test(fp == NULL,ppt->error_message,"Missing free stress table");
++      class_test(fscanf(fp,"%d %lf %lf %lf",&ppw->spectral_rows,&file_k,&launch,&mass) != 4 ||
++                 ppw->spectral_rows < 3 || ppw->spectral_rows > 100000 ||
++                 fabs(k/file_k-1.) > 1.e-10 || fabs(a/launch-1.) > 1.e-8 ||
++                 fabs(pba->M_ncdm[0]/mass-1.) > 1.e-8,
++                 ppt->error_message,"Free stress table has a different launch or mass");
++      ppw->spectral_log_launch = log(launch);
++      class_alloc(ppw->spectral_stress,4*ppw->spectral_rows*sizeof(double),ppt->error_message);
++      for (int i=0; i<4*ppw->spectral_rows; i++) {
++        class_test(fscanf(fp,"%lf",&ppw->spectral_stress[i]) != 1 ||
++                   !isfinite(ppw->spectral_stress[i]),ppt->error_message,"Invalid stress table");
++      }
++      fclose(fp);
++      printf("split_launch %.17g %.17g %d\n",k,a,ppw->spectral_rows);
++      return _SUCCESS_;
++    }
+     idx = ppw->pv->index_pt_psi0_ncdm1;
+     for (index_q=0; index_q < ppw->pv->q_size_ncdm[0]; index_q++) {
+@@ -7150,4 +7189,6 @@
+           }
+
++          add_free_stress(ppw,a,k,&rho_delta_ncdm,&delta_p_ncdm,
++                          &rho_plus_p_theta_ncdm,&rho_plus_p_shear_ncdm);
+           rho_delta_ncdm *= factor;
+           rho_plus_p_theta_ncdm *= k*factor;
+@@ -8428,4 +8469,6 @@
+           }
+
++          add_free_stress(ppw,a,k,&rho_delta_ncdm,&delta_p_ncdm,
++                          &rho_plus_p_theta_ncdm,&rho_plus_p_shear_ncdm);
+           rho_delta_ncdm *= factor;
+           rho_plus_p_theta_ncdm *= k*factor;

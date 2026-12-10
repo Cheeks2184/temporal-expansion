@@ -29,7 +29,7 @@ def homogeneous(params, mass):
             np.sum(q**4 * 2*f / (3*eps), axis=1) / energy)
 
 
-def solve(binary, model, mass, fine, overrides=None, *, modes=MODES, inspect_launch=None):
+def solve(binary, model, mass, fine, overrides=None, *, modes=MODES, inspect_launch=None, free_stress=None):
     params = nominal_inputs(model)
     reference, eos = homogeneous(params, mass)
     with TemporaryDirectory(prefix="te-lepton-event-") as tmp:
@@ -44,6 +44,8 @@ def solve(binary, model, mass, fine, overrides=None, *, modes=MODES, inspect_lau
                       tol_perturbations_integration=1e-4 if mass < 1e-6 else 2e-8)
         params["P_k_max_1/Mpc"] = 0.0001
         params.update(overrides or {})
+        if free_stress is not None:
+            (Path(tmp) / "free-stress.dat").write_bytes(free_stress)
         output = run_class(binary, tmp, params)
         if inspect_launch is not None:
             inspect_launch(output)

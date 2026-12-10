@@ -336,3 +336,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Growing-mode data.** The [regular-mode margin](../research/443-adiabatic-clock-margin.md) uses the finite regular radiation branch, no independent dark entropy, a specified potential amplitude and a particular nonlinear material completion. Equal-input GR inherits those conditions and the margin.
 
 **Planck temperature–lensing cross signal.** Both fixed backgrounds use the same survey response, conditional covariance and estimator, with their respective primary-trained gains and physical spectra. The [absolute seven-band check](../research/444-planck-isw-conditional.md) removes no scale, law, state or calibration input.
+
+**Gravitating lepton transfer.** The collisionless stress representation improves numerical resolution of a specified state at both backgrounds. Its spectrum, compensation, physical amplitude and correlations remain inputs in both descriptions. [Note 445](../research/445-gravitating-lepton-stress.md)
