@@ -89,7 +89,7 @@ def shear_bounds(left, right, observations, beta, moment_ratio):
     return (arb(0) if has_pole else (-max_chi/2).exp(), (-min_chi/2).exp())
 
 
-def draw_bounds(fields, observations, cal, moments, constants):
+def draw_bounds(fields, observations, cal, moments, constants, *, refinement=None, splits=12):
     critical, c200, c500, aperture, xray, check_t, check_chi = fields
     beta, moment_ratio, sigma_crit = moments
     native_pi, exponent, sqrt_two, normalizer, far_tail = constants
@@ -97,6 +97,9 @@ def draw_bounds(fields, observations, cal, moments, constants):
         raise ValueError("Unphysical native draw")
     density = critical*(arb(200)/3)*c200**3/(c200.log1p()-c200/(1+c200))
     radius_factor = (3/(4*native_pi*500*critical))**exponent/c500
+    if refinement is not None:
+        refinement.prepare(density, radius_factor, exponent, aperture, xray, native_pi,
+                           observations, moments, normalizer, cal)
     cache = {}
 
     def edge(y):
@@ -137,13 +140,15 @@ def draw_bounds(fields, observations, cal, moments, constants):
         for t0, t1 in zip(left.tails, right.tails, strict=True):
             p = gaussian_bin(t0, t1)
             bounds.append(((p*low_factor).lower().max(0), (p*high_factor).upper()))
+        if refinement is not None:
+            bounds = refinement.tighten(a, b, left, right, bounds)
         # Binary64 affects only the choice of the next bisection.
         priority = max(float(hi-lo) for lo, hi in bounds)
         return -priority, a, b, bounds
 
     bins = [bin_bounds(30+9*i/8, 30+9*(i+1)/8) for i in range(8)]
     heapq.heapify(bins)
-    for _ in range(12):
+    for _ in range(splits):
         _, a, b, _ = heapq.heappop(bins)
         mid = (a+b)/2
         for lo, hi in ((a, mid), (mid, b)):
@@ -152,8 +157,30 @@ def draw_bounds(fields, observations, cal, moments, constants):
             for i in range(len(cal))], errors
 
 
-def run(release, binary):
-    ctx.prec = 112
+def native_lenses(release, binary, endpoint):
+    lines = iter(native_output(binary, release, trained_background(endpoint), "--lens-geometry", []))
+    names = next(lines).split()
+    if len(set(names)) != 12 or len(names) != 12:
+        raise ValueError("Expected twelve catalog lenses")
+    for index, name in enumerate(names):
+        tag, number, count, radii, *rest = next(lines).split()
+        count, radii = int(count), int(radii)
+        if tag != "lens" or int(number) != index or min(count, radii) <= 0:
+            raise ValueError("Invalid lens header")
+        beta, beta2, critical, center = map(float, rest)
+        if not all(math.isfinite(x) and x > 0 for x in (beta, beta2, critical)):
+            raise ValueError("Invalid source moments")
+        moments = (arb(beta), arb(beta2)/arb(beta), arb(critical))
+        cal = [(arb(center+offset), arb(scatter)) for offset, scatter in HOLDOUTS]
+        observations = [native_values(lines, "radius", 3) for _ in range(radii)]
+        if not all(r > 0 and variance > 0 for r, _, variance in observations):
+            raise ValueError("Invalid shear radius or variance")
+        yield name, observations, moments, cal, [native_values(lines, "draw", 7) for _ in range(count)]
+    if next(lines, None) is not None:
+        raise ValueError("Unexpected remaining native data")
+
+
+def verified_constants(release):
     manifest, read = release_reader(release)
     for path in manifest:
         read(path)
@@ -161,31 +188,21 @@ def run(release, binary):
     # in the integral of the unnormalized Gaussian calibration density.
     normalizer = (2*arb.pi()).sqrt()/9
     mills = arb(-98).exp()/(14*(2*arb.pi()).sqrt())
-    constants = (arb(math.pi), arb(.33333), arb(2).sqrt(), normalizer, arb(0).union(mills))
+    return (arb(math.pi), arb(.33333), arb(2).sqrt(), normalizer, arb(0).union(mills))
+
+
+def run(release, binary):
+    ctx.prec = 112
+    constants = verified_constants(release)
     passed = True
     for endpoint in ("vacuum", "induced"):
-        lines = iter(native_output(binary, release, trained_background(endpoint), "--lens-geometry", []))
-        names = next(lines).split()
-        if len(set(names)) != 12 or len(names) != 12:
-            raise ValueError("Expected twelve catalog lenses")
         totals = [[arb(0), arb(0)] for _ in HOLDOUTS]
         worst = [0., 0.]
-        for index, name in enumerate(names):
-            tag, number, count, radii, *rest = next(lines).split()
-            count, radii = int(count), int(radii)
-            if tag != "lens" or int(number) != index or min(count, radii) <= 0:
-                raise ValueError("Invalid lens header")
-            beta, beta2, critical, center = map(float, rest)
-            if not all(math.isfinite(x) and x > 0 for x in (beta, beta2, critical)):
-                raise ValueError("Invalid source moments")
-            moments = (arb(beta), arb(beta2)/arb(beta), arb(critical))
-            cal = [(arb(center+offset), arb(scatter)) for offset, scatter in HOLDOUTS]
-            observations = [native_values(lines, "radius", 3) for _ in range(radii)]
-            if not all(r > 0 and variance > 0 for r, _, variance in observations):
-                raise ValueError("Invalid shear radius or variance")
+        for name, observations, moments, cal, draws in native_lenses(release, binary, endpoint):
+            count = len(draws)
             sums = [[arb(0), arb(0)] for _ in HOLDOUTS]
-            for _ in range(count):
-                bounds, errors = draw_bounds(native_values(lines, "draw", 7), observations,
+            for fields in draws:
+                bounds, errors = draw_bounds(fields, observations,
                                              cal, moments, constants)
                 worst = [max(v, float(e)) for v, e in zip(worst, errors, strict=True)]
                 for acc, (lo, hi) in zip(sums, bounds, strict=True):
@@ -197,8 +214,6 @@ def run(release, binary):
                 acc[0] += (lo/count).log()
                 acc[1] += (hi/count).log()
             print(endpoint, name, count, "draws", flush=True)
-        if next(lines, None) is not None:
-            raise ValueError("Unexpected remaining native data")
         for holdout, (lo, hi) in zip(HOLDOUTS, totals, strict=True):
             width = hi-lo
             # Explicit directed decimal rounding makes the printed intervals
