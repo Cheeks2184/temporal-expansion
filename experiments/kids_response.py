@@ -30,7 +30,8 @@ def verified(data, digest):
     return data
 
 
-def covariance_report(archive):
+def selected_covariance(archive):
+    """Read the published covariance and verify the complete mode ordering."""
     blob = verified(archive.read_bytes(), ARCHIVE_SHA)
     with tarfile.open(fileobj=io.BytesIO(blob)) as tar:
         member, = [m for m in tar.getmembers() if "/data_fits/cosebis_" in m.name
@@ -60,10 +61,15 @@ def covariance_report(archive):
         if asymmetry >= 1e-10:
             raise ValueError("Covariance exceeds the registered symmetry tolerance")
         factor = np.linalg.cholesky((corr + corr.T) / 2)
-        return dict(native_rows=len(table), selected_rows=len(keep),
+        report = dict(native_rows=len(table), selected_rows=len(keep),
                     zero_based_start_rows=keep[::5].tolist(), max_asymmetry=float(asymmetry),
                     smallest_cholesky_diagonal=float(np.diag(factor).min()),
                     redshift_rows=hdus["NZ_SOURCE"].header["NAXIS2"])
+        return matrix.copy(), report
+
+
+def covariance_report(archive):
+    return selected_covariance(archive)[1]
 
 
 def integration_nodes(count, low, high):
