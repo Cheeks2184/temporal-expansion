@@ -12,7 +12,7 @@ As V increases from zero to infinity, x increases strictly from zero to infinity
 
     d ln F/d ln V = [K(2y−3y³)−D]/[2(D+Ky)].
 
-The polynomial has its unique positive maximum 4√2/9 at y=√2/3 on (0,1). For D/K≥4√2/9, F strictly decreases across every nonzero interval, including equality where its derivative vanishes at one point. Every finite expanding zero-residual slab then requires ĉ>0. For D/K below the threshold there are two simple turning points, a minimum followed by a maximum. A slab contained between them requires ĉ<0. One extending from the minimum to the first subsequent return to that same value has ĉ=0. That return exists since F tends to zero at large V. The threshold tests the volume-weighted Euler primitive VH³. It is distinct from the change of sign of the local acceleration.
+The polynomial has its unique positive maximum 4√2/9 at y=√2/3 on (0,1). For D/K≥4√2/9, F strictly decreases across every nonzero interval, including equality where its derivative vanishes at one point. Every finite expanding zero-residual slab then requires ĉ>0. For D/K below the threshold there are two simple turning points, a minimum followed by a maximum. A slab contained between them requires ĉ<0. One extending from the minimum to the first subsequent return to that same value has ĉ=0. That return exists since F tends to zero at large V. In proper time dF/dτ=3VH²(ä/a). The two turning points therefore bound the accelerating portion of this zero-residual solution. Across a slab that contains both signs of acceleration, the endpoint difference decides the integrated flux.
 
 ### Finite separation of the boundary values
 
