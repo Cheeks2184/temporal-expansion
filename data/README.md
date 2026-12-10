@@ -272,3 +272,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Weak freeze-out.** [Note 449](../research/449-energy-compensated-weak-freezeout.md) reports a conditional computation with synthetic patch distributions, laboratory-scale inputs fixed in the registration and an ideal photon–electron plasma. The driver prints the rates' calibration controls, four events and a finite spatial-mean counterexample.
 
 **Collisionless clock margin.** [Note 450](../research/450-collisionless-clock-margin.md) constructs a synthetic radiation mode. Its rational coefficient checks use no measured state or spectrum.
+
+**Mass/flavor preparation.** [Note 451](../research/451-lepton-mass-flavor-readout.md) uses synthetic squared mixing weights and an exact, charge-symmetric phase-space distribution. It uses no measured oscillation, weak or abundance data.
