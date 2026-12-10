@@ -300,3 +300,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Stationary local preparation.** Given the clock normalization and degree-one winding, a [static redshift distribution](../research/421-static-winding-in-a-well.md) can preclude an aligned clock. Charge sets the density only on an admissible branch. Matched constrained GR inherits the same restriction with the identical externally prescribed metric.
 
 **Retarded local response.** A [finite-duration potential](../research/422-retarded-local-clock.md) and the initial acoustic amplitude are independent state inputs. The stationary density profile alone supplies neither. The constrained-GR comparator with the same histories gives the identical local response.
+
+**Clock acceleration.** With the same proper standards, geometry, Q, W and minimally coupled matter, GR plus the same [acceleration coefficient](../research/423-clock-acceleration-matching.md) inherits the finite-mode response. Neither homogeneous nor tensor propagation fixes this matching input.
