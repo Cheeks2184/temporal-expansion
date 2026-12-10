@@ -71,6 +71,10 @@ def matter_inputs(redshifts, ells):
     power = np.zeros_like(k)
     band = k <= 1
     z = np.broadcast_to(redshifts, k.shape)
+    if k[band].min() < spectrum.kmin or k[band].max() > spectrum.kmax:
+        raise ValueError("The requested matter band exceeds the CAMB wavenumber grid")
+    if redshifts[0] < spectrum.zmin or redshifts[-1] > spectrum.zmax:
+        raise ValueError("The requested source grid exceeds the CAMB redshift grid")
     power[band] = spectrum.P(z[band], k[band], grid=False)
     return distance, dz_dr, power
 
