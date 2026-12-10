@@ -294,3 +294,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Homogeneous quantum clock.** Given the same symplectic measure, charge preparation, clock standard, winding and external volume history, the conventional constrained material has the identical [quantum phase](../research/418-homogeneous-clock-measure.md). The homogeneous auxiliary determinant supplies neither a new parameter nor a principle that forbids the matching coefficient.
 
 **Finite material harmonic.** The [matched quadratic dispersion](../research/419-clock-mode-matching.md) uses the same physical k, conserved sector, external volume and clock calibration in both material descriptions. Reading the clock rate and cone supplies one constitutive relation. Finite coupling does not predict its own value.
+
+**Low-band amplitude.** The [two-template shear projection](../research/420-kids-low-band-reach.md) gives both cosmologies the same compression procedure and noise convention. Its bound assumes a specified signal direction and two particular high-band directions. The candidate still owes its own controlled power prediction.
