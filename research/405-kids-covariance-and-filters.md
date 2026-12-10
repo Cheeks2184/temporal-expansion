@@ -43,3 +43,5 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python3 -m experiment
 ```
 
 [Independent covariance ordering, angular replay and root-precision audit](../reviews/2026-12-09-transfer/kids-covariance-and-angular-response.md)
+
+The [compiled native replay](408-native-kids-harmonic.md) subsequently tested the collaboration harmonic module and identified the redshift-shift covariance shipped with its shear likelihood.
