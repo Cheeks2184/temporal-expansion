@@ -31,14 +31,14 @@ def derivative(log_a, state, exact):
             - (13 + excess) * rate)
 
 
-def advance(time, step, state, exact):
+def rk_step(rhs, time, step, state, argument):
     def offset(slope, factor):
         return tuple(y + step * factor * dy for y, dy in zip(state, slope))
 
-    first = derivative(time, state, exact)
-    second = derivative(time + step / 2, offset(first, 0.5), exact)
-    third = derivative(time + step / 2, offset(second, 0.5), exact)
-    fourth = derivative(time + step, offset(third, 1), exact)
+    first = rhs(time, state, argument)
+    second = rhs(time + step / 2, offset(first, 0.5), argument)
+    third = rhs(time + step / 2, offset(second, 0.5), argument)
+    fourth = rhs(time + step, offset(third, 1), argument)
     return tuple(y + step * (a + 2*b + 2*c + d) / 6
                  for y, a, b, c, d in zip(state, first, second, third, fourth))
 
@@ -50,8 +50,8 @@ def compare(v_initial, y_initial, steps):
     largest = 0.0
     for index in range(steps):
         time = -log(4) + index * step
-        full = advance(time, step, full, True)
-        leading = advance(time, step, leading, False)
+        full = rk_step(derivative, time, step, full, True)
+        leading = rk_step(derivative, time, step, leading, False)
         d, v, potential, rate = (a-b for a, b in zip(full, leading))
         errors = (v, d + 4 * v, potential, rate)
         largest = max(largest, *(abs(error) for error in errors))
