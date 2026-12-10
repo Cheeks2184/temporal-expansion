@@ -125,6 +125,8 @@ Its homogeneous reduction is K(Z/U)d(Ub)=KZ db, including its sign. Gauge invari
 
 The matched ordinary plasma calculation finds negligible homogeneous expansion change in its BBN domain. A deuterium transfer at the frozen endpoints is below its registered one-width screen, with nuclear and training uncertainties still relevant. Primary microwave spectra, growth and lensing require a physical transfer prescription; the negative adiabatic sound speed of the homogeneous barotrope cannot be used for the healthy constrained scalar. Existing smooth-dark growth and shear tests retain their explicitly stated domains. No observational comparison in this synthesis selects A, B or C. A finite-volume curvature coefficient, correlated changes of a measured gap and onset volume, or a phase around a controlled material cycle could distinguish proposed completions before another distance fit. Their detectability is open. The conditional paper can report the action, named equivalences, controlled local and finite-box predictions, data and the strongest external objections. A leading-alternative claim still needs independent input economy or a discriminating, adequately calibrated prediction together with demonstrated viability on its claimed domain. [BBN](../research/167-restricted-bbn-expansion.md) · [Deuterium](../research/168-restricted-deuterium.md) · [Primary CMB](../research/153-induced-primary.md) · [Publication assessment](../STATUS.md)
 
+<a id="two-volume-test"></a>
+
 ## Research resumed from the synthesis — a two-volume susceptibility test
 
 The local exchange realization makes a finite test possible before a cosmological fit. Set z=n²=(U/V)². Consider two fixed kinetic coefficients for the relative field,

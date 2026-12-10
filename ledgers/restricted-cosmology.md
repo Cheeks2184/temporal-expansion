@@ -16,6 +16,18 @@
 
 **Compact shift.** Quantizing the homogeneous clock angle gives a spacing ℏ/(f√A) in the asymptotic total rolling energy for a complete compact slice. The clock period, possible boundary phase, charge sector and transition volume remain physical inputs. A mixture of adjacent sectors need not give an integer inferred from its mean stress. [Homogeneous derivation](../research/189-compact-clock-charge.md) · [Independent challenge](../reviews/2026-12-09-transfer/compact-clock-charge.md)
 
+### Integrated proposals and their remaining independent inputs
+
+The shared metric, gravitational normalization, matter units, calibrations and matter preparations above apply throughout. Conventional ΛCDM uses one independent vacuum density. For an equal-input explanatory comparison, also let Einstein gravity use the proposed material, symmetries and boundary state.
+
+| Construction | What the additional physics supplies | What still has to be supplied |
+| --- | --- | --- |
+| A. Normalized action with two endpoint clocks | The same charge gives the tick and stress. A common constant matter shift cancels. A sequence of compatible slabs has vanishing residual at fixed positive charges. | Winding, clock and dust charges, mass and cell calibration, detector, normalized variational principle, gravitational endpoints and compatible clock readings. One excitation per vortex cell assumes a locking mechanism and a support stress. The quantum charge normalization depends on slab volume. |
+| B. A radial field setting the gap and cell size | A single order parameter relates the changes of both scales and predicts the force exerted by the occupied clock. | A canonically calibrated field, its state, potential and stiffness, two dimensionless matching coefficients, independently prepared winding and clock charge. Empty-vacuum protection is restricted to the specified matter symmetry. Controlled finite-time evolution and protection across ordinary thresholds are outstanding. |
+| C. Exchange and flat phase transport | A common current gives both the rolling stress and phase on a classical invariant branch. A covariant massive relative three-form admits a positive local polarization. | The material volume form, cyclic phase and charge, auxiliary constraint, relative mass coupling, kinetic coefficient function and branch preparation. Flat transport requires a physical selection law. A detector, the dark scales and the vacuum boundary state remain independent. |
+
+Einstein gravity with each set of inputs recovers the corresponding conditional result. A reduction in the number of *measured* scales would require an independent gap calibration or state law that survives the occupied matter response. A common background leaves the relative-mode mass free even after its value and slope have been calibrated at the transition. [Derivations and two-volume test](../manuscript/theoretical-synthesis.md) · [Independent comparison](../reviews/2026-12-09-transfer/integrated-actions-and-stability.md)
+
 ### Microscopic and global principles
 
 | Construction | Derived output and physical inputs |
