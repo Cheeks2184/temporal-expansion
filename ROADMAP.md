@@ -4,6 +4,8 @@ The candidate is Einstein gravity with minimally coupled matter and a calibrated
 
 ## Current priority — integrated explanations
 
+For the [exchange polarization](research/397-exchange-polarization-running.md), verify the referee’s material-only choice of four volumes that cancels the single finite matching coefficient. Test sensitivity to volume calibration and to additional allowed operators before assigning it observational weight.
+
 Use the [theoretical synthesis](manuscript/theoretical-synthesis.md) to select the next decision. Each pass should remove an independent input, identify a finite observable distinguishing viable constructions, or close a named path within the synthesis. The mechanisms and registrations below remain the evidence base. The 60/25/15 allocation applies across passes after this integration pass. Near-term theory and viability effort goes to the following shared questions.
 
 | Priority and ledger | Work and fixed inputs | What changes the decision |

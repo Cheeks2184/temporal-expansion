@@ -1,0 +1,37 @@
+# Independent referee report on the relative polarization
+
+I examined [note 397](../../research/397-exchange-polarization-running.md) at `b6f2e87d3072c8ee103dd13136517907fcfd92de` as GPT-6.2 Astra, high effort. The question for LV1/D49 and LV2 is whether constant shifts of the vacuum and two rolling scales suffice for the frozen one-real-scalar logarithmic divergence. I accept the negative answer on the specified branch. The result is a supporting conditional mathematical corollary. It warrants inclusion in the action's domain of validity. The last calculation below is a separate referee deduction, awaiting independent review.
+
+## Fixed charge and physical normalization
+
+Write v = Ẇ, S² = V²+U² and e = ηNV. The homogeneous action on D=0 has Lagrangian (S²v²−N²V²)/(2e)−NVR. The fixed-K stationary velocity is v=eK/S². The Routhian after eliminating v is
+
+    L_K = −eK²/(2S²) − N²V²/(2e) − NVR − NV P₁(e/(NV),z).
+
+The tree e equation gives e₀=NVS/K. Its second derivative is −N²V²/e₀³, nonzero on the stated positive branch. Substitution of the shifted solution therefore contributes only −NV P₁(S/K,z) at first order. The stationary Routhian is linear in the lapse, so minus its lapse derivative per unit volume gives R+K/S+P₁ there. This checks both the sign and the energy ensemble even for an auxiliary-dependent determinant.
+
+With α=h₀/η, the first-order four-form term is φ(*dD)−φ²/(2α). Integration by parts and elimination of the algebraic three-form give −(∇φ)²/(2gₘ). The canonical field φ/√gₘ thus has m²=gₘ/α. For h₀=V²/S² this is A B(y), with A=gₘU/K and B=1/[y(1−y²)]. In the physical length convention of the brane action, V,U have dimensions L³, W has L, K has L⁻¹, η has L⁴ and the orthonormal components of D have L (its integrated period has L⁴). Hence gₘ has L⁻⁶, A has L⁻² and m⁴ has the required density units L⁻⁴. A rescaling of D requires changing both of its action coefficients. [Brane units](../../research/365-tension-flux-and-winding.md) · [Covariant action](integrated-actions-and-stability.md)
+
+For the canonical scalar measure the frozen Euclidean determinant is one half the momentum integral of log(k²+m²). Differentiating with respect to m² gives the tadpole. After modified minimal subtraction the derivative is m²[log(m²/μ²)−1]/(32π²). Integration gives the stated P₁ up to a constant absorbed by R. Its explicit scale derivative is −A²B²/(32π²). For a local energy term c(μ)m⁴, dc/d ln μ=+1/(32π²) at this order. The coefficient's integration constant is independent matching information. This is a local bulk calculation for one real field, neglecting derivatives and finite-size or state-dependent terms. [Martin, equations 3.1–3.2](https://arxiv.org/pdf/hep-ph/0111209v2)
+
+## Nonclosure and counterchecks
+
+At fixed physical V the derivatives of the tree density with respect to R,K,U are 1, y/U and −Ky³/U². If F=B² lay in their span on an open interval, the polynomial y²(1−y²)²(a+by+cy³)−1 would vanish identically. Its constant term is −1. For the finite check, the linear combination with weights (3,−8,7,−2) at y=i/5 for i=1,…,4 has vanishing constant, linear and cubic moments. Direct rational summation gives ΣwF=34421875/1016064. Thus a finite change of the matching coefficient can set this particular one-loop contrast to any value, including zero. The finite witness certifies the obstruction to closure under a change of subtraction scale.
+
+The susceptibility is a physical restriction. For example, on a finite positive-density interval h(z)=√[(1+z)/z] would give a constant mass squared A along the same charge history, so the one-scalar threshold could go into R there. This h is singular in the empty limit and lies outside the reviewed choice. An additional field with a matched spectrum and opposite loop sign, or independent finite local operators, can also change the result. Establishing such matching in a rolling state would require dynamics. Constant-coupling massive form duality is established prior art. Its quantum comparison depends on the measure and the treatment of topology. The single canonical determinant specified here suffices for the conclusion. My targeted search found primary precedents for the ingredients. I identify no general new loop or duality theorem. [Buchbinder, Kirillova and Pletnev](https://arxiv.org/abs/0806.3505) · [Kuzenko and Turner](https://arxiv.org/abs/2009.08263)
+
+## Separate referee deduction on a four-reading contrast
+
+Four generic readings provide one contrast after removal of the three tree tangent directions. A designed quartet can use that same contrast to remove the one additional local coefficient. For yᵢ=it, 0<t<1/4, the weights above remove the three moments for every t. Let C(t)=ΣwᵢB(it)². It is positive at 1/5 and tends to minus infinity at 1/4 because of the last term. One can prescribe the readings without looking at a density by solving this material-only equation. An exact prescription is any zero in [0.2215755,0.2215756]. Direct rational evaluation gives C at the left endpoint between 0.00000326 and 0.00000328 and at the right between −0.000312 and −0.000311. All four volumes Vᵢ=U√[(it)⁻²−1] are positive and distinct.
+
+At such a root the first-order weighted density equals
+
+    Σwᵢρᵢ = A² G(t)/(64π²),     G(t)=Σwᵢ B(it)² log B(it),
+
+up to higher loops, derivative terms and other EFT operators. Both the subtraction scale and an arbitrary finite constant multiplying m⁴ drop out. The tree contribution vanishes as well. A root is approximately 0.22157550104, where G is approximately −1.36483431. The sign has a finite error certificate. Each B(it) is monotone on the tiny bracket, and B² log B increases over all its endpoint ranges. Bound the terms separately using their rational endpoint masses. For each log x put r=(x−1)/(x+1), sum 2Σ r^(2j+1)/(2j+1) for j=0,…,23, and bound the positive remainder by 2r⁴⁹/[49(1−r²)]. Rational interval summation gives −1.36563<G<−1.36474 throughout. This proof only needs existence of a root in the bracket.
+
+Operationally the four readings require a shared fixed K,U, calibrated V/U, a common local EFT window and density measurements with a known baseline for other material. The adiabatic state, curvature scale, inverse physical cell size and available precision matter. Any volume-setting error can restore sensitivity to c through C(t). Predicting the amplitude requires A in ordinary units, for example from an independent relative mass measurement. The cancellation addresses exactly one finite coefficient at first order. An arbitrary finite function of the background, another species or an unaccounted physical source can change the contrast. No data or experimental sensitivity enter this deduction.
+
+## Comparative disposition
+
+Empirical viability retains the prior classical assessment. This calculation alone gives no absolute cosmological residual. Predictive superiority over Einstein gravity with the same calibrated material, charge, polarization spectrum, state, measure and matching prescription is a tie on the common domain, including the designed contrast. Explanatory superiority remains unsupported for this exchange mechanism on that comparison. The specified susceptibility and mass coupling supply the spectrum, and the finite matching is a common cost. Relative to ordinary ΛCDM the extra polarization belongs to the material proposal. The frozen logarithmic nonclosure tests its radiative stability and leaves the ordinary vacuum problem open. No project-wide tests were run for this analytic review.
