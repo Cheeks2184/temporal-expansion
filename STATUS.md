@@ -15,3 +15,5 @@
 At the [eight registered cluster controls](research/382-full-mass-enclosure.md), twenty adaptive mass bins per draw give positive lower bounds but miss the 0.01 width gate in both trained geometries. The full-support widths span 5.659 to 16.519. The production comparison remains open.
 
 A [single-boundary preparation test](research/383-compact-preparation-of-reference-winding.md) finds that the compact degree-one material labels cannot extend smoothly through a cap. A complex scalar can pass through zero and support the boundary winding. Its minimal positive core action on a prescribed disk product supplies no preferred finite circumference. Independent review of this applicability test is pending.
+
+With [Einstein backreaction](research/384-gravitating-winding-cap.md) the free complex scalar gives a smooth toroidal cap. Requiring equal principal curvatures at its boundary fixes an amplitude in Planck units. The volume stays free and the scalar normal momentum obstructs a real source-free turning surface. This derivation awaits independent review.

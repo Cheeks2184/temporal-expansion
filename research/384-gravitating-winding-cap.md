@@ -1,0 +1,29 @@
+# What does a gravitating reference core fix at a toroidal boundary?
+
+**LV1/D47 and LV2.** The [test registered at 24fdee2](../ROADMAP.md) replaces the prescribed disk of [note 383](383-compact-preparation-of-reference-winding.md) by a classical Euclidean Einstein solution. A metric can respond to the stress of a core even when the material action on a prescribed geometry leaves the radius free. Can that response determine a circumference and prepare real homogeneous expanding data? Holomorphic matter configurations curving a transverse metric are established in gravitating sigma models. The new question concerns the boundary data of this particular reference cell. [Gravitating transverse sigma models](https://inspirehep.net/literature/282564) · [Compact initial-state prescription](https://doi.org/10.1103/PhysRevD.28.2960)
+
+Take the Euclidean action with volume term −M²R/2 + |∇ψ|²/2 + U(|ψ|) + ρ₀ and Dirichlet boundary term −M²∫√h K, defined with the outward unit normal. M is the reduced Planck mass. ψ has two real canonical components and a global internal rotation symmetry. Begin with a free massless scalar, U=ρ₀=0, no additional sources, and an oriented disk times a two-torus. The two transverse material labels in this test mark cycles and carry no additional stress. A term giving them kinetic or elastic energy changes the test. Prescribe the boundary trace ψ=v exp(inθ), v>0, with nonzero integer n and m=|n|. The reference phases require a matching prescription after the cap. This action is a proposed preparation sector and contains neither the later clock law nor a mechanism for cancelling vacuum energy.
+
+### Regular saddle
+
+In proper radial distance ℓ let a and b be the contractible radius and the common transverse scale. At the origin require a=ℓ+O(ℓ³), b=b₀+O(ℓ²), b₀>0. Set q=ab² and H_b=b′/b. The transverse trace-reversed Einstein equation is
+
+    −(q H_b)′ = q [U(|ψ|)+ρ₀]/M².
+
+The two real scalar components have no transverse gradients. At U=ρ₀=0 smoothness forces q H_b=0 and hence b constant. Set s∈[0,1] to a dimensionless conformal radius with the boundary at one. The remaining metric is e²ᵘ(ds²+s²dθ²), where eᵘ carries units of length. The two-dimensional harmonic equation, regularity at zero and the fixed trace give ψ=v sᵐ exp(inθ). In these coordinates R_ss=−(u″+u′/s) and R_θθ=s²R_ss. The real-component trace-reversed source in the ss equation is m²v²s²ᵐ⁻²/M². The θθ component and the vanishing mixed component agree. Regular integration yields
+
+    eᵘ = L₀ exp[−v²s²ᵐ/(4M²)],    L₀>0.
+
+This solves all bulk equations in the stated symmetric sector. The physical edge radius aₑ=L₀ exp[−v²/(4M²)] remains arbitrary at fixed winding, source amplitude and transverse torus. The relative rescaling changes the proper circumference 2πaₑ. It cannot be removed by a coordinate change at fixed angular period. The two other boundary lengths are independent geometric data.
+
+The two transverse principal curvatures vanish. The angular curvature eigenvalue at the edge is (1−mv²/(2M²))/aₑ. Thus a totally umbilic edge requires v²=2M²/m and then all three principal curvatures vanish. This is a conditional amplitude relation from boundary isotropy. The action provides no independent condition requiring that edge or fixing its circumference. On shell the bulk terms cancel by the trace equation. The boundary action is −2πM² A⊥ + π m v² A⊥, independent of the free radius, with A⊥ the physical transverse area. The smooth origin contributes no internal boundary term. These two independent scale checks agree.
+
+### Real continuation
+
+For analytic matching across a real Riemannian/Lorentzian turning surface by continuation of the normal coordinate, the momenta of real fields must be compatible on both real sections. In the absence of a boundary source this requires vanishing first normal derivatives of real scalar components there. Even when the edge metric is totally geodesic, the scalar has |∂_normal ψ|=m v/aₑ>0. This is the radial momentum of the field amplitude; the internal U(1) current has zero radial component on the same solution.
+
+There is a symmetry-independent check. On any smooth connected compact real Riemannian filling, a source-free harmonic complex scalar obeys ∫|∇ψ|²=∫∂ Re(ψ*∂_normal ψ). Zero normal derivative on its only boundary would force both real components constant. The nonconstant winding trace is incompatible with that condition for every such filling. This statement requires positive-definite real geometry and a positive kinetic term. Complex saddles, added boundary operators, and a change of the matter equations can alter the conclusion. It does not exclude semiclassical classicality attained later along a complex contour.
+
+For a nonnegative potential and constant ρ₀≥0, the transverse equation above implies H_b<0 at the edge if U+ρ₀ is positive anywhere on an open part of the cap. Such a symmetric real cap cannot have a totally geodesic final surface. In particular the quartic potential of note 383 is positive at a vortex zero for λ,v>0. A negative offset can change the integrated sign, at the cost of an independent vacuum term unless it is derived. This geometric check alone gives no sufficiency for matching.
+
+**Assessment pending review.** The conditional amplitude relation trades an imposed umbilic boundary, a chosen winding, vanishing potential and vacuum term, and a chosen preparation action for one relation to M. The resulting geometry still has a free physical volume and cannot match the real rolling history by this source-free real turning prescription. Einstein gravity with precisely the same scalar, state, topology and boundary term gives the same solution. Empirical viability and withheld predictive superiority remain untested. A different state could change the comparison by deriving the physical volume or by returning real expanding material data including their momenta and a residual-vacuum rule.
