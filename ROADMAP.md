@@ -4,7 +4,9 @@ The candidate is Einstein gravity with minimally coupled matter and a calibrated
 
 ## Current priority — integrated explanations
 
-For the [exchange polarization](research/397-exchange-polarization-running.md), verify the referee’s material-only choice of four volumes that cancels the single finite matching coefficient. Test sensitivity to volume calibration and to additional allowed operators before assigning it observational weight.
+For A, [the cyclic pointer](research/398-boundary-lag-pointer.md) has bounded momentum times lag. Test whether a bounded periodic pointer accumulates sufficient interior action over many cycles, and whether its endpoint lag can be prepared independently.
+
+For the [exchange polarization](research/397-exchange-polarization-running.md), the [independent audit](reviews/2026-12-09-transfer/lag-pointer-and-four-readings.md) verified the material-only choice of four volumes that cancels the single finite matching coefficient. Test sensitivity to volume calibration and to additional allowed operators before assigning it observational weight.
 
 Use the [theoretical synthesis](manuscript/theoretical-synthesis.md) to select the next decision. Each pass should remove an independent input, identify a finite observable distinguishing viable constructions, or close a named path within the synthesis. The mechanisms and registrations below remain the evidence base. The 60/25/15 allocation applies across passes after this integration pass. Near-term theory and viability effort goes to the following shared questions.
 
