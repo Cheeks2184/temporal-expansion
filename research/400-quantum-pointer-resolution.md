@@ -1,0 +1,25 @@
+# 400. Can a finite-energy quantum pointer keep a resolved endpoint reading?
+
+**LV1/D49 and LV2.** Test the specific ordering in which the full classical pointer action is first put inside the normalized quotient, then the pointer is canonically quantized on each prescribed external slab. Ask for a normalized instrument state with a fixed energy budget in the units of the classical charge constraint and a nonvanishing probability of a fixed-resolution outer reading as the regulator grows. The alternatives of conditioning on a rare outcome or quantizing ordinary matter before normalization require separate weights and dynamics. Effective Planck constants proportional to four-volume are prior art in normalized gravity. [Classical pointer](399-oscillating-boundary-pointer.md) · [Gabadadze and Yu on the order of quantization](https://arxiv.org/abs/1611.05833)
+
+## Specify the energy that the variational principle uses
+
+Condition on an external classical growing slab of four-volume Ω. The fixed reference four-volume Ω₀ converts the quotient to an action in ordinary units. Let q=Ω₀/Ω. The mechanical pointer has coordinate x, inertia I, frequency ω and numerator energy E=p²/(2I)+Iω²x²/2. Its exponent is iq∫(p dx−E dτ)/ℏ. Thus its canonical momentum is P=qp, its proper-time generator is qE and [x,p]=iε with ε=ℏ/q. Keep ℏ, I, ω, Ω₀ and the dimensional bulk charges fixed by the same physical standards on every slab. Ω diverges along the classical sequence: both T and the fixed positive lower volume bound give Ω≥VᵢT→∞. In isolation the factor q cancels from classical Hamilton equations, while it changes the pointer spectrum in numerator units.
+
+For the ordinary positive quadratic operator on the real line its energies **in numerator units** are εω(n+1/2), n=0,1,… . The canonical generator instead has level spacing ℏω. The boundary variation of the numerator in note 399 equated E to A=D+mJ. If the quantum instrument is required to have an ordinary spectral energy or expectation no larger than a fixed A in these numerator units, the positive ground energy alone precludes it once Ω/Ω₀>2A/(ℏω). This is a statement conditional on a physical energy-preparation requirement. A derivative of a postselected transition amplitude can differ from an energy expectation.
+
+## Grant an exact subtraction of the oscillator ground energy
+
+Allow the stronger comparison in which the preparation energy is E_exc=εω N with N the number operator. This concession removes the growing energy floor. It still leaves a fixed-resolution instrument test. For a normalized density matrix with Tr(ρ E_exc)≤A and ground projector Π₀,
+
+    1−Tr(ρΠ₀) ≤ A/(εω).
+
+The bound holds for coherent superpositions and mixtures, including states with rare large excitations. The distance in outcome probabilities from the pure ground state is at most √(1−Tr(ρΠ₀)); this follows by purifying ρ and using the overlap with a purification of Π₀. The oscillator vacuum has position density exp(−x²/ℓ²)/(√π ℓ), with ℓ=√(ε/(Iω)). Therefore for *any* interval B of fixed width d in the calibrated x coordinate,
+
+    Prρ(x∈B) ≤ d√(Iω/(πε)) + √(A/(εω)).
+
+The right side tends to zero. The result is uniform in the position of the interval, so a moving lag approaching a limiting reading gives no escape. Free evolution preserves the excitation energy, and the inequality applies at either endpoint. It is a one-time marginal bound. A sequential intervention that injects unbounded energy or conditions on a rare reading changes the preparation. This calculation neither assigns a joint probability to histories of the gravitational quotient nor bounds a conditional probability after postselection.
+
+A canonical choice of energy origin for each slab can implement the subtraction; a physical model must also specify its contribution to the normalized boundary variation. Even granting the subtracted budget, probability for the specified absolute readout vanishes. Scaling d with √Ω, changing I or ω, allowing an increasing excitation budget, or choosing Ω₀ according to the final volume changes a named instrument or theory input. Quantizing ordinary matter first and placing its quantum effective action into a normalized gravitational rule is a distinct published proposal. A pointer outside the quotient has a different endpoint variation and must be derived there.
+
+**Judgments.** The classical existence and fixed-lag obstruction retain their stated domains. This conditional quantum test rules out an unconditioned, fixed-resolution, finite-budget pointer preparation with nonvanishing success probability for this quantization order. It supplies no measured exclusion or forecast gain. Normalized Einstein gravity with the same reference four-volume, canonical measure, oscillator, budget, detector and state rules gives identical probabilities. No explanatory saving has been shown. A microscopic prescription specifying which action ordinary apparatus quantizes, its clock readout and its stress in the quotient could change the result. The unrestricted quantum cosmology and an actual in-history matter threshold remain open.

@@ -1,6 +1,6 @@
 # 399. Which lags can a periodic boundary instrument prepare?
 
-**LV1/D49.** Test an autonomous harmonic pointer attached to the two outer readings of the normalized clock action. A real oscillator can accumulate action on closed excursions even when its net displacement is bounded. Require a solution of the gravitational and oscillator endpoint equations at the same proper duration. Distinguish an ensemble that fixes one lag on each slab from a preparation that fixes the same lag on the whole sequence. The comparison uses the same normalized Einstein action and identical apparatus. [Cyclic instrument](398-boundary-lag-pointer.md) · [Normalized-gravity minisuperspace](https://arxiv.org/abs/1401.8113)
+**LV1/D49.** Test an autonomous harmonic pointer attached to the two outer readings of the normalized clock action. A real oscillator accumulates abbreviated action ∮p dx on a closed excursion even though its full principal action over a period is zero and its net displacement vanishes. Require a solution of the gravitational and oscillator endpoint equations at the same proper duration. Distinguish an ensemble that fixes one lag on each slab from a preparation that fixes the same lag on the whole sequence. The comparison uses the same normalized Einstein action and identical apparatus. [Cyclic instrument](398-boundary-lag-pointer.md) · [Normalized-gravity minisuperspace](https://arxiv.org/abs/1401.8113)
 
 ## The oscillator fixes an energy
 
