@@ -12,17 +12,25 @@ from experiments.primary_entropy import angular_power
 from experiments.primordial_growth import class_inputs
 
 
-def restricted_inputs():
+def nominal_inputs(model):
+    if model not in ("lapse", "vacuum"):
+        raise ValueError("Unknown nominal cosmology")
     path = Path(__file__).resolve().parents[1] / "data/induced-primary-fits.json"
     raw = path.read_bytes()
     if hashlib.sha256(raw).hexdigest() != "7ae8ed8ad8eb5ea3c0c4bf51be48c2296ab97185c49b539f477a675f0082c7f7":
         raise ValueError("Registered cosmological point changed")
-    fit = json.loads(raw)["sets"]["nominal"]["models"]["induced"]
-    h, ob, oc, loga, tilt, tau, y, _ = fit["params"]
-    params = class_inputs("lapse")
+    fit = json.loads(raw)["sets"]["nominal"]["models"]["induced" if model == "lapse" else "vacuum"]
+    h, ob, oc, loga, tilt, tau = fit["params"][:6]
+    params = class_inputs(model)
     params.update(h=h, omega_b=ob, omega_cdm=oc, A_s=exp(loga)*1e-10,
-                  n_s=tilt, tau_reio=tau, lapse_y0=y, lapse_kappa=2.0)
+                  n_s=tilt, tau_reio=tau)
+    if model == "lapse":
+        params.update(lapse_y0=fit["params"][6], lapse_kappa=2.0)
     return params
+
+
+def restricted_inputs():
+    return nominal_inputs("lapse")
 
 
 def run(binary):

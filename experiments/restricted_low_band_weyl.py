@@ -2,7 +2,6 @@
 
 import argparse
 import io
-import json
 import re
 from pathlib import Path
 from statistics import NormalDist
@@ -16,19 +15,8 @@ from scipy.linalg import solve_triangular
 from experiments import kids_response as release
 from experiments import kids_tomography as survey
 from experiments.kids_finite_band_vector import filter_tables, harmonic_filter
-from experiments.primordial_growth import class_inputs, run_class
-from experiments.restricted_primary_entropy import restricted_inputs
-
-
-def model_inputs(name):
-    if name == "rolling":
-        return restricted_inputs()
-    path = Path(__file__).resolve().parents[1] / "data/induced-primary-fits.json"
-    raw = release.verified(path.read_bytes(), "7ae8ed8ad8eb5ea3c0c4bf51be48c2296ab97185c49b539f477a675f0082c7f7")
-    h, ob, oc, loga, tilt, tau, _ = json.loads(raw)["sets"]["nominal"]["models"]["vacuum"]["params"]
-    params = class_inputs("vacuum")
-    params.update(h=h, omega_b=ob, omega_cdm=oc, A_s=np.exp(loga)*1e-10, n_s=tilt, tau_reio=tau)
-    return params
+from experiments.primordial_growth import run_class
+from experiments.restricted_primary_entropy import nominal_inputs
 
 
 def class_columns(path, names):
@@ -129,7 +117,7 @@ def compare(binary, archive, calibration, roots, norms):
     for fine in (False, True):
         filters = harmonic_filter(400, 512 if fine else 256, 0.5 if fine else 1, *tables)
         for name in ("vacuum", "rolling"):
-            params = model_inputs(name)
+            params = nominal_inputs("lapse" if name == "rolling" else "vacuum")
             transfer = transfer_grid(binary, params, sources[0][-1], fine)
             vector = shear(transfer, params, sources, shifts, filters, fine)
             if not np.all(np.isfinite(vector)) or vector.shape != (75,):
