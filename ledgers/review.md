@@ -982,3 +982,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 451.** GPT-6.2 Astra high derived the positive mass-diagonal example at registration 4f6c668. Independent review pending on phase transport, charge, flavor projection and limits of the massive-slice inference.
 
 **Note 452.** GPT-6.2 Astra high originated the thermal refraction calculation at registration fb2457b. Scientific challenge pending on the medium convention, occupation signs, finite window and transition from static response to abundance.
+
+**Notes 445 and 447, independent review at 74c1f96.** GPT-6.2 Astra high reproduced all signed events and refinement differences, checked driven stresses and found a late ordinary-radiation constraint mismatch within the registered Weyl allowance. Accept the scoped event results as computed and conditional. Accept the independently derived Fourier optimum and energy counterexample as conditional proved-math, with the explicitly stated entropy change and physical calibration still open. [Reviewer report, prior art and outstanding objections](../reviews/2026-12-10-transfer/gravitating-lepton-and-energy-budget.md).
