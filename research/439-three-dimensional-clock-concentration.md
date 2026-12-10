@@ -33,3 +33,18 @@ The Hölder bound gives m(r)≥−ln(min u+C r^α). If a sequence had min u→0,
 The constrained family above challenges every lower exponent 1≤p<3 even with uniformly smooth u. There |D ln N|=[b²/(AX²+b²)]|Dg|/(ε+g). Near the isolated minimum it is bounded by a constant times r/(ε+r²), and hence by a constant times 1/r. Away from that minimum it is uniformly bounded. All the subcritical Lᵖ norms stay bounded. On √ε≤r≤r₀ for fixed small r₀ the magnitude is also bounded below by a positive multiple of 1/r, so its cubed integral diverges logarithmically. The exponent distinction relies on the three-dimensional proper volume measure.
 
 **Judgments.** Bounded stress and even bounded spacetime curvature on the initial slice fail to select a uniform clock margin in this admissible three-dimensional family. The Hölder and acceleration criteria give a sufficient alternative. Equal-input GR with the identical clock fluid, charges, label volume, periodic geometry, radiation compensation and initial gravitational data inherits both statements. Flat ΛCDM has no such clock margin to maintain. Explanatory advantage is unsupported, and absolute or predictive survey adequacy remains open. Conditional mathematical derivation, supporting, corollary, pending independent review. The sequence compares different initial data. Showing that one initially near-homogeneous state reaches this regime would require a dynamical estimate, control of the metric geometry and a calibrated physical amplitude and length scale. In particular the expansion-pinching result of note 415 bounds subsequent s by its *initial* maximum in its domain, which is unbounded here.
+
+## Propagation of a supplied initial rate margin
+
+There is a distinct conditional statement for the evolution from one initial state, including curved smooth compact leaves. Use normal-transported coordinates and denote the proper time along each clock-normal line by σ. The [exact winding equation](415-plane-packet-evolution.md) gives ∂t ln s=Nθ−2N²m in calibrated clock time, where m is the leaf average of μθ with the positive weight sN²dV. Using dσ=Ndt and μ=1/N yields
+
+    dμ/dσ=(1−Aμ²)(2m−μθ),
+    d arctanh(√A μ)/dσ=√A(2m−μθ).
+
+These are identities at every regular point, with 0<μ<1/√A. Put I(σ)=∫₀^σ max(θ,0)dσ′ along the line and m₋=max(−m,0) on each encountered leaf. The first identity implies dμ/dσ≥−μ max(θ,0)−2m₋. Integrating the resulting scalar inequality gives
+
+    μ(σ) ≥ exp[−I(σ)] { μ(0)−2∫₀^σ exp[I(σ′)]m₋(σ′)dσ′ }.
+
+In particular a nonnegative weighted mean m and uniformly bounded accumulated positive local expansion propagate a uniform positive initial minimum without any two-to-one pinching of the expansion. Local contraction is allowed when the weighted mean stays nonnegative. Negative weighted expansion has an explicit budget set by the initial margin. At the opposite endpoint put Θ(t)=sup_leaf |θ|. Then |m|≤Θ/√A, so the second identity bounds the change in arctanh(√A μ) by 3∫Θ dσ along each line. A finite uniform integral and a uniform initial gap from 1/√A propagate that gap, corresponding to a lower bound on s. On a homogeneous solution m=μθ the identities recover d ln s/dσ=−θ.
+
+These bounds are expressed in local proper times. A finite interval in coordinate clock time alone need not bound those integrals when the lapse grows. They require a smooth foliation and supply no bound on shear, derivatives, radiation shock formation or the evolution of m₋. The constraint family above explains why its initial margin must be supplied or derived independently. This evolution estimate awaits the same independent mathematical review as the concentration result.
