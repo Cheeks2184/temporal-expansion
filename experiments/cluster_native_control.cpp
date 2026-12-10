@@ -46,7 +46,7 @@ double angular_distance(double from, double to) {
 
 // Prepare the released per-cluster mass integrand once at a given geometry
 // and shared calibration. Each output column follows a named catalog lens.
-void lens_mass_queries(const std::string& catalog, bool draw_queries, bool mass_tables) {
+void lens_mass_queries(const std::string& catalog, bool draw_queries, bool mass_tables, bool geometry) {
     Clusters::ClusterModel model;
     func2 distance_function = angular_distance;
     if (!model.init(distance_function, "")) throw std::runtime_error("lens model initialization");
@@ -75,7 +75,9 @@ void lens_mass_queries(const std::string& catalog, bool draw_queries, bool mass_
     }
     if (lenses.size() != 12) throw std::runtime_error("expected twelve paired lenses");
     std::cout << '\n' << std::setprecision(17);
-    if (mass_tables) {
+    if (geometry) {
+        lens_draws::geometry(lenses);
+    } else if (mass_tables) {
         lens_draws::mass_tables(lenses);
     } else if (draw_queries) {
         lens_draws::evaluate(lenses);
@@ -182,7 +184,7 @@ int main(int argc, char** argv) {
         return std::cin.eof() ? 0 : 2;
     }
     bool release_centers = false;
-    bool gas_queries = false, lens_queries = false, draw_queries = false, mass_tables = false;
+    bool gas_queries = false, lens_queries = false, draw_queries = false, mass_tables = false, geometry = false;
     if (argc < 2) {
         std::cerr << "Pass the pinned data/fgas.dat path.\n";
         return 2;
@@ -192,6 +194,7 @@ int main(int argc, char** argv) {
         if (option == "--release-centers") release_centers = true;
         else if (option == "--all-nuisance-control") all_nuisance_control = true;
         else if (option == "--trained-background") trained = true;
+        else if (option == "--lens-geometry") geometry = true;
         else if (option == "--lens-mass-tables") mass_tables = true;
         else if (option == "--lens-draw-queries") draw_queries = true;
         else if (option == "--lens-queries") lens_queries = true;
@@ -205,9 +208,9 @@ int main(int argc, char** argv) {
                          baryon_fraction>0 && baryon_fraction<1 && helium_fraction>0 &&
                          helium_fraction<1)))
         throw std::runtime_error("invalid trained background inputs");
-    if (lens_queries || draw_queries || mass_tables) {
+    if (lens_queries || draw_queries || mass_tables || geometry) {
         if (!trained || gas_queries) throw std::runtime_error("lens queries require trained geometry");
-        lens_mass_queries(argv[1], draw_queries, mass_tables);
+        lens_mass_queries(argv[1], draw_queries, mass_tables, geometry);
         return 0;
     }
     if (gas_queries) {

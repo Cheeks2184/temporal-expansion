@@ -48,6 +48,31 @@ struct Draw {
     }
 };
 
+// Export the release's binary64 geometry once, before enclosing the analytic
+// mass-dependent response. The central native values check the reconstruction.
+void geometry(Clusters::ClusterVector& lenses) {
+    for (size_t i=0; i<lenses.size(); ++i) {
+        Clusters::Cluster& lens = *lenses[i];
+        const Clusters::LensingMeasurements& data = lens.lensing;
+        const size_t count = (lens.xray.mass.size()+9)/10;
+        std::cout << "lens " << i << ' ' << count << ' ' << data.shear.size()
+                  << ' ' << data.betas << ' ' << data.betas2 << ' ' << data.Sigmacrit
+                  << ' ' << lens.for_integrals.lncalibration << '\n';
+        for (size_t j=0; j<data.shear.size(); ++j) {
+            const Clusters::ShearMeasurement& s = data.shear[j];
+            std::cout << "radius " << s.r_Mpc << ' ' << s.g << ' ' << s.sigma2_g << '\n';
+        }
+        for (size_t d=0; d<count; ++d) {
+            Draw draw(lens, d);
+            Clusters::NFWmodel model;
+            const double check = draw.ratio(34.5, model);
+            std::cout << "draw " << draw.critical_density << ' ' << draw.concentration
+                      << ' ' << draw.concentration500 << ' ' << draw.aperture
+                      << ' ' << draw.xray_mass << ' ' << check << ' ' << data.chisq(model) << '\n';
+        }
+    }
+}
+
 // Each row preserves one released mass/concentration pair. The calibration
 // center comes from the native model and is kept separate from the mass ratio.
 void mass_tables(Clusters::ClusterVector& lenses) {
