@@ -1,0 +1,7 @@
+# Finite dark gravitation and a collisionless radiation clock
+
+LV2/P2. Starting with the regular adiabatic growing solution of note 450, keep the massless collisionless radiation fraction anywhere in [0,1], an ideal radiation remainder and the same early temporal potential. Turn on the fixed κ=2 dark stress in the homogeneous expansion, Einstein constraints and perturbations. Compare at the same scale factor and the same radiation normalization and nonzero comoving wavenumber. Use u=k/(aH_r)≤1, x≤0.0001 and R≤0.0001 as defined in note 443. No new observational data enter.
+
+Test whether the absolute error of the enthalpy-normalized rest density I against the leading collisionless calculation stays below 0.005 per unit initial temporal potential on the full interval. Require a uniform argument including the angular tail, Hamiltonian and momentum constraints, and specify the early state. Sampled integrations alone give a numerical control. Use the ideal and pure collisionless endpoints and f=0.41 at finite abundance for implementation checks. Use the same inputs for GR with the constrained material. A failure narrows the controlled initial-state or background domain and leaves the full stability gate open.
+
+Prior art includes the Newtonian-gauge massless hierarchy and the dark rest-frame fluid equations. The specific question is the size of finite rolling-matter feedback on this clock reading. [Ma and Bertschinger](https://arxiv.org/abs/astro-ph/9506072) · [Ballesteros and Lesgourgues](https://arxiv.org/abs/1004.5509)
