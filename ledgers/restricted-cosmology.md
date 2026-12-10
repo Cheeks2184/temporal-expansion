@@ -368,3 +368,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Neutrino self-gravity.** A [planar cumulative-mass bound](../research/460-plane-neutrino-self-gravity.md) uses only the prescribed external force, background, rest density and uniform initial free spatial distribution to control the harmonic error. Both cosmologies have the same conditional calculation. Incoming perturbations and a three-dimensional density control remain additional inputs.
 
 **Thermal collision launch.** Full weak collision matrices, the shared radiation clock, masses, mixing and common charge-symmetric density matrix give the same [electron cancellation and mass-rate convergence failure](../research/461-native-collision-launch.md) in equal-input gravity. Neither the later massive moment nor its incoming amplitude is derived.
+
+**Exact launch readout.** The known initial spectrum removes an interpolation choice at this instant. The [sign still depends on quadrature](../research/462-exact-collision-launch.md). Gravity with the same weak law, expansion and preparation has identical inputs and readouts.

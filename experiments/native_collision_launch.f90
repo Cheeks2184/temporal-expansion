@@ -1,5 +1,8 @@
 ! Link to FortEPiaNO v1.4.0, full collision matrices, flavor basis.
 program native_collision_launch
+#ifdef EXACT_LAUNCH
+    use fpInteractions, only: launch_spectrum, launch_rotation, launch_ratio, launch_xi
+#endif
     use precision, only: dl
     use fpConfig, only: initConfigIni
     use fpEquations, only: derivatives
@@ -16,6 +19,11 @@ program native_collision_launch
     real(dl), allocatable :: state(:), derivative(:)
     call get_command_argument(1, ini)
     call initConfigIni(trim(ini), 'launch.log')
+#ifdef EXACT_LAUNCH
+    call get_command_argument(2, ini)
+    read(ini,*) launch_spectrum
+    if (launch_spectrum < 0 .or. launch_spectrum > 2) error stop 'Invalid launch spectrum'
+#endif
     deriv_counter = 0
     call allocateStoreVars
     if (flavNumSqu /= 9) error stop 'Need three coherently evolving flavors'
@@ -32,6 +40,11 @@ program native_collision_launch
     temp_ratio = (1+30*xi**2/(7*pi**2)+15*xi**4/(7*pi**4))**(-0.25_dl)
     do sample=1,size(amps)
         amp = amps(sample)
+#ifdef EXACT_LAUNCH
+        launch_rotation = amp * rotation
+        launch_ratio = temp_ratio
+        launch_xi = xi
+#endif
         do iy=1,Ny
             y = y_arr(iy)
             shape = (1/(1+exp(y/temp_ratio-xi))+1/(1+exp(y/temp_ratio+xi)))/2-feq_arr(iy)

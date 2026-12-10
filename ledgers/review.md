@@ -1016,3 +1016,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 461.** Lead calculation of the native 3 MeV launch after abf5451. Independent challenge should check the flavor projection, native equilibrium control and finite-grid sign reversal.
 
 **Note 461 disposition.** GPT-6.2 Astra high independently reconstructed both projections at 467a8af. Accepted for the registered instantaneous real symmetric preparation, with the lower-endpoint defect identified and isolated. Its repair leaves the mass-rate refinement failure intact. [Independent collision review](../reviews/2026-12-10-transfer/native-weak-collision-launch.md)
+
+**Note 462.** GPT-6.2 Astra high implemented the prospective exact-spectrum and support comparison at 940abfc. Independent science review remains open on support, sector additivity and refinement.

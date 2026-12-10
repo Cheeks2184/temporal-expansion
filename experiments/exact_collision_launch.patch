@@ -1,0 +1,55 @@
+--- a/sources/interactions.f90
++++ b/sources/interactions.f90
+@@ -8,6 +8,10 @@
+ 	use fpMatrices
+ 	use linear_interpolation_module
+ 	implicit none
++
++	! Instantaneous launch diagnostic. Only the dedicated caller sets these.
++	integer :: launch_spectrum = 0
++	real(dl) :: launch_rotation(3,3), launch_ratio, launch_xi
+ 
+ 	type(cmplxMatNN) :: stored_CTNue, stored_CTNunu
+ 
+@@ -1212,22 +1216,37 @@
+ 		procedure (Fnunu) :: F_nu_sc, F_nu_pa
+ 		type(cmplxMatNN) :: n4
+ 		real(dl), dimension(2) :: pi2_vec
+-		real(dl) :: y2, y3, y4
++		real(dl) :: y2, y3, y4, f0, shape
++		integer :: flavor
++		logical :: outside
+ 
+ 		coll_nunu_int = 0.d0
+ 
+ 		y2 = y_arr(iy2)
+ 		y3 = y_arr(iy3)
+ 		y4 = obj%y1 + y2 - y3
+-		if (.not.(y4.lt.y_arr(1) &
+-				.or. y4.gt.y_arr(Ny) & !assume that if y4 is within the y_max range or there is no contribution...otherwise I should extrapolate! maybe later...
++		outside = y4.lt.y_arr(1) .or. y4.gt.y_arr(Ny)
++		if (launch_spectrum.eq.2) outside = y4.le.0.d0
++		if (.not.(outside &
+ 				.or. obj%y1.gt.y2+y3+y4 &
+ 				.or. y2.gt.obj%y1+y3+y4 &
+ 				.or. y3.gt.obj%y1+y2+y4 &
+ 				.or. y4.gt.obj%y1+y2+y3) &
+ 		) then
+ 			pi2_vec = PI2_ne_f(obj%y1, y2, y3, y4, y2, y4)
+-			n4 = get_interpolated_nudens(nuDensMatVecFD, y4, flavorNumber, Ny)
++			if (launch_spectrum.eq.0) then
++				n4 = get_interpolated_nudens(nuDensMatVecFD, y4, flavorNumber, Ny)
++			else
++				call allocateCmplxMat(n4)
++				n4%y = y4
++				f0 = fermiDirac(y4)
++				shape = (fermiDirac(y4/launch_ratio-launch_xi) + fermiDirac(y4/launch_ratio+launch_xi))/2 - f0
++				n4%re = shape * launch_rotation
++				n4%im = 0.d0
++				do flavor=1,3
++					n4%re(flavor,flavor) = n4%re(flavor,flavor) + f0
++				end do
++			end if
+ 			coll_nunu_int = coll_nunu_int &
+ 				+ pi2_vec(1) * F_nu_pa(nuDensMatVecFD(obj%iy), nuDensMatVecFD(iy2), nuDensMatVecFD(iy3), n4, obj%ix1,obj%ix2) &
+ 				+ pi2_vec(2) * F_nu_sc(nuDensMatVecFD(obj%iy), nuDensMatVecFD(iy2), nuDensMatVecFD(iy3), n4, obj%ix1,obj%ix2)

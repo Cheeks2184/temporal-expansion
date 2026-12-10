@@ -22,24 +22,28 @@ THREADS = {key: "1" for key in (
 CONTINUUM = (1 - 0.0224) * (1 - 2 * 0.310) * 0.0010581164
 
 
-def build(checkout, work):
+def build(checkout, work, *, exact_launch=False):
     """Build clean upstream objects so incompatible cached flags cannot enter."""
     with tempfile.TemporaryFile() as archive:
         subprocess.run(["git", "-C", checkout, "archive", REVISION], stdout=archive, check=True)
         archive.seek(0)
         with tarfile.open(fileobj=archive) as files:
             files.extractall(work, filter="data")
+    if exact_launch:
+        subprocess.run(["git", "apply", DRIVER.with_name("exact_collision_launch.patch")],
+                       cwd=work, check=True)
     env = os.environ | THREADS
     subprocess.run(["make", "-j1", "FULL_F_NU=1", "FULL_F_AB=1", "NO_INTERPOLATION=1"],
                    cwd=work, env=env, stdout=sys.stderr, check=True)
     objects = sorted(p for p in (work / "build").glob("*.o") if p.name != "fortepiano.o")
     binary = work / "bin" / "launch"
     subprocess.run(["gfortran", "-O2", "-ffree-line-length-none", "-fopenmp",
+                    "-cpp", *(["-DEXACT_LAUNCH"] if exact_launch else []),
                     "-I", work / "build", DRIVER, *objects, "-o", binary], check=True, env=env)
     return binary
 
 
-def readouts(work, binary, n, collisions):
+def readouts(work, binary, n, collisions, *, cutoff=25, spectrum=None, omit=None):
     settings = {}
     for line in (work / "ini/explanatory.ini").read_text().splitlines():
         if line.strip() and not line.lstrip().startswith("#"):
@@ -48,16 +52,16 @@ def readouts(work, binary, n, collisions):
     settings.update({k: "F" for k in settings if k.startswith("save_")})
     disabled = "F" if collisions else "T"
     settings.update(dict(theta12="0.310", theta13="0.0224", theta23="0.545",
-                         dm21="7.39e-5", dm31="2.525e-3", Ny=str(n), y_max="25",
+                         dm21="7.39e-5", dm31="2.525e-3", Ny=str(n), y_max=str(cutoff),
                          x_in=str(0.51099895 / 3), x_fin="0.171", Nx="3",
                          num_threads="1", overwrite_z_in="T", force_z_in="1",
                          outputFolder="launch_output", checkpoint="F", verbose="0",
                          collint_diagonal_zero=disabled, collint_offdiag_damping=disabled,
                          collint_damping_type="0", force_offdiagonal="T"))
     for key in ("collint_d_no_nue", "collint_d_no_nunu", "collint_od_no_nue", "collint_od_no_nunu"):
-        settings[key] = disabled
+        settings[key] = "T" if omit and key.endswith("_" + omit) else disabled
     (work / "launch.ini").write_text("".join(f"{k} = {v}\n" for k, v in settings.items()))
-    run = subprocess.run([binary, "launch.ini"], cwd=work, env=os.environ | THREADS,
+    run = subprocess.run([binary, "launch.ini", *([] if spectrum is None else [str(spectrum)])], cwd=work, env=os.environ | THREADS,
                          capture_output=True, text=True)
     groups = {}
     for line in run.stdout.splitlines():
