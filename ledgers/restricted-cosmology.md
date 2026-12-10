@@ -334,3 +334,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Initial density specification.** The [compact material inversion](../research/442-density-shape-winding.md) counts the absolute density scale once through the charge. It restricts admissible density shapes for both equivalent descriptions. The initial shape, compact sector and cosmological perturbation preparation still require independent input.
 
 **Growing-mode data.** The [regular-mode margin](../research/443-adiabatic-clock-margin.md) uses the finite regular radiation branch, no independent dark entropy, a specified potential amplitude and a particular nonlinear material completion. Equal-input GR inherits those conditions and the margin.
+
+**Planck temperature–lensing cross signal.** Both fixed backgrounds use the same survey response, conditional covariance and estimator, with their respective primary-trained gains and physical spectra. The [absolute seven-band check](../research/444-planck-isw-conditional.md) removes no scale, law, state or calibration input.

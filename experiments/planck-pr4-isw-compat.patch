@@ -1,0 +1,22 @@
+diff --git a/planckpr4lensing/iswlens_jtliks/lik.py b/planckpr4lensing/iswlens_jtliks/lik.py
+index 7b581e5..e887213 100755
+--- a/planckpr4lensing/iswlens_jtliks/lik.py
++++ b/planckpr4lensing/iswlens_jtliks/lik.py
+@@ -538,7 +538,7 @@ class cobaya_jtlik(jt_lik):
+
+         self.Rfid = np.loadtxt(self.folder + '/Rfid.txt')
+         self.w_pt_resp = np.all([spec in self.dRdlncls.keys() for spec in self._specsforresp()])
+-        print("ISWlensing: OK for resp calc" * self.w_pt_resp)
++        print("ISWlensing: OK for resp calc" * int(self.w_pt_resp))
+         if self.w_pt_resp:
+             Rtest = np.sum([np.sum(self.dRdlncls[s], axis=1) for s in self._specsforresp()], axis=0)
+             assert np.allclose(self.Rfid[:len(Rtest)], Rtest, rtol=1e-3)
+@@ -755,7 +755,7 @@ class cobaya_jtlikPRXpp(cobaya_jtlik):
+             print('TT PT PP mTT', self.get_chi2_tt_pt_pp_mtt(CLS_FID))
+
+     def _cls2dls(self, cls):
+-        ws = {'TT': w_tt, 'ET': w_tt, 'PP': w_pp, 'EE': w_tt, 'PT': w_pt}
++        ws = {'TT': w_tt, 'TE': w_tt, 'ET': w_tt, 'PP': w_pp, 'EE': w_tt, 'PT': w_pt}
+         lab = lambda s: s.lower() if s != 'ET' else 'te'
+         req = self.PRX_PP.get_requirements()['Cl']
+         dls = {lab(s): ws[s](np.arange(req[s] + 1)) * cls.get(s.lower(), cls.get(s.lower()[::-1], None))[:req[s] + 1]

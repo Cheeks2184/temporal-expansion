@@ -258,3 +258,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Nonlinear clock-density shape.** [Note 442](../research/442-density-shape-winding.md) uses a synthetic three-harmonic density and tensor Gaussian quadrature, with [self-contained replay](../experiments/clock_density_shape.py). No catalogue, external data file or fitted parameter enters.
 
 **Regular adiabatic clock margin.** [Note 443](../research/443-adiabatic-clock-margin.md) uses synthetic horizon, abundance and potential normalizations. The [explicit radiation evolution](../experiments/adiabatic_clock_margin.py) checks the analytic bound and both gravitational constraints. No likelihood data enter.
+
+**Planck ISW–lensing.** [Note 444](../research/444-planck-isw-conditional.md) records the native likelihood revision, Git tree, release and coordinate checksums, package terms, two dependency compatibility changes, units and primary-fit transfer settings. The measured arrays remain with the authors.
