@@ -578,3 +578,5 @@ The [dust crossing calculation](../research/390-dust-crossing-and-curvature.md) 
 **Static clock harmonic.** [Garriga and Mukhanov, 1999](https://arxiv.org/abs/hep-th/9904176v1) give the scalar kinetic cone. [Barvinsky, Kolganov and Vikman](https://arxiv.org/abs/2011.06521v1) give the covariant material reduction. [Note 419](../research/419-clock-mode-matching.md) combines the spatial label variation with the charge equation for the matched action. Its replay uses only synthetic constants.
 
 **Low-band shear reach.** The [Asgari et al. KiDS cosmic shear release](https://kids.strw.leidenuniv.nl/DR4/KiDS-1000_cosmicshear.php) supplies the covariance for [note 420](../research/420-kids-low-band-reach.md). Its power templates are project calculations with the numerical and calibration inputs of note 414.
+
+**Hydrostatic local domain.** [Novosyadlyj, Kulinich and Tsizh](https://arxiv.org/abs/1404.0276) treat scalar dark energy in a static stellar potential. [Note 421](../research/421-static-winding-in-a-well.md) adds the integrated winding test for the restricted material on a given compact static geometry. No observed stellar profile enters.

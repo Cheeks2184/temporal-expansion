@@ -296,3 +296,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Finite material harmonic.** The [matched quadratic dispersion](../research/419-clock-mode-matching.md) uses the same physical k, conserved sector, external volume and clock calibration in both material descriptions. Reading the clock rate and cone supplies one constitutive relation. Finite coupling does not predict its own value.
 
 **Low-band amplitude.** The [two-template shear projection](../research/420-kids-low-band-reach.md) gives both cosmologies the same compression procedure and noise convention. Its bound assumes a specified signal direction and two particular high-band directions. The candidate still owes its own controlled power prediction.
+
+**Stationary local preparation.** Given the clock normalization and degree-one winding, a [static redshift distribution](../research/421-static-winding-in-a-well.md) can preclude an aligned clock. Charge sets the density only on an admissible branch. Matched constrained GR inherits the same restriction with the identical externally prescribed metric.
