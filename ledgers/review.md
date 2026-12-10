@@ -980,3 +980,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 450.** GPT-6.2 Astra high derived a two-potential material bound after registration d5ba2d4. Independent challenge pending, particularly the trace sign, quadrupole feedback and the infinite-hierarchy tail.
 
 **Note 451.** GPT-6.2 Astra high derived the positive mass-diagonal example at registration 4f6c668. Independent review pending on phase transport, charge, flavor projection and limits of the massive-slice inference.
+
+**Note 452.** GPT-6.2 Astra high originated the thermal refraction calculation at registration fb2457b. Scientific challenge pending on the medium convention, occupation signs, finite window and transition from static response to abundance.

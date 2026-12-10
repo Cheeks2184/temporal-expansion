@@ -348,3 +348,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Free-streaming radiation clock.** A specified regular angular hierarchy and fraction f give identical radiation-gravity and material-rest equations in both equal-input descriptions. The [uniform leading bound](../research/450-collisionless-clock-margin.md) requires neither a fitted shear function nor an angular closure.
 
 **Weak and massive readouts.** Even full electron spectra and the relativistic trace admit a [charge-neutral nonthermal direction](../research/451-lepton-mass-flavor-readout.md) under common collisionless transport. Both descriptions need a mass/flavor preparation or a transport-derived restriction.
+
+**Refractive weak input.** With the standard thermal electron potential the same mass-diagonal state affects [both charged-current rates](../research/452-refractive-weak-readout.md) on a specified time window. Both cosmologies supply the same mixing, external bath and boundary state.

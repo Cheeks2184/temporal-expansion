@@ -274,3 +274,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Collisionless clock margin.** [Note 450](../research/450-collisionless-clock-margin.md) constructs a synthetic radiation mode. Its rational coefficient checks use no measured state or spectrum.
 
 **Mass/flavor preparation.** [Note 451](../research/451-lepton-mass-flavor-readout.md) uses synthetic squared mixing weights and an exact, charge-symmetric phase-space distribution. It uses no measured oscillation, weak or abundance data.
+
+**Refractive weak readout.** [Note 452](../research/452-refractive-weak-readout.md) uses published Hamiltonian parameters, three synthetic constant baths and the note 451 shape. It reports both time-windowed and dephased rate derivatives. No measured abundance entered.
