@@ -1,6 +1,6 @@
 # Temporal expansion and emergent causality
 
-Can the geometrically restricted κ=2 lapse–volume cosmology compete with ΛCDM on physical consistency, explanatory economy and independent prediction? The program compares the theories on shared data and records the assumptions needed for each result.
+The current question is whether the fixed κ=2 lapse–volume theory has a controlled physical domain and can match flat ΛCDM across measured cosmology. The [roadmap](ROADMAP.md) sets the viability gates and the 65/25/10 allocation. The action, comparisons and failure conditions are tracked separately from possible explanations of the model’s physical scales.
 
 The [theory paper draft](manuscript/restricted-volume-cosmology.md) brings the action, curvature theorem, assumptions and observed comparisons together. Start with [the current findings](STATUS.md), [the research queue](ROADMAP.md) and [the claim ledger](ledgers/claims.md). The [independent review of 8 December 2026](reviews/2026-12-08-independent-review.md) assesses the first 84 notes and records the earlier redirection. The [research charter](AGENTS.md) specifies how to open and review a pass. The repository borrows scoped claims, independent review, replayable evidence and preservation of negative results from the [Lonely Runner project](https://github.com/Cheeks2184/lonely-runner-formalization).
 
@@ -320,3 +320,5 @@ For the registered higher-order cluster feasibility panel, use the same native d
 Run the registered all-draw control with `python -m experiments.cluster_hermite_full RELEASE NATIVE CHECKPOINT_DIRECTORY` in the same environment. Each completed lens is written atomically with a checksum and its input and method fingerprint. Repeating the command resumes completed lenses. The joint lower and upper logs are reported as outward-rounded integer billionths; a missing lower endpoint fails the gate.
 
 The [integrated theoretical synthesis](manuscript/theoretical-synthesis.md) compares the historical mechanisms and gives three candidate constructions. Run `python3 -m experiments.integrated_gap_response` to check the normalized-clock residual and the coupled gap and clock dispersion at representative finite volumes.
+
+The [registered lensing–velocity check](research/402-lensing-velocity-comparison.md) runs offline with `python3 -m experiments.restricted_eg`.
