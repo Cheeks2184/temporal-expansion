@@ -12,4 +12,4 @@
 
 **After the synthesis.** At unequal fixed endpoint expansion rates, the original curvature constraint cannot give zero residual vacuum for an open interval of rolling charges. In the material test, changing a clock atom’s inertial mass shifts the dilute branch energy linearly in density. Resolving it as a line requires a separate spectral calculation. [Independent review](reviews/2026-12-09-transfer/euler-ensemble-and-mass-defect.md)
 
-The [alternative boundary action](research/375-york-euler-flux.md) and its [ordinary-dust flux control](research/376-dust-euler-flux.md) await independent disposition.
+The [second independent review](reviews/2026-12-09-transfer/rolling-flux-and-clock-spectrum.md) accepts the mixed boundary action, the dust flux threshold and the finite rolling-source sign test. The finite-cell clock calculation controls the projected density mode. A measured linewidth is still needed. The [two-metric source](research/379-bimetric-rolling-history.md) and [separately coupled clocks](research/380-bimetric-material-clocks.md) await independent review for the eight-note synthesis.
