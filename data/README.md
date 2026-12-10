@@ -276,3 +276,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **Mass/flavor preparation.** [Note 451](../research/451-lepton-mass-flavor-readout.md) uses synthetic squared mixing weights and an exact, charge-symmetric phase-space distribution. It uses no measured oscillation, weak or abundance data.
 
 **Refractive weak readout.** [Note 452](../research/452-refractive-weak-readout.md) uses published Hamiltonian parameters, three synthetic constant baths and the note 451 shape. It reports both time-windowed and dephased rate derivatives. No measured abundance entered.
+
+**Projected cross-band error.** [The 28 derived component rows](unwise-projected-error.csv) use the same auxiliary manifest and the nominal ΛCDM fit. [Note 453](../research/453-unwise-projected-power-error.md) records units, kernel assumptions, hashes, source attribution and refinement.

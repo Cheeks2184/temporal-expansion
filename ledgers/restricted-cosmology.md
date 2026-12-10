@@ -350,3 +350,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Weak and massive readouts.** Even full electron spectra and the relativistic trace admit a [charge-neutral nonthermal direction](../research/451-lepton-mass-flavor-readout.md) under common collisionless transport. Both descriptions need a mass/flavor preparation or a transport-derived restriction.
 
 **Refractive weak input.** With the standard thermal electron potential the same mass-diagonal state affects [both charged-current rates](../research/452-refractive-weak-readout.md) on a specified time window. Both cosmologies supply the same mixing, external bath and boundary state.
+
+**Projection error allowance.** [Reference component budgets](../research/453-unwise-projected-power-error.md) require shape, bias, magnification and power calibration before a physical allowance can be quoted for either cosmology. The synthetic unit envelope counts only as a sensitivity test.

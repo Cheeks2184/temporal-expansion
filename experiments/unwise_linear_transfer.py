@@ -60,7 +60,7 @@ def class_power(binary, inputs, refined):
     return np.array(rows)
 
 
-def camb_power(inputs, refined):
+def camb_parameters(inputs):
     params = camb.CAMBparams()
     deg = (inputs["T_ncdm"]/(4/11)**(1/3))**4
     params.set_cosmology(H0=100*inputs["h"], ombh2=inputs["omega_b"], omch2=inputs["omega_cdm"],
@@ -72,6 +72,11 @@ def camb_power(inputs, refined):
     params.Reion.helium_delta_redshift = inputs["helium_fullreio_width"]
     params.InitPower.set_params(As=inputs["A_s"], ns=inputs["n_s"], pivot_scalar=inputs["k_pivot"])
     params.WantCls = False
+    return params
+
+
+def camb_power(inputs, refined):
+    params = camb_parameters(inputs)
     params.set_matter_power(redshifts=list(Z[::-1]), kmax=.4, k_per_logint=80 if refined else 40,
                             nonlinear=False)
     if refined:

@@ -155,3 +155,5 @@ For a regular adiabatic shear source, the [radiation-era clock bound](../researc
 Even exact electron spectra and a relativistic trace allow a [positive charge-neutral mass redistribution](../research/451-lepton-mass-flavor-readout.md) in an ideal collisionless preparation. Constraining a corresponding massive perturbation requires a restriction on flavor history or another independent reading.
 
 A [charge-symmetric refractive plasma](../research/452-refractive-weak-readout.md) exposes that vacuum-null mass distribution in six static weak-rate readings. The finite local response alone does not bound the cosmological preparation.
+
+The [ΛCDM cross-band reference](../research/453-unwise-projected-power-error.md) quantifies how much off-grid power error each density and magnification component can tolerate. Applying those targets to the restricted cosmology requires a calibrated nonlinear density–Weyl response and survey nuisance model.
