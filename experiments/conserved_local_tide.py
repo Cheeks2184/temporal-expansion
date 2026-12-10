@@ -14,6 +14,18 @@ def background(a, matter, y):
     return dust, dark_enthalpy, speed_sq, a * sqrt(dust + dark)
 
 
+def conformal_rhs(values, matter, y, k):
+    a, potential, delta_m, u_m, d, u = values
+    dust, enthalpy, speed, hubble = background(a, matter, y)
+    phi_rate = -hubble * potential + 1.5 * a**2 * (dust * u_m + enthalpy * u)
+    # c_a^2=3w for the restricted background, distinct from c_s^2=-w.
+    rest_d = d + 3 * hubble * u
+    density_rate = -k**2 * u + 3 * phi_rate - 12 * hubble * speed * rest_d
+    velocity_rate = -hubble * u + speed * rest_d + potential
+    return (a * hubble, phi_rate, -k**2 * u_m + 3 * phi_rate,
+            -hubble * u_m + potential, density_rate, velocity_rate)
+
+
 def integrate(matter, y, k, duration, steps):
     # H0=1, present critical density=1, k in H0 units with light speed one.
     # u=theta/k^2; d is the longitudinal-gauge dark contrast divided by 1+w.
@@ -21,17 +33,8 @@ def integrate(matter, y, k, duration, steps):
     state = (1.0, -1.5 * matter * amplitude / k**2, amplitude, 0.0, 0.0, 0.0)
 
     def rhs(values):
-        a, potential, delta_m, u_m, d, u = values
-        dust, enthalpy, speed, hubble = background(a, matter, y)
-        phi_rate = -hubble * potential + 1.5 * a**2 * (dust * u_m + enthalpy * u)
-        # c_a^2=3w for the restricted background, distinct from c_s^2=-w.
-        rest_d = d + 3 * hubble * u
-        density_rate = -k**2 * u + 3 * phi_rate - 12 * hubble * speed * rest_d
-        velocity_rate = -hubble * u + speed * rest_d + potential
-        # The dark test variables carry zero stress weight in the vacuum control.
-        conformal = (a * hubble, phi_rate, -k**2 * u_m + 3 * phi_rate,
-                     -hubble * u_m + potential, density_rate, velocity_rate)
-        return tuple(value / a for value in conformal)
+        # Convert the common conformal fluid equations to matter proper time.
+        return tuple(value / values[0] for value in conformal_rhs(values, matter, y, k))
 
     def shift(values, rate, interval):
         return tuple(x + interval * dx for x, dx in zip(values, rate))
