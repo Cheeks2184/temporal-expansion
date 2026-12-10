@@ -2,6 +2,8 @@
 
 **LV1/D47 and LV2.** The test registered at c7dfb9f asks whether finite-area vortex physics supplies a physical boundary scale and permits a real turning surface. The magnetic field here threads the Euclidean disk containing the normal to the proposed junction. It becomes a normal–tangential gauge field strength in the matching problem. A vortex in a purely spatial disk of the subsequent Lorentzian universe has different data. The area bound and Neumann vortex existence theorem are established mathematics. The proposed application is the simultaneous junction test. [Manton and Zhao](https://arxiv.org/abs/2305.16069v1) · [García-Lara](https://arxiv.org/html/2504.04296v1)
 
+The [earlier closed spatial torus test](328-vortex-volume-and-pressure.md) already derives a material threshold using three spatial fluxes. Here one flux crosses the Euclidean normal, so both junction momenta enter.
+
 Take a prescribed smooth oriented Riemannian disk S times a flat transverse torus of fixed area A⊥. Work in units with ℏ=c=1. A unit-charge complex scalar ψ has mass dimension one, vacuum modulus v>0 and covariant derivative D=d−iA. The real compact U(1) connection has curvature F=dA. A→A+dα and ψ→exp(iα)ψ. At dimensionless gauge coupling e>0 the critically coupled action per transverse area is
 
     ∫_S [ B²/(2e²) + |Dψ|²/2 + e²(v²−|ψ|²)²/8 ] dS,    B=*F.
