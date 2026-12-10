@@ -1000,3 +1000,7 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 456.** GPT-6.2 Astra high derived the spectral intervals at registration 82b2172. The 738 matrix checks are regression evidence. Independent scientific review remains open.
 
 **Note 457.** GPT-6.2 Astra high originated the aligned auxiliary-amplitude extension after registration 326c0c6. Independent challenge pending on the λ and label constraints, variation at fixed clock slice, gap and coupled pressure law.
+
+**Notes 454 and 455.** [Independent GPT-6.2 Astra high review at 738b360](../reviews/2026-12-10-transfer/finite-clock-and-weyl-sources.md) accepts both registered conclusions. It supplies the energy-constraint propagation and independently measures the species shear and velocity at selected points. The two CLASS output routes differ by up to 3.55×10⁻⁶ of Weyl, above the internal refinement change and below the registered allowance. Accepted for pointwise linear sources only.
+
+**Note 458.** GPT-6.2 Astra high derived and evolved the regular incoming amplitude after registration c012653. Independent scientific challenge pending on indicial data, early energy comparison and scaled metric normalization.

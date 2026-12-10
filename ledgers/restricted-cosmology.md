@@ -360,3 +360,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Physical rest gap.** A measured heavy gap and a specified causal, canonical quadratic class can replace independent bounds on the summed frozen q⁴ coefficient by [a pole envelope](../research/456-gapped-clock-pole.md). Neither the gap nor that matching class is derived by the calibrated base action.
 
 **Positive amplitude.** The [covariant amplitude action](../research/457-dynamical-volume-amplitude.md) adds a positive scalar, constant kinetic normalization, kinetic-coordinate choice and its initial position and velocity. z=√(Q/W), ż=0 retains the original background at finite gap without refitting or selecting a particular ordinary expansion. The gap remains an input.
+
+**Extra initial state.** The [finite-gap radiation calculation](../research/458-regular-amplitude-radiation.md) retains a free regular Uᵢ beyond the original adiabatic mode. Its mean gradient energy imposes a gap- and scale-dependent boundary cost if required to be a small fraction of the dark plateau.

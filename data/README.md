@@ -286,3 +286,5 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 [Gapped clock poles](../research/456-gapped-clock-pole.md) use dimensionless deterministic generated quadratic pencils at seed 456 and extremal matrices. [Python replay](../experiments/gapped_clock_pole.py).
 
 [Dynamical volume amplitude](../research/457-dynamical-volume-amplitude.md) uses symbolic action variations and characteristic polynomials without external data. [SymPy replay](../experiments/dynamical_volume_amplitude.py).
+
+[Regular additional amplitude](../research/458-regular-amplitude-radiation.md) uses the fixed synthetic radiation background and four gap choices in its [registered replay](../experiments/regular_amplitude_radiation.py). No observational likelihood data enter.
