@@ -68,6 +68,16 @@ def pole_possible(left, right, moment_ratio):
                for (k0, _), (k1, _) in zip(left.lensing, right.lensing, strict=True))
 
 
+def aperture_derivatives(response, jacobian, order):
+    values = [response[0]]
+    for _ in range(order):
+        response = response.derivative()/jacobian
+        values.append(response[0])
+    if not all(v.is_finite() for v in values):
+        raise ArithmeticError("Unbounded response derivative")
+    return values
+
+
 class HermiteBins:
     def prepare(self, density, radius_factor, exponent, aperture, xray, native_pi,
                 observations, moments, normalizer, calibrations):
@@ -76,6 +86,7 @@ class HermiteBins:
         self.moment_ratio = moment_ratio
         self.calibrations = calibrations
         self.evaluated = self.range_only = self.pole_candidates = 0
+        self.crossing_radii = set()
 
         def derivatives(y, order):
             # Taylor series in log mass about every point in the input ball.
@@ -96,13 +107,7 @@ class HermiteBins:
                 residual = obs-beta*weight*shear/denominator
                 chi += residual**2/var
             response = (-chi/2).exp()/jac
-            values = [response[0]]
-            for _ in range(order):
-                response = response.derivative()/jac
-                values.append(response[0])
-            if not all(v.is_finite() for v in values):
-                raise ArithmeticError("Unbounded response derivative")
-            return values
+            return aperture_derivatives(response, jac, order)
 
         self.derivatives = derivatives
         self.endpoint = lru_cache(maxsize=512)(lambda y: derivatives(arb(y), 1))
@@ -110,6 +115,9 @@ class HermiteBins:
     def tighten(self, a, b, left, right, ranges):
         self.evaluated += 1
         if pole_possible(left, right, self.moment_ratio):
+            for index, ((k0, _), (k1, _)) in enumerate(zip(left.lensing, right.lensing, strict=True)):
+                if (1-self.moment_ratio*k0)*(1-self.moment_ratio*k1) < 0:
+                    self.crossing_radii.add(index)
             self.pole_candidates += 1
             self.range_only += 1
             return ranges
@@ -155,6 +163,13 @@ def controls():
             and shear[0].contains(4*(1-arb(2).log())-arb(2)/3)
             and all(local[i].is_finite() and shear[i].is_finite() for i in range(5))):
         raise ArithmeticError("Unit-radius continuation control")
+    # Nonlinear coordinate change: t=exp(y) and f(t)=t^4. A point-valued
+    # Taylor series exercises the divisions by J at all four derivative orders.
+    t = arb_series([arb(0), 1], prec=5).exp()
+    jet = aperture_derivatives(t**4, t, 4)
+    if any(not got.contains(expected) or not got.rad() < arb('1e-24')
+           for got, expected in zip(jet, (1, 4, 12, 24, 24), strict=True)):
+        raise ArithmeticError("Inverse aperture derivative control")
     edges = [Edge(arb(0), arb(1), [(k, arb(1))], []) for k in (arb(1)/2, arb(2))]
     if not pole_possible(*edges, arb(1)) or pole_possible(edges[0], edges[0], arb(1)):
         raise ArithmeticError("Denominator-crossing control")
@@ -166,7 +181,7 @@ def run(release, binary):
     passed = True
     for endpoint in ("vacuum", "induced"):
         widths = [[] for _ in HOLDOUTS]
-        work = [0, 0, 0]
+        work = [0, 0, 0, 0]
         for name, obs, moments, cal, draws in native_lenses(release, binary, endpoint):
             method = HermiteBins()
             values, _ = draw_bounds(draws[0], obs, cal, moments, constants,
@@ -175,12 +190,12 @@ def run(release, binary):
                 width = (hi/lo).log().upper() if lo > 0 else arb.pos_inf()
                 records.append((name, width))
             work = [a+b for a, b in zip(work, (method.evaluated, method.range_only,
-                                               method.pole_candidates), strict=True)]
+                                               method.pole_candidates, len(method.crossing_radii)), strict=True)]
         for holdout, records in zip(HOLDOUTS, widths, strict=True):
             count = sum(bool(width < arb('0.01')/12) for _, width in records)
             name, worst = max(records, key=lambda pair: float(pair[1]))
             print(endpoint, holdout, "passed", count, "/12; worst", name, worst,
-                  "bin evaluations, range-only, possible-pole", *work, flush=True)
+                  "bin evaluations, range-only, possible-pole, distinct crossing radii", *work, flush=True)
             passed &= count == len(records)
     return passed
 
