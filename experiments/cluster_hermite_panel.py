@@ -26,7 +26,12 @@ def projection_series(x):
     else:
         positive = t[0] > 0
         root = (t if positive else -t).sqrt()
-        h = (root.atan() if positive else root.atanh())/root
+        if positive:
+            h = root.atan()/root
+        else:
+            if not root[0] < 1:
+                raise ArithmeticError("Sub-unit profile interval reaches the logarithmic endpoint")
+            h = ((1+root).log()-(1-root).log())/(2*root)
         local = (1-h)/t
     return local, 4*((x/2).log()+h)/(x*x)-2*local
 
@@ -163,6 +168,23 @@ def controls():
             and shear[0].contains(4*(1-arb(2).log())-arb(2)/3)
             and all(local[i].is_finite() and shear[i].is_finite() for i in range(5))):
         raise ArithmeticError("Unit-radius continuation control")
+    # A strictly sub-unit bin exercises the logarithmic branch. Independent
+    # scalar values and slopes follow from 2z D_z=1/(1+z)-3D.
+    half = arb(1)/2
+    subunit = arb_series([half.union(half+arb(1)/1024), 1], prec=5)
+    sub_local, sub_shear = projection_series(subunit)
+    for point in (half, half+arb(1)/1024):
+        z = point**2-1
+        root = (-z).sqrt()
+        h = root.atanh()/root
+        d = (1-h)/z
+        slope = point*(1/(1+z)-3*d)/z
+        shear = 4*((point/2).log()+h)/point**2-2*d
+        if not (sub_local[0].contains(d) and sub_local[1].contains(slope)
+                and sub_shear[0].contains(shear)):
+            raise ArithmeticError("Strictly sub-unit profile control")
+    if not all(sub_local[i].is_finite() and sub_shear[i].is_finite() for i in range(5)):
+        raise ArithmeticError("Unbounded sub-unit profile derivatives")
     # Nonlinear coordinate change: t=exp(y) and f(t)=t^4. A point-valued
     # Taylor series exercises the divisions by J at all four derivative orders.
     t = arb_series([arb(0), 1], prec=5).exp()
