@@ -580,3 +580,5 @@ The [dust crossing calculation](../research/390-dust-crossing-and-curvature.md) 
 **Low-band shear reach.** The [Asgari et al. KiDS cosmic shear release](https://kids.strw.leidenuniv.nl/DR4/KiDS-1000_cosmicshear.php) supplies the covariance for [note 420](../research/420-kids-low-band-reach.md). Its power templates are project calculations with the numerical and calibration inputs of note 414.
 
 **Hydrostatic local domain.** [Novosyadlyj, Kulinich and Tsizh](https://arxiv.org/abs/1404.0276) treat scalar dark energy in a static stellar potential. [Note 421](../research/421-static-winding-in-a-well.md) adds the integrated winding test for the restricted material on a given compact static geometry. No observed stellar profile enters.
+
+**Local forcing.** The linear fluid response to gravity and a pressure gradient in [Novosyadlyj et al.](https://arxiv.org/abs/1404.0276) supplies the independent equation-level check in [note 422](../research/422-retarded-local-clock.md). Its external forcing history and torus mode are synthetic.
