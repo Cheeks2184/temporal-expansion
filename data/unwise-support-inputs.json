@@ -1,0 +1,10 @@
+{
+  "bandwindow_unWISExACT-DR6_Clgg+Clkg.npy": "dffe62e3b57f01030c491fb71d9ca58975fd609fd88dd85229cba742f886f8a1",
+  "pixel_window_n2048.fits": "15ec2d48a18dd6ef22bc92386c1971a209641b3a087e0b403ee84a47611c0113",
+  "transfer_unWISExACT-DR6_blue_baseline.dat": "755941f62e26f05985b4ac86e7035dd42cec12e0c048355342ab1b2d9b2717a4",
+  "transfer_unWISExACT-DR6_green_baseline.dat": "376e4d9f310240773fbee1f87a82cb0b06257c0dcff505409a76c85b7698b200",
+  "unWISE_blue_xcorr_bdndz.txt": "e237aa1a831af52a291812c30b213546221a73079f99cf3659546ed3d85276e5",
+  "unWISE_blue_xmatch_dndz.txt": "3dcd96d096faa9f9cf2214e07b6a0ea18d30d41913907a5c55f94eadcecf20be",
+  "unWISE_green_xcorr_bdndz.txt": "7d1ce45f35fa5113056aef48ffa1028fc9e73ada50fd2fbac768d41aae6016a6",
+  "unWISE_green_xmatch_dndz.txt": "732141917e13fd106b3382775287c75d8708ee241e55b5c563e7c0e5825a0189"
+}

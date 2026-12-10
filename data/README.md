@@ -266,3 +266,7 @@ The [complete delay-set replay](../experiments/lens_delay_set.py) uses the same 
 **ACT–unWISE theory inputs.** The [signed linear power grid](unwise-linear-transfer.csv) is a synthetic product of the two fixed cosmologies. [Note 446](../research/446-unwise-signed-transfer.md) records the pinned release interface, units, checksum, independent vacuum-solver errors and remaining survey inputs. The measured vectors were unopened.
 
 **Finite lepton preparation.** [Note 447](../research/447-lepton-energy-amplitude.md) uses a synthetic mean pair-energy allowance and chemical-potential cap. Its [phase optimization and kinetic checks](../experiments/lepton_energy_amplitude.py) use no measured radiation or abundance data.
+
+**ACT–unWISE support.** The [checksums](unwise-support-inputs.json) and [derived weights](unwise-angular-support.csv) specify the ACT v1.0 auxiliary windows, redshift tables, transfers and HEALPix pixel window used in [note 448](../research/448-unwise-angular-support.md). Distances use the original nominal fit record. Credit Farren et al. (2024a,b). Measured spectra and covariance were unopened.
+
+**Weak freeze-out.** [Note 449](../research/449-energy-compensated-weak-freezeout.md) reports a conditional computation with synthetic patch distributions, laboratory-scale inputs fixed in the registration and an ideal photon–electron plasma. The driver prints the rates' calibration controls, four events and a finite spatial-mean counterexample.
