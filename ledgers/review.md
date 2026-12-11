@@ -1022,3 +1022,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 463.** GPT-6 Luna xhigh independently executed the preregistered script in the specified offline package environment. All 12 cases and the EdS and sampling controls passed. Scientific review of the closure, real-mode normalization and physical status of the force tolerance is separate.
 
 **Note 464.** Lead computation on the prediction frozen at 95cf912. An independent challenge should derive the two-fluid covariance and boundary term, check angular coverage and specify the observational limitations.
+
+**Notes 463–464 disposition.** [Independent GPT-6.2 Astra high review at 00ad512](../reviews/2026-12-10-transfer/nonparallel-cold-and-relative-sources.md) reconstructed the kernels using a forward density-only RK4 evolution, all 168 extrema, signs, denominator and boundary terms. Accepted as conditional supporting calculations. A zero-force EdS counterexample exceeds the source budget with a small initial divergence mismatch. Use unrounded tolerances and allocate other errors explicitly. Both drivers now report the physical screen separately from the numerical checks.

@@ -161,6 +161,12 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     rows = list(run(args.binary.resolve()))
+    for model in ("vacuum", "lapse"):
+        cases = [r for r in rows if r["model"] == model]
+        shortcut = max(r["shortcut_error"] for r in cases)
+        launch = max(r["launch_error"] for r in cases)
+        print(model, "max shortcut and launch fractions", shortcut, launch,
+              "PASS" if max(shortcut, launch) < .0025 else "MISS")
     with args.output.open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=rows[0], lineterminator="\n")
         writer.writeheader()

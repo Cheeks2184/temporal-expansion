@@ -119,6 +119,8 @@ def main(binary, output):
             if AMPLITUDE*abs(drift) >= 1e-6:
                 raise ArithmeticError("Angular refinement failed")
             rows.append(dict(model=model, **b, refinement=AMPLITUDE*abs(drift)))
+        peak = max(abs(row["signed_peak"]) for row in fine)
+        print(model, "max relative source fraction", peak, "PASS" if peak < .00025 else "MISS")
     with output.open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=rows[0], lineterminator="\n")
         writer.writeheader()
