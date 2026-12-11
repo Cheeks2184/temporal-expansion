@@ -1056,3 +1056,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **482, GPT-6.3 Astra high.** [Independent verification](../reviews/2026-12-11-transfer/weak-launch-norm.md) confirms both signed rates. Accepted the Hermitian tangent qualification.
 
 **483, GPT-6.3 Astra high.** [Independent refinement](../reviews/2026-12-11-transfer/frozen-weak-galerkin.md) reproduced all 30 rows and extended to order 32 and dimension 16. The number is already falling at step 0.001. Accepted the transient only. The least negative eigenvalue moves appreciably on refinement.
+
+**484, GPT-6.3 Astra high.** [Independent contour and metric checks](../reviews/2026-12-11-transfer/weak-vacuum-average.md) confirm the signs and the two inconclusive absolute bounds. The code now takes the larger discrete and continuum y norm, with unchanged CSV checksum. The reviewer's retrospective phase integral awaits independent replication.

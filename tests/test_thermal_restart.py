@@ -74,3 +74,19 @@ class RestartTest(unittest.TestCase):
                     if size >= 8:
                         for key in ("number", "norm"):
                             self.assertAlmostEqual(r[key], grid[24,12,step][key], delta=.001)
+
+    def test_single_insertion(self):
+        with (Path(__file__).resolve().parents[1]/"data/weak-vacuum-average.csv").open() as stream:
+            rows = list(csv.DictReader(stream))
+        self.assertEqual({(r["order"],r["size"]) for r in rows},
+                         {(o,n) for o in ("16","24") for n in ("8","12")})
+        w = (.69*.9776, .31*.9776, .0224)
+        v = (w[1]-w[2], w[2]-w[0], w[0]-w[1])
+        projection = 2*sum(x*x*y for x,y in zip(w,v))/v[2]
+        for r in rows:
+            self.assertAlmostEqual(float(r["mass"]), .110177637, delta=1e-5)
+            self.assertLess(abs(float(r["zero"])), 1e-12)
+            self.assertAlmostEqual(float(r["fast"]), projection*float(r["difference"]))
+            self.assertAlmostEqual(float(r["fast"]), .0400152, delta=1e-6)
+            self.assertAlmostEqual(float(r["error100"]), 10*float(r["error1000"]))
+            self.assertGreater(float(r["error1000"]), .1*abs(float(r["fast"])))

@@ -539,3 +539,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · distribution norm.** [482](../research/482-weak-launch-norm.md) finds a −21.353304 per e-fold logarithmic norm derivative for the same initial tangent with positive number rate. Conditional computed supporting corollary. Single direction and frozen weight only.
 
 **LV2/P1 · frozen weak evolution.** [483](../research/483-frozen-weak-galerkin.md) resolves a transient number increase above launch at 0.001 and decrease below launch at 0.01 under collisions alone. Conditional computed supporting corollary. No continuum spectral gap or cooling result.
+
+**LV2/P1 · one collision and vacuum phases.** [484](../research/484-weak-vacuum-average.md) gives a fast electron response of +0.0400152 per frozen e-fold per initial mass-three difference, with unchanged mass reading at first insertion. Both absolute envelopes miss their precision target. Conditional computed supporting corollary after independent review.
