@@ -1044,3 +1044,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **475–476, GPT-6.3 Astra high.** [Signed response](../reviews/2026-12-11-transfer/signed-thermal-response.md) and [angular perturbation](../reviews/2026-12-11-transfer/thermal-octupole.md) reproduce all 42 rows and confirm the decisions by independent differential evolution. Retain the limitations of the force prescription and the unsupported incoming distribution amplitudes.
 
 **477, GPT-6.3 Astra high.** [Independent nested-cut calculation](../reviews/2026-12-11-transfer/unwise-linear-cuts.md) reproduced all 14 rows. Accepted the tied single-band vertex qualification. No sky data were used.
+
+**478, GPT-6.3 Astra high.** [Independent angular projection](../reviews/2026-12-11-transfer/thermal-matching-memory.md) reproduced all 12 rows and checked the solution by a second method. Accepted the distinction between an error allowance and a potentially smaller threshold margin.
