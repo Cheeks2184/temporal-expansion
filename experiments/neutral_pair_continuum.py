@@ -78,7 +78,7 @@ def shape(y):
     return .5*(expit(xi-y/scale)+expit(-xi-y/scale))-expit(-y)
 
 
-def integrate(kernel, order, norm=None):
+def integrate(kernel, order, norm=None, collect=None):
     nodes, weights = roots_legendre(order)
     u, w = (1+nodes)/2, weights/2
     number = quad(lambda y:y*y*shape(y),0,np.inf,epsabs=1e-15)[0]
@@ -100,6 +100,8 @@ def integrate(kernel, order, norm=None):
                 h1,h2,h3,h4 = shape(y)/(f*block)
                 measure = ((hi-lo)*.5*width*e**2*w[:,None,None]*w[None,:,None]*w
                            *f[0]*f[1]*block[2]*block[3])
+                if collect is not None:
+                    collect(y, measure, pa, sc)
                 elastic = 4*(h3-h1)+h4-h2
                 pair = h3+h4-4*(h1+h2)
                 # The neutral factor 1/4 and the Hermitian doubling give 1/2.

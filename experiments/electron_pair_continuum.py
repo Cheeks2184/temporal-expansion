@@ -12,7 +12,7 @@ from experiments.native_collision_launch import build, evaluate, readouts
 from experiments.neutral_pair_continuum import angular_library, shape
 
 
-def collision(kernel, params, ann, a, b, c, measure, projection=None):
+def collision(kernel, params, ann, a, b, c, measure, projection=None, collect=None):
     # a,b,c,d are energies. In annihilation the final pair is massive.
     m, le, lx, right = params
     d = a+b-c
@@ -33,6 +33,11 @@ def collision(kernel, params, ann, a, b, c, measure, projection=None):
     def h(y):
         return shape(y)/(expit(-y)*expit(y))
     flux = 2*measure*expit(-a)*expit(-b)*expit(c)*expit(d)
+    if collect is not None:
+        # Supply both response coefficients as affine functions of the trace weight.
+        sensitivity = weight*(le**2-lx**2)+(2 if ann else -4)*m*m*interference*right*(le-lx)
+        collect(ann, a, b if ann else c, flux, external-electron*sensitivity,
+                sensitivity, sensitivity-(le-lx)**2*weight)
     signed = -external*h(a)+partner*(-h(b) if ann else h(c))
     reduced = (-external-partner if ann else partner-external)*h(a)
     if projection is not None:
@@ -63,7 +68,7 @@ def native(kernel, diag, groups):
     return rate
 
 
-def split(kernel, params, order, ann, projection=None):
+def split(kernel, params, order, ann, projection=None, collect=None):
     m = params[0]
     nodes, weights = roots_legendre(order)
     u, w = (nodes+1)/2, weights/2
@@ -86,7 +91,7 @@ def split(kernel, params, order, ann, projection=None):
                           (e+abs(pc-pd))/2,(e+pc+pd)/2]
                 for left, end in zip(limits,limits[1:]):
                     a = left+(end-left)*u
-                    total += collision(kernel,params,True,a,e-a,c,outer*2*half*v*(end-left),projection)
+                    total += collision(kernel,params,True,a,e-a,c,outer*2*half*v*(end-left),projection,collect)
         else:
             cross = (e*e-m*m)/(2*e)
             for left, end in ((0.,cross),(cross,e-m)):
@@ -102,8 +107,8 @@ def split(kernel, params, order, ann, projection=None):
                 for lower, upper in ((low,mid),(mid,a)):
                     c = lower+(upper-lower)*u
                     measure = outer*2*(end-left)*v*(upper-lower)
-                    total += collision(kernel,params,False,a,b,c,measure,projection)
-                    total += collision(kernel,params,False,c,e-c,a,measure,projection)
+                    total += collision(kernel,params,False,a,b,c,measure,projection,collect)
+                    total += collision(kernel,params,False,c,e-c,a,measure,projection,collect)
         if hi in (35,50,65):
             yield total.copy()
 

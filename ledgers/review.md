@@ -1052,3 +1052,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **480, GPT-6.3 Astra high.** [Independent mass-basis and quadrature review](../reviews/2026-12-11-transfer/neutral-pair-continuum.md) confirmed the neutral result and all three coarse failures. The separate native-grid bridge uses the measured conversion factor and preserves the angular functions. The bridge and electron derivative are a distinct review assignment.
 
 **480–481, GPT-6.3 Astra high.** [Four-dimensional check](../reviews/2026-12-11-transfer/electron-pair-continuum.md) bypassed the native angular polynomials and recovered the combined launch derivative within 4×10⁻¹² per e-fold. Accepted the product-grid explanation and common normalization. Neither run controls finite-time evolution.
+
+**482, GPT-6.3 Astra high.** [Independent verification](../reviews/2026-12-11-transfer/weak-launch-norm.md) confirms both signed rates. Accepted the Hermitian tangent qualification.

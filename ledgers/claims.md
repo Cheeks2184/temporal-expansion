@@ -535,3 +535,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · neutral weak launch.** [480](../research/480-neutral-pair-continuum.md) gives positive reduced neutral derivative +2.43923675 on the refined energy domains. On the 40/30 native product grid an elastic residual overwhelms the pair contribution and accounts for the negative neutral projection. Conditional computed supporting corollary on this initial mode.
 
 **LV2/P1 · weak derivative at 3 MeV.** [481](../research/481-electron-pair-continuum.md) resolves the full sign for the 461 preparation at b=0. The mass-three number perturbation initially increases at +0.110178 per e-fold, conditional on the native clock. Computed supporting corollary, independently checked with a distinct integral. No evolved abundance or instability claim.
+
+**LV2/P1 · distribution norm.** [482](../research/482-weak-launch-norm.md) finds a −21.353304 per e-fold logarithmic norm derivative for the same initial tangent with positive number rate. Conditional computed supporting corollary. Single direction and frozen weight only.
