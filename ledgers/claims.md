@@ -537,3 +537,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · weak derivative at 3 MeV.** [481](../research/481-electron-pair-continuum.md) resolves the full sign for the 461 preparation at b=0. The mass-three number perturbation initially increases at +0.110178 per e-fold, conditional on the native clock. Computed supporting corollary, independently checked with a distinct integral. No evolved abundance or instability claim.
 
 **LV2/P1 · distribution norm.** [482](../research/482-weak-launch-norm.md) finds a −21.353304 per e-fold logarithmic norm derivative for the same initial tangent with positive number rate. Conditional computed supporting corollary. Single direction and frozen weight only.
+
+**LV2/P1 · frozen weak evolution.** [483](../research/483-frozen-weak-galerkin.md) resolves a transient number increase above launch at 0.001 and decrease below launch at 0.01 under collisions alone. Conditional computed supporting corollary. No continuum spectral gap or cooling result.

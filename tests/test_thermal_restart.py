@@ -36,3 +36,41 @@ class RestartTest(unittest.TestCase):
                         float(r["relative_difference"]))
             self.assertEqual(error < 1e-7, int(r["order"]) > 10)
             self.assertGreater(float(r["reduced"]), 0)
+
+    def test_frozen_collision_controls(self):
+        root = Path(__file__).resolve().parents[1]/"data"
+        def table(name):
+            with (root/(name+".csv")).open() as stream:
+                return [dict((k, float(v)) for k, v in row.items())
+                        for row in csv.DictReader(stream)]
+        number = table("electron-pair-continuum")
+        norm = table("weak-launch-norm")
+        self.assertEqual((len(number), len(norm)), (9, 4))
+        for row in norm:
+            self.assertAlmostEqual(row["norm_rate"], sum(row[k] for k in
+                                   ("neutral", "annihilation", "scattering")), places=9)
+            self.assertAlmostEqual(row["squared_rate"], 2*row["norm_rate"])
+        rows = table("frozen-weak-galerkin")
+        steps = (0., .001, .01, .05, .1)
+        grid = {(r["order"], r["size"], r["time"]):r for r in rows}
+        self.assertEqual((len(rows), len(grid)), (30, 30))
+        for order in (16, 24):
+            for size in (4, 8, 12):
+                last = 2.
+                for step in steps:
+                    r = grid[order, size, step]
+                    self.assertLess(r["defect"], 1e-5)
+                    self.assertLess(r["largest"], 1e-7)
+                    self.assertLess(abs(r["elastic"]), 1e-6)
+                    self.assertAlmostEqual(r["number_rate"], number[-1]["rate"], delta=1e-5)
+                    self.assertAlmostEqual(r["norm_rate"], norm[-1]["norm_rate"], delta=1e-5)
+                    self.assertTrue(0 < r["norm"] < last)
+                    last = r["norm"]
+                    if step == 0:
+                        self.assertAlmostEqual(r["number"], 1)
+                        self.assertAlmostEqual(last, 1)
+                    else:
+                        self.assertEqual(r["number"] > 1, step == .001)
+                    if size >= 8:
+                        for key in ("number", "norm"):
+                            self.assertAlmostEqual(r[key], grid[24,12,step][key], delta=.001)
