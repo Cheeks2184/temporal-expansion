@@ -13,16 +13,16 @@ from experiments.correlated_neutrino_cold_pair import (
 )
 
 
-def integrate(n, s, g, hubble, ratio, seed, chi):
+def integrate(n, s, g, hubble, ratio, seed, chi, direct=None):
     # Strictly retarded. The diagonal is zero, so direct forward substitution
     # solves this discrete system with no iterative truncation at all.
-    response = np.zeros(len(n))
+    response = np.zeros(len(n)) if direct is None else direct.copy()
     for j in range(1, len(n)):
         sl = slice(0, j+1)
         delay = s[j]-s[sl]
         cold = g[sl]*np.exp(2*n[sl])*hubble[sl]*delay
         thermal = ratio*chi(delay)
-        response[j] = simpson(cold*(response[sl]+thermal*(seed[sl]+response[sl])), x=n[sl])
+        response[j] += simpson(cold*(response[sl]+thermal*(seed[sl]+response[sl])), x=n[sl])
     return response[-1]
 
 
