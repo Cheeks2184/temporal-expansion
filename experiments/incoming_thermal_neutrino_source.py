@@ -19,7 +19,7 @@ MODES = (.005, .02)
 REDSHIFTS = (3., 2., 1., .5, .25)
 
 
-def trajectories(binary, model, nq, ell):
+def trajectories(binary, model, nq, ell, *, include_cold=False):
     params = nominal_inputs(model)
     params["YHe"] = bbn.get_predictor("PArthENoPE_880.2_standard.dat").Y_He(params["omega_b"], .002)
     mass = params["m_ncdm"]/(params["T_cmb"]*params["T_ncdm"]*1.3806504e-23/1.602176487e-19)
@@ -42,8 +42,11 @@ def trajectories(binary, model, nq, ell):
             with path.open() as stream:
                 if float(stream.readline().split("=")[1].split()[0]) != k:
                     raise ValueError("Incorrect mode")
-            data = class_columns(path, ["tau [Mpc]", "a", "phi", "psi", "delta_g", "theta_g",
-                                        "delta_ncdm[0]", "theta_ncdm[0]"]).T
+            names = ["tau [Mpc]", "a", "phi", "psi", "delta_g", "theta_g",
+                     "delta_ncdm[0]", "theta_ncdm[0]"]
+            if include_cold:
+                names.extend(["delta_b", "delta_cdm"])
+            data = class_columns(path, names).T
             if not np.all(np.isfinite(data)) or np.any(np.diff(data[:, 0]) < 0):
                 raise ValueError("Invalid native perturbation trajectory")
             data = data[np.r_[np.diff(data[:, 0]) > 0, True]]
