@@ -541,3 +541,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · frozen weak evolution.** [483](../research/483-frozen-weak-galerkin.md) resolves a transient number increase above launch at 0.001 and decrease below launch at 0.01 under collisions alone. Conditional computed supporting corollary. No continuum spectral gap or cooling result.
 
 **LV2/P1 · one collision and vacuum phases.** [484](../research/484-weak-vacuum-average.md) gives a fast electron response of +0.0400152 per frozen e-fold per initial mass-three difference, with unchanged mass reading at first insertion. Both absolute envelopes miss their precision target. Conditional computed supporting corollary after independent review.
+
+**LV3/O1 · lensing shape.** [485](../research/485-unwise-asymmetric-cuts.md) restores shape dimensions at four central cuts, none robust across both full rectangles. [486](../research/486-unwise-shape-only.md) removes the two linear calibration directions. Green n=3,4 passes the combined synthetic allowance at the fixed vacuum reference. Conditional computed supporting corollaries. No observed-vector comparison.

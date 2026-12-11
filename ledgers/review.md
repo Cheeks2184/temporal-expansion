@@ -1058,3 +1058,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **483, GPT-6.3 Astra high.** [Independent refinement](../reviews/2026-12-11-transfer/frozen-weak-galerkin.md) reproduced all 30 rows and extended to order 32 and dimension 16. The number is already falling at step 0.001. Accepted the transient only. The least negative eigenvalue moves appreciably on refinement.
 
 **484, GPT-6.3 Astra high.** [Independent contour and metric checks](../reviews/2026-12-11-transfer/weak-vacuum-average.md) confirm the signs and the two inconclusive absolute bounds. The code now takes the larger discrete and continuum y norm, with unchanged CSV checksum. The reviewer's retrospective phase integral awaits independent replication.
+
+**485–486, GPT-6.3 Astra high.** [Asymmetric review](../reviews/2026-12-11-transfer/unwise-asymmetric-cuts.md) and [contrast review](../reviews/2026-12-11-transfer/unwise-shape-only.md) recover all 108 rows. Accepted the distinction between bounded and unbounded reference amplitudes, alternate covariance dimension and nested cuts. Only two specified columns are removed.
