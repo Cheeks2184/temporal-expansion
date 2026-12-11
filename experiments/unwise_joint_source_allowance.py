@@ -46,8 +46,14 @@ def components(root, nz=65, density=50, prescription=None):
     star = state.conformal_time(0)-state.tau_maxvis
     grid = np.linspace(0, 3., 12001)
     distances = state.comoving_radial_distance(grid)
+    return project(root, grid, distances, state.h_of_z(grid), star, powers,
+                   state if prescription is not None else None)
+
+
+def project(root, grid, distances, expansion, star, powers, nonlinear_state=None):
+    """Shared geometry and signed band windows for both Boltzmann solvers."""
     iz = PchipInterpolator(distances, grid)
-    hubble = PchipInterpolator(grid, state.h_of_z(grid))
+    hubble = PchipInterpolator(grid, expansion)
     edge = distances[-1]
     u, w = roots_legendre(512)
     r, weight = (u+1)*edge/2, w*edge/2
@@ -67,9 +73,9 @@ def components(root, nz=65, density=50, prescription=None):
         if k[keep].min() < power.kmin or k[keep].max() > power.kmax:
             raise ValueError("Reference power does not cover release quadrature")
         target[keep] = power.P(zz[keep], k[keep], grid=False)
-    if prescription is not None:
+    if nonlinear_state is not None:
         # Apply the same total-matter boost to each signed reference spectrum.
-        linear, nonlinear = [state.get_matter_power_interpolator(
+        linear, nonlinear = [nonlinear_state.get_matter_power_interpolator(
             nonlinear=flag, hubble_units=False, k_hunit=False) for flag in (False, True)]
         boost = nonlinear.P(zz[keep], k[keep], grid=False)/linear.P(zz[keep], k[keep], grid=False)
         if not np.all(np.isfinite(boost) & (boost > 0)):
