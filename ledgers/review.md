@@ -1062,3 +1062,7 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **485–486, GPT-6.3 Astra high.** [Asymmetric review](../reviews/2026-12-11-transfer/unwise-asymmetric-cuts.md) and [contrast review](../reviews/2026-12-11-transfer/unwise-shape-only.md) recover all 108 rows. Accepted the distinction between bounded and unbounded reference amplitudes, alternate covariance dimension and nested cuts. Only two specified columns are removed.
 
 **487–488, GPT-6.3 Astra high.** [Reciprocal projections](../reviews/2026-12-11-transfer/unwise-shape-leverage.md) and [full-vector check](../reviews/2026-12-11-transfer/unwise-perfect-calibration.md) accepted. Added explicit archived-column tests for both resolutions. Separate contrast spaces cannot bound arbitrary observations. Restricted the shared-calibration inference to average information under a common law.
+
+**489, GPT-6.3 Astra high.** [Signed integration](../reviews/2026-12-11-transfer/weak-inverse-phase.md) reproduces both tables and confirms the charged-source reconstruction. Kept both absolute failures and the missed first radial comparison.
+
+**490–491, GPT-6.3 Astra high.** [Tangency](../reviews/2026-12-11-transfer/entropy-tangency.md) confirmed the winding derivative. Clarified separate radiation momentum conservation and initial tilt. [Growing-mode review](../reviews/2026-12-11-transfer/growing-entropy.md) independently verified the flux sign and a stronger bound via the constraints. The note uses the original weaker bound.

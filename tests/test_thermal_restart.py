@@ -90,3 +90,29 @@ class RestartTest(unittest.TestCase):
             self.assertAlmostEqual(float(r["fast"]), .0400152, delta=1e-6)
             self.assertAlmostEqual(float(r["error100"]), 10*float(r["error1000"]))
             self.assertGreater(float(r["error1000"]), .1*abs(float(r["fast"])))
+
+    def test_phase_refinement_keeps_the_coarse_failure(self):
+        def load(name):
+            with (Path(__file__).resolve().parents[1]/"data"/name).open() as source:
+                return {(int(r["order"]),int(r["size"]),int(r["phase"])):r
+                        for r in csv.DictReader(source)}
+        coarse = load("weak-inverse-phase.csv")
+        fine = load("weak-phase-refinement.csv")
+        self.assertEqual((len(coarse),len(fine)),(8,12))
+        self.assertGreater(abs(float(coarse[24,8,100]["correction"])-
+                               float(coarse[24,12,100]["correction"])),1e-4)
+        for phase in (100,1000):
+            values = []
+            for order in (24,32):
+                for size in (12,16,20):
+                    r = fine[order,size,phase]
+                    value = float(r["correction"])
+                    values.append(value)
+                    self.assertLess(float(r["reconstruction"]),1e-7)
+                    self.assertAlmostEqual(float(r["fast"]),.0400152,delta=1e-6)
+                    self.assertAlmostEqual(value,float(r["alternate"]),delta=1e-7)
+                    self.assertLess(abs(value/float(r["fast"])),.1)
+                    if phase==1000:
+                        self.assertGreater(abs(float(r["sampled"])/float(r["fast"])),.1)
+            self.assertLess(max(values)-min(values),1e-4)
+            self.assertAlmostEqual(values[0], .00333035756 if phase==100 else 0., delta=1e-7)

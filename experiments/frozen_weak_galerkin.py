@@ -15,24 +15,24 @@ CLOCK = .03324608533064751
 DIMENSION = 12
 
 
-def trial(y):
+def trial(y, dimension=DIMENSION):
     y = y.ravel()
     odds = shape(y)/(expit(-y)*expit(y))
     return np.column_stack((odds, np.polynomial.legendre.legvander(
-        2*y/(4+y)-1, DIMENSION-2)))
+        2*y/(4+y)-1, dimension-2)))
 
 
-def assemble(checkout, order):
+def assemble(checkout, order, dimension=DIMENSION):
     x, w = roots_legendre(256)
     y = 32.5*(1+x)
     metric = 32.5*w*y*y*expit(-y)*expit(y)
-    raw = trial(y)
+    raw = trial(y, dimension)
     _, change = np.linalg.qr(np.sqrt(metric[:,None])*raw, mode="reduced")
     inverse = np.linalg.inv(change)
     def basis(y):
-        return trial(y)@inverse
+        return trial(y, dimension)@inverse
     h, constant = change[:,0], change[:,1]
-    elastic, pair, charged, coherence = np.zeros((4,DIMENSION,DIMENSION))
+    elastic, pair, charged, coherence = np.zeros((4,dimension,dimension))
 
     def neutral(legs, measure, pa, sc):
         a,b,c,d = map(basis,legs)

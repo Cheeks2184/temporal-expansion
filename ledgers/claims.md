@@ -545,3 +545,7 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · lensing shape.** [485](../research/485-unwise-asymmetric-cuts.md) restores shape dimensions at four central cuts, none robust across both full rectangles. [486](../research/486-unwise-shape-only.md) removes the two linear calibration directions. Green n=3,4 passes the combined synthetic allowance at the fixed vacuum reference. Conditional computed supporting corollaries. No observed-vector comparison.
 
 **LV3/O1 · Green leverage.** [487](../research/487-unwise-shape-leverage.md) gives reciprocal maximum shape distances below 0.022. [488](../research/488-unwise-perfect-calibration.md) restores known amplitudes. The three-band maximum misses 0.5 and four bands exceed it only on part of the rectangle. Conditional computed supporting corollaries. No cosmological score.
+
+**LV2/P1 · signed phase replay.** [489](../research/489-weak-inverse-phase.md) rejects dimension 8→12 convergence at phase 100. Two finer changes pass. Both signed corrections meet 10% in the refined projection. Conditional computed supporting corollary.
+
+**LV2/P1–P3 · exact gradient matching.** [490](../research/490-entropy-tangency.md) rejects persistence for nonuniform coincident expanding data. [491](../research/491-growing-entropy.md) excludes exact matching of the regular growing harmonic at every positive t through horizon entry in the radiation test limit. Conditional proved-math supporting corollaries. Neither excludes the growing solution.
