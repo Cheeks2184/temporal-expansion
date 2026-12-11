@@ -1,0 +1,3 @@
+# LV2/P1 · Why does the neutral-sector sign differ from the 40-node launch?
+
+Retrospective diagnostic after the positive finer-split result. Recover the instantaneous b→0 neutral rate with the original 40-node, cutoff-30 positive-support kinematics of 462. Evaluate the analytic linearized mass-basis integral with the three native unweighted quadrature arrays and the native positive expansion factor. Compare to a fresh b=±0.05 native full-matrix derivative with the electron channels off. Require agreement within 1e−6 per e-fold, with no fitted normalization. Decompose the elastic and pair terms and report the residual under incoming/outgoing exchange. Treat the continuum result separately in reduced units. No inference about the total weak rate.
