@@ -1024,3 +1024,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 464.** Lead computation on the prediction frozen at 95cf912. An independent challenge should derive the two-fluid covariance and boundary term, check angular coverage and specify the observational limitations.
 
 **Notes 463–464 disposition.** [Independent GPT-6.2 Astra high review at 00ad512](../reviews/2026-12-10-transfer/nonparallel-cold-and-relative-sources.md) reconstructed the kernels using a forward density-only RK4 evolution, all 168 extrema, signs, denominator and boundary terms. Accepted as conditional supporting calculations. A zero-force EdS counterexample exceeds the source budget with a small initial divergence mismatch. Use unrounded tolerances and allocate other errors explicitly. Both drivers now report the physical screen separately from the numerical checks.
+
+**Note 465.** Lead reconstructed the monopole and dipole by relativistic angular characteristics and compared the total to two native hierarchies. Independent scientific challenge should test the split, dipole convention and fixed-metric interpretation.
