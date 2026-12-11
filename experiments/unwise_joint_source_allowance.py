@@ -40,9 +40,9 @@ def density_function(root, sample, kind):
     return lambda x: curve(x)/norm
 
 
-def components(root):
+def components(root, nz=65, density=50, prescription=None):
     check_files(root, MANIFEST)
-    state, powers = cosmology()
+    state, powers = cosmology(nz, density, prescription)
     star = state.conformal_time(0)-state.tau_maxvis
     grid = np.linspace(0, 3., 12001)
     distances = state.comoving_radial_distance(grid)
@@ -67,6 +67,15 @@ def components(root):
         if k[keep].min() < power.kmin or k[keep].max() > power.kmax:
             raise ValueError("Reference power does not cover release quadrature")
         target[keep] = power.P(zz[keep], k[keep], grid=False)
+    if prescription is not None:
+        # Apply the same total-matter boost to each signed reference spectrum.
+        linear, nonlinear = [state.get_matter_power_interpolator(
+            nonlinear=flag, hubble_units=False, k_hunit=False) for flag in (False, True)]
+        boost = nonlinear.P(zz[keep], k[keep], grid=False)/linear.P(zz[keep], k[keep], grid=False)
+        if not np.all(np.isfinite(boost) & (boost > 0)):
+            raise ArithmeticError("Invalid matter power ratio")
+        pcw[keep] *= boost
+        pww[keep] *= boost
     ref = list(csv.DictReader(MANIFEST.with_name("unwise-projected-error.csv").open()))
     rows = []
     for sample in SAMPLES:

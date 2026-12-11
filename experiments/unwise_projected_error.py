@@ -19,14 +19,16 @@ from experiments.unwise_angular_support import MANIFEST, WINDOW, interpolation_k
 from experiments.unwise_linear_transfer import camb_parameters
 
 
-def cosmology():
+def cosmology(nz=65, density=50, prescription=None):
     pars = nominal_inputs("vacuum")
     pars["YHe"] = bbn.get_predictor("PArthENoPE_880.2_standard.dat").Y_He(pars["omega_b"], .002)
     pars["helium_fullreio_width"] = .4
     params = camb_parameters(pars)
     params.set_accuracy(AccuracyBoost=2, lAccuracyBoost=2, lSampleBoost=2)
-    params.set_matter_power(redshifts=list(np.expm1(np.linspace(np.log(4.), 0., 65))),
-                            kmax=10.2, k_per_logint=50, nonlinear=False)
+    if prescription is not None:
+        params.NonLinearModel.set_params(halofit_version=prescription)
+    params.set_matter_power(redshifts=list(np.expm1(np.linspace(np.log(4.), 0., nz))),
+                            kmax=10.2, k_per_logint=density, nonlinear=False)
     state = camb.get_results(params)
     powers = [state.get_matter_power_interpolator(nonlinear=False, var1="Weyl", var2=field,
                                                   hubble_units=False, k_hunit=False)
