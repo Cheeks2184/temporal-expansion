@@ -40,8 +40,9 @@ def trajectories(binary, model, nq, ell, *, include_cold=False, modes=MODES):
         for i, k in enumerate(modes):
             path, = root.glob(f"*perturbations_k{i}_s.dat")
             with path.open() as stream:
-                if not np.isclose(float(stream.readline().split("=")[1].split()[0]), k, rtol=5e-6, atol=0.):
-                    raise ValueError("Incorrect mode")
+                reported = float(stream.readline().split("=")[1].split()[0])
+                if not np.isclose(reported, k, rtol=5e-6, atol=0.):
+                    raise ValueError(f"Requested {k}, received {reported}")
             names = ["tau [Mpc]", "a", "phi", "psi", "delta_g", "theta_g",
                      "delta_ncdm[0]", "theta_ncdm[0]"]
             if include_cold:
