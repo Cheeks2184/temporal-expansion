@@ -517,3 +517,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · primordial interference.** [469](../research/469-primordial-mixed-power.md) resolves the cross term on the 468 rectangle under the EdS approximation. Both signed sums are smaller than 6.11×10⁻⁶ of linear power and absolute integrals smaller than 1.60×10⁻⁵. Original quadrature failed, split rule converged. Conditional computed supporting corollary.
 
 **LV2/P1–P3 · initial curvature.** [471](../research/471-curvature-and-entropy.md) constructs distinct intrinsic curvature maxima at fixed volume, winding, charge and radiation entropy with vanishing instantaneous relative entropy gradient. This does not select growing modes. Conditional proved-math supporting corollary.
+
+**LV2/P2 · homogeneous thermal feedback.** The extra response to the [note 466 mixed source](../research/472-thermal-pair-feedback.md) is bounded by 6.006×10⁻⁷ of one incoming cold source on the supplied histories. Conditional proved-math comparison with computed spline controls, supporting corollary. The small factor is quadratic in rest abundance for this driver only.

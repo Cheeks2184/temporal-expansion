@@ -92,7 +92,7 @@ def mixed_density(modes, n, clock, radial, mass, measure, mu, direct=False):
     return out
 
 
-def readout(binary, model):
+def readout(binary, model, inspect_source=None):
     mass, bg, tracks = trajectories(binary, model, 40, 48, include_cold=True)
     params = nominal_inputs(model)
     omega_cb = params["omega_b"]+params["omega_cdm"]
@@ -127,6 +127,8 @@ def readout(binary, model):
             for mu in (-.5, 0., .5):
                 density = mixed_density(selected, n, clock, q, mass, weights, mu)
                 source = CubicSpline(n, density)
+                if inspect_source is not None:
+                    inspect_source(source, bg, cold0, ratio)
                 def rhs(x, state):
                     g = 1.5*cold0*np.exp(-3*x-2*bg(x)[0])
                     return [state[1], -(2+bg(x, 1)[0])*state[1]+g*(state[0]+ratio*source(x))]
