@@ -1,0 +1,7 @@
+# LV2/P2 · Response of both nonrelativistic species to the new force
+
+Use the six note 466 histories from z=3 to 0.25 at unchanged physical inputs and all three registered grid choices. Compare with the same closure adding response of the homogeneous massive species to the induced second-order potential of both species. Evaluate a conservative upper envelope for the extra final Poisson source fraction using the supremum of the interpolated absolute applied mixed density on the full interval, explicitly including cubic extrema. For r=ρν,rest/ρcb and L=ln(3.2), bound successive gravitational responses by a positive cold retarded kernel with zero drag and g_cb≤1.5/(1+r) provided both follow from the supplied backgrounds. The difference relative to the one-way calculation is then bounded by
+
+    A r sup|S| [cosh(√1.5 L) − cosh(√(1.5/(1+r)) L)].
+
+If background inequalities fail, report unresolved. Add this bound to the absolute endpoint sum of note 466 and compare with 0.00025 of one incoming source. Require less than 1e−6 absolute movement across grid choices for each combined result and recover the original endpoints within 1e−10. Preserve the one-way failure if the bound is inconclusive. This controls the effect of exactly one driver, with zero incoming differences. The other physical drivers, including the driven–driven source and the response to a separate quadratic cold seed, remain outside this test. No data-vector comparison.
