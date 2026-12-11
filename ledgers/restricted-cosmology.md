@@ -372,3 +372,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Exact launch readout.** The known initial spectrum removes an interpolation choice at this instant. The [sign still depends on quadrature](../research/462-exact-collision-launch.md). Gravity with the same weak law, expansion and preparation has identical inputs and readouts.
 
 **Nonparallel cold coupling.** Both fits use the same pressureless continuity, Euler and Poisson laws, species content, input modes and quadratic launch. GR with the same material reproduces the [retarded response](../research/463-nonparallel-cold-kernel.md). The construction places a requirement on external force error without supplying its physical value.
+
+**Two cold species.** Supplying the same mass fractions, individual linear histories, pressureless equations and quadratic boundaries gives the same [relative-motion source identity](../research/464-baryon-cdm-relative-source.md) in equal-input GR. No coefficient was fitted. Neither of the two tested boundary prescriptions is independently selected by κ=2.

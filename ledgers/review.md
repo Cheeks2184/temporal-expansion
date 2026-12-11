@@ -1020,3 +1020,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 462.** GPT-6.2 Astra high implemented the prospective exact-spectrum and support comparison at 940abfc. Independent science review remains open on support, sector additivity and refinement.
 
 **Note 463.** GPT-6 Luna xhigh independently executed the preregistered script in the specified offline package environment. All 12 cases and the EdS and sampling controls passed. Scientific review of the closure, real-mode normalization and physical status of the force tolerance is separate.
+
+**Note 464.** Lead computation on the prediction frozen at 95cf912. An independent challenge should derive the two-fluid covariance and boundary term, check angular coverage and specify the observational limitations.

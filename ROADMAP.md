@@ -552,3 +552,5 @@ For P1 the [native collision launch](research/461-native-collision-launch.md) fa
 For P1 the [exact incoming occupation](research/462-exact-collision-launch.md) isolates the support change and leaves the signed slope unresolved. Evaluate the integrated number kernel with kinematic boundaries explicitly split, checking electron and neutrino contributions separately and propagating absolute errors through cancellation.
 
 For P2/O1 the [nonparallel cold kernel](research/463-nonparallel-cold-kernel.md) passes the finite-wave EdS shortcut screen and supplies a retarded tolerance for omitted force. Resolve the baryon–CDM relative source and the noncold force and metric readout before applying the result to observed lenses.
+
+The [relative baryon–CDM test](research/464-baryon-cdm-relative-source.md) supplies a small conditional error for treating the two pressureless species together at the declared wave pairs. Next propagate an initially correlated collisionless population and its retarded cold response, or bound their projected contributions over the survey's full support. The bare pressureless-gas approximation remains a distinct physical question.
