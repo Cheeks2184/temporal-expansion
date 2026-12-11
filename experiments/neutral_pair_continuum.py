@@ -78,7 +78,7 @@ def shape(y):
     return .5*(expit(xi-y/scale)+expit(-xi-y/scale))-expit(-y)
 
 
-def integrate(kernel, order):
+def integrate(kernel, order, norm=None):
     nodes, weights = roots_legendre(order)
     u, w = (1+nodes)/2, weights/2
     number = quad(lambda y:y*y*shape(y),0,np.inf,epsabs=1e-15)[0]
@@ -104,7 +104,13 @@ def integrate(kernel, order):
                 pair = h3+h4-4*(h1+h2)
                 # The neutral factor 1/4 and the Hermitian doubling give 1/2.
                 terms = ((pa+sc)*elastic, pa*pair, -3*pa*(h1+h2))
-                total += np.array([np.sum(measure*t) for t in terms])/(2*number)
+                if norm is not None:
+                    # Pair each kick with its reverse and the partner permutation.
+                    incoming, outgoing = h1+h2, h3+h4
+                    symmetric = (2*incoming*outgoing-4*(incoming**2+outgoing**2))/4
+                    terms = ((pa+sc)*elastic*h1, pa*pair*h1,
+                             .5*(pa+sc)*elastic*(h1-h3)+pa*symmetric)
+                total += np.array([np.sum(measure*t) for t in terms])/(2*(number if norm is None else norm))
         if hi >= 35:
             elastic, pair, reduced = total
             yield dict(order=order, cutoff=hi, number=number, elastic=elastic, pair=pair,
