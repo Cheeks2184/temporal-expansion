@@ -19,14 +19,14 @@ MODES = (.005, .02)
 REDSHIFTS = (3., 2., 1., .5, .25)
 
 
-def trajectories(binary, model, nq, ell, *, include_cold=False):
+def trajectories(binary, model, nq, ell, *, include_cold=False, modes=MODES):
     params = nominal_inputs(model)
     params["YHe"] = bbn.get_predictor("PArthENoPE_880.2_standard.dat").Y_He(params["omega_b"], .002)
     mass = params["m_ncdm"]/(params["T_cmb"]*params["T_ncdm"]*1.3806504e-23/1.602176487e-19)
     with TemporaryDirectory(prefix="te-incoming-thermal-") as tmp:
         root = Path(tmp)
         params.update(root=root/"mode_", output="dTk", gauge="synchronous", ic="ad",
-                      get_perturbations_in_current_gauge="no", k_output_values=",".join(map(str, MODES)),
+                      get_perturbations_in_current_gauge="no", k_output_values=",".join(map(str, modes)),
                       ncdm_quadrature_strategy=1, ncdm_N_momentum_bins=nq, l_max_ncdm=ell,
                       ncdm_fluid_approximation=3, start_large_k_at_tau_h_over_tau_k=.002,
                       start_small_k_at_tau_c_over_tau_h=.000025,
@@ -37,10 +37,10 @@ def trajectories(binary, model, nq, ell, *, include_cold=False):
             ["z", "H [1/Mpc]", "(.)rho_ncdm[0]", "(.)p_ncdm[0]"])
         background = CubicSpline(-np.log1p(z), np.log(np.array([h, rho, pressure]).T))
         results = []
-        for i, k in enumerate(MODES):
+        for i, k in enumerate(modes):
             path, = root.glob(f"*perturbations_k{i}_s.dat")
             with path.open() as stream:
-                if float(stream.readline().split("=")[1].split()[0]) != k:
+                if not np.isclose(float(stream.readline().split("=")[1].split()[0]), k, rtol=5e-6, atol=0.):
                     raise ValueError("Incorrect mode")
             names = ["tau [Mpc]", "a", "phi", "psi", "delta_g", "theta_g",
                      "delta_ncdm[0]", "theta_ncdm[0]"]
