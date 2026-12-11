@@ -370,3 +370,5 @@ The [rotating phase](../research/227-rotating-clock-enthalpy.md) has an irreduci
 **Thermal collision launch.** Full weak collision matrices, the shared radiation clock, masses, mixing and common charge-symmetric density matrix give the same [electron cancellation and mass-rate convergence failure](../research/461-native-collision-launch.md) in equal-input gravity. Neither the later massive moment nor its incoming amplitude is derived.
 
 **Exact launch readout.** The known initial spectrum removes an interpolation choice at this instant. The [sign still depends on quadrature](../research/462-exact-collision-launch.md). Gravity with the same weak law, expansion and preparation has identical inputs and readouts.
+
+**Nonparallel cold coupling.** Both fits use the same pressureless continuity, Euler and Poisson laws, species content, input modes and quadratic launch. GR with the same material reproduces the [retarded response](../research/463-nonparallel-cold-kernel.md). The construction places a requirement on external force error without supplying its physical value.
