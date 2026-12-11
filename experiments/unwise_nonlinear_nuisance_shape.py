@@ -24,12 +24,12 @@ def nuisance():
 
 
 def profile(matrix, target, limits):
-    solution = lsq_linear(matrix, target, bounds=limits, method="bvls", tol=1e-13)
+    solution = lsq_linear(matrix, target, bounds=limits, method="bvls", tol=1e-13, max_iter=200)
     if not solution.success:
         raise ArithmeticError(solution.message)
     # Enumerate every face of the four-dimensional box independently.
     best = np.inf
-    for face in product((-1, 0, 1), repeat=4):
+    for face in product((-1, 0, 1), repeat=matrix.shape[1]):
         face = np.array(face)
         free = face == 0
         trial = np.where(face == -1, limits[0], limits[1])

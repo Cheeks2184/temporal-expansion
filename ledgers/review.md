@@ -1042,3 +1042,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **473–474, GPT-6.3 Astra high.** [Independent particle displacement](../reviews/2026-12-11-transfer/thermal-double-deflection.md) and [oscillator evolution](../reviews/2026-12-11-transfer/thermal-cold-seed.md) recover the signs and all archived rows. Accepted the retrospective distinction in the first bound and the second channel's dependence on induced cold gravity.
 
 **475–476, GPT-6.3 Astra high.** [Signed response](../reviews/2026-12-11-transfer/signed-thermal-response.md) and [angular perturbation](../reviews/2026-12-11-transfer/thermal-octupole.md) reproduce all 42 rows and confirm the decisions by independent differential evolution. Retain the limitations of the force prescription and the unsupported incoming distribution amplitudes.
+
+**477, GPT-6.3 Astra high.** [Independent nested-cut calculation](../reviews/2026-12-11-transfer/unwise-linear-cuts.md) reproduced all 14 rows. Accepted the tied single-band vertex qualification. No sky data were used.

@@ -525,3 +525,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · signed channels.** [475](../research/475-signed-thermal-response.md) computes all three thermal terms in the late closure with pressureless cold evolution. At μ=+0.5 both cold preparations exceed 0.00025 for both fits. Other angles pass. The change between preparations in this correction is below 0.000208. Conditional computed supporting corollary, independently checked.
 
 **LV2/P1–P2 · angular data.** [476](../research/476-thermal-octupole.md) changes the combined omission decision in the late linear response with an imposed 10% occupation octupole and zero initial stress perturbation. The 1% probe leaves decisions unchanged. A physical production amplitude remains open. Conditional computed supporting corollary, independently checked.
+
+**LV3/O1 · nested cuts.** [477](../research/477-unwise-linear-cuts.md) finds no tested common prefix with a nonzero nuisance-orthogonal shape contrast that clears both central nonlinear template screens. Conditional computed supporting corollary on the reference designs. Amplitude constraints and additional priors remain possible.
