@@ -1032,3 +1032,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **Note 466.** Lead propagated the incoming massive wave and checked its rest density with a separate polar-angle projection. Independent challenge should target the ordered real-wave normalization, free-flight phases and which forces the cold equation receives.
 
 **Note 467.** Lead calculated the marginal 14-band covariance norm, enclosing box and coherent witness after the registration at dba0f77. Independent challenge should check block orientation, normalization, radial integrals and nuisance treatment.
+
+**Note 468.** [GPT-6.3 Astra high review of 5355f76](../reviews/2026-12-11-transfer/primordial-pair.md) reproduced all six rows, reconstructed the Newtonian density from synchronous output and integrated the disjoint bands in closed form. Accepted the conditional omission failures. The reviewer flags that the transfer sign cancels only for the unsigned test and that the quadratic gravitational cross survives the odd-moment argument. Retain both qualifications for the next power calculation.
