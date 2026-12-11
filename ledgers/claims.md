@@ -549,3 +549,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · signed phase replay.** [489](../research/489-weak-inverse-phase.md) rejects dimension 8→12 convergence at phase 100. Two finer changes pass. Both signed corrections meet 10% in the refined projection. Conditional computed supporting corollary.
 
 **LV2/P1–P3 · exact gradient matching.** [490](../research/490-entropy-tangency.md) rejects persistence for nonuniform coincident expanding data. [491](../research/491-growing-entropy.md) excludes exact matching of the regular growing harmonic at every positive t through horizon entry in the radiation test limit. Conditional proved-math supporting corollaries. Neither excludes the growing solution.
+
+**LV2/P1 · forced density match.** [492](../research/492-gradient-reset.md) bounds the positive horizon-entry rest error between 0.0249 and 0.147 times the fifth power of the launch ratio in radiation test evolution at fixed velocity. Conditional proved-math supporting corollary. A correlated velocity change can reverse it.
