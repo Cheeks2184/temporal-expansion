@@ -1,0 +1,7 @@
+{
+  "covmat_Clgg+Clkg_unWISExACT-DR6_blueXgreen_baseline.dat": "f2524885624183b19792db51b33e4b231c3cb6a350bf1b4087d8907e4751fcb3",
+  "covmat_Clgg+Clkg_unWISExACT-DR6_blue_baseline.dat": "38dc5db9270d9ed0a02e29af91a175fe86def7fa815499b8ffaee85ae12d1207",
+  "covmat_Clgg+Clkg_unWISExACT-DR6_green_baseline.dat": "6f9fb262e3e9e682bfd1bc4fd743507ed31f404894939eb650462ae649c3d422",
+  "galaxy_nuisance_params_unWISExACT-DR6_blue.yaml": "9dbe0128603179ab5628eebf44ed69d149d0afc9f49a0c4ed4e822e0b160c5d2",
+  "galaxy_nuisance_params_unWISExACT-DR6_green.yaml": "260bcb16e1558c01861e62db746f77ae272a785fb4c748e7526bd090f50c1d14"
+}
