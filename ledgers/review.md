@@ -1048,3 +1048,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **478, GPT-6.3 Astra high.** [Independent angular projection](../reviews/2026-12-11-transfer/thermal-matching-memory.md) reproduced all 12 rows and checked the solution by a second method. Accepted the distinction between an error allowance and a potentially smaller threshold margin.
 
 **479, GPT-6.3 Astra high.** [Reviewer](../reviews/2026-12-11-transfer/thermal-uniform-memory.md) checked all 198 bounds and derived a tighter time and angular inequality. Lead checked its factors with a common phase ceiling and rational arithmetic. Accepted as sufficient, with no minimality or certified reference-solution error claim.
+
+**480, GPT-6.3 Astra high.** [Independent mass-basis and quadrature review](../reviews/2026-12-11-transfer/neutral-pair-continuum.md) confirmed the neutral result and all three coarse failures. The separate native-grid bridge uses the measured conversion factor and preserves the angular functions. The bridge and electron derivative are a distinct review assignment.

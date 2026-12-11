@@ -4,6 +4,10 @@ program native_collision_launch
     use fpInteractions, only: launch_spectrum, launch_rotation, launch_ratio, launch_xi
 #endif
     use precision, only: dl
+    use fpCosmology, only: totalRadiationDensity
+    use constants, only: overallFactor, collTermFactor, gLe, gLmt, gRemt
+    use variables, only: correction_GF_I
+    use ftqed, only: dme2_electronFull
     use fpConfig, only: initConfigIni
     use fpEquations, only: derivatives
     use fpOutput, only: allocateStoreVars, deriv_counter
@@ -58,6 +62,10 @@ program native_collision_launch
         state(ixw) = 0
         state(ixz) = 0
         call derivatives(ntot, x_in, state, derivative)
+        if (amp == 0._dl) write(*,'(A,1X,ES24.15)') 'NEUTRAL_FACTOR', &
+            overallFactor*collTermFactor*correction_GF_I/(x_in**3*sqrt(totalRadiationDensity(x_in,1._dl)))
+        if (amp == 0._dl) write(*,'(A,4(1X,ES24.15))') 'ELECTRON_INPUTS', &
+            sqrt(x_in**2+dme2_electronFull(x_in,0._dl,1._dl,.false.)), gLe, gLmt, gRemt
         do iy=1,Ny
             ! The solver stores diagonal derivatives relative to f_FD and
             ! physical off-diagonal derivatives. The mass projection is real.

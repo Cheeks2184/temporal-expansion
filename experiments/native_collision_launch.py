@@ -43,7 +43,7 @@ def build(checkout, work, *, exact_launch=False):
     return binary
 
 
-def readouts(work, binary, n, collisions, *, cutoff=25, spectrum=None, omit=None):
+def readouts(work, binary, n, collisions, *, cutoff=25, spectrum=None, omit=None, diagnostics=None):
     settings = {}
     for line in (work / "ini/explanatory.ini").read_text().splitlines():
         if line.strip() and not line.lstrip().startswith("#"):
@@ -65,6 +65,10 @@ def readouts(work, binary, n, collisions, *, cutoff=25, spectrum=None, omit=None
                          capture_output=True, text=True)
     groups = {}
     for line in run.stdout.splitlines():
+        if diagnostics is not None and line.startswith("NEUTRAL_FACTOR "):
+            diagnostics["factor"] = float(line.split()[1])
+        if diagnostics is not None and line.startswith("ELECTRON_INPUTS "):
+            diagnostics["electron"] = list(map(float,line.split()[1:]))
         if line.startswith("READOUT "):
             amp, *row = map(float, line.split()[1:])
             groups.setdefault(amp, []).append(row)
