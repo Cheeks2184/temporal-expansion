@@ -793,3 +793,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P3 · mean budget.** [683](../research/683-clock-exterior-mean.md) controls exterior expansion to log error below .000501 from a spatially integrated launch-label expansion budget. Conditional proved-math supporting corollary. A homogeneous protected exterior is still required.
 
 **LV2/P2 · nonlinear work.** [684](../research/684-clock-volume-work.md) bounds energy excess plus integrated work deficit by S²/2 for nondecreasing volume with uniform launch. Conditional proved-math supporting corollary. End-to-end net expansion allowing intervening contraction remains outside this proof.
+
+**LV2/P2 · pressure and scatter.** [685](../research/685-clock-volume-scatter.md) passes sampled linear scatter controls, conditional computed. [686](../research/686-clock-volume-reversal.md) reaches .000801 under bounded contraction and .0002 without contraction for the specified budgets, conditional proved-math. [687](../research/687-clock-pressure-formal.md) is proved-formal for the pointwise inequality only. Supporting corollaries. Nonlinear scatter on calibrated solutions remains open.

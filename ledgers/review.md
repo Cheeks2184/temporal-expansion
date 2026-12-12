@@ -1302,3 +1302,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **683, GPT-6.3 Astra high.** [Projection review](../reviews/2026-12-12-transfer/clock-exterior-mean.md) verified all factors and signs. Clarified the larger matter class in 678.
 
 **684, GPT-6.3 Astra high.** [Work review](../reviews/2026-12-12-transfer/clock-volume-work.md) verified the sign and bound. Corrected registration hash and retained the restriction to nondecreasing V. Stronger coefficient awaits a separate check.
+
+**685–687, separate GPT-6.3 Astra high reviews.** [Gauge replay](../reviews/2026-12-12-transfer/clock-volume-scatter.md) confirmed the corrections and warned that integrated norms can hide signed acoustic errors. [Work audit](../reviews/2026-12-12-transfer/clock-volume-reversal.md) confirmed bounded reversals and the launch coefficient. Its extension for nonuniform launch sharpness is separate. [Kernel replay](../reviews/2026-12-12-transfer/clock-pressure-formal.md) confirmed the algebraic scope with no changes.

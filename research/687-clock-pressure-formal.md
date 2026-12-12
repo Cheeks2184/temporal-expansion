@@ -8,4 +8,4 @@ The proof uses nonnegative squares, polarization and polynomial rearrangement. I
 
 From formalization/ run LEAN_NUM_THREADS=1 lake build Pressure and LEAN_NUM_THREADS=1 lake env leanchecker Pressure. The module prints the axiom dependencies of Pressure.scatter. CI builds and checks this target.
 
-**Judgments.** Draft pending independent replay. This verifies an algebraic step in a material estimate. It does not measure expansion scatter, establish physical viability or show predictive or explanatory superiority. The comparator and prior art are those of 686.
+**Judgments.** Proved-formal supporting corollary for the pointwise inequality after [independent replay](../reviews/2026-12-12-transfer/clock-pressure-formal.md). This verifies an algebraic step in a material estimate. It does not measure expansion scatter, establish physical viability or show predictive or explanatory superiority. The comparator and prior art are those of 686.
