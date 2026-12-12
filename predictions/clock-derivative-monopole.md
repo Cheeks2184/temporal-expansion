@@ -1,0 +1,3 @@
+# LV2/P4 · Does the scalar monopole tighten the derivative window?
+
+Prescribe the static flat clock sector at fixed Q,W with no extra derivative terms. Compare the angular mean of the complete leading derivative amplitude to the quadrupole in 113 and 165. Require a justified local large-volume limit or a nonexceptional momentum prescription before using any angular coefficient. Check the fixed-sector homogeneous response at exactly zero pair momentum separately. Derive the sign, external normalization, threshold ratio in the convention of 113 and implications for 532. A dependence on the global preparation must be reported. No claim about early gravitational or potential exchange.
