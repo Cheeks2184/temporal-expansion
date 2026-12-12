@@ -21,7 +21,7 @@ def square(k):
     return k[0]**2+k[1]**2
 
 
-def rows(limit):
+def rows(limit, ratio=1, cosine=0):
     seeds = [(1,0), (-1,0), (0,1), (0,-1)]
     table = [{}, {k: (Band(Q(1,2)), Band(Q(1,2))) for k in seeds}]
     for n in range(2, limit+1):
@@ -32,9 +32,12 @@ def rows(limit):
                     k = p[0]+q[0], p[1]+q[1]
                     if k == (0,0):
                         continue
-                    dot = p[0]*q[0]+p[1]*q[1]
-                    alpha = 1+Q(dot, square(p))
-                    beta = Q(square(k)*dot, 2*square(p)*square(q))
+                    dot = (p[0]*q[0]+ratio**2*p[1]*q[1]
+                           + ratio*cosine*(p[0]*q[1]+p[1]*q[0]))
+                    def norm(v):
+                        return v[0]**2+ratio**2*v[1]**2+2*ratio*cosine*v[0]*v[1]
+                    alpha = 1+Q(dot, norm(p))
+                    beta = Q(norm(k)*dot, 2*norm(p)*norm(q))
                     s, t = sources.get(k, (Band(0), Band(0)))
                     sources[k] = s+alpha*u*density, t+beta*u*v
         table.append({k: barrier(n, *pair) for k,pair in sources.items()})
