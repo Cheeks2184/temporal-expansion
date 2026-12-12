@@ -1,0 +1,3 @@
+# LV2/P3 · Can a transonic annulus occur on a compact constraint slice?
+
+Fix a homogeneous expanding flat dust and rolling torus, multiplier value, both global charges, background densities and exterior geometry. Seek a smooth spherical insertion with future trapped spheres and a nondegenerate marginal outer sphere, approaching 673's infalling clock profile in scaled radius from inside the metric horizon through the sonic radius. Require exact Einstein constraints, regular center, positive comoving dust and clock density, smooth matching and exact original winding and shift charge. Test fixed proper volume as an additional restriction. Do not assume stationary evolution or preservation of dust rest mass. No sky comparison.
