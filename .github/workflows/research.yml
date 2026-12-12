@@ -31,6 +31,7 @@ jobs:
       - run: python -m experiments.clock_constraint_measure
       - run: python -m experiments.clock_tensor_cut
       - run: python -m experiments.acoustic_lapse_variation
+      - run: python -m experiments.acoustic_running_window
       - run: python -m experiments.pressure_certificate
       - run: python -m experiments.annular_kinetic_control
       - run: python -m experiments.relic_mass_rounding
