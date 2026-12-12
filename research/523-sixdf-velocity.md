@@ -1,0 +1,17 @@
+# 523 · A low-redshift velocity check without supernovae
+
+**LV3/O1.** [Registration 0bc6ad4](../predictions/sixdf-velocity-summary.md). [Johnson et al., §5.4 and Table 3](https://doi.org/10.1093/mnras/stu1615) report a 6dFGSv-only scale-independent fσ₈ at z=0 of 0.428 with lower and upper 68% widths 0.068 and 0.079. This is the median, with 34% probability on either side out to the quoted limits. The maximum likelihood is 0.424. The [manifest](../data/sixdf-velocity-summary.json) records the versioned paper and extraction. Use only one statistic. Do not combine with the five scale bins, joint supernova results, redshift-space distortions or later density–velocity analyses reusing this sample.
+
+The survey supplied Fundamental Plane distance information for 8,896 galaxies selected below cz=16,120 km/s in the CMB frame. Their distances, positions and estimated errors enter the velocity analysis. The quoted rate is inferred by scaling a fiducial velocity power spectrum. The reference is Planck ΛCDM with Ωm=0.3175, Ωb=0.0489, n_s=0.9624 and σ₈=0.8344. The single-sample fit includes a nonlinear velocity dispersion, with a reported 0–1000 km/s prior for σv, and marginalizes the zero point. The authors describe a Gaussian zero-point prior of width 0.2. The paper gives flat amplitude priors in §5.3 for power bins. Do not equate these with a flat prior after the nonlinear change to fσ₈ or assume an unreported prior range for the one-rate fit. Their perturbative velocity calculation truncates at 0.15 h/Mpc. The five-bin definition starts at 0.005 h/Mpc, whereas §5.2 quotes 0.0005 for the covariance integral. We do not reconstruct the low-k cut of the full-rate likelihood from those two statements.
+
+## Fixed comparisons
+
+Use the same [522](522-boss-primary-growth.md) refined endpoints and proxies. Run python -m experiments.sixdf_velocity_summary /path/to/class with the same single-thread settings. The [driver](../experiments/sixdf_velocity_summary.py) uses second-order backward differences at ln a=0. The joint derivative and sampling refinement moved all predictions by less than 0.000337 fraction. All lie below the median, so the signed residual divides by 0.068. The fixed physical radius row changes the nominal observable and is only a sensitivity test.
+
+| Proxy | Rolling | ΛCDM | Signed widths, rolling / ΛCDM | Separation |
+| --- | ---: | ---: | ---: | ---: |
+| Cold plus baryons, own radius | 0.414666 | 0.415463 | −0.196 / −0.184 | 0.0117 |
+| Total, own radius | 0.412963 | 0.413760 | −0.221 / −0.209 | 0.0117 |
+| Cold plus baryons, common radius | 0.418212 | 0.414174 | −0.144 / −0.203 | 0.0594 |
+
+**Judgments.** Conditional computed supporting comparison. [Independent source and derivative replay](../reviews/2026-12-11-transfer/sixdf-velocity.md). All proxies clear the two-width absolute screen. Separation is weak and even the ordering depends on the smoothing convention. This is a check against a published compression assuming transferable calibration. No direct measurement of the derivative in the rolling cosmology, survey validation, Gaussian significance or independent prediction win follows. The fitted coordinates use other surveys. No covariance independence with those data is established. Both sides supply primordial power, a transfer model and the external distance calibration. Neither explains that calibration. Next test whether a constant amplitude is a reasonable description of the velocity shape in the first place.

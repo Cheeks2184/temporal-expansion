@@ -1,0 +1,16 @@
+{
+  "paper": "Johnson et al., MNRAS 444, 3926 (2014), issue 2014-11-11",
+  "doi": "https://doi.org/10.1093/mnras/stu1615",
+  "version": "https://arxiv.org/pdf/1404.3799v2",
+  "version_date": "2014-10-07",
+  "pdf_sha256": "f57990cff05189a6747da6c99bac7d4c13702ef7f6a318c624273fe1296abc21",
+  "acquisition": "Download versioned PDF, verify SHA256. Read sections 2, 5.2-5.4 and Table 3 last row, columns 2-3, excluding SNe, hyperparameter fit and all scale bins. Central value is the median.",
+  "observable": "scale-independent f sigma8, dimensionless, z=0 convention, 6dFGSv only",
+  "median": 0.428,
+  "ml": 0.424,
+  "lower_68_width": 0.068,
+  "upper_68_width": 0.079,
+  "uncertainty": "Published 68 percent limits. No independent statistical/systematic split for this row used. No joint covariance with distance or primary training assumed or used.",
+  "interpretation": "Fundamental Plane peculiar velocity inference with a fixed Planck velocity spectrum shape and velocity dispersion nuisance. Not a direct derivative of the rms in a general scale-dependent model.",
+  "rights": "Citation and numerical facts only. No paper, catalogue or likelihood redistributed."
+}
