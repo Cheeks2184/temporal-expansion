@@ -41,6 +41,13 @@ def physics(name):
 def transfer(binary, pars, fine):
     step = .005 if fine else .01
     zs = (1+Z)*np.exp(np.array([-step,0.,step]))-1
+    results = transfer_grid(binary, pars, fine, zs)
+    rd, sig, vel, pk = results[1]
+    return rd, sig, vel, (results[0][1]-results[2][1])/(2*step), pk
+
+
+def transfer_grid(binary, pars, fine, zs):
+    """Reuse one CLASS evolution for multiple effective redshifts."""
     with TemporaryDirectory() as tmp:
         p = dict(pars)
         p.update({'output':'mPk,dTk,vTk','gauge':'newtonian','write background':'yes',
@@ -55,16 +62,19 @@ def transfer(binary, pars, fine):
             path, = Path(tmp).glob('*'+suffix+'.dat')
             return path
         red, hub = class_columns(file('background'), ('z','H [1/Mpc]'))
-        calh = CubicSpline(red[::-1],hub[::-1])(Z)/(1+Z)
-        k, tb, tc = class_columns(file('z2_tk'), ('k (h/Mpc)','t_b','t_cdm'))
-        theta = (p['omega_b']*tb+p['omega_cdm']*tc)/(p['omega_b']+p['omega_cdm'])/calh
-        win = 3*spherical_jn(1,8*k)/(8*k)
-        sigv = np.sqrt(np.trapezoid(p['A_s']*(k*p['h']/.05)**(p['n_s']-1)*(theta*win)**2,np.log(k)))
-        files = [file(f'z{i}_pk_cb') for i in (1,2,3)]
-        sigma = list(map(rms,files))
-        pk = PowerSpectrumInterpolator1D(*np.loadtxt(files[1],unpack=True),
-                                         extrap_kmin=1e-7,extrap_kmax=1e2)
-        return rd, sigma[1], sigv, (sigma[0]-sigma[2])/(2*step), pk
+        expansion = CubicSpline(red[::-1],hub[::-1])
+        rows = []
+        for i,z in enumerate(zs,1):
+            calh = expansion(z)/(1+z)
+            k, tb, tc = class_columns(file(f'z{i}_tk'), ('k (h/Mpc)','t_b','t_cdm'))
+            theta = (p['omega_b']*tb+p['omega_cdm']*tc)/(p['omega_b']+p['omega_cdm'])/calh
+            win = 3*spherical_jn(1,8*k)/(8*k)
+            sigv = np.sqrt(np.trapezoid(p['A_s']*(k*p['h']/.05)**(p['n_s']-1)*(theta*win)**2,np.log(k)))
+            power = file(f'z{i}_pk_cb')
+            pk = PowerSpectrumInterpolator1D(*np.loadtxt(power,unpack=True),
+                                             extrap_kmin=1e-7,extrap_kmax=1e2)
+            rows.append((rd,rms(power),sigv,pk))
+        return rows
 
 
 class DragFilter(PeakAveragePowerSpectrumBAOFilter):
