@@ -17,7 +17,7 @@ Here Π is the axial diagonal entry of the traceless stress. These follow from p
 
 The ḣ term is the perturbed volume expansion. The second equation follows also by subtracting the canonical scalar momentum derivative from total momentum conservation. In the label sector the mixed stress T⁰_i has longitudinal sine coefficient −a²M Ẋ/k and the scalar contributes kvQ. Divergence in the momentum constraint therefore gives the sign below:
 
-    2m² η̇ = −M Ẋ/k² + vQ/a²,
+    2m² η̇ = −a²M Ẋ/k² + vQ,
     ḧ+2Hḣ = −(E+3p₁)/m²,
     H ḣ−2k²η/a² = E/m².
 
@@ -47,10 +47,12 @@ and zero scalar momentum. This substitution describes integrated evolution. Inst
 
 ## A finite mode
 
-Only now consider large k in the limiting system. Let s=k(t−t₀)/a₀. On any fixed finite s interval use X,X_s,h,h_s,η. Initially η=−a₀²W₀/(2m²k²). The h equation has friction O(1/k) and source coefficients O(1/k²), while η_s=−W X_s/(2m²k²). The X equation is
+Only now consider large k in the limiting system. Let s=k(t−t₀)/a₀. On any fixed finite s interval use X,X_s,h,h_s,η. Initially η=−a₀²W₀/(2m²k²). The h equation has friction O(1/k) and source coefficients O(1/k²), while η_s=−a²W X_s/(2m²k²). The X equation is
 
     X_ss + (a₀/k)(2−9g)H X_s = (a₀/a)² [d(X−h/2)+4η].
 
 The bounded matrices converge uniformly, giving h,η→0 and X→cosh(√d₀ s). Choose s=arcosh(12)/√d₀. A sufficiently large **finite** torus harmonic fits the interval and gives X>11. Fix it. Then sufficiently small positive v,ε yield X>10 with the constraints imposed. The order of limits matters. This gives neither a calibrated wavenumber nor a simultaneous limit at a specified cutoff.
 
 **Judgments.** Conditional draft pending review. The growing compression survives metric feedback and is relational. This is an instability of a particular sequence of elastic replacements prepared with relative number perturbations. It supplies no survey exclusion, no result for arbitrary coupled media, and no empirical, predictive or explanatory advantage over ΛCDM.
+
+**Correction from the 660 replay.** Revision 4ff04e2 divided the entire cosmic-time momentum source by a² in error. The constraint derivative requires −2k²η̇/a² to cancel M Ẋ−k²vQ/a² in the residual. The corrected equation above follows directly from the displayed mixed stress. This factor does not change either limiting argument.
