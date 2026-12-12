@@ -1,0 +1,3 @@
+# LV3/O1 · All-shape selection test
+
+At fixed epoch and identical linear transfer, test whether the 545 degeneracy survives all triangle shapes and orientations in 543's scale-independent dust model. Allow constant changes to the coefficients of δ², K_ij K_ij and a line-of-sight projection of the difference of normalized velocity shear and gravitational tidal shear, which vanishes at linear order. Require operator identity for every nonzero output and no change of Z₁, including the trace subtraction. Check whether the physical selection basis permits the operator, whether the equivalence survives independent tracers, and which external observable or restricted calibration could break it. No extension to unequal linear histories without proof.
