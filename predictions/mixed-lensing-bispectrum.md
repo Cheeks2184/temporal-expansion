@@ -1,0 +1,3 @@
+# LV3/O1 · A matched tracer and lensing contrast
+
+Under the smooth matter and bias assumptions of 546, allow one Born convergence leg and two density tracers projected with the same finite radial support in flat-sky Limber theory. Require an identity for arbitrary triangle shapes eliminating every quadratic tracer kernel, even with redshift-dependent selection. Specify any linear calibration or weight tuning. Compare the full and EdS mean at fixed linear matter power, transfer and distance. Try to defeat the contrast with imperfect linear matching, projection support and an independent nonlinear source contaminant. No observed lensing vectors. Treat this as a theoretical reach test.
