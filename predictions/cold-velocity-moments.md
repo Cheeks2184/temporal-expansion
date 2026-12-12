@@ -1,0 +1,3 @@
+# LV2/P2 · How much does a known dispersion buy?
+
+Retain the transverse solution of 557. Compare symmetric independent transverse velocity laws with identical second moment in physical km/s at the endpoint. Find the sharp range of redshift-mode amplitudes with and without a speed cap. Normalize the width by the common mode without transverse displacements. At z=0 for n_x=n_y=1/√2 take k=.05,.10,.20 h/Mpc, rms 300 km/s, caps 600 and 1500 km/s and the no-cap limit. These are declared sensitivity choices, not measured priors. Require width below .01 to claim percent control in that example. Check matching the second moment and the high-velocity extremizer explicitly.
