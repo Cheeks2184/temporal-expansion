@@ -1,6 +1,6 @@
 # 669 · Why positive tracer overlap does not fix the growth comparison
 
-**LV3/O1.** [Retrospective protocol 8e49c7c](../predictions/growth-correlation-transfer.md). Use only the [668](668-growth-common-null.md) ELG and DR16 QSO pair, retaining the threshold for 21 contrasts. [DESI 2024 III, Eq. 2.7](https://arxiv.org/pdf/2404.03002#page=15) estimates correlations of **power estimates** near the BAO scale. Its below-.1 example concerns DESI's own ELG and QSO samples and the authors caution against precise combinations based on this guide. Neither the sample pair nor the statistic is the cross-survey residual here.
+**LV3/O1.** [Retrospective protocol 8e49c7c](../predictions/growth-correlation-transfer.md). Use only the [668](668-growth-common-null.md) ELG and DR16 QSO pair, retaining the threshold for 21 contrasts. [DESI 2024 VI, Eq. 2.7](https://arxiv.org/pdf/2404.03002#page=15) estimates correlations of **power estimates** near the BAO scale. Its below-.1 example concerns DESI's own ELG and QSO samples and the authors caution against precise combinations based on this guide. Neither the sample pair nor the statistic is the cross-survey residual here.
 
 ## Angles
 
