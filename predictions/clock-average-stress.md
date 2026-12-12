@@ -1,0 +1,3 @@
+# LV2/P3 · Equal-volume stress rather than the multiplier alone
+
+Compare the proper-volume averages of rest density, pressure and Ricci focusing source ρ+3p for an arbitrary regular label profile against the homogeneous state at identical Q,W,V. No change of the underlying action or matter coupling. Test sign, finite upper and lower bounds in terms of the exact multiplier deficit and h=1+w, and possible singular concentration limits. Require explicit sharpness examples for any claimed optimal constant. Compare with the small-variance result and identify why no averaged Friedmann prediction follows without independent geometric data.
