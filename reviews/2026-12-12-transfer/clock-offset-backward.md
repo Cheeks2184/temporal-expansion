@@ -1,0 +1,31 @@
+# Independent review of 604 · Backward momentum
+
+**LV2/P1 and P3, revision `013a41e617f4b1ec1afd7235ad24632ebe4a63a7`, protocol `a363cb7`.** GPT-6.3 Astra, high effort. I tried to break the [backward bound](../../research/604-clock-offset-backward.md) by varying the lapse, concentrating speed where the radicand is small, and recomputing the cancellation and Gaussian tails. **Accept as a conditional supporting corollary**, proved-math for the deterministic inequalities and computed for the finite sums. A gap above .01 or a missing geometry factor in the source would defeat this particular test. Neither occurred. It is worth recording because it removes [603](../../research/603-clock-offset-finite-past.md)'s independent early momentum ceiling for one exact launch prescription.
+
+## Lapse, velocity and source
+
+With zero shift in normally transported coordinates, proper normal time is N da and v = ∂ₐY/N. The lapse cancels from the canonical momentum and remains once in its source. Varying −N√γ V√Q and integrating the periodic flux gives P = a³∫j Vv/√Q and Pₐ = a³∫Nj(−V_Y)√Q after division by L³. Differentiating g = (1+rt⁶)⁻¹ using Y_t from [589](../../research/589-clock-local-offset.md) gives −V_Y = 6 C Hᵣ t g^(3/2) W. W is a coefficient of the reconstructed action evaluated at the field label. The physical lapse of an inhomogeneous solution cannot be inferred from W. The two lower factors .9995 in the source come separately from NHᵣ/a and j.
+
+At launch the imposed equality is ∂ₐY(b,x) = N(b,x) v_i. The [591](../../research/591-clock-offset-forcing.md) linear condition H U = δẎ − vΨ = 0 agrees to first order only. Holding the coordinate derivative fixed would generally change the normal speed. Nor does fixing v fix the local momentum, which depends on j, V and Q. On the *displaced homogeneous* branch W ≤ √[1+5000(1.000001d)+50000(1.000001d)⁴] < 1.000050. The looser W bound in 604 gives 1.2×1.000051×1.000001/.99999 < 1.200075 for v_i/(√r d b²). At launch Q ≥ 1−v_i² and V ≤ ρ⋆, easily giving the 1.2002 allowance. Increasing the spatial gradient at fixed v_i only reduces v_i/√Q.
+
+## Cancellation check
+
+On a successful path v>0 and 0<Q≤1. After removing the upper chart tail, monotonicity in normal time keeps 0<t≤2d. Thus g>.99999999 and g^(3/2)>.99999 even at r=.4. The bound on P(b) and positivity of Pₐ imply the stated coordinate mean speed bound with coefficient at most 1.2002×1.0005/(.9995×.99999999) < 1.201401. Using 1.203 gives a maximum mean below 5.64×10⁻²⁷. Integrating Nv costs at most 1.203×1.0005×(1/.3−1) < 2.809 in units B d b⁴ after multiplication by √ρ⋆.
+
+In B d⁵ units the positive field deficit is at most .0002/√.99999999 + 3(.005)⁴ < .000201. Integration of the lower Y_t bound gives 1−(t/d)⁵ ≥ 1−t/d for 0<t<d in the deficit estimate, so ∫(1−t/d)₊ < .001007015. The objection that a localized v may exceed unity fails since 1−√Q ≤ √(1−Q) ≤ v. The loss in ∫(t/d)√Q from the radicand is at most 2∫v. No independence or pointwise speed ceiling is needed.
+
+In C d b⁵ units my upper launch and lower accumulated source terms are 1.2008001 and 1.1945597936168086. Their difference divided by .3⁵ is **2.5680273182**. The margin to the relaxed 2.6 ceiling is only 7.76936×10⁻⁵ in the original units. This quantifies the sensitivity of this certificate to small changes in the hypotheses. It does not locate a physical transition.
+
+## Probability replay
+
+I independently summed nonnegative integer triples through 31 with 64≤|n|²≤1013, weighting each by 2 to the power of its number of nonzero components. This gives 132940 signed modes. Using scalar Python arithmetic and compensated summation, the weights (H_I/2π)²/(4π|n|³) yield point rms 5.38525758×10⁻⁵ B d⁵. The excursion to 2d costs at least 6 B d⁵ since .998√.99999999 [32−1−3.02(.005)⁴]/5 > 6. The squared supremum bound costs 1.070943×10⁻⁵. Jensen on unit coordinate volume followed by the sixth normal moment costs at most 15(.000054/.0002)⁶ = .005811307335.
+
+Multiplying each weight by [2 sin(πn₁/400)/(ℓ L b)]² gives σ = 7.89452867×10⁻³⁵ eV² and the even-Hermite variance ceiling 5.517339×10⁻⁶ rounded up. Since 2.6<10.4 the integrated envelope of 603 survives. Only its spatial term scales by 1.3, giving T/σ ≤ 1.3×.412190 + .001527 = .537374. Cantelli with variance 5.518×10⁻⁶ gives <.000081302. The three rounded allowances sum to .005905 < **.00591**. All are under the original prescribed Gaussian law. This bounds the event that *some* admissible geometry and continuation exist, without conditioning on an independently drawn geometry, constraint satisfaction or successful launch. The [601](../../research/601-clock-offset-peaks.md) one-slice result does not supply those conditions.
+
+## Prior art and scope
+
+I searched for inhomogeneous Born–Infeld evolution, tachyon initial conditions and loss of timelike gradient. [Felder, Kofman and Starobinsky](https://arxiv.org/abs/hep-th/0208019v2) analyze caustics for runaway tachyons. [Fournodavlos](https://arxiv.org/abs/2104.03771v2) shows loss of the fluid interpretation in future massless-scalar evolution with positive Λ. Neither supplies this finite backward probability for a displaced square-root potential. The integral identity and concentration tools are standard. I found no direct precedent for their particular combination here.
+
+- **Empirical viability remains open.** The 6 MeV input fixes a synthetic noise amplitude. No thermal transfer, nonlinear Einstein completion or data likelihood establishes that the required lapse and volume bounds hold. A failure of this clock preparation need not signal scalar breakdown, caustics or a failure of the compact theory.
+- **Predictive superiority is unsupported.** The registered .01 test passes for a necessary condition under a supplied ensemble. There is no held-out observation. A GR scalar with the same local action and data has the identical bound.
+- **Explanatory superiority is unsupported.** Both descriptions pay for the reconstructed spectator coefficients, displaced orbit, noise spectrum, exact normal speed, spatial chart and geometry restrictions. The earlier bound is derived given those inputs. Flat ΛCDM needs no such scalar clock. Reopen the physical inference with a derived velocity and geometry law or a controlled transfer through reheating.

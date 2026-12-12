@@ -1192,3 +1192,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **598–600, GPT-6.3 Astra high.** [Late projection](../reviews/2026-12-12-transfer/act-late-weyl.md) accepted with Limber correction and author-only zero-response precision. [Analytic force bound](../reviews/2026-12-12-transfer/late-force-memory.md) accepted for source amplitude and the smooth history. [DR16 velocity](../reviews/2026-12-12-transfer/qso-late-force.md) passes full-only and misses conditional at the envelope ceiling. Preserve the distinction.
 
 **601–602, GPT-6.3 Astra high.** Independent [peak sampling](../reviews/2026-12-12-transfer/clock-offset-peaks.md) and [momentum test](../reviews/2026-12-12-transfer/clock-offset-past.md) passed. Retain the original past probability bound and the metric and zero-momentum assumptions.
+
+**603–604, GPT-6.3 Astra high.** Accepted [spatial increment](../reviews/2026-12-12-transfer/clock-offset-finite-past.md) and [backward subtraction](../reviews/2026-12-12-transfer/clock-offset-backward.md). The alternative three-axis estimate remains unpromoted. Preserve the final speed and geometry dependence.
