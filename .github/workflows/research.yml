@@ -33,6 +33,7 @@ jobs:
       - run: python -m experiments.acoustic_lapse_variation
       - run: python -m experiments.acoustic_running_window
       - run: python -m experiments.acoustic_phase_band
+      - run: python -m experiments.acoustic_retimed_phase
       - run: python -m experiments.pressure_certificate
       - run: python -m experiments.annular_kinetic_control
       - run: python -m experiments.relic_mass_rounding
