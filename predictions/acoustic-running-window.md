@@ -1,0 +1,3 @@
+# LV2/P4 · Running in the derivative window
+
+On the tree flat expanding Friedmann solutions with positive rolling density, dust and radiation and no extra vacuum component, compare 531 per unit log scale to the rolling density throughout 0<x<1. Require an analytic enclosure without fitting, check pure radiation and late dust limits, and test a 0.01 fractional screen conditional on H/E₂≤0.01 with the frozen quadrupole convention of 165. Does the apparent future blowup force a failure inside that window? E₂ is only one diagnostic. No claim of sufficiency for the full EFT. Identify what breaks if the frequency band or matching coefficients are left free.
