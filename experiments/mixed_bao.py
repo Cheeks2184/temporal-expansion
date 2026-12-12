@@ -52,14 +52,18 @@ class DistanceFit:
         transverse = self.z * (hubble_distance(self.nodes, model, params) @ self.weights)
         return self.score_distances(radial, transverse)
 
-    def score_distances(self, radial, transverse):
-        """Profile one common ruler for flat-FLRW distances in Hubble units."""
+    def whiten_distances(self, radial, transverse):
+        """Map flat-FLRW distances in Hubble units into the release basis."""
         volume = np.cbrt(self.z * radial * transverse**2)
         predictions = np.select(
             [self.kind == "DH_over_rs", self.kind == "DM_over_rs", self.kind == "DV_over_rs"],
             [radial, transverse, volume], default=np.nan,
         )
-        shape = solve_triangular(self.chol, predictions, lower=True)
+        return solve_triangular(self.chol, predictions, lower=True)
+
+    def score_distances(self, radial, transverse):
+        """Profile one common ruler for flat-FLRW distances in Hubble units."""
+        shape = self.whiten_distances(radial, transverse)
         scale = np.dot(shape, self.measured) / np.dot(shape, shape)
         if scale <= 0:
             raise ValueError("unphysical acoustic scale")
