@@ -1096,3 +1096,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **519–520, GPT-6.3 Astra high.** [Inertial integration](../reviews/2026-12-11-transfer/kinetic-fold-stress.md) and [fiber normal form](../reviews/2026-12-11-transfer/curved-kinetic-fold.md) independently checked. Clarified the additional energy moment needed at high momentum to infer full stress finiteness.
 
 **521, GPT-6.3 Astra high.** [Independent 75-digit calculation](../reviews/2026-12-11-transfer/relic-mass-rounding.md) reproduced both signed coefficients. Fixed the mass-to-temperature argument at launch throughout free streaming. Number normalization does not stand for equilibrium fugacity.
+
+**522, GPT-6.3 Astra high.** [BOSS replay](../reviews/2026-12-11-transfer/boss-primary-growth.md) confirmed both refinements, independent top-hat integration and the shared spectra helper refactor. The conditional design reveals distance noise, distinct from conditioning on measured geometry.
