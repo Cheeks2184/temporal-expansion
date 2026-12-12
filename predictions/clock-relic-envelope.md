@@ -1,0 +1,3 @@
+# LV2/P3 · How large can the cubic response be?
+
+For 629 assume a common pointwise number, energy and pressure and nonnegative isotropic massive distributions. Find sharp bounds on the fourth-weight difference as a fraction of common energy with and without a supplied speed cap. Seek a uniform ceiling below 1/4 even with no speed prior. Require smooth approximants with exact equalities when claiming sharpness. Do not impose equality of all Casimirs for this envelope. Propagate the ceiling to the cubic term in units of launch H² using only flat Friedmann positivity and rolling pressure. No assertion about higher-time terms or actual detection.
