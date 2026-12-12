@@ -21,6 +21,6 @@ Run python -m experiments.qso_late_force /path/to/class /path/to/DR16 with the [
 | Rolling | .405181 | .370338–.370394 | .378214–.378275 | .384849 | .24065 or larger |
 | Vacuum | .406255 | .376605–.376662 | .384624–.384686 | .391376 | .20111 or larger |
 
-The peak column rounds the fine-grid estimate down. The coarse minima are .240596 and .201051. Neither calibration reaches the lower edge under the ten-percent envelope.
+The peak column rounds the fine-grid estimate down. The coarse minima are .240596 and .201051. Neither calibration reaches the lower edge under the ten-percent envelope. At maximum forcing the [independent covariance check](../reviews/2026-12-12-transfer/qso-late-force.md) gives full scores 7.5122 and 6.5259, both passing 7.815. The conditional growth scores 6.9155 and 6.0031 both miss 3.842.
 
-**Judgments.** Conditional computed draft pending review. Even a lensing-resolvable imposed shift can be insufficient for the velocity template. A physical change could also alter tracer bias, distances, density, pressure and the normalization used by the survey. The result neither excludes a cosmology nor measures a modified force. Both reference histories use the same imposed perturbation, with no predictive or explanatory gain.
+**Judgments.** Conditional computed supporting corollary. Even a lensing-resolvable imposed shift can be insufficient for the velocity template. A physical change could also alter tracer bias, distances, density, pressure and the normalization used by the survey. The result neither excludes a cosmology nor measures a modified force. Both reference histories use the same imposed perturbation, with no predictive or explanatory gain.
