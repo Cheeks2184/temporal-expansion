@@ -1400,3 +1400,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **742, GPT-6.3 Astra high.** [Thermal memory](../reviews/2026-12-12-transfer/clock-pair-memory.md) Independent integration passed. Clarified the local split surface and cancellation of the present temperature from the limiting fraction.
 
 **743, GPT-6.3 Astra high.** [Pair band](../reviews/2026-12-12-transfer/clock-pair-band.md) Initial violation reproduced. Independent corrected formulation agrees within 3.41·10⁻¹⁴. Retained the original revision for the reported roundoff.
+
+**744, GPT-6.3 Astra high.** [Matter matching](../reviews/2026-12-12-transfer/clock-pair-matter.md) The independent solver confirmed all decisions. Corrected density terminology and retained the fixed-k sign reversal as a reviewer sensitivity.

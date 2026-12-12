@@ -889,3 +889,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Thermal memory.** [742](../research/742-clock-pair-memory.md) The long-wave metric retains a fraction mismatch, while the matched ideal limit passes. Conditional computed supporting corollary.
 
 **LV2/P1 · Finite pair transfer.** [743](../research/743-clock-pair-band.md) Three finite modes repeat the matched pass and fraction failure after restoring the launch energy constraint. Conditional computed supporting corollary.
+
+**LV2/P1 and P2 · Baryon and cold stress.** [744](../research/744-clock-pair-matter.md) Retaining matter passes both transfer checks, while omission fails at every tested horizon ratio. Conditional computed supporting corollary.
