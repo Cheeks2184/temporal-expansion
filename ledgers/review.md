@@ -1108,3 +1108,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **529–530, GPT-6.3 Astra high.** [Acoustic geometry and moving slices](../reviews/2026-12-11-transfer/expanding-clock-hessian.md) accepts the polynomial and TT coefficient. Added the explicit infinite-volume qualification and prior art. Interacting measure and metric fluctuations remain outside scope.
 
 **531–532, GPT-6.3 Astra high.** [Stress variation and fraction cube](../reviews/2026-12-11-transfer/acoustic-running-window.md) reproduced the limits and enclosure. Restricted the equation-of-state limit to nonzero leading density. No implication for finite matching or the available momentum window.
+
+**533, GPT-6.3 Astra high.** [Original charge and unboosted replay](../reviews/2026-12-11-transfer/clock-derivative-monopole.md) verified the selected vertex and regular threshold. Added the different off-shell expression and explicit forward exception.
