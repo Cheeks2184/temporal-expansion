@@ -827,3 +827,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 and P4 · positive weights.** [706](../research/706-clock-quartet-positive.md) retains the quantum reliability obstruction with the specified equal-magnitude positive average. Conditional proved-math supporting corollary. No universal claim over all positive weights.
 
 **LV3/O1 and O2 · PR4 potential power.** [707](../research/707-clock-planck-pp.md) passes both nine-band conditional screens under release assumptions. [708](../research/708-clock-planck-paired.md) misses even the .5 nat margin with .318 power under vacuum truth. Conditional computed supporting corollaries. Overlapping training, cross-covariance approximation and predictive parity remain open.
+
+**LV2/P1 and P4 · positive one-site preparation.** [709](../research/709-clock-quartet-band.md) brackets the interval threshold and excludes K/H≥14.049 for the two specified resolutions. Conditional proved-math supporting corollary. No physical cutoff follows.
