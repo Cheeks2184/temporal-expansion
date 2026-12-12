@@ -1380,3 +1380,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **729, GPT-6.3 Astra high.** [Collisionless transient](../reviews/2026-12-12-transfer/clock-curvature-streaming.md) Hierarchy energy and both endpoint decisions verified. The decay powers are prior art.
 
 **730, GPT-6.3 Astra high.** [Mixture loss](../reviews/2026-12-12-transfer/clock-planck-mixture.md) Scores and accuracy checked. Independent Jensen bounds reproduce the decision without quadrature. The planning truth is Gaussian.
+
+**731–732, GPT-6.3 Astra high.** [Opacity](../reviews/2026-12-12-transfer/clock-curvature-opacity.md) Bounded solution and changed-history failure verified including a truncated numerical challenge. The latter failure is at the first endpoint only.
