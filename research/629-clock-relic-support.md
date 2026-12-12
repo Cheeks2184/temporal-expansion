@@ -8,7 +8,7 @@ Use proper Cartesian coordinates at launch and E=√(m²+|q|²), v=|q|/E. Let b(
 
     f_±(x,q)=f₀(|q|) ± ε b(x) w(|q|) l(|q|).
 
-Normalize the measure consistently in all moments and absorb units in ε. Choose smooth compact radial f₀ strictly positive on the weight support, smooth at zero. Both distributions are positive there for small enough ε>0 and nonnegative everywhere. Number, energy, all currents and the entire spatial stress agree pointwise by orthogonality and isotropy. But with Δ denoting plus minus minus,
+Normalize the measure consistently in all moments and absorb units in ε. Choose smooth compact radial f₀ strictly positive on the weight support, smooth at zero. Both distributions are positive there for small enough ε>0 and nonnegative everywhere. The particle four-current and the entire stress tensor agree pointwise by orthogonality and isotropy. But with Δ denoting plus minus minus,
 
     U(x)=∫ E v⁴ Δf d³q=2ε b(x) ∫ w l² d³q,     ⟨U⟩>0.
 
@@ -39,4 +39,4 @@ Read R on a geodesic initially normal outside the support at elapsed proper time
 
 for sufficiently small positive τ. This is a finite initial-data difference, with no linearization in ε. A fixed localized numerator dilutes inversely with proper box volume. With m=0 the extra weight collapses to E. In fact isotropic redistributions with identical energy per direction then transport identically in the stress sector since the null trajectories and fractional redshift are energy independent. This argument does not cover general angular changes.
 
-**Judgments.** Conditional draft pending review. A local GR scalar with a common prescribed coefficient and the same massive matter yields exactly zero exterior difference before contact. The compact feedback has a distinct local support cost even without specially coupled material. The prescribed distributions can differ in their earlier history. There is no demonstrated transmitter, detector sensitivity, relic-production law, empirical exclusion or advantage over ΛCDM. An equivalent globally restricted GR representation shares the same dependence.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-relic-support.md). A local GR scalar with a common prescribed coefficient and the same massive matter yields exactly zero exterior difference before contact. The compact feedback has a distinct local support cost even without specially coupled material. The prescribed distributions can differ in their earlier history. There is no demonstrated transmitter, detector sensitivity, relic-production law, empirical exclusion or advantage over ΛCDM. An equivalent globally restricted GR representation shares the same dependence.

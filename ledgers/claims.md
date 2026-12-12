@@ -711,3 +711,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · five galaxy bins.** [627](../research/627-desi-dr1-galaxy.md) passes the registered simultaneous screens for both histories. Middle LRG crosses the pointwise full threshold for both. Conditional computed supporting corollary. Shared training and small separation limit predictive interpretation.
 
 **LV2/P2 · free streaming.** [628](../research/628-clock-thermal-streaming.md) retains the 626 clock and metric margins with collisionless massless matter. Conditional proved-math supporting corollary. No measured distribution or multipole-accuracy claim.
+
+**LV2/P3 · ordinary kinetic support.** [629](../research/629-clock-relic-support.md) obtains a positive exterior cubic curvature difference in a finite expanding box at fixed law and initially identical geometry, particle current and stress. One massive species suffices. Conditional proved-math supporting corollary. No transmitter, empirical exclusion or unique earlier history.

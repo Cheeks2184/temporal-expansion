@@ -1220,3 +1220,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **627, GPT-6.3 Astra high.** [Galaxy review](../reviews/2026-12-12-transfer/desi-dr1-galaxy.md) verified both grids, the last-coordinate sign and both thresholds. Retained the middle LRG crossing. Shape remains unread.
 
 **628, GPT-6.3 Astra high.** [Angular transport review](../reviews/2026-12-12-transfer/clock-thermal-streaming.md) corrected the quadratic projector coefficient norm to √6. Accepted and amended. The direction drift stays below .000051 and all thresholds survive.
+
+**629, GPT-6.3 Astra high.** The [kinetic support audit](../reviews/2026-12-12-transfer/clock-relic-support.md) recovered the sign using the conserved integrals. Narrowed the common currents to particle current and stress tensor. Higher kinetic invariants require a separate argument.
