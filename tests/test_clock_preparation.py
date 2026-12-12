@@ -29,3 +29,27 @@ class PreparationTest(unittest.TestCase):
             stats,decisions = paired(values['induced'],values['vacuum'])
         self.assertAlmostEqual(stats[1],.983057,places=6)
         self.assertEqual(decisions,((False,False),)*3)
+
+    def test_calibration_witnesses(self):
+        try:
+            import numpy as np
+            import scipy
+        except ImportError:
+            self.skipTest("Calibration replay requires NumPy and SciPy")
+        from experiments.clock_planck_information import bounds
+        from experiments.clock_planck_invariant import grid, project
+
+        values = grid()
+        for full, size in [(False,7),(True,5)]:
+            out, _ = project(values,full)
+            self.assertEqual(out.shape,(2,2,3,size))
+            self.assertLess(np.linalg.norm(out-out[:,:,1:2],axis=-1).max(),.000204)
+            raw = values[:,0,1]-values[:,1,1]
+            kept = out[:,0,1]-out[:,1,1]
+            self.assertLess(((kept**2).sum(1)/(raw**2).sum(1)).max(),.000401)
+        for block, fraction, cost in zip(values,(.026181,.026203),(.517363,.517271)):
+            with contextlib.redirect_stdout(io.StringIO()):
+                active, maximum, minimum = bounds(block)
+            self.assertEqual(active,3)
+            self.assertAlmostEqual(maximum,fraction,places=6)
+            self.assertAlmostEqual(minimum,cost,places=6)
