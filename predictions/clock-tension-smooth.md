@@ -1,0 +1,3 @@
+# LV2/P4 · Can a smooth constitutive law replace a sharp constraint release?
+
+Use λZ−K(λ)P with 0<λ<λ_c, K=λ below λ₀, and K′=1+exp(−1/t)/√(1−t) above, t=(λ−λ₀)/(λ_c−λ₀). Choose λ₀<λ_c<Q/W. The flat join avoids a distributional slope change and the integrable cap keeps the earlier tension finite. Test uniqueness for every finite homogeneous volume, equality to the original after release, an upper background envelope against 761, regularity of the compact response through K″=0, and short-wave number and particle energy convergence in 765's fixed geometry on any regular finite interval with sufficiently high adiabatic endpoints. Count all coefficient, function and sector choices. No claim of uniqueness of the proposed law or of a microscopically controlled cutoff.
