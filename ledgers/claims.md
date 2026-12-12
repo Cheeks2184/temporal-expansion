@@ -877,3 +877,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 and P2 · Nonlinear free streaming.** [735](../research/735-clock-curvature-brightness.md) and [736](../research/736-clock-curvature-angular.md) give a coupled finite development for an initially isotropic collisionless gas and compensated perfect radiation. Conditional proved-math supporting corollaries. Thermal preparation remains open.
 
 **LV3/O1 · Pooled growth.** [737](../research/737-growth-pooled-contrast.md) Unknown overlap permits a common normalization in all four pooled tests. Absolute DR16 failures remain. Conditional computed supporting corollary.
+
+**LV2/P1 · Fading scattering.** [738](../research/738-clock-kinetic-tail.md) A cubic rate envelope controls both incoming branches against free transfer. Conditional proved-math supporting corollary.
