@@ -36,6 +36,7 @@ jobs:
       - run: python -m experiments.acoustic_retimed_phase
       - run: python -m experiments.acoustic_dust_feedback
       - run: python -m experiments.acoustic_dust_growth
+      - run: python -m experiments.mixed_lensing_variance
       - run: python -m experiments.pressure_certificate
       - run: python -m experiments.annular_kinetic_control
       - run: python -m experiments.relic_mass_rounding
