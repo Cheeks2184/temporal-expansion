@@ -1250,3 +1250,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **650, GPT-6.3 Astra high.** [Reciprocity review](../reviews/2026-12-12-transfer/clock-peierls.md) accepted the coefficient, relational readout and Hessian boundary cancellation. No general Green operator or quantum construction was used.
 
 **651–652, GPT-6.3 Astra high.** [Fourier audit](../reviews/2026-12-12-transfer/clock-causal-transfer.md) accepted the interpolation and distributional lower bound. The review's larger coefficient awaits a separate check and is not needed for the decision.
+
+**653, GPT-6.3 Astra high.** [Pressure-response check](../reviews/2026-12-12-transfer/clock-driven-scalars.md) accepted the sign and receiver factor. Its proposed family approaching the lower bound is not needed here.
