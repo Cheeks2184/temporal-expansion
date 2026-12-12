@@ -1,0 +1,3 @@
+# LV2/P3 · Is the sign reachable by a local operation on one incoming state?
+
+Replace the sender by a canonical doublet with initially fixed orientation. Seek a spacetime-compact ordinary interaction whose two settings rotate that orientation to opposite signs before A, without changing stress, constraint data or the receiver during preparation. Require full equations for references and finite settings. Then seek a single autonomous Lagrangian with a localized dynamical controller implementing those choices. Check hyperbolicity and all backreaction. Separate external operation, autonomous program input and identical full past. A field redefinition eliminating the entire measured difference defeats the construction.
