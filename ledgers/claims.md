@@ -617,3 +617,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · angular transfer.** [545](../research/545-velocity-bispectrum-harmonic.md) fails the 1% sixth-harmonic shortcut test in both models. [546](../research/546-velocity-selection-span.md) shows an all-shape degeneracy given scalar bias and anisotropic selection freedom. Conditional proved-math and computed supporting corollaries. No empirical exclusion.
 
 **LV3/O1 · mixed projection.** [547](../research/547-mixed-lensing-bispectrum.md) removes the quadratic tracer mean under precise linear matching in Limber theory. [548](../research/548-mixed-lensing-variance.md) quantifies the remaining disconnected variance. Conditional proved-math supporting corollaries. Neither sky precision nor calibration is established.
+
+**LV2/P2 · all cold orders.** [549](../research/549-all-order-cold-growth.md) proves an Eulerian amplitude criterion and invertible flow before shell crossing in the reduced closure. The planar third harmonic refutes a blanket second-order error allowance. Conditional proved-math supporting corollary.
