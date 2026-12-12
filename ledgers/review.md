@@ -1086,3 +1086,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **512–513, GPT-6.3 Astra high.** [Physical-scale and finite-mode review](../reviews/2026-12-11-transfer/physical-ruler-growth.md) confirmed the normalization, pressure obstruction and uniform remainder on the prepared branch. Retain the total dust response for any potential comparison.
 
 **514, GPT-6.3 Astra high.** [Independent Newtonian-gauge evolution](../reviews/2026-12-11-transfer/total-weyl-copy.md) confirms the sign and all launch decisions. The forced coefficient is not a universal prediction.
+
+**515–516, GPT-6.3 Astra high.** [Curvature formulation](../reviews/2026-12-11-transfer/curvature-frame.md) cross-checked with wider bootstrap margins. The speed range already follows from 234. [Shell estimates](../reviews/2026-12-11-transfer/compact-vlasov.md) confirmed, with particle number distinguished from energy and no control of a moving massive cusp assumed.
