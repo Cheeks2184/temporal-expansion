@@ -1176,3 +1176,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **576–578, GPT-6.3 Astra high.** [Local model](../reviews/2026-12-12-transfer/clock-local-tracker.md), [basin](../reviews/2026-12-12-transfer/clock-local-global.md) and [rank](../reviews/2026-12-12-transfer/clock-local-asymptotic-data.md) reviews accepted the separate results. Clarified origin shifts and the cost of fixing the matter constants. Classical asymptotes carry no EFT guarantee.
 
 **579–580, GPT-6.3 Astra high.** [Singular origin](../reviews/2026-12-12-transfer/clock-local-origin.md) and [finite launch](../reviews/2026-12-12-transfer/clock-local-basin.md) passed. Preserve the enlarged field range for the supplied spectator law. A slope bound only on the observation interval is insufficient.
+
+**581–582, GPT-6.3 Astra high.** [Quasar transfer](../reviews/2026-12-12-transfer/eboss-qso-transfer.md) and [alternative radius](../reviews/2026-12-12-transfer/eboss-qso-radius.md) checks passed. Recorded prior covariance-aware finding, training-transfer differences and single-coordinate alternatives.
