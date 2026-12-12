@@ -1,0 +1,3 @@
+# LV3/O1 · Nonnegative potential and the minimum gap
+
+For the exact L²=m*/m rescaling in 510 add V≥0, a smooth potential, positive kinetic energy and the local launch of 508. Use 0<b≤0.295 and the same rounded points. Find the smallest gap infimum allowing a radial and transverse copy from b out to 2.33, using the distance integral as well as the endpoint density condition. Compare to the first effective DESI DR2 redshift 0.295. Test a hypothetical b=0.01 as a low-redshift sensitivity control, not a data product. Require agreement to 1e−7 in b between adaptive quadrature and piecewise Gauss rules at orders 32 and 64. A value inside the gap admits a mathematical transition only. No observed values or physical window transfer enter.
