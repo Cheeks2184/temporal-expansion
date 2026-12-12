@@ -853,3 +853,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 and P2 · Exact rolling graph.** [720](../research/720-clock-quartet-finite-roll.md) The exact finite-speed material stays regular in prescribed radiation on the stated ensemble. Conditional proved-math supporting corollary.
 
 **LV2/P1 and P2 · Tilted compensation.** [721](../research/721-clock-quartet-geometry.md) The exact dark charges and Einstein constraints admit the specified tilted preparation. Conditional proved-math supporting corollary.
+
+**LV2/P1 and P2 · Coupled slab.** [722](../research/722-clock-quartet-coupled.md) The compensated analytic growth shell evolves through s=10000 with exact charges and ideal radiation. Independent curvature remains open. Conditional proved-math supporting corollary.
