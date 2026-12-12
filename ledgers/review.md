@@ -1236,3 +1236,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **638, GPT-6.3 Astra high.** [Quantum resolution review](../reviews/2026-12-12-transfer/clock-resolution.md) confirmed commutation, normalization, both probability ceilings and state-dependent location of a failing point. The proposed narrow-band witness remains a separate calculation.
 
 **639–640, GPT-6.3 Astra high.** [Distribution-free audit](../reviews/2026-12-12-transfer/clock-resolution-global.md) confirmed the displaced ensemble and projection argument, including the need for a fixed mean and distinct measurement settings. The test applies existing concentration results.
+
+**641–642, GPT-6.3 Astra high.** [Finite-start review](../reviews/2026-12-12-transfer/clock-resolution-repair.md) confirmed both tests and the preparation objection. The windows filter instantaneous derivatives. They do not differentiate a time-dependent smoothing kernel.
