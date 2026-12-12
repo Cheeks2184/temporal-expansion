@@ -1,0 +1,3 @@
+# LV2/P3 · Energy cost of the monotone excitation
+
+For equimeasurable massive distributions on the same flat torus and a homogeneous radially decreasing seed, fix equal total energy and equal integrated spatial stress trace. Bound the absolute difference in the integrated fourth-weight moment by a universal multiple of their shared total energy excess over the seed. Seek the least constant, including its dependence on a common maximal speed where possible. Test sharpness against the more restrictive local current and stress matching and Hamiltonian rearrangements of 645. Distinguish finite costs, asymptotic sharpness, the global versus local constraints and a measured energy allowance. No survey data or numerical parameter selection.
