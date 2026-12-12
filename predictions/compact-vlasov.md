@@ -1,0 +1,3 @@
+# LV2/P2 · Smooth kinetic species on winding slices
+
+Use the already established 234 BSSN system. Test common smooth existence for positive radiation plus finitely many massive and massless collisionless species with noncompact momentum support, compact sound margins and fixed charge and winding per box. Seek explicit dyadic decay sufficient for the stress map and order-lowered contraction. Test the low-momentum behavior of relativistic relic spectra and the necessity of the ultraviolet weight for this norm. Failure to include an exact spectrum limits the theorem. Do not infer failure of physical evolution. No cosmological lifetime or data selection.
