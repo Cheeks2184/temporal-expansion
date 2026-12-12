@@ -1278,3 +1278,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **669, GPT-6.3 Astra high.** [Projection audit](../reviews/2026-12-12-transfer/growth-correlation-transfer.md) reproduced all thresholds and supplied a positive definite example with positive raw growth correlation. Corrected the DESI VI citation.
 
 **670–671, GPT-6.3 Astra high.** [Receiver covariance audit](../reviews/2026-12-12-transfer/clock-receiver-covariance.md) checked canonical density factors, support and the Gaussian limit. The extra sample-count estimate does not supply a physical bandwidth.
+
+**672, GPT-6.3 Astra high.** [Rod review](../reviews/2026-12-12-transfer/clock-rod-resolution.md) verified the units and all four decisions. Included the identical-weight limitation.

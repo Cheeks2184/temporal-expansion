@@ -769,3 +769,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · residual covariance.** [669](../research/669-growth-correlation-transfer.md) shows a .01 bound on all raw intersurvey correlation entries would force the ELG contrast across the retrospective threshold, while .05 would leave it unresolved. Conditional computed supporting corollary. Neither bound is observed.
 
 **LV2/P4 · material-coordinate noise.** [670](../research/670-clock-receiver-covariance.md) gives a covariance response and [671](../research/671-clock-receiver-short-distance.md) separates Gaussian laws with unlimited material resolution. Conditional proved-math supporting corollaries. Fixed proper resolution cancels the leading scale signal. This is not a detector model with physical bandwidth.
+
+**LV2/P4 · rod resolution.** [672](../research/672-clock-rod-resolution.md) restricts the cell count and excludes .99 reliability for the specified covariance-only tests. Conditional proved-math supporting corollary. The tilted reference weighting and one number per cell matter.
