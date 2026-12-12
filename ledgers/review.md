@@ -1410,3 +1410,7 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **746, GPT-6.3 Astra high.** [growth-primary-refinement](../reviews/2026-12-12-transfer/growth-primary-refinement.md) All 420 probabilities reproduced. Static CLASS audit only. HMcode transfer remains conditional.
 
 **748, GPT-6.3 Astra high.** [growth-paired-loss](../reviews/2026-12-12-transfer/growth-paired-loss.md) Verified the polygon construction and all decisions. Clarified the strict cap endpoint. No joint survey covariance inferred.
+
+**749, GPT-6.3 Astra high.** [clock-pair-restart](../reviews/2026-12-12-transfer/clock-pair-restart.md) Both decisions verified. The limiting exponents already occur in 443.
+
+**750, GPT-6.3 Astra high.** [clock-pair-surface](../reviews/2026-12-12-transfer/clock-pair-surface.md) Gauge signs and constrained compensation verified. Distinct preparations do not imply a dynamical switch.

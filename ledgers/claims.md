@@ -899,3 +899,7 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · Refined primary weights.** [746](../research/746-growth-primary-refinement.md) Both DR16 misses persist across the finer PR3 calibrations. All twelve refinement checks pass. Conditional computed supporting corollary.
 
 **LV3/O2 · Paired growth loss.** [748](../research/748-growth-paired-loss.md) Neither seven-block comparison certifies the half-nat margin even at independence. Conditional computed supporting corollary.
+
+**LV2/P1 · Finite restart.** [749](../research/749-clock-pair-restart.md) At 10⁻⁸ the compensated box passes. At 10⁻⁷ a slow dark mode fails while metric errors stay small. Conditional proved-math supporting corollary.
+
+**LV2/P1 · Thermal alignment.** [750](../research/750-clock-pair-surface.md) Uniform density and normal flow on the photon slice meet the five-reading budget for the stated incident reset. Conditional proved-math supporting corollary.
