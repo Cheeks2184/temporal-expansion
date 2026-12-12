@@ -1120,3 +1120,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **537, GPT-6.3 Astra high.** [Independent interval enclosure](../reviews/2026-12-11-transfer/acoustic-retimed-phase.md) verified endpoint matrices and the bound by a second partition. Retain the original conservative numbers.
 
 **538–539, GPT-6.3 Astra high.** [Velocity template](../reviews/2026-12-12-transfer/wigglez-velocity-template.md) verified all 32 decisions. [Coupled equations](../reviews/2026-12-12-transfer/acoustic-dust-feedback.md) caught a sign in the intermediate cancellation. Changed the logarithmic derivative identity to subtract 9ℋx. The displayed evolution equations and numerical bounds were already using that sign.
+
+**540, GPT-6.3 Astra high.** [Independent interval and dynamical check](../reviews/2026-12-12-transfer/acoustic-dust-growth.md) verified both inequalities and identified the same intermediate sign already corrected in 539. Fixed initial data and a prescribed linear closure remain essential.

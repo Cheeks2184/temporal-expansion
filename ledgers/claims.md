@@ -605,3 +605,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · velocity template.** [538](../research/538-wigglez-velocity-template.md) retains both WiggleZ screens at all 32 discrete vertices. Conditional computed supporting corollary. Positive diagonal weights and fixed geometry only.
 
 **LV2/P2 · gravitating phase.** [539](../research/539-acoustic-dust-feedback.md) bounds the linear phase-pair transfer difference below 0.000937 including induced dust from zero dust data. Conditional proved-math supporting corollary with interval arithmetic. No matter-driven result follows.
+
+**LV2/P2 · dust-driven transport.** [540](../research/540-acoustic-dust-growth.md) bounds absolute normalized dust and velocity errors below 0.0000624 through the stated band with zero dark launch. Conditional proved-math and computed supporting corollary. Early preparation remains open.

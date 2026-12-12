@@ -606,3 +606,5 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 **533–534, LV2/P4.** [A common phase window](research/534-acoustic-phase-band.md) is conditional on matching. Check whether any harmonic survives the larger signed budget before treating the single-mode failure as general.
 
 **535–536.** The [joint geometry and growth check](research/535-wigglez-growth-geometry.md) needs survey calibration before promotion. The [wide coefficient budget](research/536-acoustic-uniform-objection.md) defeats a common rotation. Test a coefficient-dependent one.
+
+**537–540.** [Calibrated phase](research/537-acoustic-retimed-phase.md), [velocity sensitivity](research/538-wigglez-velocity-template.md) and the [dust-driven bound](research/540-acoustic-dust-growth.md) narrow the linear approximation questions. Replace the imposed zero launch by a regular boundary and then test multi-species transfer on both primary fits.
