@@ -1214,3 +1214,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **622–623, GPT-6.3 Astra high.** [Independent entropy and onset review](../reviews/2026-12-12-transfer/clock-thermal-onset.md) accepted both bounds. Incorporated the incompatible early extrapolation explicitly. No inferred prior on physical initial data.
 
 **624, GPT-6.3 Astra high.** The [independent forced evolution review](../reviews/2026-12-12-transfer/clock-thermal-recovery.md) rejected the use of a small-box density bound at larger offsets. Adopted the direct potential floor and conservation from rest, which hold on the full early interval. The .001 decision survives.
+
+**625–626, GPT-6.3 Astra high.** Accepted the [pressure and evolution audit](../reviews/2026-12-12-transfer/clock-thermal-development.md). Limited the dynamical claim to temperatures above the electron mass. Analytic pressure inversion alone does not propagate the coupled system through annihilation.

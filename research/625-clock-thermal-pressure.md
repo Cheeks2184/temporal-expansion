@@ -21,4 +21,4 @@ Set J(u)=j(θ(u)) and c²=J′(0). Cauchy now bounds each coefficient of degree 
 
 Indeed sum the geometric tail and its derivative at ratio .000011/.008. The same product rule works for the weighted first frequency moment. Hence the full pressure derivative costs less than .35. This bound is for rest energy, not normal energy in a moving fluid. The conversion has to be made before using the pressure in Einstein evolution.
 
-**Judgments.** Conditional draft pending review. The analytic constants allow a test of the massive plasma approximation in either cosmology. They establish no collisional accuracy, neutrino closure, empirical preference or reduction of initial inputs.
+**Judgments.** Conditional proved-math supporting corollary. The analytic constants allow a test of the massive plasma approximation in either cosmology. They establish no collisional accuracy, neutrino closure, empirical preference or reduction of initial inputs.
