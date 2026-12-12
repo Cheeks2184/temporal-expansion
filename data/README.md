@@ -348,3 +348,5 @@ For note 467 run `python -m experiments.unwise_joint_source_allowance NOTE453_AU
 **Local Ricci comparison, note 501.** Run `python3 -B -m experiments.annular_ricci` for four synthetic dimensionless predictions. Uses the rounded shared and split fit points of 132 from 402, without treating them as new measurements. The printed columns after the model are density and pressure coefficients in units of critical density and their ratio. No likelihood.
 
 **PR4 common calibration response, 723–724.** Run `python -m experiments.clock_planck_invariant` and `python -m experiments.clock_planck_information` with NumPy and SciPy on [719’s nine whitened residuals](clock-planck-calibration.csv), SHA-256 729897ae3c0006b531176847d1b1181899d486e408a88dd2fb81ce7a36d0f243. Uses both solver grids, three optical depths and two histories. No new observations.
+
+**Offset channel, 727.** Run `python -m experiments.clock_planck_external` with NumPy and SciPy using the same 719 archive as 724. The independent channel is synthetic. No additional survey likelihood enters.
