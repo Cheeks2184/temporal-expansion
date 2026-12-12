@@ -1,6 +1,6 @@
 # 599 · A late ten-percent force cannot give a ten-percent velocity change
 
-**LV2/P2 and LV3/O1.** [Registration 5a13512](../predictions/late-force-memory.md). Interpret the [late Weyl experiment](../predictions/act-late-weyl.md) as an actual potential change only for this consistency check. Use flat GR backgrounds with pressureless matter and a smooth dark component as specified, and assume no slip, geodesic matter and unchanged H. Compare velocity at z=1.48 with the lowest fractional boost .07904 in the [quasar and WiggleZ diagnostic](584-eboss-wigglez-amplitude.md). That diagnostic uses compressed growth proxies. It supplies a target, not a direct measurement of peculiar velocity.
+**LV2/P2 and LV3/O1.** [Registration 5a13512](../predictions/late-force-memory.md). Interpret the ten-percent source amplitude change in the [late Weyl experiment](../predictions/act-late-weyl.md) as an actual potential change only for this consistency check. Use flat GR backgrounds with pressureless matter and a smooth dark component as specified, and assume no slip, geodesic matter and unchanged H. Compare velocity at z=1.48 with the lowest fractional boost .07904 in the [quasar and WiggleZ diagnostic](584-eboss-wigglez-amplitude.md). That diagnostic uses compressed growth proxies. It supplies a target, not a direct measurement of peculiar velocity.
 
 ## Memory in the force integral
 
@@ -26,4 +26,4 @@ for p>0. This bound uses the total potential, including any response of matter. 
 
 A ten-percent force envelope therefore permits at most 4.036% velocity increase. Reaching .07904 needs p≥.19586, and reaching .10 needs p≥.24780. Alternatively keeping p=.10 requires onset redshift at least 6.028 for the smaller target under this same proxy. Smooth turn-on cannot evade the envelope. Slip, changed H, incoming velocities, additional matter forces or scale dependence outside the tested support would change the question.
 
-**Judgments.** Conditional mathematical draft pending review. The projected ten-percent lensing change does not implement the growth rescaling in the indicated common-force interpretation. No measured survey vector has been refit, and the smooth approximation does not include neutrino shear or tracer response. Both backgrounds inherit the same limitation. No predictive or explanatory advantage follows.
+**Judgments.** Conditional proved-math supporting corollary. The projected ten-percent lensing change does not implement the growth rescaling in the indicated common-force interpretation. No measured survey vector has been refit, and the smooth approximation does not include neutrino shear or tracer response. Both backgrounds inherit the same limitation. No predictive or explanatory advantage follows.
