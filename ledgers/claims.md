@@ -843,3 +843,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Fractional force.** [715](../research/715-clock-quartet-nonlinear.md) At the later launch the nonlinear local classical displacement differs from linear by at most .000078125 of D with probability above .999996. Conditional proved-math supporting corollary.
 
 **LV2/P1 and P2 · tilted winding.** [716](../research/716-clock-quartet-winding.md) determines the homogeneous second-order response from the clock graph. The growth-shell coefficient passes .001. Conditional proved-math supporting corollary. Higher-order feedback is open.
+
+**LV2/P1 and P2 · inverse graph.** [717](../research/717-clock-quartet-graph.md) controls nonlinear compact feedback on the specified analytic classical ensemble in the ideal radiation limit. Conditional proved-math supporting corollary. Constant-time coverage is interior only.
