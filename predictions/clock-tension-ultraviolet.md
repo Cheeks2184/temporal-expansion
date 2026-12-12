@@ -1,0 +1,3 @@
+# LV2/P4 · Does equal sound speed prevent particle production at release?
+
+In 761's FLRW history test the scalar linear nonzero modes on a prescribed geometry, with incoming and outgoing coefficients smooth separately, and actual matching on the displaced constant-clock surface. Use the kinetic variable ψ=√A φ. Check the leading high-k Bogoliubov coefficient in acoustic conformal time by density continuity and by the reconstructed scalar equation. Test whether the off-diagonal part is square summable in three dimensions and whether the positive particle energy converges. Distinguish a formal infinite-frequency obstruction from finite-cutoff physics and the fully constrained metric calculation. No data or measured exclusion.
