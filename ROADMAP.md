@@ -602,3 +602,5 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 **526–528, LV2/P4.** [Tensor absorption](research/528-clock-tensor-cut.md) fixes a logarithmic coefficient. Derive the FLRW bulk term and vary it at fixed charge before estimating its contribution to the gravitational equation.
 
 **529–532, LV2/P4.** The [fixed-sector variation](research/531-acoustic-lapse-variation.md) and [uniform bound](research/532-acoustic-running-window.md) pass. Establish a simultaneous momentum, adiabatic and interaction window. Independent finite coefficients still require matching.
+
+**533–534, LV2/P4.** [A common phase window](research/534-acoustic-phase-band.md) is conditional on matching. Check whether any harmonic survives the larger signed budget before treating the single-mode failure as general.
