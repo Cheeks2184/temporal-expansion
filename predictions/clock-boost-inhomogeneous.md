@@ -1,0 +1,3 @@
+# LV2/P1–P3 · Can spatial structure supply an increasing clock from inside the horizon?
+
+Extend 614 to the 6 MeV field at b with unrestricted final velocity. Require a smooth increasing timelike field throughout. On the early segment to A=.3b use zero shift, lapse 1/(aH) with .99Hᵣ/A²≤H≤2H_I, .9≤j≤1.1, and initial a₀≤k A²/(.99Hᵣ) with k=2π×8/L. Allow arbitrary incoming momentum. Test first with physical gradient ≤.9v throughout this early segment. On [A,b] keep 603 geometry with no tilt cap. Ask whether the chance of a successful history is below .01 by the finite spatial increment method. State explicitly the consequence of lifting the tilt cap. No untested identification with the decaying reheating solution.
