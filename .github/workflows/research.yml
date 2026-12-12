@@ -82,3 +82,5 @@ jobs:
         working-directory: formalization
       - run: lake env leanchecker Excitation
         working-directory: formalization
+      - run: lake env leanchecker Pressure
+        working-directory: formalization
