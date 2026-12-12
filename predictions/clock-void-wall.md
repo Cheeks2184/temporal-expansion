@@ -1,0 +1,3 @@
+# LV2/P2 · Does a regular spherical flow guarantee an invertible observed map?
+
+Use 693's smooth growing approximation and u≤.8 through a chosen z≥.54. Take a fixed distant line of sight, a center at rest, no velocity dispersion, evolution across the object or selection. Seek a smooth compensated overdense wall around an underdensity with real radial logarithmic slope d ln r/d ln q ≥.09 throughout its past and at evaluation but a strictly negative observed Jacobian on an open set. Require a nonzero angular range for both cosmologies. A sign change demonstrates the need for multiple branches or finite dispersion and does not establish prevalence. Compare against the exact velocity law rather than inferring invertibility from its pointwise transfer error.
