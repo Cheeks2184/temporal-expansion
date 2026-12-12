@@ -14,7 +14,7 @@ Z = np.array([1., .73, .60, .44, 0.])
 K = np.geomspace(150, 600, 9)
 
 
-def compare(binary, model, fine):
+def linear_inputs(binary, model, fine, sample_k):
     pars = inputs(model)
     with TemporaryDirectory() as tmp:
         pars.update({"gauge":"newtonian", "output":"mPk,dTk,vTk", "root":Path(tmp)/"full_",
@@ -43,13 +43,20 @@ def compare(binary, model, fine):
             density = (ob*db+oc*dc)/(ob+oc)+3*hconf*theta/(kh*pars["H0"]/100)**2
             values = np.array([density, -theta/hconf, (phi+psi)/2])
             full.append(CubicSpline(np.log(kh), values, axis=1, extrapolate=False)(
-                np.log(K*100/299792.458)))
+                np.log(sample_k)))
     full = np.array(full)
     assert np.isfinite(full).all() and (full != 0).all()
 
+    return full, logh, ob+oc, pars
+
+
+def compare(binary, model, fine):
+    full, logh, matter, _ = linear_inputs(binary, model, fine, K*100/299792.458)
+    a = 1/(1+Z)
+
     def rhs(n, state):
         density, rate = state.reshape(2, -1)
-        fraction = (ob+oc)*(100/299792.458)**2*np.exp(-3*n-2*logh(n))
+        fraction = matter*(100/299792.458)**2*np.exp(-3*n-2*logh(n))
         return np.r_[rate, 1.5*fraction*density-(2+logh(n, 1))*rate]
 
     sol = solve_ivp(rhs, (np.log(.5), 0), full[0,:2].flatten(), t_eval=np.log(a),
