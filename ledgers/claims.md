@@ -875,3 +875,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Momentum redistribution.** [733](../research/733-clock-kinetic-projection.md) The conserved projection keeps the same-law bound at fixed massless equilibrium. [734](../research/734-clock-kinetic-balance.md) Detailed balance gives examples with energy redistribution. Conditional proved-math supporting corollaries.
 
 **LV2/P1 and P2 · Nonlinear free streaming.** [735](../research/735-clock-curvature-brightness.md) and [736](../research/736-clock-curvature-angular.md) give a coupled finite development for an initially isotropic collisionless gas and compensated perfect radiation. Conditional proved-math supporting corollaries. Thermal preparation remains open.
+
+**LV3/O1 · Pooled growth.** [737](../research/737-growth-pooled-contrast.md) Unknown overlap permits a common normalization in all four pooled tests. Absolute DR16 failures remain. Conditional computed supporting corollary.

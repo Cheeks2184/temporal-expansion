@@ -16,7 +16,7 @@ As a sensitivity, minimize V alone. For e<1 strict convexity and stationarity gi
 
 ## Replay
 
-Run python -B -m experiments.growth_pooled_contrast /tmp/te-dr1-gal /tmp/te-dr1-qso.h5 /tmp/te-dr16q in 668's environment. The [driver](../experiments/growth_pooled_contrast.py) prints both grids' largest movement and the fine estimates. Entries below are minimum standardized gaps for unrestricted / zero overlap.
+Run python -B -m experiments.growth_pooled_contrast /tmp/te-dr1-gal /tmp/te-dr1-qso.h5 /tmp/te-dr16q in 668's environment. The [driver](../experiments/growth_pooled_contrast.py) prints the largest movement across three archived DR1 runs (coarse, fine, doubled fine filter) at fixed DR16 and the fine estimates. Entries below are minimum standardized gaps for unrestricted / zero overlap.
 
 | History, slope | Pool vs external | e=0 | .10 | .25 | 1 |
 |---|---|---|---|---|---|
@@ -25,6 +25,6 @@ Run python -B -m experiments.growth_pooled_contrast /tmp/te-dr1-gal /tmp/te-dr1-
 | ΛCDM, included | 1.02578 vs 1.23699 | 1.802 / 2.385 | 1.691 / 2.296 | 1.571 / 2.179 | 1.261 / 1.782 |
 | ΛCDM, omitted | 1.02018 vs 1.23699 | 1.834 / 2.437 | 1.720 / 2.343 | 1.598 / 2.220 | 1.279 / 1.807 |
 
-Only rolling without slope and zero overlap rejects, requiring e below .031681 on the fine grid. Arithmetic equal weights never reject. The minimum-variance designs use 6,6,5,1 bins respectively. Compared to inverse variance the largest increases in standardized gap across rows and overlap assumptions are 0, .031, .158 and 1.458 (rounded upward). At e=1 these designs recover the single ELG comparison, crossing in all four zero-overlap cases and none under unrestricted overlap. The maximum grid movement across all designs is below .000193. The original 668 output reproduces unchanged.
+Only rolling without slope and zero overlap rejects, requiring e below .031681 on the fine grid. Arithmetic equal weights never reject. The minimum-variance designs use 6,6,5,1 bins respectively. Compared to inverse variance the largest increases in standardized gap across rows and overlap assumptions are 0, .031, .158 and 1.458 (rounded upward). Relative to arithmetic weights the corresponding increases are .115, .140, .289 and 1.628. At e=1 these designs recover the single ELG comparison, crossing in all four zero-overlap cases and none under unrestricted overlap. The maximum grid movement across all designs is below .000193. The original 668 output reproduces unchanged.
 
-**Judgments.** Conditional draft pending review. Neither history requires separate normalizations on this robust pooled diagnostic. Absolute DR16 failures remain, and actual overlap, growth calibration and nonlinear template response remain unresolved. The same Gaussian noise assumptions and estimator construction apply to both histories. No predictive gain or explanatory saving follows.
+**Judgments.** Conditional computed supporting corollary with [independent review](../reviews/2026-12-12-transfer/growth-pooled-contrast.md). Neither history requires separate normalizations on this robust pooled diagnostic. Absolute DR16 failures remain, and actual overlap, growth calibration and nonlinear template response remain unresolved. The same Gaussian noise assumptions and estimator construction apply to both histories. No predictive gain or explanatory saving follows.

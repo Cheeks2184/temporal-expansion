@@ -1386,3 +1386,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **733–734, GPT-6.3 Astra high.** [Entropy projection](../reviews/2026-12-12-transfer/clock-kinetic-projection.md) Projection, continuation and scattering forms pass. Clarified the thermal component of the conserved number invariant.
 
 **735–736, GPT-6.3 Astra high.** [Angular hierarchy](../reviews/2026-12-12-transfer/clock-curvature-angular.md) The extra angular derivative, both analytic radii and continuation pass. Keep the specified isotropic initial distribution.
+
+**737, GPT-6.3 Astra high.** [Pooled contrast](../reviews/2026-12-12-transfer/growth-pooled-contrast.md) Direct covariance completion and minimum-variance weights verified. Added arithmetic costs and corrected the grid count.
