@@ -1240,3 +1240,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **641–642, GPT-6.3 Astra high.** [Finite-start review](../reviews/2026-12-12-transfer/clock-resolution-repair.md) confirmed both tests and the preparation objection. The windows filter instantaneous derivatives. They do not differentiate a time-dependent smoothing kernel.
 
 **643–644, separate GPT-6.3 Astra high reviews.** [DR1](../reviews/2026-12-12-transfer/desi-dr1-amplitude.md) confirmed the borderline 1.10 pass and failed stress. [ACT](../reviews/2026-12-12-transfer/act-late-calibration.md) verified the brackets independently and the limitation of the quoted extra error margins to the fine grid.
+
+**645–646, separate GPT-6.3 Astra high reviews.** [Monotone gas](../reviews/2026-12-12-transfer/clock-relic-monotone.md) confirmed the moving-level transport and moment rank. [Single species](../reviews/2026-12-12-transfer/clock-relic-one-species.md) confirmed the constraint path and exterior jets despite spatially varying common stress. Physical preparation remains open.
