@@ -12,23 +12,31 @@ from experiments.class_columns import class_columns
 from experiments.cold_crossing_risk import L, lattice
 
 
-def evaluate(binary, gauge, fine):
+def transfers(binary, gauge, fine, x, sampling=None):
     kh, count = lattice()
     pars = inputs('induced')
     k = kh * pars['H0']/100
     weights = count*2*np.pi**2/(L*kh)**3 * pars['A_s']*(k/.05)**(pars['n_s']-1)
-    x = np.linspace(-np.log(2), 0, 65)
     redshifts = np.expm1(-x)
     y = pars['lapse_y0']
     g = y/(y+(1-y)*np.exp(6*x[:,None]))
+    # CLASS FileArg has 1024 bytes including its terminator. Keep the
+    # original 65-point inputs byte-identical, compact the 81-point window.
+    zs = ','.join(f'{z:.12f}' for z in redshifts)
+    if len(zs) >= 1024:
+        zs = ','.join(f'{z:.10f}'.removeprefix('0') for z in redshifts)
+    if len(zs) >= 1024:
+        raise ValueError('CLASS redshift list exceeds FileArg capacity')
     with TemporaryDirectory() as tmp:
         pars.update({'gauge':gauge, 'output':'mPk,dTk,vTk', 'root':Path(tmp)/'work_',
-                     'z_pk':','.join(f'{z:.12f}' for z in redshifts),
+                     'z_pk':zs,
                      'P_k_max_h/Mpc':10 if fine else 5,
                      'k_per_decade_for_pk':90 if fine else 45,
                      'k_per_decade_for_bao':120 if fine else 90,
                      'background_Nloga':80000 if fine else 40000,
                      'tol_perturbations_integration':1e-6, 'write background':'yes'})
+        if sampling is not None:
+            pars.update(z_max_pk=1, perturbations_sampling_stepsize=sampling)
         run_class(binary,tmp,pars)
         bg, = Path(tmp).glob('*background.dat')
         red, hubble = class_columns(bg, ('z','H [1/Mpc]'))
@@ -47,6 +55,13 @@ def evaluate(binary, gauge, fine):
             rows.append(CubicSpline(np.log(grid),np.stack([u,phi,geom]),axis=1,
                                     extrapolate=False)(np.log(kh)))
     u,phi,geom = np.stack(rows,axis=1)
+
+    return weights, g, u, phi, geom, hc, k
+
+
+def evaluate(binary, gauge, fine):
+    x = np.linspace(-np.log(2), 0, 65)
+    weights, g, u, phi, geom, _, _ = transfers(binary, gauge, fine, x)
 
     def rms(v):
         return np.sqrt((v*v)@weights)
