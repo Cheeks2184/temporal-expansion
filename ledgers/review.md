@@ -1140,3 +1140,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **553, GPT-6.3 Astra high.** [Three-dimensional review](../reviews/2026-12-12-transfer/cold-volume-flow.md) accepted the complex norm, curl compatibility and all four checks. Distinguished the tail slack from the gradient margin.
 
 **554–555, GPT-6.3 Astra high.** [Focusing and peak review](../reviews/2026-12-12-transfer/cold-crossing-risk.md) accepted the differential comparison and all decisions. Half-lattice and native power checks agree. Retain the larger gauge sensitivity pending solver diagnosis.
+
+**556, GPT-6.3 Astra high.** [Independent Hermite and alias review](../reviews/2026-12-12-transfer/cold-peak-correlation.md) reproduced all 32 results. Clarified upward rounding of the original failed stability measures. Keep the refinement retrospective.
