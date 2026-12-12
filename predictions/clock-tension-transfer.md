@@ -1,0 +1,3 @@
+# LV2/P1 and LV3/O1 · Does constant tension preserve the linear growth seed?
+
+Use 745's reset at a=10⁻¹⁰ in both histories, including the free phase's own scalar with v_d=I=0. Keep the same ordinary species, geometry seed and comoving k. Evolve the free constant-tension barotrope with gravity through its first B=W clock leaf at background a=10⁻⁸ and the original compact phase thereafter. On 0<x_final≤.07 require both constraints and continuous stress without an ordinary impulse, and all five linear differences from 745 below 10⁻⁸ at a=10⁻⁶. Keep the infinite hierarchy. Check if a homogeneous contribution to shift of the switch enters at linear order. This is a transfer check on the modes used to seed growth, without fitting or inferring a late survey observable.
