@@ -17,10 +17,19 @@ def replay():
             # Independent linear responses add in quadrature in each variance.
             s = hypot(.001992, 3.6*noise)
             derivative = hypot(.01557, 28*noise)
-            initial = erfc(.04/(sqrt(2)*noise))
+            initial = erfc(.04/(sqrt(2)*1.00001*noise))
             motion = log(1e4)*derivative*sqrt(2)*exp(-.25*(.04/s)**2)/.005
             failure = min(1., 1e27*(initial+motion))
-            print(d, scale, noise, s, failure, upper)
+            # Conditional Gaussian regression avoids the square root of a tail.
+            sharp = log(1e4)*derivative*2*exp(-.5*(.04/s)**2)/.005
+            refined = min(1., 1e27*(initial+sharp))
+            # A zero of the continuous zero-mean spatial covariance exists.
+            pair = upper**2
+            print(d, scale, noise, s, failure, upper, refined, pair)
+            if scale == 1e-14:
+                assert refined < .01
+            else:
+                assert pair < .99
 
 
 if __name__ == '__main__':
