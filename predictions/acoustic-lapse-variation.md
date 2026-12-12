@@ -1,0 +1,3 @@
+# LV2/P4 · Fixed-charge scale response
+
+Use the bulk coefficient of 530 as an action density, with positive unit coefficient by convention. Vary an arbitrary homogeneous lapse with compact support at fixed Q,W and a(t). Independently compare pressure variation to the continuity equation. Test whether constant shifts in Einstein, vacuum and the two rolling density inputs suffice for arbitrary expansion histories. Evaluate radiation (Ḣ/H²=−2, x→1) and asymptotically dust (−3/2, x→0) limits in units H⁴/c³, including the derivative of c. A nonzero late growing term calls for a comparison with the cutoff before any physical extrapolation. Do not fit a finite coefficient or extrapolate the loop beyond control.
