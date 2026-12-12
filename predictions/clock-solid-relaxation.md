@@ -1,0 +1,3 @@
+# LV2/P2 · Finite-wavelength challenge to 656
+
+On an expanding prescribed rolling history away from g=4/9, take the sharp family of 656 with v/√W approaching zero. Retain the full time dependence in the linear matter equations. Test for an arbitrarily large amplification of a longitudinal perturbation on a vanishing fraction of a Hubble time at wavelength short relative to H⁻¹ but comparable with or longer than the scalar Compton length. Control initial normalization, torus modes and the role of the cutoff. Seek an extension to more than one canonical scalar with bounded turning. Compare with the stable principal test and keep any failure specific to its hypotheses.
