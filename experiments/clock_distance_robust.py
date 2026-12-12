@@ -8,15 +8,20 @@ from scipy.optimize import brentq
 from experiments.clock_distance_window import design, transfers, contrast, covariance
 
 
-def minimax(d,templates,cov,matrices):
+def minimax(d,templates,cov,matrices,target=None):
     w, signal = contrast(d,templates,cov)
     chol = np.linalg.cholesky(cov)
+    # Rescale the matched solution when extra nulls consume information.
+    if target is not None:
+        w *= target/signal
+        signal = target
     base = chol.T@w
-    # Preserve the four template nulls and the response itself.
+    # Preserve the template nulls and the response itself.
     basis = np.column_stack([templates,d])
     q = np.linalg.qr(np.linalg.solve(chol,basis),mode='complete')[0]
-    null = np.linalg.solve(chol.T,q[:,5:])
-    radius2 = 1/.9**2-1
+    null = np.linalg.solve(chol.T,q[:,basis.shape[1]:])
+    radius2 = 1/.9**2-base@base
+    assert radius2 > 0
 
     def fixed(mix):
         a = mix*matrices[0]+(1-mix)*matrices[1]
@@ -46,9 +51,9 @@ def minimax(d,templates,cov,matrices):
     else:
         mix = brentq(lambda m:fixed(m)[0],0,1)
     _,u,vals,lower,lam = fixed(mix)
-    np.testing.assert_allclose(u@basis,[0,0,0,0,signal],atol=1e-9,rtol=0)
+    np.testing.assert_allclose(u@basis,np.r_[np.zeros(templates.shape[1]),signal],atol=1e-9,rtol=0)
     cost = u@cov@u
-    assert cost<=1/.9**2 and abs(base@base-1)<1e-10
+    assert cost<=1/.9**2 and base@base>=1-1e-10
     upper = np.sqrt(max(vals))
     assert 0 <= lower and -1e-10 <= upper-np.sqrt(lower) < .0001
     print('signal, variance, mix, multiplier, rms, lower',signal,cost,mix,lam,
