@@ -1,0 +1,3 @@
+# LV2/P1 · Does the vacuum corner preserve the thermal transfer?
+
+Compare 751 with 745 at the same comoving k for all 0<x_final≤.07 per unit seed. Start the ordinary constrained reset at a=10⁻¹⁰ in both, with no early rolling mode in the vacuum branch. Prescribe a uniform photon temperature switch at a_m=10⁻⁸ in the background, calibrated by 751. No ordinary impulse or angular reset at conversion. Require both fundamental forms to match, all constraints to propagate, and differences below 10⁻⁸ in the five 745 readings at a=10⁻⁶. Check the effect of wrongly imposing continuous Newtonian potential derivative. Use the full ideal hierarchy, no data or nonlinear inference.
