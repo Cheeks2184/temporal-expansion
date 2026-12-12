@@ -640,3 +640,7 @@ The [kinetic result](research/629-clock-relic-support.md) strengthens P3's local
 ### LV2, LV3 after 644
 
 P3 should distinguish the energy minimum of a homogeneous monotone spectrum from two equal-energy perturbations above it. Test canonical accessibility of both states with identical constraints, without changing the matter action. For P1/P4 determine which physically prior phases can produce the mean and noise required by [642](research/642-clock-resolution-evolution.md), or drop the strong clock criterion if only a stress prediction is needed. For O1 check the sensitivity of the ELG upper edge and DR16 lower edge to growth-response assumptions. Use [644](research/644-act-late-calibration.md) as a design limit only. Keep the ACT sky blinded pending physical transfer control.
+
+### LV2, LV3 after 652
+
+For P3 separate exact retention of the compact zero-mode response to matter forcing from background and growing-mode matching. Test healthy local scalars with the same homogeneous stress and arbitrary couplings among dark fields. For O1 spend extra effort on an independently motivated survey-calibration variation. The [harmonized growth comparison](research/649-clock-growth-conventions.md) closes neither the physical template nor the joint covariance. Do not repeat that numerical edge test without new inputs.
