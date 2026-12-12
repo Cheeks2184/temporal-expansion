@@ -601,3 +601,7 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · joint WiggleZ screen.** [535](../research/535-wigglez-growth-geometry.md) passes full and conditional growth screens for both fixed primary fits. Full total-matter χ² values are 3.099 rolling and 2.709 ΛCDM. Conditional computed supporting corollary. Marginal growth reverses the descriptive ordering. No native survey calibration or independent preference.
 
 **LV2/P4 · phase repair.** [537](../research/537-acoustic-retimed-phase.md) controls the original-coordinate error below 0.00206 with supplied β over the positive budget and one k. Conditional proved-math and computed supporting corollary. No control of omitted operators.
+
+**LV3/O1 · velocity template.** [538](../research/538-wigglez-velocity-template.md) retains both WiggleZ screens at all 32 discrete vertices. Conditional computed supporting corollary. Positive diagonal weights and fixed geometry only.
+
+**LV2/P2 · gravitating phase.** [539](../research/539-acoustic-dust-feedback.md) bounds the linear phase-pair transfer difference below 0.000937 including induced dust from zero dust data. Conditional proved-math supporting corollary with interval arithmetic. No matter-driven result follows.

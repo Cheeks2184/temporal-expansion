@@ -1118,3 +1118,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **535, GPT-6.3 Astra high.** [Independent v2 extraction, CLASS replay and whitening](../reviews/2026-12-11-transfer/wigglez-growth-geometry.md) verified all entries and decisions. Clarified widths versus mock correlations. The published 1D checks do not guarantee joint Gaussian tails.
 
 **537, GPT-6.3 Astra high.** [Independent interval enclosure](../reviews/2026-12-11-transfer/acoustic-retimed-phase.md) verified endpoint matrices and the bound by a second partition. Retain the original conservative numbers.
+
+**538–539, GPT-6.3 Astra high.** [Velocity template](../reviews/2026-12-12-transfer/wigglez-velocity-template.md) verified all 32 decisions. [Coupled equations](../reviews/2026-12-12-transfer/acoustic-dust-feedback.md) caught a sign in the intermediate cancellation. Changed the logarithmic derivative identity to subtract 9ℋx. The displayed evolution equations and numerical bounds were already using that sign.

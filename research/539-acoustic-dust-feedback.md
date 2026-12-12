@@ -21,7 +21,7 @@ Let J and V be as in 537, dν=s dη, b=aJ, d=J′/(ksJ), y=−k b u and p=d y−
     D_m′=−(1+3A/k²)T−3A y/(k b),
     T′=−ℋT−A D−B D_m.
 
-In detail (ln(bs))′+9ℋx=−ksd, canceling the diagonal p term. Also d′+ksd²=s J_νν/(kJ). In the external metric without potential perturbations the relative term in D′ is instead −3(A+B)u from the background. It yields −3(A+B)s y/k and hence the mass contribution 3a²Ḣ s y/k to the external potential. Restoring the momentum constraint gives back +3A s y/k and the T term as displayed. With Φ absent and prescribed geometry, π=−au and p is y_ν/k. Thus the initial comparison uses exactly the external normalization, but in the coupled problem p contains the rest-density datum, not just a derivative of y.
+In detail (ln(bs))′−9ℋx=−ksd, canceling the diagonal p term. Also d′+ksd²=s J_νν/(kJ). In the external metric without potential perturbations the relative term in D′ is instead −3(A+B)u from the background. It yields −3(A+B)s y/k and hence the mass contribution 3a²Ḣ s y/k to the external potential. Restoring the momentum constraint gives back +3A s y/k and the T term as displayed. With Φ absent and prescribed geometry, π=−au and p is y_ν/k. Thus the initial comparison uses exactly the external normalization, but in the coupled problem p contains the rest-density datum, not just a derivative of y.
 
 ## Closing the feedback inequality
 
@@ -34,4 +34,4 @@ The first two bound the phase deviation from the free rotation by αX+b₁Y via 
 
 The [rational replay](../experiments/acoustic_dust_feedback.py) uses the interval operations of 537, with dη=da/(a²H) and β constant through each history. Run python -m experiments.acoustic_dust_feedback. The 16×4 and 32×8 enclosures are below 0.002017 and **0.000937** respectively. Both pass the registered 1% criterion with no phase adjustment from gravity.
 
-**Judgments.** Conditional mathematical and arithmetic check pending review. Dust was initially unperturbed in its comoving density and velocity. A cosmological growing mode has different data. No dust growth accuracy, nonlinear stability, early state or survey comparison follows. A scalar with the same stress law, initial state and metric has this transfer. ΛCDM lacks the dark launch. This supports the internal consistency of one propagation test, with no predictive or explanatory preference.
+**Judgments.** Conditional proved-math supporting corollary with a computed enclosure. Dust was initially unperturbed in its comoving density and velocity. A cosmological growing mode has different data. No dust growth accuracy, nonlinear stability, early state or survey comparison follows. A scalar with the same stress law, initial state and metric has this transfer. ΛCDM lacks the dark launch. This supports the internal consistency of one propagation test, with no predictive or explanatory preference.
