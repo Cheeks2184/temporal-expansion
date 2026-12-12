@@ -873,3 +873,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 and P2 · Radiation opacity.** [731](../research/731-clock-curvature-opacity.md) The same-law reset passes uniformly over the prescribed dissipation class. [732](../research/732-clock-curvature-substitution.md) Substitution of another history fails at the first endpoint throughout the shell. Conditional proved-math supporting corollaries.
 
 **LV2/P1 · Momentum redistribution.** [733](../research/733-clock-kinetic-projection.md) The conserved projection keeps the same-law bound at fixed massless equilibrium. [734](../research/734-clock-kinetic-balance.md) Detailed balance gives examples with energy redistribution. Conditional proved-math supporting corollaries.
+
+**LV2/P1 and P2 · Nonlinear free streaming.** [735](../research/735-clock-curvature-brightness.md) and [736](../research/736-clock-curvature-angular.md) give a coupled finite development for an initially isotropic collisionless gas and compensated perfect radiation. Conditional proved-math supporting corollaries. Thermal preparation remains open.
