@@ -1,0 +1,3 @@
+# LV2/P1 · Does a single variational inequality select the release?
+
+Keep 761's bulk density λ(Z−P) and restrict 0<λ≤λ₀. Require ordinary two-sided stationarity in all other fields and a one-sided maximum in λ. Test whether regular connected compact clock leaves with positive integrated expansion determine the switch by B=W, without an independently specified interface. Prove or disprove uniqueness in the continuous piecewise smooth class and check any delta sources, feasibility of spatial labels and the difference from substituting λ=λ₀−χ² and applying unconstrained stationarity. Count the one-sided rule and coefficient as new inputs. No empirical test.
