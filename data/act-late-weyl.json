@@ -1,0 +1,8 @@
+{
+  "registration": "predictions/act-late-weyl.md at 6e419c6",
+  "baseline": "data/act-restricted-resolution.csv from 43aa63c, predictions only",
+  "source": "Apply data/class-growth.json's verified CLASS v3.3.4 lapse patch to the pinned archive, then patch -p1 < /absolute/path/to/experiments/class-v3.3.4-late-weyl.patch and make -j1 class in a separate source directory",
+  "second_patch_sha256": "6bc5caf178770ebc1890c7011c3ddedfaf969a47ef772bdad2eb14db41e4aeb2",
+  "warning": "Diagnostic binary only. lcmb_rescale and therefore A_L now act through a redshift window on the CMB lensing source. Do not substitute this build in a likelihood.",
+  "release": "ACT DR6 v1.2, geometry members and terms in data/act-lensing-resolution.json. Training parameters in data/induced-primary-fits.json. No additional sky vectors."
+}

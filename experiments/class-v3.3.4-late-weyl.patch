@@ -1,0 +1,17 @@
+--- a/source/transfer.c
++++ b/source/transfer.c
+@@ -2397,0 +2398,8 @@
++        /* Optional diagnostic. Reinterpret lcmb_rescale as the late source
++           amplitude, leaving the high-redshift contribution untouched. */
++        double early_tau, late_tau;
++        class_call(background_tau_of_z(pba,2.5,&early_tau),
++                   pba->error_message,ptr->error_message);
++        class_call(background_tau_of_z(pba,1.5,&late_tau),
++                   pba->error_message,ptr->error_message);
++
+@@ -2439,0 +2448,2 @@
++          double u = fmax(0.,fmin(1.,(tau-early_tau)/(late_tau-early_tau)));
++          double weight = u*u*(3.-2.*u);
+@@ -2444 +2454 @@
+-            * ptr->lcmb_rescale
++            * (1.+(ptr->lcmb_rescale-1.)*weight)

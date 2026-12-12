@@ -12,7 +12,7 @@ from experiments.lensing_transfer import convergence
 from experiments.primary_joint import spectrum_inputs
 
 
-def project(binary, geometry, fine):
+def project(binary, geometry, fine, *, source_amplitude=None):
     window, ell, chol = geometry
     helium = bbn.get_predictor("PArthENoPE_880.2_standard.dat")
     models = json.loads((DATA/"induced-primary-fits.json").read_text())["sets"]["refined"]["models"]
@@ -27,6 +27,8 @@ def project(binary, geometry, fine):
             pars = spectrum_inputs(tag, p, helium, linear=linear)
             for key in ("lensing", "format"):
                 del pars[key]
+            if source_amplitude is not None:
+                pars["lcmb_rescale"] = source_amplitude
             power = convergence(binary, tag, fine, calibrated=pars)
             columns.append(window @ np.array([power[l] for l in ell]))
     # Leading Cholesky subblocks are the factors of each marginal covariance.
