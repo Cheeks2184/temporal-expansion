@@ -787,3 +787,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P3 · S2.** [680](../research/680-clock-s2-annulus.md) clears the registered annular source scale. Conditional computed supporting corollary. No fitted orbital prediction.
 
 **LV2/P3 · transported energy.** [681](../research/681-clock-interior-budget.md) controls the instantaneous missing kinetic momentum by the launch charge under nonexpansion. Conditional proved-math supporting corollary. No propagation guarantee.
+
+**LV2/P3 · protected exterior.** [682](../research/682-clock-exterior-expansion.md) bounds the log expansion rate error below .000101 with a small exceptional tube and pointwise expansion cap. Conditional proved-math supporting corollary. Boundary continuity limits expansion to a factor below 1.006689.
