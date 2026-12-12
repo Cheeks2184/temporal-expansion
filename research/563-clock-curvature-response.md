@@ -26,10 +26,10 @@ Choose C by overline(1/u)=1. At ε=0 this gives the regular homogeneous N₀>√
 
 ## Sign at finite wavelength
 
-Take the unperturbed metric to have volume V. Then α=1−ε cos(kx)+O(ε²) and u=1+ε cos(kx)/g+O(ε²), with g=−w_hom>0. At fixed k the gradient contribution is k² ε²/6+O(ε³). From 561, E=h ε²/(4g)+O(ε³), D=1+h ε²/(2g²)+O(ε³) and ⟨s⟩=1+h ε²/(4g)+O(ε³). Therefore
+Take the unperturbed metric to have volume V. Then α=1−ε cos(kx)+O(ε²) and u=1+ε cos(kx)/g+O(ε²), with g=−w_hom>0. At fixed k the gradient contribution is k² ε²/6+O(ε³). From 561, E=h ε²/(4g)+O(ε³), D=1+h ε²/(2g²)+O(ε³) and ⟨s⟩=1+h ε²/(4g)+O(ε³). With the corrected proper pressure weight of 562, B=⟨s/u⟩=1+(1+h/2)ε²/(2g)+O(ε³). Thus B/(D⟨s⟩²)−1=(g−h−gh/2)ε²/(2g²)+O(ε³). This adds ρ₀/(4M_P²) to the coefficient in the original draft 4f76a1d. Therefore
 
     Δ[(d²a_V/dT²)/a_V] / ε²
-      → k²/6 − 3H₀²/4 − (ρ₀ h/M_P²)[7/(24g)+1/8].
+      → k²/6 − 3H₀²/4 + ρ₀/(4M_P²) − (ρ₀ h/M_P²)[7/(24g)+1/8].
 
 All k are proper wavenumbers in the unperturbed metric. The right-hand side is positive for sufficiently large finite lattice k. Choose such a k first and only then shrink ε. This order keeps the curvature load compatible with positive dust. No divergence of curvature or breakdown of the clock is needed. The negative sign for flat profiles and the positive sign here can both occur with identical homogeneous comparison parameters. Neither sign has been established for a growing adiabatic history.
 

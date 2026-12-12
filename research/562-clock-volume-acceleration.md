@@ -18,13 +18,17 @@ For the leaves of the calibrated dark field t let an overbar be the instantaneou
 
 Initially θ=3H is constant in space. When differentiating the average the terms multiplying this constant sum to zero because the evolving normalized measure α dV/V has integral one. Thus 3 dH_V/dT=overline(α ∂_T θ) at this instant. Normal Raychaudhuri gives ∂_T θ=−α(3H²+R_nn)+Δα since the initial shear vanishes and the normal acceleration divergence in spacetime is Δα/α. Here Δ is the intrinsic Laplacian. The constraint gives R_nn=(3M_P²H²+3p)/(2M_P²). Integrate the Laplacian by parts with no boundary.
 
-In 561's notation N/N₀=s/u, N̄/N₀=⟨s⟩, p=−gρ₀/(Ds). Consequently overline(α²p)=−gρ₀/(D⟨s⟩). For the acceleration difference from the homogeneous member the result is
+In 561's notation N/N₀=s/u, N̄/N₀=⟨s⟩, p=−gρ₀/(Ds). Put L₁=⟨s⟩, B=⟨s/u⟩, C=⟨s²/u⟩. Consequently overline(α²p)=−gρ₀ B/(D L₁²). The original draft at ccbde8e dropped a factor 1/u in this average. For the acceleration difference from the homogeneous member the result is
 
     Δ[(d²a_V/dT²)/a_V]
       = −ρ₀ E/(6M_P²) − (3/2)H² Var_proper(α)
-        − gρ₀[1−1/(D⟨s⟩)]/(2M_P²) − overline(|∇α|²)/3.
+        − gρ₀[1−B/(D L₁²)]/(2M_P²) − overline(|∇α|²)/3.
 
-Every term is nonpositive. Indeed ⟨s⟩≥1 by convexity and D≥1. Any nonuniform profile gives a strictly negative difference. The formula includes the adjustment of H when dust mass is fixed. It uses neither a vanishing time derivative of the lapse nor an assumption that future slices remain umbilic. For uniform u it recovers the conventional acceleration −(M_d/V+ρ₀+3p₀)/(6M_P²).
+The pressure term alone need not be negative. Combine it with Var_proper(α)=C/L₁²−1. Since 3M_P²H²≥ρ₀ and D≥1, it suffices when B>D L₁² to prove C−L₁²≥g(B−D L₁²). Put F=s+g+hu and z=(u−1)². Rationalization gives L₁−1=gh⟨z/F⟩ and ⟨(1−s)/u⟩=h⟨z(s+hu)/(u F)⟩. Substituting C−gB=h+g⟨(1−s)/u⟩ gives the reviewer's identity
+
+    C−L₁²−g(B−D L₁²)=gh⟨z[L₁²+(s/u−hL₁)/F]⟩.
+
+The bracket is positive. Indeed L₁≥1 by convexity, L₁≤√g+√h by s≤√g+√h u, and L₁² F+s/u≥√g+√h>hL₁. This repairs the sign without requiring each contribution to be negative. Any nonuniform profile gives a strictly negative difference. The formula includes the adjustment of H when dust mass is fixed. It uses neither a vanishing time derivative of the lapse nor an assumption that future slices remain umbilic. For uniform u it recovers the conventional acceleration −(M_d/V+ρ₀+3p₀)/(6M_P²).
 
 ## Why a small uniform response does not suffice
 
