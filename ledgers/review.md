@@ -1232,3 +1232,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **636, GPT-6.3 Astra high.** [Full slope replay](../reviews/2026-12-12-transfer/desi-dr1-shape.md) accepted all six signs, distances, scores and grid checks. Retain the smooth-reference limitation and the earlier pointwise three-coordinate crossing separately.
 
 **637, GPT-6.3 Astra high.** [Covariance review](../reviews/2026-12-12-transfer/clock-thermal-uncertainty.md) accepted both laws. Clarified that the uncorrelated input alone minimizes the marginal momentum variance.
+
+**638, GPT-6.3 Astra high.** [Quantum resolution review](../reviews/2026-12-12-transfer/clock-resolution.md) confirmed commutation, normalization, both probability ceilings and state-dependent location of a failing point. The proposed narrow-band witness remains a separate calculation.

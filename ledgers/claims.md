@@ -723,3 +723,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · DR1 slopes.** [636](../research/636-desi-dr1-shape.md) clears six full and six conditional diagnostics for each fixed history. Conditional computed supporting corollary. These reuse the same three leading coordinates. Calibration uncertainty and overlapping training keep O2 open.
 
 **LV2/P1–P4 · finite-band covariance.** [637](../research/637-clock-thermal-uncertainty.md) clears the delayed clock and metric tests with two minimum-determinant Gaussian inputs and compensating massless boost. Conditional proved-math and computed supporting corollary. The constraint completion is classical and no high-frequency conclusion follows.
+
+**LV2/P1–P4 · spatial resolution.** [638](../research/638-clock-resolution.md) rules out .99 pointwise Gaussian clock reliability everywhere for either H-scale filter on the stated fixed metric. Conditional proved-math supporting corollary with computed scales. The narrow-band ensemble and classical stress criteria are different tests.
