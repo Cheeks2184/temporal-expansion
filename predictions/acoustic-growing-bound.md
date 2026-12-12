@@ -1,0 +1,3 @@
+# LV2/P2 · Uniform dust growing mode without a finite zero launch
+
+In 540's rounded cosmology set β=0, maintain dust and rolling matter alone, and select the regular analytic growing branch normalized by D_m/a→1 in the formal dust past. Compare with the same background smooth growing solution. For every k/H₀≥150 on 0<a≤1 seek analytic bounds below 0.01 in dust comoving density and Newtonian velocity growth normalized by a, and in Weyl potential normalized by the common initial potential. Require control as a→0 without assuming k/ℋ is uniformly large. Do not infer validity during physical radiation domination or at arbitrarily high physical wave number.
