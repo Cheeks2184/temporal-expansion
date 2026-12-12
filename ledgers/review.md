@@ -1350,3 +1350,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **714, GPT-6.3 Astra high.** [Growth shell](../reviews/2026-12-12-transfer/clock-quartet-survey-band.md) Independent lattice count and propagation check pass. This is a one-site threshold.
 
 **715, GPT-6.3 Astra high.** [Fractional force](../reviews/2026-12-12-transfer/clock-quartet-nonlinear.md) The Kirchhoff and initial-event bounds pass. Clarified the future-directed vector sign.
+
+**Checkpoint replay through 714.** A Luna execution worker ran the one-site band, Gaussian, transport, endpoint, survey-band and paired-loss drivers serially at d36db20. All six passed. The lead added [offline checks](../tests/test_clock_preparation.py) for the rational endpoints, absolute PP scores and paired decisions. Numerical replay is separate from the Astra reviews.
