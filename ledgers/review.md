@@ -1158,3 +1158,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **565, GPT-6.3 Astra high.** [Scalar projection and asymptotic review](../reviews/2026-12-12-transfer/clock-growing-acceleration.md) confirmed all nine decisions. The stronger proposed residual order is not needed for the sign.
 
 **566, GPT-6.3 Astra high.** [Analytic lift challenge](../reviews/2026-12-12-transfer/clock-growing-lift.md) accepted the matter freedom, compact constraint construction and finite-interval existence argument. The fixed-circulation problem is distinct.
+
+**567, GPT-6.3 Astra high.** [Optical review](../reviews/2026-12-12-transfer/clock-distance-acceleration.md) accepted the sign, averaging order and observer assumptions. No new data.
