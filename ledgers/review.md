@@ -1238,3 +1238,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **639–640, GPT-6.3 Astra high.** [Distribution-free audit](../reviews/2026-12-12-transfer/clock-resolution-global.md) confirmed the displaced ensemble and projection argument, including the need for a fixed mean and distinct measurement settings. The test applies existing concentration results.
 
 **641–642, GPT-6.3 Astra high.** [Finite-start review](../reviews/2026-12-12-transfer/clock-resolution-repair.md) confirmed both tests and the preparation objection. The windows filter instantaneous derivatives. They do not differentiate a time-dependent smoothing kernel.
+
+**643–644, separate GPT-6.3 Astra high reviews.** [DR1](../reviews/2026-12-12-transfer/desi-dr1-amplitude.md) confirmed the borderline 1.10 pass and failed stress. [ACT](../reviews/2026-12-12-transfer/act-late-calibration.md) verified the brackets independently and the limitation of the quoted extra error margins to the fine grid.
