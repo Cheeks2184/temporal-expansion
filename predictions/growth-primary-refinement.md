@@ -1,0 +1,3 @@
+# LV3/O1 · Recheck the failed growth probability tolerance
+
+Retrospective follow-up to 740. Keep its failures, all data, six primary locations, prior weights and error rules. Compare 719's fine PR3 against one further CLASS integration with accurate lensing, delta_l_max=1200, l_linstep=20, l_logstep=1.02, k_max_tau0_over_l_max=3.5, k_step_sub=.020, q_linstep=.20, tol_perturbations_integration=5e-7. Compare all combinations of those two primary runs and both fine DR1 filter resolutions with the unchanged 668 DR16 vector. Require every probability range below .001 and same .05/7 and .05/14 decisions. Retain shifts across all three PR3 blocks. No additional survey vector, lensing likelihood or refit.
