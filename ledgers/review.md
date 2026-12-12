@@ -1424,3 +1424,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **754, GPT-6.3 Astra high.** [growth-conditional-loss](../reviews/2026-12-12-transfer/growth-conditional-loss.md) Independent Schur complements verified. DR1 marginal geometry can conceal a growth deficit.
 
 **755, GPT-6.3 Astra high.** [clock-vacuum-quadratures](../reviews/2026-12-12-transfer/clock-vacuum-quadratures.md) Bracket and shell independently verified. Corrected protocol hash and specified the enthalpy normalization. No transition mechanism derived.
+
+**756, GPT-6.3 Astra high.** [growth-calibrated-loss](../reviews/2026-12-12-transfer/growth-calibrated-loss.md) Exact edge optimization verified. Rounding alone cannot reverse this comparison. Survey systematics remain open.
