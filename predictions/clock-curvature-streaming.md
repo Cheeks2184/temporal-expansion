@@ -1,0 +1,3 @@
+# LV2/P1 and P2 · Does collisionless radiation preserve the late reset accuracy?
+
+Generalize 728's limiting linear experiment to any constant collisionless fraction f∈[0,1], with identical initial fractional densities and velocities and no multipoles ℓ≥2 at launch. Use the same shear-free initial graph and normalize the regular reference to the same limiting curvature Φ+w=−ζ. Retain all angular moments, both potentials, the weighted mean radiation velocity and the two dark readings of 728. Require absolute differences per unit seed below 10⁻⁸ for all five at x=10000u and x=1 throughout the registered u interval. Identify how the decaying sector changes with f. No thermal decoupling, nonlinear kinetic evolution, high-k extension or new observations.
