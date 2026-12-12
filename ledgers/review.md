@@ -1210,3 +1210,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **618 and amplitude definition, GPT-6.3 Astra high.** Accepted [distance reconstruction](../reviews/2026-12-12-transfer/desi-dr1-qso.md). The [code review](../reviews/2026-12-12-transfer/desi-dr1-df-definition.md) traced df to unsmoothed pivot power. Verified the source hash and dispatcher independently, then registered a separate calculation before opening growth.
 
 **619–621, GPT-6.3 Astra high.** The [DR1 replay](../reviews/2026-12-12-transfer/desi-dr1-growth.md) accepted both calculations. Limited the tighter tolerance to the two original references. The [onset review](../reviews/2026-12-12-transfer/clock-emergence.md) confirmed the forward estimates and distinguished a null crossing from a singular development.
+
+**622–623, GPT-6.3 Astra high.** [Independent entropy and onset review](../reviews/2026-12-12-transfer/clock-thermal-onset.md) accepted both bounds. Incorporated the incompatible early extrapolation explicitly. No inferred prior on physical initial data.
