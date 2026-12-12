@@ -823,3 +823,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · classical carrier.** [704](../research/704-clock-quartet-enclosure.md) bounds both fixed-duration errors below .0375 without a numerical evolution assumption. Conditional proved-math supporting corollary. No quantum preparation follows.
 
 **LV2/P1 and P4 · quantum launch.** [705](../research/705-clock-quartet-uncertainty.md) excludes the specified .99 four-site reliability for h≥6 in the linear projected prescription. Conditional proved-math supporting corollary. No inference to the full unfiltered clock.
+
+**LV2/P1 and P4 · positive weights.** [706](../research/706-clock-quartet-positive.md) retains the quantum reliability obstruction with the specified equal-magnitude positive average. Conditional proved-math supporting corollary. No universal claim over all positive weights.
