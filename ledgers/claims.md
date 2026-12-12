@@ -807,3 +807,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · spherical void outflow.** [693](../research/693-clock-void-shell.md) misses 1% absolute linearity and clears 1% relative calibration at six prescribed points. Conditional computed supporting corollary.
 
 **LV2/P2 · shell response.** Corrected [694](../research/694-clock-void-envelope.md) bounds relative calibration below 1%. [695](../research/695-clock-void-wall.md) shows that a redshift inverse can fail before crossing. [696](../research/696-clock-void-smoothing.md) bounds absolute probability differences below .00564 for the stated Gaussian. Conditional proved-math supporting corollaries.
+
+**LV2/P2 · dispersion.** [697](../research/697-clock-void-rms.md) defeats a uniform full-mass event bound at fixed rms alone under unrestricted resolution. Conditional proved-math supporting corollary.
