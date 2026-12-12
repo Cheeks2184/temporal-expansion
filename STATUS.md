@@ -1,4 +1,4 @@
-# Restricted κ=2 cosmology through note 692
+# Restricted κ=2 cosmology through note 700
 
 **Decision.** Comparable viability to flat ΛCDM remains open. The strongest publication case is a conditional mathematical paper on the contrast between exact and approximate exterior prediction. The strongest objection is that the controlled errors require geometric budgets and regular solutions. A proof for the evolution of observationally calibrated structure through collapse is missing. [Gates](ROADMAP.md) · [Claims](ledgers/claims.md) · [Reviews](ledgers/review.md)
 
@@ -10,4 +10,8 @@
 
 **P1–P4 · Other limits.** [Thermal onset](research/628-clock-thermal-streaming.md) and [faster launch](research/642-clock-resolution-evolution.md) require physical preparation. [Cold crossing](research/555-cold-crossing-risk.md) limits single-stream calculations. [Finite quantum references](research/672-clock-rod-resolution.md) constrain one receiver. No broad empirical exclusion, predictive superiority or explanatory saving follows.
 
-**Eight-note synthesis, 685–692.** Estimated effort 62% consistency, 30% observations and 8% foundations. Next isolate nonlinear spherical outflow and its relative calibration under the two histories, then test whether the comparison survives approaching a compensating wall. No new result or gate closure in this synthesis.
+**P2 and O1 · Void velocities.** Absolute linearity fails in [six ideal spherical examples](research/693-clock-void-shell.md). The [repaired proof](research/694-clock-void-envelope.md) bounds relative transfer below 1% for the specified deficits. A [redshift fold](research/695-clock-void-wall.md) precedes matter crossing. [Gaussian smoothing](research/696-clock-void-smoothing.md) controls mass probabilities, but [equal rms alone](research/697-clock-void-rms.md) does not. [Cylindrical bins](research/698-clock-void-cylinder.md) are under review. These checks leave actual tracer and reconstruction errors open.
+
+**P1 · Early interaction.** The [standing launch](research/699-clock-quartet-launch.md) and [radiation trace](research/700-clock-quartet-trace.md) are under review. The key distinction is between a normalized classical response in an ordered limit and perturbative control at a physical epoch. Next test the finite duration and background variation at fixed parameters, keeping metric feedback explicit.
+
+**Eight-note synthesis, 693–700.** Estimated effort 69% consistency, 21% observations, 10% foundations. The physical priority reflects the unresolved validity of the nonlinear calibration and early compact response. Give the next observation pass a finite response window. No new result or gate closure in this synthesis.
