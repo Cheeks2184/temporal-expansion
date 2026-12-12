@@ -1,0 +1,3 @@
+# LV2/P2 · Nonlinear dark work under general inhomogeneous expansion
+
+Drop homogeneous exterior, excision and speed margins. Start from uniform dark data on a compact clock leaf of fixed W,Q, compare dark rest energy with homogeneous energy at equal total physical volume during net volume expansion. Seek an exact positive relative energy controlling sound-speed scatter and a quadratic bound on fractional excess in terms of S=∫ rms_proper(Nθ−mean(Nθ)) dφ. Require ≤.001 at S≤.04 uniformly in the homogeneous speed. Evaluate the signed integral of the mean pressure shortfall separately. A fit to H or an assumption that S is small in the actual universe is outside the test.
