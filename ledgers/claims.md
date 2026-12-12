@@ -619,3 +619,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · mixed projection.** [547](../research/547-mixed-lensing-bispectrum.md) removes the quadratic tracer mean under precise linear matching in Limber theory. [548](../research/548-mixed-lensing-variance.md) quantifies the remaining disconnected variance. Conditional proved-math supporting corollaries. Neither sky precision nor calibration is established.
 
 **LV2/P2 · all cold orders.** [549](../research/549-all-order-cold-growth.md) proves an Eulerian amplitude criterion and invertible flow before shell crossing in the reduced closure. The planar third harmonic refutes a blanket second-order error allowance. Conditional proved-math supporting corollary.
+
+**LV2/P2 · mixed waves.** [550](../research/550-cold-sum-wave.md) certifies a small sum-wave correction for equal perpendicular inputs. [551](../research/551-cold-unequal-wave.md) proves that both corrections breach the 0.0025 budget at ratio 1:5, μ=+½ and A=.1. Conditional proved-math supporting corollaries. No decision yet at .2 for unequal lengths.

@@ -1132,3 +1132,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **547–548, GPT-6.3 Astra high.** [Mixed projection and Wick replay](../reviews/2026-12-12-transfer/mixed-lensing-bispectrum.md) accepted both calculations. Added the exception where two exact noise-subtracted powers and independently known in-band power suffice to certify the match.
 
 **549, GPT-6.3 Astra high.** [Eulerian convergence review](../reviews/2026-12-12-transfer/all-order-cold-growth.md) accepted the symmetrized norm, solution and flow and supplied a distinct third-harmonic argument. The target sum harmonic requires its own certificate.
+
+**550–551, GPT-6.3 Astra high.** [Equal](../reviews/2026-12-12-transfer/cold-sum-wave.md) and [unequal](../reviews/2026-12-12-transfer/cold-unequal-wave.md) independent interval checks accepted. Clarified the signed comparison. The unequal .2 shell test fails at every order with these weights.
