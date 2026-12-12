@@ -30,7 +30,9 @@ def score(parts, margin):
     limit = min((margin-t)/norm.ppf(.95),
                 (margin-v/2)/(norm.ppf(.95)+norm.ppf(.80)))
     cap = None
-    if limit>0 and limit**2>=v and len(parts)>1 and worst**2>v:
+    # Report the supremum only if independence itself is admissible.
+    # The observed upper limit is strict, so the endpoint can be excluded.
+    if upper[0] < margin and limit > 0 and limit**2 >= v and len(parts)>1 and worst**2>v:
         cap = min(1.,(limit**2-v)/(worst**2-v))
     return np.r_[t,v/2,sigma,upper,power],cap
 
@@ -48,7 +50,7 @@ def run(*paths):
                 row,cap = score(parts+[old],margin)
                 results.append(row)
                 if i==1:
-                    print(len(ix),margin,row,'cap',cap)
+                    print(len(ix),margin,row,'cap supremum',cap)
             checks = np.array(results)[:,4:]
             passed = np.c_[checks[:,:2]<margin,checks[:,2:]>=.8]
             print('range',np.ptp(checks,axis=0),'same',np.all(passed==passed[1]))

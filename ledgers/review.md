@@ -1406,3 +1406,7 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **745, GPT-6.3 Astra high.** [Finite feedback](../reviews/2026-12-12-transfer/clock-pair-gravity.md) Full equations and uniform bounds confirmed. The proof concerns linear gravity only.
 
 **747, GPT-6.3 Astra high.** [Angular return](../reviews/2026-12-12-transfer/clock-pair-angular.md) Checked constraint substitution and minimum path lengths. This error does not cover independent initial high moments.
+
+**746, GPT-6.3 Astra high.** [growth-primary-refinement](../reviews/2026-12-12-transfer/growth-primary-refinement.md) All 420 probabilities reproduced. Static CLASS audit only. HMcode transfer remains conditional.
+
+**748, GPT-6.3 Astra high.** [growth-paired-loss](../reviews/2026-12-12-transfer/growth-paired-loss.md) Verified the polygon construction and all decisions. Clarified the strict cap endpoint. No joint survey covariance inferred.
