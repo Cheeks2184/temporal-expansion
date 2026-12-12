@@ -1154,3 +1154,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **562–563, GPT-6.3 Astra high.** [Flat objection](../reviews/2026-12-12-transfer/clock-volume-acceleration.md) and [curvature challenge](../reviews/2026-12-12-transfer/clock-curvature-response.md) found the missing inverse volume in the pressure mean. Correction 05c45a4 restores it, replaces the sign argument and adds ρ₀/(4M_P²) to the curved coefficient. [Fresh verification](../reviews/2026-12-12-transfer/corrected-pressure-weight.md) accepted both. Corrected the curved registration hash.
 
 **564, GPT-6.3 Astra high.** [General acceleration review](../reviews/2026-12-12-transfer/clock-volume-general.md) checked the weighted mean and pressure in an independent derivation and 25 constrained examples. Accepted on its stated domain.
+
+**565, GPT-6.3 Astra high.** [Scalar projection and asymptotic review](../reviews/2026-12-12-transfer/clock-growing-acceleration.md) confirmed all nine decisions. The stronger proposed residual order is not needed for the sign.
