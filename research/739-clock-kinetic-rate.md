@@ -8,7 +8,7 @@ Let I_j=∫ yʲ f(y) dy on the positive half-line and C=16π² I₃/3. Integrate
 
     ∫ ψ(y₂) dW at fixed first leg ≤ C y₁ dμ₁ ∫ ψ(y)y³f(y)dy/I₃.
 
-Write ν₁ for the first marginal density relative to μ. By permutation and reversal symmetry the form on h,g equals ∫h₁* Tg dW. Conditional Cauchy–Schwarz thus bounds the squared norm of the functional on unit h by
+Write ν₁ for the first marginal density relative to μ. For g with the finite weighted moment below, the marginal bound puts each gᵢ in L²(W). First estimate the nonnegative integral below. Its finiteness gives ∫|h₁ Tg| dW ≤ ‖h‖_μ (∫ν₁ |Tg|² dW)^(1/2) by conditional Cauchy–Schwarz, even for form tests with no extra weight. This justifies splitting all four legs. By permutation and reversal symmetry the form on h,g equals ∫h₁* Tg dW. Conditional Cauchy–Schwarz thus bounds the squared norm of the functional on unit h by
 
     ∫ν₁ |Tg|² dW ≤ C ∫ y₁ |Tg|² dW
        ≤ 4C ∫ (y₁+y₂+y₃+y₄) |g₁|² dW
@@ -22,4 +22,4 @@ For g=y times any square-integrable angular profile, radial integration by parts
 
 Indeed I_j≤j! and I₃≥6(1−1/16) by the first two exponentials in the alternating expansion. No angular cutoff is needed. Thus B/C costs less than 22 on the thermal subspace, below 25. Taking A=B/(22C) on the projected space and multiplying the normalized physical coefficient of B/C by 22 meets 738 for a launch coefficient ≤1/25 with cubic fading. This is a sufficient bound even with the prescribed earlier dissipation.
 
-**Judgments.** Conditional draft pending review. One example with energy redistribution satisfies the domain and rate test. The absolute cross section and temperature scale remain supplied, so this does not certify physical decoupling. The same scattering control works in ordinary GR without a dark clock. Neither empirical agreement nor predictive or explanatory superiority follows.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-kinetic-rate.md). One example with energy redistribution satisfies the domain and rate test. The absolute cross section and temperature scale remain supplied, so this does not certify physical decoupling. The same scattering control works in ordinary GR without a dark clock. Neither empirical agreement nor predictive or explanatory superiority follows.
