@@ -1114,3 +1114,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **534, GPT-6.3 Astra high.** [Independent phase check](../reviews/2026-12-11-transfer/acoustic-phase-band.md) accepts the canonical transfer and signed kinetic exception. The stronger all-mode objection remains a reviewer proposal.
 
 **536, independent cross-check by lead.** The [GPT-6.3 Astra high proposal](../reviews/2026-12-11-transfer/acoustic-phase-band.md) uses a single-column sine integral. A paired Gram lower bound verifies the result including the quantifiers and phase wrapping. This tests a reference approximation only.
+
+**535, GPT-6.3 Astra high.** [Independent v2 extraction, CLASS replay and whitening](../reviews/2026-12-11-transfer/wigglez-growth-geometry.md) verified all entries and decisions. Clarified widths versus mock correlations. The published 1D checks do not guarantee joint Gaussian tails.

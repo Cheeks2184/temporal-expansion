@@ -604,3 +604,5 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 **529–532, LV2/P4.** The [fixed-sector variation](research/531-acoustic-lapse-variation.md) and [uniform bound](research/532-acoustic-running-window.md) pass. Establish a simultaneous momentum, adiabatic and interaction window. Independent finite coefficients still require matching.
 
 **533–534, LV2/P4.** [A common phase window](research/534-acoustic-phase-band.md) is conditional on matching. Check whether any harmonic survives the larger signed budget before treating the single-mode failure as general.
+
+**535–536.** The [joint geometry and growth check](research/535-wigglez-growth-geometry.md) needs survey calibration before promotion. The [wide coefficient budget](research/536-acoustic-uniform-objection.md) defeats a common rotation. Test a coefficient-dependent one.

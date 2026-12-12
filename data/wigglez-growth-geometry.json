@@ -5,7 +5,7 @@
   "sha256": "b0ef013dbb4f671d977e22fc2c67070f61c75debb1feef4fec5854435f1538bb",
   "procedure": "Download PDF and verify SHA256. pdftotext -layout, transcribe Table 2 caption and upper triangle including zeros, divide by 1000, reflect. Check square roots of diagonal against Table 1. Do not substitute v1 inverse matrix.",
   "rights": "Factual numerical entries with attribution only. No PDF or catalogue redistributed. No separate data reuse licence verified.",
-  "definition": "Dimensionless A, F and f sigma8 in three overlapping redshift slices per block. Survey estimates, not raw measurements. Table 1 widths and correlations from 400 lognormal realizations per region and slice, with the mocks used for correlations. No additional systematic covariance or shared cross-survey errors supplied here.",
+  "definition": "Dimensionless A, F and f sigma8 in three overlapping redshift slices per block. Survey estimates, not raw measurements. Widths from Table 1. Correlations estimated with 400 lognormal realizations per region and slice. No additional systematic covariance or shared cross-survey errors supplied here.",
   "redshifts": [0.44,0.60,0.73],
   "observed": [0.474,0.442,0.424,0.482,0.650,0.865,0.413,0.390,0.437],
   "widths": [0.034,0.020,0.021,0.049,0.053,0.073,0.080,0.063,0.072],
