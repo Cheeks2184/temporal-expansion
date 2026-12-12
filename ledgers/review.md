@@ -1366,3 +1366,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **721, GPT-6.3 Astra high.** [Tilted compensation](../reviews/2026-12-12-transfer/clock-quartet-geometry.md) ADM and radiation signs, charge and compensation check out. Duration is separate.
 
 **722, GPT-6.3 Astra high.** [Coupled slab](../reviews/2026-12-12-transfer/clock-quartet-coupled.md) Adopted tighter source estimate to avoid rounding at the bootstrap boundary. Independent shear defeats an extension to general initial geometry.
+
+**723–724, GPT-6.3 Astra high.** [PR4 compression](../reviews/2026-12-12-transfer/clock-planck-information.md) Independent high-precision projection and dual checks pass. Incorporated sensitivity to rebuilding the basis.

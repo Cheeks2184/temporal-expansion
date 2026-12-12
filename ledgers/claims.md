@@ -855,3 +855,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 and P2 · Tilted compensation.** [721](../research/721-clock-quartet-geometry.md) The exact dark charges and Einstein constraints admit the specified tilted preparation. Conditional proved-math supporting corollary.
 
 **LV2/P1 and P2 · Coupled slab.** [722](../research/722-clock-quartet-coupled.md) The compensated analytic growth shell evolves through s=10000 with exact charges and ideal radiation. Independent curvature remains open. Conditional proved-math supporting corollary.
+
+**LV3/O1 and O2 · Calibration projection.** [723](../research/723-clock-planck-invariant.md) Both histories pass after projection. [724](../research/724-clock-planck-information.md) Even optimized common linear statistics retain below 2.63% of squared center separation at movement .05. Conditional computed supporting corollaries.
