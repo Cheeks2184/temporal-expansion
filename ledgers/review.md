@@ -1376,3 +1376,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **726, GPT-6.3 Astra high.** [Curved development](../reviews/2026-12-12-transfer/clock-curvature-development.md) Independent algebra, error constants and compatibility pass. Zero initial shear leaves a possible decaying transient.
 
 **728, GPT-6.3 Astra high.** [Transient](../reviews/2026-12-12-transfer/clock-curvature-transient.md) Independent gauge transformation and relative dark response confirmed. The normalization is essential.
+
+**729, GPT-6.3 Astra high.** [Collisionless transient](../reviews/2026-12-12-transfer/clock-curvature-streaming.md) Hierarchy energy and both endpoint decisions verified. The decay powers are prior art.
