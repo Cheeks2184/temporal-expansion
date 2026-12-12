@@ -46,7 +46,7 @@ def transfer(binary, pars, fine):
     return rd, sig, vel, (results[0][1]-results[2][1])/(2*step), pk
 
 
-def transfer_grid(binary, pars, fine, zs):
+def transfer_grid(binary, pars, fine, zs, *, with_density=False):
     """Reuse one CLASS evolution for multiple effective redshifts."""
     with TemporaryDirectory() as tmp:
         p = dict(pars)
@@ -74,6 +74,10 @@ def transfer_grid(binary, pars, fine, zs):
             pk = PowerSpectrumInterpolator1D(*np.loadtxt(power,unpack=True),
                                              extrap_kmin=1e-7,extrap_kmax=1e2)
             rows.append((rd,rms(power),sigv,pk))
+        if with_density:
+            nu = class_columns(file('background'), ('(.)rho_ncdm[0]',))
+            assert red[-1] == 0.
+            return rows, nu[-1]/hub[-1]**2
         return rows
 
 
