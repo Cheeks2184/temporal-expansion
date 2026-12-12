@@ -1,0 +1,5 @@
+# LV3/O1 · One common amplitude for the applied redshift shifts
+
+Retrospective design extension of 570–571. Before inspecting retained zCMB differences, freeze the identical indices and covariance. Use the released pair zHD,zCMB to define a path linear in ln(1+z) from zHD toward zCMB with heliocentric prefactor held fixed. This absorbs any group treatment and rounding in the pair. No claim that this reverses a physical flow model. No magnitudes or new fitted data.
+
+Require both histories' distance derivatives along this path to vanish for one common contrast, alongside the original four nulls. Keep original response L and variance ≤1/.9². First test feasibility by whitened projection. If feasible apply the same two source-only matrices and .25 rms rule of 571, gap below .0001, linear residual below 1e-9, coarse/fine rms change below .002 and separation change below .0001. Report baseline sensitivities and compare to the original leverage target of one. A miss limits this compression only.
