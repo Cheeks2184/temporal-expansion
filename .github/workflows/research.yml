@@ -18,6 +18,7 @@ jobs:
       - run: python -m experiments.clock_boost_origin
       - run: python -m experiments.clock_boost_inhomogeneous
       - run: python -m experiments.clock_boost_energy
+      - run: python -m experiments.clock_resolution
       - run: python -m experiments.boulder_ratios
       - run: python -m experiments.external_clock_ratios
       - run: python -m experiments.tidal_response
