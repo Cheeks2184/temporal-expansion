@@ -655,3 +655,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · nearby sky.** [570](../research/570-clock-distance-window.md) gives separation .522 and source-only rms greater than .42 in each fixed cosmology. [571](../research/571-clock-distance-robust.md) reaches .248201 or less preserving 90% of separation at nominal power. Conditional computed supporting corollaries. No residual flow inference or new score.
 
 **LV3/O1 · simultaneous flow nulls.** [572](../research/572-clock-distance-flow.md) gives a .31296 minimum worst rms at 90% retention. Conditional computed supporting corollary. This limits the compression under two exact first-order nulls, without a residual velocity estimate.
+
+**LV2/P3 · retarded support.** [573](../research/573-clock-local-action.md) gives a nonzero spacelike variation of relational curvature for an ordinary local action deformation and equal incoming data. Conditional proved-math supporting corollary. A change of coupling alone gives no fixed-law signal.
