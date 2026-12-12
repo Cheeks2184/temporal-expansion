@@ -1,0 +1,3 @@
+# LV2/P1–P3 · A finite velocity repair on a prescribed geometry
+
+Take 604's exact displaced 6 MeV random field at b=10⁻¹⁰, A=.3b, d=2×10⁻⁸. In the local square-root action double the homogeneous regular physical normal speed at b, spatially uniform. This adds a decaying momentum component motivated by the integrated obstruction and leaves the potential fixed. On a prescribed exact radiation torus j=1, N=a/Hᵣ, γ=L²a²I, test whether a smooth nonlinear timelike continuation back to A exists with probability ≥.99. Keep all signed modes and generated harmonics. Quantify the radius loss and change in kinetic energy. No assertion about Einstein constraints, history through decay, or selection of that speed.
