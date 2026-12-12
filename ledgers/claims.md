@@ -863,3 +863,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O2 · Offset information.** [727](../research/727-clock-planck-external.md) A shared external offset can restore half retention. At that retention the power ceiling remains below .638. Conditional computed supporting corollary.
 
 **LV2/P1 and P2 · Curved evolution.** [726](../research/726-clock-curvature-development.md) Joint nonlinear continuation through s=10000 passes for the specified independent curvature and ideal radiation. Conditional proved-math supporting corollary.
+
+**LV2/P1 and P2 · Finite reset.** [728](../research/728-clock-curvature-transient.md) At fixed long-wave normalization the large ideal-radiation transient clears both late linear tolerances. Conditional proved-math supporting corollary.
