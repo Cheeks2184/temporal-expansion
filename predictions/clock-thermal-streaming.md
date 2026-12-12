@@ -1,0 +1,3 @@
+# LV2/P2 · Replace the massless fluid by free streaming
+
+Keep the data, distribution, post-split interval, metric and clock criteria of the [two-fluid test](clock-thermal-fluid.md). At .6 assign the massless component an isotropic Fermi distribution in normal energy, with local temperature chosen to produce the same compensated density. Transport exactly on the evolving mass shell. Require a nonnegative distribution, constraints propagated and stress from all angles with no fixed truncation. Test the same timelike conclusion and metric drift, without claiming relative accuracy of an individual neutrino multipole or evolution through the split. A failure of the analytic norm alone is inconclusive.
