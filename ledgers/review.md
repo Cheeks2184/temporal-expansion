@@ -1280,3 +1280,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **670–671, GPT-6.3 Astra high.** [Receiver covariance audit](../reviews/2026-12-12-transfer/clock-receiver-covariance.md) checked canonical density factors, support and the Gaussian limit. The extra sample-count estimate does not supply a physical bandwidth.
 
 **672, GPT-6.3 Astra high.** [Rod review](../reviews/2026-12-12-transfer/clock-rod-resolution.md) verified the units and all four decisions. Included the identical-weight limitation.
+
+**673, GPT-6.3 Astra high.** [Horizon review](../reviews/2026-12-12-transfer/clock-horizon-flow.md) accepted the flux and densities. Corrected the small-g wording to distinguish acoustic degeneracy from loss of timelikeness.

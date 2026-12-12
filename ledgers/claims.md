@@ -771,3 +771,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P4 · material-coordinate noise.** [670](../research/670-clock-receiver-covariance.md) gives a covariance response and [671](../research/671-clock-receiver-short-distance.md) separates Gaussian laws with unlimited material resolution. Conditional proved-math supporting corollaries. Fixed proper resolution cancels the leading scale signal. This is not a detector model with physical bandwidth.
 
 **LV2/P4 · rod resolution.** [672](../research/672-clock-rod-resolution.md) restricts the cell count and excludes .99 reliability for the specified covariance-only tests. Conditional proved-math supporting corollary. The tilted reference weighting and one number per cell matter.
+
+**LV2/P3 · transonic test flow.** [673](../research/673-clock-horizon-flow.md) gives finite positive winding and charge densities through the sound and metric horizons with inward energy supply. Conditional proved-math supporting corollary. No exact stationary closed evolution follows.

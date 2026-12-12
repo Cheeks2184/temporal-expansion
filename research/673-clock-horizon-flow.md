@@ -12,7 +12,7 @@ The numerator vanishes at r_*=r_s/g. For a strictly regular crossing the denomin
 
     c_s² = g z³/[z³+x(z²+z+1)].
 
-This is strictly between zero and one, reaching g/(1+3x) at r_* and g⁴ at r_s. In ingoing time v=t+∫dr/f the radial derivative at fixed v is μ(C c_s/r²−1)/f, smooth at r_s by the simple zero of f. The clock remains timelike and the scalar stress is regular in this chart. The acoustic covariant metric, up to conformal normalization, is g_ab+A∂_aφ∂_bφ. Its Killing norm is −f+x, its time-radial determinant is −c_s² and the radial inverse component is (f−x)/c_s². Thus r_* is the acoustic horizon. The sound cone lies within the matter cone. None of these margins is uniform as g tends to zero.
+This is strictly between zero and one, reaching g/(1+3x) at r_* and g⁴ at r_s. In ingoing time v=t+∫dr/f the radial derivative at fixed v is μ(C c_s/r²−1)/f, smooth at r_s by the simple zero of f. The clock remains timelike and the scalar stress is regular in this chart. The acoustic covariant metric, up to conformal normalization, is g_ab+A∂_aφ∂_bφ. Its Killing norm is −f+x, its time-radial determinant is −c_s² and the radial inverse component is (f−x)/c_s². Thus r_* is the acoustic horizon. The sound cone lies within the matter cone. The lower sound-speed and acoustic determinant margins vanish as g tends to zero, while −AX≥1−g keeps the clock timelike.
 
 ## Winding, charge and physical stationarity
 
@@ -28,4 +28,4 @@ The inward Killing energy per unit t is
 
 The last form follows from ρ∞+p∞=(−K/b)x/√g. Conservation requires an outer supply. For a stationary conserved Killing current on a finite exterior with no net outer flux and no other outlet, integration between translated time cuts forbids this net absorption. Nor can an exact regular stationary Einstein Killing horizon with other null-energy-respecting matter carry this flux: vanishing expansion and shear require R_ab χᵃχᵇ=0 there, whereas the scalar gives (−K/b) x/c_s>0 for generator χ=∂_v. A dynamical horizon is a different problem.
 
-**Judgments.** Conditional draft pending review. The two local clock densities are regular despite failure of static alignment. The supplied open boundary and neglected metric evolution are essential. This gives no observed black hole growth bound, no compact global solution and no explanatory saving over GR with the same matter. The vacuum limit x→0 removes the flux and degenerates this scalar clock normalization.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-horizon-flow.md). The two local clock densities are regular despite failure of static alignment. The supplied open boundary and neglected metric evolution are essential. This gives no observed black hole growth bound, no compact global solution and no explanatory saving over GR with the same matter. The vacuum limit x→0 at fixed A removes the flux and degenerates this scalar clock normalization.
