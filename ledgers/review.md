@@ -1310,3 +1310,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **689, GPT-6.3 Astra high.** [Sampling review](../reviews/2026-12-12-transfer/clock-volume-sampling.md) reproduced both drivers. Extended the input guard to the encoded line including prefix, newline and terminator plus the 100-redshift limit. Neither replay needs different values.
 
 **690, GPT-6.3 Astra high.** [LRG review](../reviews/2026-12-12-transfer/clock-void-lrg.md) confirmed the source, covariance and all four archived scores. Grid movement was not independently replayed.
+
+**691–692, GPT-6.3 Astra high.** [CMASS review](../reviews/2026-12-12-transfer/clock-void-error.md) reproduced scores from archived predictions and confirmed the journal conflict. Qualified independent rounding extremes with the systematic quadrature floors. Grid movement remains a lead check.

@@ -801,3 +801,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · signed expansion.** [689](../research/689-clock-volume-sampling.md) clears the narrow-window phase and signed residual tests. Conditional computed supporting corollary. No interval-wide error bar follows.
 
 **LV3/O1 · DR16 voids.** [690](../research/690-clock-void-lrg.md) passes for both primary histories across the specified systematic correlation envelope. Conditional computed supporting corollary. Nonlinear transfer remains open.
+
+**LV3/O1 · five lower void bins.** [691](../research/691-clock-void-redshift.md) and [692](../research/692-clock-void-error.md) pass simultaneous screens for both histories. The .54 pointwise joint miss depends on conflicting growth errors. Conditional computed supporting corollaries.
