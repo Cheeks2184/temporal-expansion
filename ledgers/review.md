@@ -1202,3 +1202,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **611, GPT-6.3 Astra high.** Accepted [configuration-only check](../reviews/2026-12-12-transfer/eboss-qso-component.md). Independent rational rounding enclosures confirm the reversal. Standalone Fourier covariance is absent from the two inspected articles, archive availability unverified.
 
 **612, GPT-6.3 Astra high.** [Independent witness](../reviews/2026-12-12-transfer/eboss-qso-consensus.md) accepted. Both variance differences remain strictly negative under decimal rounding. This tests a shortcut, not the survey's statistical combination.
+
+**613–614, GPT-6.3 Astra high.** Accepted [background recovery](../reviews/2026-12-12-transfer/clock-boost-recovery.md) and [homogeneous preparation obstruction](../reviews/2026-12-12-transfer/clock-boost-origin.md). The latter review supplies a prescribed-history counterexample below the expansion floors, outside the claim. No transfer to a physical decay history without new evidence.

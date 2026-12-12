@@ -691,3 +691,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · estimator dependence.** [611](../research/611-eboss-qso-component.md) gives configuration-only passes in both histories and both smoothing conventions. Conditional computed supporting corollary. Preserve the 581 and 582 consensus misses. Require a matching total covariance before scoring Fourier alone.
 
 **LV3/O1 · total error covariance.** [612](../research/612-eboss-qso-consensus.md) rules out the ideal optimal covariance subtraction in both bases. Conditional computed supporting corollary. Obtain the full joint mock and systematic covariance to score the estimator difference.
+
+**LV2/P1 · expansion and provenance of a doubled speed.** [613](../research/613-clock-boost-recovery.md) retains homogeneous expansion through today across the registered speed interval. [614](../research/614-clock-boost-origin.md) excludes inheriting the doubled endpoint speed by free homogeneous evolution with the stated H floors and early start. Conditional proved-math supporting corollaries. A later matching condition or new interaction costs additional input.
