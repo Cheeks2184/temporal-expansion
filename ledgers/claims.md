@@ -917,3 +917,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O2 · Shared priors.** [756](../research/756-growth-calibrated-loss.md) Under conditional independence the DR16 minimum is .502050526 nat with fixed rounded predictions. No inference about held-out risk. Conditional computed supporting corollary.
 
 **LV2/P4 · Total flux.** [757](../research/757-clock-vacuum-flux.md) A canonical exchange retains stress and passes the mean response allowance. It fails separate baryon flux at fixed composition. Conditional proved-math supporting corollary.
+
+**LV2/P4 · Interface rank.** [758](../research/758-clock-vacuum-labels.md) A stationary surface alone cannot supply the incoming symplectic flux required for the full linear exchange. Conditional proved-math supporting corollary.
