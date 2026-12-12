@@ -1,0 +1,3 @@
+# LV2/P2 and LV3/O1 · Finite cylindrical cells with an unknown error law
+
+After the fine-resolution counterexample, keep the same mass and nonlinear calibration comparison as 696. Test a single transverse annulus and an arbitrary set of observed parallel separations. Require absolute probability difference below .01 uniformly in bin edges for any common additive line-of-sight error law independent of orientation given the shell. Allow any shell-dependent law, including atoms and zero dispersion. Identify whether the result extends to the actual radial-angular bins of 691, and keep estimands distinct.
