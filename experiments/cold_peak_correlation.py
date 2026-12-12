@@ -4,6 +4,7 @@ from pathlib import Path
 import sys
 
 import numpy as np
+from scipy.fft import dctn
 from scipy.special import eval_hermitenorm, ndtr
 
 from experiments.acoustic_class_transfer import linear_inputs
@@ -17,10 +18,14 @@ def moments(n, kh, weights):
     table = np.zeros(3*(n//2)**2+1)
     table[shell] = weights
     u = indices**2
-    grid = table[u[:,None,None]+u[None,:,None]+u[None,None,:n//2+1]]
-    corr = np.fft.irfftn(grid, axes=(0,1,2), norm='forward')
-    assert abs(corr[0,0,0]-1) < 1e-12
-    r = corr[:n//2+1,:n//2+1,:n//2+1].copy()
+    edge = n//2+1
+    z = u[:edge]
+    r = dctn(table[z[:,None,None]+z[None,:,None]+z[None,None,:]], type=1, workers=1)
+    assert abs(r[0,0,0]-1) < 1e-12
+    if n == 128:
+        grid = table[u[:,None,None]+u[None,:,None]+z[None,None,:]]
+        corr = np.fft.irfftn(grid, axes=(0,1,2), norm='forward')
+        np.testing.assert_allclose(r,corr[:edge,:edge,:edge],atol=1e-13,rtol=0)
     multi = np.full(len(r),2.)
     multi[[0,-1]] = 1
     term = multi[:,None,None]*multi[None,:,None]*multi[None,None,:]/n**3
@@ -48,15 +53,16 @@ def check(binary, name, fine):
     w = 2*np.pi**2/(L*kh)**3*pars['A_s']*(k/.05)**(pars['n_s']-1)*full[0,0]**2
     sigma = np.sqrt(count@w)
     w /= sigma**2
-    m, ref = (moments(n,kh,w) for n in (128,160))
-    for a in (m,ref):
+    grids = [moments(n,kh,w) for n in (128,160,192,224)]
+    for a in grids:
         assert abs(a[1]) < 1e-14 and abs(a[2]-count@w**2)<1e-14
         assert np.all(a[2:]>=0)
-    # No nonzero multiple of either mesh fits in four input vectors.
-    np.testing.assert_allclose(m[:5],ref[:5],rtol=0,atol=1e-14)
-    result = np.array([[bound(DC/sigma,a,n) for n in (16,32)] for a in (m,ref)])
-    print(name, fine, sigma, ref[2:6], result, flush=True)
-    assert abs(result[0]-result[1]).max() < .002
+        # No nonzero multiple of any mesh fits in four input vectors.
+        np.testing.assert_allclose(grids[0][:5],a[:5],rtol=0,atol=1e-14)
+    result = np.array([[bound(DC/sigma,a,n) for n in (16,32)] for a in grids])
+    print(name, fine, sigma, grids[-1][2:6], result, flush=True)
+    print("stability",abs(result[0]-result[1]).max(),abs(result[2]-result[3]).max(),flush=True)
+    assert abs(result[2]-result[3]).max() < .002
     return result
 
 
