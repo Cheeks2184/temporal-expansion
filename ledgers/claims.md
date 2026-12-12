@@ -651,3 +651,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · growing skies.** [568](../research/568-clock-distance-growing.md) finds a negative proper-site mean shift of the fitted local acceleration in all nine growing cases and in the short-scale limit. Opposite to 565 under the stated normalization. Conditional proved-math and computed supporting corollary. Finite-distance transfer is untested.
 
 **LV2/P2 · potential dust.** [569](../research/569-clock-potential-lift.md) admits finite scalar growing tangents with zero dust circulation and identifies a forbidden mixed-phase tangent. Conditional proved-math supporting corollary. No large-amplitude assertion.
+
+**LV3/O1 · nearby sky.** [570](../research/570-clock-distance-window.md) gives separation .522 and source-only rms greater than .42 in each fixed cosmology. [571](../research/571-clock-distance-robust.md) reaches .248201 or less preserving 90% of separation at nominal power. Conditional computed supporting corollaries. No residual flow inference or new score.

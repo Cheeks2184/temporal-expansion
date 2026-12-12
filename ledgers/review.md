@@ -1164,3 +1164,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **568, GPT-6.3 Astra high.** [Optical review](../reviews/2026-12-12-transfer/clock-distance-growing.md) checked all nine signs with direct angular fits. Added the dust plus Λ precedent. No general novelty claim.
 
 **569, GPT-6.3 Astra high.** [Momentum and circulation challenge](../reviews/2026-12-12-transfer/clock-potential-lift.md) accepted the mixed-phase obstruction, implicit lapse restoration and preserved periods.
+
+**570–571, GPT-6.3 Astra high.** [Independent angular expansion](../reviews/2026-12-12-transfer/clock-distance-window.md) confirmed all rms values. Corrected comoving units and distinct position count. [Independent dual solve](../reviews/2026-12-12-transfer/clock-distance-robust.md) confirmed both optimization grids and failure at 1.015 times nominal power.
