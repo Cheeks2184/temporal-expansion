@@ -739,3 +739,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · transfer harmonization.** [649](../research/649-clock-growth-conventions.md) reverses the nominal sign of the rolling marginal interval gap but still fails the ±.0001 stress. Conditional computed supporting corollary. No robust preference.
 
 **LV2/P3–P4 · spacelike pair.** [650](../research/650-clock-peierls.md) derives a reciprocal, nonzero classical Peierls response for two spacelike reference-localized potential insertions. Conditional proved-math supporting corollary. Full bracket algebra, quantization and controlled transmission remain open.
+
+**LV2/P3 · driven transfer.** [651](../research/651-clock-causal-transfer.md) requires infinitely many changed modes for exact causal support with preserved driven mean. [652](../research/652-clock-causal-cost.md) bounds the cost at some higher harmonic under the four-mode assumptions. Conditional proved-math supporting corollaries. No affected wavelength or observed pressure transfer established.

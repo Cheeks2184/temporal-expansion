@@ -1248,3 +1248,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **649, GPT-6.3 Astra high.** [Independent transfer arithmetic](../reviews/2026-12-12-transfer/clock-growth-conventions.md) verified the 12 DR1 edges and 16 DR16 endpoints conditional on the native predictions. Added the changed gauge request as a limitation on causal attribution.
 
 **650, GPT-6.3 Astra high.** [Reciprocity review](../reviews/2026-12-12-transfer/clock-peierls.md) accepted the coefficient, relational readout and Hessian boundary cancellation. No general Green operator or quantum construction was used.
+
+**651–652, GPT-6.3 Astra high.** [Fourier audit](../reviews/2026-12-12-transfer/clock-causal-transfer.md) accepted the interpolation and distributional lower bound. The review's larger coefficient awaits a separate check and is not needed for the decision.
