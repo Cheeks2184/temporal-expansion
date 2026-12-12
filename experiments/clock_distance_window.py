@@ -77,7 +77,7 @@ def contrast(delta,templates,cov):
     return w,norm
 
 
-def noise(sky,w,chi,inv,k,mag):
+def covariance(sky,chi,inv,k,mag):
     pos = chi[:,None]*sky
     delta = pos[:,None,:]-pos[None,:,:]
     radius = np.linalg.norm(delta,axis=-1)
@@ -106,6 +106,11 @@ def noise(sky,w,chi,inv,k,mag):
     assert eig[0] >= -1e-10*eig[-1]
     np.testing.assert_allclose(cov[radius==0],np.broadcast_to(np.diag(cov),cov.shape)[radius==0],
                                atol=1e-14,rtol=1e-10)
+    return cov
+
+
+def noise(sky,w,chi,inv,k,mag):
+    cov = covariance(sky,chi,inv,k,mag)
     mono = np.sum(w[:,None]*mag*spherical_jn(1,chi[:,None]*k),axis=0)
     smooth = simpson(mono**2,x=np.log(k))
     actual = w@cov@w
