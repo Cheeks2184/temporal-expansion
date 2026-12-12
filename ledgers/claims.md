@@ -613,3 +613,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · physical species.** [542](../research/542-acoustic-class-transfer.md) passes the 1% calibrated transport screen at all sampled points in both primary fits. Conditional computed supporting corollary, with sensitivity to the massive species hierarchy. No primordial or survey validation.
 
 **LV2/P2 · nonlinear closure.** [543](../research/543-smooth-second-order.md) bounds the EdS density shortcut by 0.002322 for the registered pair. [544](../research/544-smooth-redshift-kernel.md) clears the same budget for velocity and redshift-space kernels at four epochs. Conditional proved-math and computed supporting corollaries under single-stream smooth growth. No general change-of-statistic guarantee.
+
+**LV3/O1 · angular transfer.** [545](../research/545-velocity-bispectrum-harmonic.md) fails the 1% sixth-harmonic shortcut test in both models. [546](../research/546-velocity-selection-span.md) shows an all-shape degeneracy given scalar bias and anisotropic selection freedom. Conditional proved-math and computed supporting corollaries. No empirical exclusion.

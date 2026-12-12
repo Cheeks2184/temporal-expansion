@@ -1126,3 +1126,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **541, GPT-6.3 Astra high.** [Growing-mode challenge](../reviews/2026-12-12-transfer/acoustic-growing-bound.md) reproduced the inequalities and identified an excluded singular dark mode with finite metric. Added that qualification.
 
 **542–544, GPT-6.3 Astra high.** [Physical species](../reviews/2026-12-12-transfer/acoustic-class-transfer.md) confirmed the six extrema, with a larger hierarchy sensitivity recorded in 542. [Growth barriers](../reviews/2026-12-12-transfer/smooth-second-order.md) verified the all-angle comparison. [Velocity normalization](../reviews/2026-12-12-transfer/smooth-redshift-kernel.md) reproduced the kernels. Qualified the velocity comparison to maximum errors.
+
+**545–546, GPT-6.3 Astra high.** [Harmonic replay](../reviews/2026-12-12-transfer/velocity-bispectrum-harmonic.md) verified 16 failures. [Selection-basis challenge](../reviews/2026-12-12-transfer/velocity-selection-span.md) checked 135 rational cases. Qualified the shared response shift to initially zero response and distinguished scalar bias from anisotropic freedom.
