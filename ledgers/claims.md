@@ -737,3 +737,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P3 · energy cost.** [647](../research/647-clock-relic-excess.md) bounds the fourth-weight contrast by ¾ of the common excitation times the fourth power of the speed cap. [648](../research/648-clock-relic-sharpness.md) approaches that coefficient as the excitation shrinks. Conditional proved-math supporting corollaries. [Lean](../formalization/Excitation.lean) proves only the abstract quadratic moment step and atomic equality witness (proved-formal).
 
 **LV3/O1 · transfer harmonization.** [649](../research/649-clock-growth-conventions.md) reverses the nominal sign of the rolling marginal interval gap but still fails the ±.0001 stress. Conditional computed supporting corollary. No robust preference.
+
+**LV2/P3–P4 · spacelike pair.** [650](../research/650-clock-peierls.md) derives a reciprocal, nonzero classical Peierls response for two spacelike reference-localized potential insertions. Conditional proved-math supporting corollary. Full bracket algebra, quantization and controlled transmission remain open.
