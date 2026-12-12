@@ -621,3 +621,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · all cold orders.** [549](../research/549-all-order-cold-growth.md) proves an Eulerian amplitude criterion and invertible flow before shell crossing in the reduced closure. The planar third harmonic refutes a blanket second-order error allowance. Conditional proved-math supporting corollary.
 
 **LV2/P2 · mixed waves.** [550](../research/550-cold-sum-wave.md) certifies a small sum-wave correction for equal perpendicular inputs. [551](../research/551-cold-unequal-wave.md) proves that both corrections breach the 0.0025 budget at ratio 1:5, μ=+½ and A=.1. Conditional proved-math supporting corollaries. No decision yet at .2 for unequal lengths.
+
+**LV2/P2 · moving coordinates.** [552](../research/552-cold-moving-wave.md) resolves 551 at .2. Only μ=+½ fails the mixed allowance and every third harmonic fails. Conditional proved-math supporting corollary. No crossing is needed to breach the truncation budget.
