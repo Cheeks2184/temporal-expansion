@@ -815,3 +815,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · standing radiation trace.** [699](../research/699-clock-quartet-launch.md) enforces the compact constraints and [700](../research/700-clock-quartet-trace.md) gives 3i/8 in the prescribed ordered limit. Conditional proved-math supporting corollaries. No uniform finite-epoch or quantum inference.
 
 **LV2/P1 · exposure.** [701](../research/701-clock-quartet-duration.md) passes all magnitude tests. The h=10000 grid never meets both fixed-phase 10% tests together. Conditional computed supporting corollary.
+
+**LV2/P1 · finite geometry.** [702](../research/702-clock-quartet-gravity.md) bounds the distinct gravitational and radiation derivatives at the benchmark under its dark stress ceiling. Conditional proved-math supporting corollary.
