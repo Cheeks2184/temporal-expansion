@@ -1,0 +1,3 @@
+# LV2/P4 · A phase-resolved derivative band
+
+Use the rounded dust plus rolling example of 172 from a=1 through a=2. On a prescribed metric require a common comoving wave number k with H/(ck/a)≤0.01 and (ck/a)/E₀≤0.1 throughout. Test a sufficient 1% operator-norm transfer error relative to free acoustic rotation in the same canonical coordinates over the entire interval. Include both signs of the isolated acceleration coefficient |β|≤10⁻¹⁶ M_P² and check the counterexample to assuming it works for |β|≤10⁻⁸ M_P². These are hypothetical coefficient budgets, not measurements. Give a rigorous coarse enclosure if possible and separate failed sufficiency from actual transfer failure. State any required physical momentum cutoff. No sky data or universal EFT claim.
