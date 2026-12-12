@@ -1,0 +1,3 @@
+# LV2/P2 · Compare volume speed and acceleration at equal V
+
+Use 564 and 565 dust plus restricted clock. Derive quadratic H_V² from the integrated Hamiltonian constraint on a flat background torus. Include intrinsic curvature, with a general second variation of the spatial metric. Require the derivative with respect to ln a_V to satisfy the independent acceleration law identically for the scalar linear system. Predict a negative high-k sign from curvature versus tilt before evaluation. At 565's nine points repeat its solver tolerances and require negative sign, |scaled residual|<.0025 and refinement <.00001 with q²/(H² mean M²) scaling. Preserve any failure. No sky data.
