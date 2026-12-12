@@ -1082,3 +1082,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **507–508, GPT-6.3 Astra high.** [Independent moment expansion and canonical reconstruction](../reviews/2026-12-11-transfer/canonical-transfer-and-momenta.md) confirm both calculations. Adopted the stable threshold denominator and explicit dust increment after the endpoint counterexamples, with regression checks.
 
 **509–511, GPT-6.3 Astra high.** [Independent BAO integration](../reviews/2026-12-11-transfer/canonical-bao.md) reproduced all six rows. Replayed after stabilizing 508 arithmetic. [Positive-gap audit](../reviews/2026-12-11-transfer/positive-gap.md) confirms the sharp fixed-rescaling thresholds. Recomputed the reviewer's stronger fixed-amplitude radial counterexample and added it to 510. Only the volume distance enters at 0.295.
+
+**512–513, GPT-6.3 Astra high.** [Physical-scale and finite-mode review](../reviews/2026-12-11-transfer/physical-ruler-growth.md) confirmed the normalization, pressure obstruction and uniform remainder on the prepared branch. Retain the total dust response for any potential comparison.
