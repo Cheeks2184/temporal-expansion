@@ -1396,3 +1396,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **740, GPT-6.3 Astra high.** [Growth tails](../reviews/2026-12-12-transfer/growth-calibration-screen.md) All 252 probabilities reproduced. Added the location of the three failures and the distinction between mixture and fixed-offset coverage.
 
 **741, GPT-6.3 Astra high.** [Compensated monopole](../reviews/2026-12-12-transfer/clock-kinetic-split.md) The actual split and retained entropy pass. Clarified scaling for arbitrary complementary monopoles.
+
+**742, GPT-6.3 Astra high.** [Thermal memory](../reviews/2026-12-12-transfer/clock-pair-memory.md) Independent integration passed. Clarified the local split surface and cancellation of the present temperature from the limiting fraction.

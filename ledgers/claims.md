@@ -885,3 +885,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · Growth calibration.** [740](../research/740-growth-calibration-screen.md) Both histories retain the DR16 crossing under both mixtures. Three equal-prior precision misses prevent a full pass. Conditional computed supporting corollary.
 
 **LV2/P1 and P2 · Initial partition.** [741](../research/741-clock-kinetic-split.md) The gas and fluid launch retains relative entropy but passes the linear transfer tolerances. Conditional proved-math supporting corollary.
+
+**LV2/P1 · Thermal memory.** [742](../research/742-clock-pair-memory.md) The long-wave metric retains a fraction mismatch, while the matched ideal limit passes. Conditional computed supporting corollary.
