@@ -1286,3 +1286,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **674, GPT-6.3 Astra high.** [Constraint audit](../reviews/2026-12-12-transfer/clock-trapped-data.md) verified both global corrections and distinguished uniform-clock trapping from the nonuniform profile. The optional uniform version receives a separate test.
 
 **675–676, GPT-6.3 Astra high.** [Review](../reviews/2026-12-12-transfer/clock-horizon-rate.md) confirmed both laws independently. The proposed outward-only refinement is unnecessary for the present claim and remains separate.
+
+**677, GPT-6.3 Astra high.** [Review](../reviews/2026-12-12-transfer/clock-trapped-excision.md) recovered the sign and both charge derivatives. The matched data omit the interior expansion integral.
