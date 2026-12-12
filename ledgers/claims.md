@@ -841,3 +841,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Growth shell.** [714](../research/714-clock-quartet-survey-band.md) Within the prescribed thermal envelope, the two-interval transition is at a between 3.9503 and 3.9921 times 10⁻¹¹. Later Gaussian data also pass timelikeness on the linear fixed background. Conditional computed supporting corollary.
 
 **LV2/P1 · Fractional force.** [715](../research/715-clock-quartet-nonlinear.md) At the later launch the nonlinear local classical displacement differs from linear by at most .000078125 of D with probability above .999996. Conditional proved-math supporting corollary.
+
+**LV2/P1 and P2 · tilted winding.** [716](../research/716-clock-quartet-winding.md) determines the homogeneous second-order response from the clock graph. The growth-shell coefficient passes .001. Conditional proved-math supporting corollary. Higher-order feedback is open.

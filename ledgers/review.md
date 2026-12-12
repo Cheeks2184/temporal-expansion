@@ -1352,3 +1352,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **715, GPT-6.3 Astra high.** [Fractional force](../reviews/2026-12-12-transfer/clock-quartet-nonlinear.md) The Kirchhoff and initial-event bounds pass. Clarified the future-directed vector sign.
 
 **Checkpoint replay through 714.** A Luna execution worker ran the one-site band, Gaussian, transport, endpoint, survey-band and paired-loss drivers serially at d36db20. All six passed. The lead added [offline checks](../tests/test_clock_preparation.py) for the rational endpoints, absolute PP scores and paired decisions. Numerical replay is separate from the Astra reviews.
+
+**716, GPT-6.3 Astra high.** [Winding review](../reviews/2026-12-12-transfer/clock-quartet-winding.md) directly expanded the charge flux to check compatibility with the mean imposed by winding. No overdetermination at quadratic order.
