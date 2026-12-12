@@ -1230,3 +1230,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **634–635, GPT-6.3 Astra high.** [Homogeneous orbit review](../reviews/2026-12-12-transfer/clock-relic-homogeneous.md) accepted the shell identities, implicit solution and streaming cancellation. Clarified the full exterior and pre-contact requirements of the tangent claim. Added an exact algebraic regression.
 
 **636, GPT-6.3 Astra high.** [Full slope replay](../reviews/2026-12-12-transfer/desi-dr1-shape.md) accepted all six signs, distances, scores and grid checks. Retain the smooth-reference limitation and the earlier pointwise three-coordinate crossing separately.
+
+**637, GPT-6.3 Astra high.** [Covariance review](../reviews/2026-12-12-transfer/clock-thermal-uncertainty.md) accepted both laws. Clarified that the uncorrelated input alone minimizes the marginal momentum variance.
