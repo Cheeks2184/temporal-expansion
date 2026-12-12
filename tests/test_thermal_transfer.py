@@ -94,5 +94,8 @@ class ThermalTransferTest(unittest.TestCase):
             rolling = 1/(1+xm*u)
             self.assertEqual(free/rolling-1, xm*(1-u)**2/u/(1+xm)**2)
         # Error margins at the switch and after rolling propagation.
+        q_min = 2-(.38/(.65+.38)+.011+1e-26)/2
+        self.assertGreater(q_min,1.80)
+        self.assertLess((3-q_min)*30+10,2*(q_min-1)*30)
         self.assertLess(125*.00073**2,6.67e-5)
         self.assertLess(5.27e-9*.0667+5e-15,3.52e-10)
