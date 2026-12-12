@@ -80,3 +80,5 @@ jobs:
         working-directory: formalization
       - run: lake env leanchecker Kinetic
         working-directory: formalization
+      - run: lake env leanchecker Excitation
+        working-directory: formalization
