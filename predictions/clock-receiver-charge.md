@@ -1,0 +1,3 @@
+# LV2/P3 · Can ordinary matter store the remote response?
+
+At one fixed action use 574's compensated initial sign and 650's ordered spacelike masks. Add a canonical massless receiver field with zero initial data and a bounded potential whose derivative at zero implements the receiver mask. Test its post-pulse normal momentum integrated over a finite receiver ball before a metric signal from the source can arrive. Require a strictly signed difference for sufficiently small finite interaction strengths and sign amplitude, a local conservation or flux check, no direct control of the dark coefficients and exact zero in the local matched theory. Distinguish a record on a patch from a reading gathered at one event.
