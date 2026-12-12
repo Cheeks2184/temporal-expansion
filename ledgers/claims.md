@@ -891,3 +891,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Finite pair transfer.** [743](../research/743-clock-pair-band.md) Three finite modes repeat the matched pass and fraction failure after restoring the launch energy constraint. Conditional computed supporting corollary.
 
 **LV2/P1 and P2 · Baryon and cold stress.** [744](../research/744-clock-pair-matter.md) Retaining matter passes both transfer checks, while omission fails at every tested horizon ratio. Conditional computed supporting corollary.
+
+**LV2/P1 · Finite dark feedback.** [745](../research/745-clock-pair-gravity.md) The passive treatment passes the five-reading budget on the ideal thermal reset interval. Conditional proved-math supporting corollary.
