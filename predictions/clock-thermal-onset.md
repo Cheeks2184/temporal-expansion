@@ -1,0 +1,3 @@
+# LV2/P1 · Robust emergence under a finite thermal expansion range
+
+Keep the local action and the 621 field law from rest. First test a prescribed spatially flat expanding background with .85≤Ha²/Hᵣ≤1.05 and arbitrary continuous time dependence. Hold the potential fixed at its ideal reference. Keep the same .99 probability and [1.2,1.5] onset interval and demand no singular radicand anywhere on [.3,1.5]. Use analyticity only for spatial variables. Check the entire thermal interval for the 622 ideal history using entropy and the stress trace. This is an external geometry test. Do not infer the transfer of the full Einstein-fluid theorem in 621 without evolving the thermal perturbations.
