@@ -1,0 +1,3 @@
+# LV2/P2 · Reverse the incoming phase test
+
+Use 539 with incoming dust of arbitrary unit infinity norm in (D_m,T), D=u=0 dark, from a=1/2 to 1. Compare the exact two-component solution with D_s′=−T_s, T_s′=−ℋ T_s−B D_s at identical initial dust data. Seek a uniform absolute error below 0.01 in both components throughout, over K=k/H₀ from 150 to 600 and 0≤β/M²≤10⁻⁸. If the first triangle estimate misses, use the dark Euler equation to absorb its fast derivative into the comparison momentum. Keep the whole band and report the original miss. A bound here does not assume a primordial adiabatic launch or establish fractional error at a zero.
