@@ -599,3 +599,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P4 · uniform phase accuracy.** [536](../research/536-acoustic-uniform-objection.md) verifies the reviewer proposal with two independent input phases. Every eligible mode fails the 1% free rotation test at some allowed positive coefficient in the wider budget despite r≤0.003. Conditional proved-math supporting corollary. The coefficient may depend on the mode.
 
 **LV3/O1 · joint WiggleZ screen.** [535](../research/535-wigglez-growth-geometry.md) passes full and conditional growth screens for both fixed primary fits. Full total-matter χ² values are 3.099 rolling and 2.709 ΛCDM. Conditional computed supporting corollary. Marginal growth reverses the descriptive ordering. No native survey calibration or independent preference.
+
+**LV2/P4 · phase repair.** [537](../research/537-acoustic-retimed-phase.md) controls the original-coordinate error below 0.00206 with supplied β over the positive budget and one k. Conditional proved-math and computed supporting corollary. No control of omitted operators.
