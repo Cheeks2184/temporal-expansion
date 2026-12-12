@@ -1170,3 +1170,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **572, GPT-6.3 Astra high.** [Flow review](../reviews/2026-12-12-transfer/clock-distance-flow.md) recovered the dual bound with rescaled difference columns. Adopted the better conditioned basis and verified original nulls within 4.6×10⁻¹². The next action-response note 573 is a draft until reviewed.
 
 **573, GPT-6.3 Astra high.** [Action review](../reviews/2026-12-12-transfer/clock-local-action.md) independently recovered the leading term and exterior proper-time shift. The earlier radiation existence result requires extension for the canonical reference multiplet.
+
+**574–575, GPT-6.3 Astra high.** [Fixed-law test](../reviews/2026-12-12-transfer/clock-local-input.md) accepted the mixed derivative and finite signs. Clarified admissible data versus device preparation. [Smooth evolution audit](../reviews/2026-12-12-transfer/clock-local-lifespan.md) confirmed the fixed interval and specified the independent lapse-gradient convention now used.

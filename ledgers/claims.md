@@ -657,3 +657,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · simultaneous flow nulls.** [572](../research/572-clock-distance-flow.md) gives a .31296 minimum worst rms at 90% retention. Conditional computed supporting corollary. This limits the compression under two exact first-order nulls, without a residual velocity estimate.
 
 **LV2/P3 · retarded support.** [573](../research/573-clock-local-action.md) gives a nonzero spacelike variation of relational curvature for an ordinary local action deformation and equal incoming data. Conditional proved-math supporting corollary. A change of coupling alone gives no fixed-law signal.
+
+**LV2/P3 · fixed local input.** [574](../research/574-clock-local-input.md) varies only the initial sign in a prescribed matter sector at fixed laws. [575](../research/575-clock-local-lifespan.md) supplies smooth dependence through the complete pulse for sufficiently small inputs. Conditional proved-math supporting corollaries. This defeats universal local domain of dependence on the finite torus with these sources. No realistic device or empirical exclusion follows.
