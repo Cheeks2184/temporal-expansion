@@ -1,0 +1,3 @@
+# LV3/O1 · Retrospective robustness of the last CMASS row
+
+After scoring Woodfinden Table 4 we identified that Table 3 in arXiv v2 lists .084 statistical and .086 total growth error at .5<z<.6 while Table 4 gives .077 total at effective z=.54. Keep the original result. At the same rounded means and model predictions, score the alternative .086 with the original correlation and with Table 3's statistical covariance divided by its total standard deviations. Check 1.96 marginal and 5.9915 two-coordinate pointwise crossings and the original simultaneous criteria. Determine which pointwise conclusions survive the published rounding intervals, without treating either row as corrected or an independent observation.
