@@ -8,7 +8,7 @@ This example concerns a coherent mass Fourier amplitude, without galaxy weightin
 
 ## Sharp bounds
 
-Take b>0 and t=bσ≤π. Put X=b²W² and g(X)=cos √X. Its second derivative for positive X is (sin u−u cos u)/(4u³) at u=√X, nonnegative up to π by differentiation of the numerator. The tangent at t² stays below g even beyond π² since it is nonincreasing and there lies below −1. Thus C≥cos t, attained by equiprobable ±σ. Without a cap C≤1 is attained by probability t²/(2π)² split at ±2π/b with the remainder at rest.
+Take b>0 and t=bσ≤π. Put X=b²W² and g(X)=cos √X. Its second derivative for positive X is (sin u−u cos u)/(4u³) at u=√X, nonnegative up to π by differentiation of the numerator. The tangent at t² stays below g even beyond π² since it is nonincreasing and there lies below −1. This gives the Rossberg lower bound (see [Hu and Lin, Eq. 5](https://doi.org/10.1016/j.jmaa.2005.01.042)). Thus C≥cos t, attained by equiprobable ±σ. Without a cap C≤1 is attained by probability t²/(2π)² split at ±2π/b with the remainder at rest.
 
 If |W|≤V and t≤B=bV≤2π, the upper bound becomes
 
@@ -28,4 +28,4 @@ At z=0 and |n_x n_y|=1/2, b=k_h/200 in inverse km/s for numerical k_h in h/Mpc. 
 
 Entries round up. Both capped examples pass .01 throughout. Uncapped ambiguity exceeds .01 at .10 and .20. The no-cap optimizer uses speeds of about 25133, 12566 and 6283 km/s in row order. These are Newtonian mathematical controls. No evidence for such a tail, or for a hard cap, is implied. Even an arbitrary narrow continuous approximation to the discrete examples would need a separate check of support and variance.
 
-**Judgments.** Conditional draft pending challenge. A second moment alone can miss the redshift response while the entire gravitational stress evolution agrees. The same ambiguity and its removal by a supplied speed prior apply to both backgrounds. Neither the dispersion nor its support is derived or measured here. There is no survey exclusion or comparative advantage.
+**Judgments.** Conditional proved-math supporting corollary after [independent challenge](../reviews/2026-12-12-transfer/cold-velocity-moments.md). A second moment alone can miss the redshift response while the entire gravitational stress evolution agrees. The same ambiguity and its reduction below the registered tolerance by either example cap apply to both backgrounds. Neither the dispersion nor its support is derived or measured here. There is no survey exclusion or comparative advantage.

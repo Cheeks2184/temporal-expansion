@@ -631,3 +631,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · redshift one.** [556](../research/556-cold-peak-correlation.md) retains the failed mesh comparison and a retrospective refinement with a .95095 lower bound on global smoothness loss for the vacuum ensemble. The .93847 rolling lower bound is inconclusive. Conditional computed supporting corollary, without model ordering.
 
 **LV2/P2 · multistream stress.** [557](../research/557-cold-stress-transfer.md) bounds retarded density and tidal errors given total stress history. Equal density and momentum alone permit incompatible one-percent redshift amplitudes. Conditional proved-math supporting corollary.
+
+**LV2/P2 · transverse dispersion.** [558](../research/558-cold-velocity-moments.md) bounds a redshift amplitude at fixed variance. Both stated caps reduce uncertainty below .01 in the examples. Without a cap the two shorter wavelengths miss it. Conditional proved-math supporting corollary.

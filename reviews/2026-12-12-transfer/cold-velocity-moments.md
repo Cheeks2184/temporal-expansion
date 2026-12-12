@@ -1,0 +1,27 @@
+# Independent review of 558 · Matched velocity moments
+
+**LV2/P2, revision `2ed4804a65fb731e4eb46d2b3c97918747ae196b`.** GPT-6.3 Astra, high effort, independent review of [558](../../research/558-cold-velocity-moments.md) against [registration d149a32](../../predictions/cold-velocity-moments.md) and [557](../../research/557-cold-stress-transfer.md). One numerical thread, no survey data. **Pass** for a conditional mathematical result and computed examples. Supporting corollary worth retaining because even exact agreement of the stress history leaves a measurable-in-principle ambiguity in the mass mode. P2 remains open.
+
+## Dynamics and normalization
+
+Take the product of the common planar phase measure, uniform transverse positions and the independent transverse speed law. Conditional on each speed, transverse transport translates the uniform measure and rescales that speed by the same time-dependent factor. In 557's velocity units the factor relative to evaluation is exp[∫ from τ to τ_eval of (λ−1) ds]. Thus at any common time π_y and K_xy vanish, K_yy equals (1+δ) times the same rescaled variance in both preparations, and every other component is common. Poisson stress agrees because density agrees. This persists for a shared admissible planar continuation, including multiple longitudinal streams. It assumes neither uniqueness of singular continuations nor generation from an initially monokinetic growing seed. The cap is imposed at evaluation only.
+
+For the x mode the extra Fourier phase is −k n_x n_y W/(aH), since W=aHf v_y. Independence and symmetry give A_s=A₀ C with A₀ the common transverse-free **redshift** coefficient. Hence |ΔA_s|/|A₀|=|ΔC| for A₀≠0. No factor of two, growth rate or residual h survives at z=0 with |n_x n_y|=1/2 and H₀=100h km/s/Mpc. The result is a diameter in complex Fourier coefficients. Outside the table C may change sign, so this need not be the diameter in moduli. It is also distinct from a power error or a minimax error about the midpoint.
+
+## Sharpness and independent replay
+
+For u≥0, minimize cos u + u² sin(t)/(2t). Its derivative is u[sinc(t)−sinc(u)] on (0,π), changing from negative to positive at t. Beyond π, cosine is bounded below by −1 and the quadratic cannot decrease, so the minimum remains at t for 0<t≤π. Taking expectations at u=b|W| proves the lower bound, attained at |W|=σ. For 0<B≤2π the pointwise ratio (1−cos u)/u² = sinc²(u/2)/2 is decreasing up to B. The upper optimizer therefore places total mass p=σ²/V² equally at ±V and the rest at zero. At B≥2π or without a cap replace V by 2π/b, giving p=t²/(4π²)≤1/4 and C=1. In each case p times the squared speed is exactly σ². Mixtures preserve both constraints. Zero dispersion or b=0 gives C=1 directly, including the trivial V=0 case.
+
+I ran `python3 -B -m experiments.cold_velocity_moments`. The cosine sums through degrees 22 and 20 bracket the answer since the omitted tails alternate with decreasing terms even at 1.5. Independently I bounded L(x)=2 sin²(x/2) with rational sine sums through degrees 31 and 33 on [0,.75], then subtracted pL(B) from L(t) with opposite endpoints (zero subtraction without a cap). All nine intervals lie strictly inside the program's brackets, whose maximum width is below 2.663×10⁻¹⁹. All printed upward roundings in 558 agree.
+
+In increasing k order the uncapped speeds are 25132.74, 12566.37 and 6283.19 km/s, with total moving probabilities 0.000142483, 0.000569932 and 0.002279727. The uncapped diameters are 0.002811182, 0.011228922 and 0.044663511. Both capped columns stay below .01, the largest reaching 0.007492999. The threshold applies to pairwise width. The high speeds are mathematical controls and their backward extrapolation need not stay nonrelativistic.
+
+**Minor wording correction.** Replace “removal by a supplied speed prior” with “reduction below the registered tolerance by either example cap.” A cap generally leaves positive width. A full law fixes C. The bounds are per mode and do not establish that a given tail occurs in either cosmology.
+
+## Prior art and judgments
+
+[Seljak and McDonald (2011)](https://arxiv.org/abs/1109.1888v1) already give the density-weighted velocity hierarchy for redshift distortions. The lower extremum is the classical Rossberg inequality, reproduced in [Hu and Lin (2005), Eq. (5)](https://doi.org/10.1016/j.jmaa.2005.01.042). Their Eq. (6) discusses Dreier’s related fourth-moment upper bound. That assumption differs from the hard support used here. I recommend adding the mathematical citation and treating the cap argument as an elementary corollary without a priority claim.
+
+- **Empirical viability remains open.** Neither the planar preparation nor the endpoint dispersion and tail have been calibrated for a survey in κ=2 or flat ΛCDM.
+- **Predictive superiority is unsupported.** At equal b and equal velocity inputs both backgrounds give the same multiplier range. The registered failures concern dispersion-only control at .10 and .20 h/Mpc. There is no comparison of validated model residuals.
+- **Explanatory superiority is unsupported for this mechanism.** Ordinary ΛCDM with the same collisionless law, planar initial data, transverse independence, variance, support and sight geometry recovers the argument exactly. The rolling sector supplies no velocity prior here. Reopen with a dynamical restriction on the conditional velocity law or an independently calibrated tail bound over the relevant modes.
