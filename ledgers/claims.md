@@ -803,3 +803,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · DR16 voids.** [690](../research/690-clock-void-lrg.md) passes for both primary histories across the specified systematic correlation envelope. Conditional computed supporting corollary. Nonlinear transfer remains open.
 
 **LV3/O1 · five lower void bins.** [691](../research/691-clock-void-redshift.md) and [692](../research/692-clock-void-error.md) pass simultaneous screens for both histories. The .54 pointwise joint miss depends on conflicting growth errors. Conditional computed supporting corollaries.
+
+**LV2/P2 · spherical void outflow.** [693](../research/693-clock-void-shell.md) misses 1% absolute linearity and clears 1% relative calibration at six prescribed points. Conditional computed supporting corollary.

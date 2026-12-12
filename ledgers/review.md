@@ -1312,3 +1312,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **690, GPT-6.3 Astra high.** [LRG review](../reviews/2026-12-12-transfer/clock-void-lrg.md) confirmed the source, covariance and all four archived scores. Grid movement was not independently replayed.
 
 **691–692, GPT-6.3 Astra high.** [CMASS review](../reviews/2026-12-12-transfer/clock-void-error.md) reproduced scores from archived predictions and confirmed the journal conflict. Qualified independent rounding extremes with the systematic quadrature floors. Grid movement remains a lead check.
+
+**693–694, GPT-6.3 Astra high.** [Shell review](../reviews/2026-12-12-transfer/clock-void-shell.md) independently reproduced the six nonlinear solutions. Rejected the original log difference proof for a missing divisor. Replaced it with the direct difference comparison subject to recheck.
