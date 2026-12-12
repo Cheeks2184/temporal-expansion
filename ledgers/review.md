@@ -1262,3 +1262,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **658–659, GPT-6.3 Astra high.** [Gravity audit](../reviews/2026-12-12-transfer/clock-solid-gravity.md) accepted 658, rejected the original momentum equation and confirmed the corrected equation and growth result at c3d9bbb. The lead found the same error in the 660 constraint replay.
 
 **660, GPT-6.3 Astra high.** [Finite replay](../reviews/2026-12-12-transfer/clock-solid-finite.md) reproduced the original constraint failure and independently matched all corrected rows. Clarified scalar momentum.
+
+**661, GPT-6.3 Astra high.** [Receiver check](../reviews/2026-12-12-transfer/clock-receiver-charge.md) accepted both signs, exact flux argument and local ratio allowing receiver backreaction. The plateau and finite domain remain essential.

@@ -753,3 +753,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · fixed physical mode.** [658](../research/658-clock-solid-fixed-mode.md) controls bounded fast energy and [corrected 659](../research/659-clock-solid-gravity.md) gives relative site compression above ten with self-gravity for suitable finite k and small clock speed. Conditional proved-math supporting corollaries. The limits are sequential.
 
 **LV2/P2 · finite launches.** [660](../research/660-clock-solid-finite.md) finds relative compression above ten for both smaller speeds at k/H₀=150 in both preparations. Conditional computed supporting corollary. Equal initial number compression does not set scalar momentum to zero.
+
+**LV2/P3 · local matter record.** [661](../research/661-clock-receiver-charge.md) gives a signed stored momentum and a pointwise rate ratio with finite couplings on a short compact slab. Conditional proved-math supporting corollary. A hypothetical preset input and ideal detector suffice. Measurable sensitivity is open.
