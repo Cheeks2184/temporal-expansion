@@ -1,0 +1,3 @@
+# LV2/P2 · Does restoring the Einstein constraints remove the growing mode?
+
+Use 658's canonical family in GR plus positive comoving dust, no other sectors, on an expanding flat compact interval with g>4/9. Use dust proper time and synchronous coordinates. Test convergence of all scalar metric, dust and site-density variables at fixed nonzero harmonic, then seek factor ten growth of compression relative to dust for a finite subhorizon mode. Check constraints, pressure and anisotropic stress and distinguish sequential limits from any uniform cutoff statement. No sky or numerical parameter scan.
