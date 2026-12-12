@@ -594,3 +594,5 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 **517, LV2/P2.** The [moving frame](research/517-moving-momentum-cusp.md) handles a massive Fermi launch. Test its duration using directional tides, and whether failure of the frame alone can affect stress regularity on a smooth test geometry.
 
 **518–520, LV2/P2.** The [fold example](research/519-kinetic-fold-stress.md) and [invariant trace](research/520-curved-kinetic-fold.md) motivate testing the exact finite-mass equilibrium launch before attributing regularity loss to the model. No fold formation is established.
+
+**521, LV2/P1–P2.** [Instantaneous massive equilibrium](research/521-relic-mass-rounding.md) avoids the test cusp. Reopen for a collision-derived low-momentum profile or bounded differences in independently evolved metrics. For O1 test whether primary normalization restores information in the archived BOSS covariance without reading the measured growth vector.
