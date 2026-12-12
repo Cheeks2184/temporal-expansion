@@ -590,3 +590,5 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 **512–514, LV2/P2 and LV3/O1.** [Full linear potential](research/514-total-weyl-copy.md) responds to incoming data even with identical physical expansion. The two chosen launches fail to give a sizable short-scale difference. Require physically propagated kinetic and metric initial data before extending this comparison. Next test whether the [uniform BSSN argument](research/234-persistent-bounded-curvature.md) accommodates smooth collisionless matter.
 
 **515–516, LV2/P2.** [Curvature formulation](research/515-curvature-frame-lifespan.md) cross-checks 234. [Dyadic estimates](research/516-compact-vlasov.md) include noncompact smooth kinetic data, with neither a uniform cold limit nor the exact massive Fermi cusp on the low ball. Test transported geodesic frames and covariant derivatives before altering the launch spectrum.
+
+**517, LV2/P2.** The [moving frame](research/517-moving-momentum-cusp.md) handles a massive Fermi launch. Test its duration using directional tides, and whether failure of the frame alone can affect stress regularity on a smooth test geometry.
