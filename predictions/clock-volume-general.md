@@ -1,0 +1,3 @@
+# LV2/P2 · From initial comparisons to a scalar growth solution
+
+For the same clock-volume time as 562 derive the full quadratic shift of volume acceleration at fixed V,W,Q and total dust rest mass, now allowing arbitrary first-order expansion, curvature, shear and dust tilt. Require elimination of unknown second-order geometry using integrated constraints, or name the surviving datum. Check against both 562 and 563, constant lapse with initial expansion variance, and use independent averaging identities. This is a kinematic transfer for regular families. Do not assume arbitrary perturbations satisfy the constraints or transplant the multi-species CLASS transfers into a two-component Einstein system.
