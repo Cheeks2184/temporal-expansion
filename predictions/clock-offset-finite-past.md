@@ -1,0 +1,3 @@
+# LV2/P1–P3 · Finite pre-launch timelike history
+
+Use 602's exact field data and thermally motivated 6 MeV example, but restrict the clock requirement to A=3×10⁻¹¹ through a_i=10⁻¹⁰. Take .8≤j≤2, γ≤1.2L²a²I, the same lapse ceiling, P(A)≤2ρ⋆√r d A⁵ (compare 589's homogeneous regular branch) and d=2×10⁻⁸. Seek a success upper bound below .01 via the mean absolute field increment at displacement 1/400 along one axis, with the exact Gaussian lattice variance or conservative enclosure, metric normalization and nonlinear evolution. Check the canonical radius scale on the reference radiation history. No extension to zero scale factor. Preserve the momentum hypothesis and test its necessity.
