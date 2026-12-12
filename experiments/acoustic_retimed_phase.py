@@ -54,8 +54,7 @@ def band(x):
     return x if isinstance(x, Band) else Band(x)
 
 
-def cell(a, beta):
-    k = 15000
+def cell(a, beta, k=15000):
     a3 = a*a*a
     x = 17/(17+3*a3*a3)
     c = x.root()

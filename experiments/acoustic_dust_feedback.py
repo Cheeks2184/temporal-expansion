@@ -4,8 +4,7 @@ from fractions import Fraction as Q
 from experiments.acoustic_retimed_phase import Band, cell
 
 
-def bounds(a, beta):
-    k = 15000
+def bounds(a, beta, k=15000):
     a3 = a*a*a
     x = 17/(17+3*a3*a3)
     rho = Q(207,100)*(x/Q(17,20)).root()
@@ -25,7 +24,7 @@ def bounds(a, beta):
     back = b*dust*(length+3*speed/k)/k
     drive = dark*(length/speed+3/k)/b
     assert dust.hi < 1 and (1+3*dark/(k*k)).hi < Q(101,100)
-    return [cell(a, beta)[0]+(alpha*deta).hi, (back*deta).hi, (drive*deta).hi]
+    return [cell(a, beta, k)[0]+(alpha*deta).hi, (back*deta).hi, (drive*deta).hi]
 
 
 def certificate(count, bins):
