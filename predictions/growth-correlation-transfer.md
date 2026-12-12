@@ -1,0 +1,3 @@
+# LV3/O1 · Which covariance constraints suffice to resolve the ELG contrast?
+
+Retrospective on 668. For just the DR1 ELG and DR16 QSO pair on the fine archive, fix the released marginal covariances. Ask whether nonnegative correlation of raw df and fσ₈ alone forces the simultaneous pair threshold to be crossed. Seek the sharp minimum residual correlation. Then impose a bound on every absolute raw cross-block correlation (without sign constraints). Compute the minimum such bound permitting the pair to touch the threshold, certifying positive semidefiniteness of a witness. Test .01, .05 and .10 as planning assumptions. No substitution of a BAO mode correlation for a fitted estimator covariance. No new sky data.
