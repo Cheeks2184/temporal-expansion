@@ -592,3 +592,5 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 **515–516, LV2/P2.** [Curvature formulation](research/515-curvature-frame-lifespan.md) cross-checks 234. [Dyadic estimates](research/516-compact-vlasov.md) include noncompact smooth kinetic data, with neither a uniform cold limit nor the exact massive Fermi cusp on the low ball. Test transported geodesic frames and covariant derivatives before altering the launch spectrum.
 
 **517, LV2/P2.** The [moving frame](research/517-moving-momentum-cusp.md) handles a massive Fermi launch. Test its duration using directional tides, and whether failure of the frame alone can affect stress regularity on a smooth test geometry.
+
+**518–520, LV2/P2.** The [fold example](research/519-kinetic-fold-stress.md) and [invariant trace](research/520-curved-kinetic-fold.md) motivate testing the exact finite-mass equilibrium launch before attributing regularity loss to the model. No fold formation is established.
