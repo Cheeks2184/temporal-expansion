@@ -773,3 +773,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P4 · rod resolution.** [672](../research/672-clock-rod-resolution.md) restricts the cell count and excludes .99 reliability for the specified covariance-only tests. Conditional proved-math supporting corollary. The tilted reference weighting and one number per cell matter.
 
 **LV2/P3 · transonic test flow.** [673](../research/673-clock-horizon-flow.md) gives finite positive winding and charge densities through the sound and metric horizons with inward energy supply. Conditional proved-math supporting corollary. No exact stationary closed evolution follows.
+
+**LV2/P3 · compact trapping.** [674](../research/674-clock-trapped-data.md) realizes marginal and trapped spheres with a regular transonic limiting profile at fixed charges and exterior, at the cost of a proper-volume deficit. Conditional proved-math supporting corollary. No formation or common curvature cutoff claimed.
