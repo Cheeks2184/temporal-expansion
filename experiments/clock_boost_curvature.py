@@ -13,9 +13,9 @@ def check():
     norm = sqrt(count.sum()*1.5*var)*exp(.05)
     k = 6.23e-6
     initial = exp(2*norm)*(4*k**2*norm+2*(k*norm)**2)/6
-    final = (initial+1e-10/9)*(.3**-9)
+    final = (initial+1e-80+1e-10/9)*(.3**-9)
     print(risk, norm, initial, final)
-    assert risk+.000284 < .01 and norm < .026 and initial < 1e-12 and final < 1e-6
+    assert risk < .000221 and norm < .026 and initial < 7.5e-13 and final < 1e-6
 
 
 if __name__ == '__main__':
