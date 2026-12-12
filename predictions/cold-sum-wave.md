@@ -1,0 +1,3 @@
+# LV2/P2 · All omitted orders at the perpendicular sum wave
+
+Take two orthogonal equal-length real growing cosines in the 549 system. Target the coefficient of cos[(p+q)·x] in density and normalized infall. For each incoming A=0.1 and 0.2, bound the all-order difference from the exact second-order answer divided by A. Require 0.0025 on each separately. Use a common enclosure over both 543 histories and a≤1. Resolve orders through 8 and 10 with componentwise rational interval barriers. If inconclusive extend through 12 and sharpen the shell norm tail with parity or a fixed-wave estimate. Try to continue the proof past the original majorant by using actual bounds at low degrees. Record all failures. No observation, fit, or assertion about unrelated harmonics.
