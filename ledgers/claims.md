@@ -713,3 +713,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · free streaming.** [628](../research/628-clock-thermal-streaming.md) retains the 626 clock and metric margins with collisionless massless matter. Conditional proved-math supporting corollary. No measured distribution or multipole-accuracy claim.
 
 **LV2/P3 · ordinary kinetic support.** [629](../research/629-clock-relic-support.md) obtains a positive exterior cubic curvature difference in a finite expanding box at fixed law and initially identical geometry, particle current and stress. One massive species suffices. Conditional proved-math supporting corollary. No transmitter, empirical exclusion or unique earlier history.
+
+**LV2/P3 · kinetic invariants.** [630](../research/630-clock-relic-casimirs.md) retains the exterior contrast with equal pointwise occupation statistics. [631](../research/631-clock-relic-rearrangement.md) realizes a canonical permutation with isotropic stress. Conditional proved-math supporting corollaries. Both require nonmonotone structure and neither supplies the physical preparation.
