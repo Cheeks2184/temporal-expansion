@@ -1,0 +1,3 @@
+# LV2/P1 and P2 · The finite inverse clock
+
+Test 716's limiting compact equations on the prescribed ideal metric without truncating amplitude or generated harmonics. Take s from 1 to 10000. Initialize T⁵ at s=1 to 1−d and T⁴ T_s to 1−u with the zero-mean Gaussian fields d,u of 715. These are supplied graph data matching the constant-time prescription to first order only. Require .99 probability of smooth development, spacelike leaves, positive rate and |z/t⁵−1|<.1 throughout the covered slab. Enforce winding and the charge flux together. Check homogeneous and small-mode limits. No claim for finite x, gravity, thermal plasma, a physical quantum measure or an exact match on constant-time endpoints.
