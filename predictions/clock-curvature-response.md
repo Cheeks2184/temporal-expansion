@@ -1,0 +1,3 @@
+# LV2/P2–P3 · Can spatial curvature reverse the equal-mass result?
+
+Keep 562's time convention, initial uniform isotropic expansion, normal dust, same V,Q,W and total dust mass. Permit arbitrary smooth torus geometry. Eliminate the constraint density before comparing to homogeneous flat data. Test for sign reversal using a periodic conformal metric and calibrated u chosen jointly. Require actual smooth positive dust and clock data, fixed finite wavelength followed by small amplitude, and an independent treatment of the mean curvature integral. Distinguish spatial curvature from mean extrinsic curvature. A reversal would preclude extrapolating the flat sign to all cosmological perturbations.
