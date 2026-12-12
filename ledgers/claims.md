@@ -785,3 +785,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P3 · influx scale.** [679](../research/679-clock-horizon-scale.md) clears both logarithmic growth screens and M87* supply. Sgr A* lacks a qualifying plasma interval. Conditional computed supporting corollary. No orbital mass derivative measured.
 
 **LV2/P3 · S2.** [680](../research/680-clock-s2-annulus.md) clears the registered annular source scale. Conditional computed supporting corollary. No fitted orbital prediction.
+
+**LV2/P3 · transported energy.** [681](../research/681-clock-interior-budget.md) controls the instantaneous missing kinetic momentum by the launch charge under nonexpansion. Conditional proved-math supporting corollary. No propagation guarantee.

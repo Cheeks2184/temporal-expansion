@@ -8,7 +8,7 @@ Write λ=−K>0, s=√(N²−A)/b, ρ=λN/(b²s), p=−λs/N. From [175](175-com
 
     j=Nρ−λs=Aρ/N,    J=∫j dV,    Q=J+λW.
 
-This j is the clock momentum from the kinetic action before the topological shift. On any exterior Cauchy chart the canonical density divided by the spatial volume density supplies j. No lapse or time derivative of λ need be supplied independently. The identity j≤√A ρ≤Nρ is pointwise.
+This j is the clock momentum from the kinetic action before the topological shift. On the exterior part of a clock leaf the kinetic momentum density divided by the spatial volume density supplies j. The full shifted momentum instead supplies Nρ and would incorrectly give zero for the multiplier estimate even with no excision. No lapse or time derivative of λ need be supplied independently. The identity j≤√A ρ≤Nρ is pointwise.
 
 Let I be the image of a fixed launch set under the clock normal flow. Use φ as time, L=dV/dV₀ along that flow and dot for the transported derivative. Then L̇=NθL and energy conservation implies
 
@@ -35,4 +35,4 @@ A relative bound using only exterior inputs is λ_hat/λ≤(1−ε Q/(W λ_hat))
 
 The logarithmic derivatives with respect to λ are c_s² for ρ and N, 2−c_s² for |p| and 1−c_s² for c_s. Thus density, lapse and speed increase by factors at most 1+ε/η and pressure magnitude by at most its square. In particular ε/η≤.004 suffices for a one percent instantaneous test of all four. The substitution is a diagnostic evaluated on the exact data. Merely replacing the stress without adjusting the Einstein constraint would generally violate it.
 
-**Judgments.** Conditional draft pending review. This bounds a finite error despite [678](678-clock-trapped-memory.md)'s exact obstruction. Supplying new exterior canonical data on every leaf is stronger than knowing the launch exterior. The estimates provide neither a common lifespan nor a bound on amplification by the exterior dynamics. They give no prescription beyond a singular slice, observational constraint, relative predictive advantage or explanatory saving. Local GR with a prescribed scalar coefficient needs no analogous interior sum.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-interior-budget.md). This bounds a finite error despite [678](678-clock-trapped-memory.md)'s exact obstruction. Supplying new exterior canonical data on every leaf is stronger than knowing the launch exterior. The estimates provide neither a common lifespan nor a bound on amplification by the exterior dynamics. They give no prescription beyond a singular slice, observational constraint, relative predictive advantage or explanatory saving. Local GR with a prescribed scalar coefficient needs no analogous interior sum.
