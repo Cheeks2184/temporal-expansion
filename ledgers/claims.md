@@ -927,3 +927,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Constant tension.** [761](../research/761-clock-tension-release.md) Matching at the winding integral preserves the incoming scalar pair, stress and charge. Conditional proved-math supporting corollary.
 
 **LV2/P1 · Multiplier cap.** [762](../research/762-clock-tension-cap.md) A one-sided variation selects the first winding crossing on a regular expanding branch. Conditional proved-math supporting corollary.
+
+**LV3/O1 and LV2/P1 · Fixed-drag transfer.** [763](../research/763-clock-tension-background.md) Direct expansion and ruler corrections preserve the registered screens for the same thermal history. Conditional proved-math supporting corollary.
