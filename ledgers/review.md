@@ -1322,3 +1322,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **698, GPT-6.3 Astra high.** [Cell review](../reviews/2026-12-12-transfer/clock-void-cylinder.md) confirmed both probability bounds. The reviewer's displaced rectangular stress is outside the stated domain and does not establish a measured survey failure.
 
 **699–700, GPT-6.3 Astra high.** [Trace review](../reviews/2026-12-12-transfer/clock-quartet-trace.md) confirmed the compact projection, proper-time pullback and all-frequency count. Preserve the order of limits because the normalized derivative interaction can grow at fixed x.
+
+**701, GPT-6.3 Astra high.** [Exposure review](../reviews/2026-12-12-transfer/clock-quartet-duration.md) independently integrated the three responses to within 6.3×10⁻¹². Fixed-epoch transfer is separate.

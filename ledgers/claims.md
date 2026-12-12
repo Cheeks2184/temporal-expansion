@@ -813,3 +813,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2, LV3/O1 · finite cells.** [698](../research/698-clock-void-cylinder.md) controls a cylindrical event under common shell-dependent radial dispersion and separation-angle rectangles only in the cold limit. Conditional proved-math supporting corollary.
 
 **LV2/P1 · standing radiation trace.** [699](../research/699-clock-quartet-launch.md) enforces the compact constraints and [700](../research/700-clock-quartet-trace.md) gives 3i/8 in the prescribed ordered limit. Conditional proved-math supporting corollaries. No uniform finite-epoch or quantum inference.
+
+**LV2/P1 · exposure.** [701](../research/701-clock-quartet-duration.md) passes all magnitude tests. The h=10000 grid never meets both fixed-phase 10% tests together. Conditional computed supporting corollary.
