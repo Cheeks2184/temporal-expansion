@@ -1308,3 +1308,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **688, GPT-6.3 Astra high.** [Curvature review](../reviews/2026-12-12-transfer/clock-volume-hubble.md) confirmed the integral, identity and all nine growth tests. No change required.
 
 **689, GPT-6.3 Astra high.** [Sampling review](../reviews/2026-12-12-transfer/clock-volume-sampling.md) reproduced both drivers. Extended the input guard to the encoded line including prefix, newline and terminator plus the 100-redshift limit. Neither replay needs different values.
+
+**690, GPT-6.3 Astra high.** [LRG review](../reviews/2026-12-12-transfer/clock-void-lrg.md) confirmed the source, covariance and all four archived scores. Grid movement was not independently replayed.

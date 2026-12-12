@@ -799,3 +799,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · volume speed.** [688](../research/688-clock-volume-hubble.md) gives a negative short-scale quadratic shift in squared volume speed despite positive acceleration shift. Conditional proved-math and computed supporting corollary. No light-cone transfer.
 
 **LV2/P2 · signed expansion.** [689](../research/689-clock-volume-sampling.md) clears the narrow-window phase and signed residual tests. Conditional computed supporting corollary. No interval-wide error bar follows.
+
+**LV3/O1 · DR16 voids.** [690](../research/690-clock-void-lrg.md) passes for both primary histories across the specified systematic correlation envelope. Conditional computed supporting corollary. Nonlinear transfer remains open.
