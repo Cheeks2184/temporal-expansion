@@ -21,12 +21,16 @@ def interval(pred,obs,cov,ng,full,conditional):
         raise ValueError('no allowed amplitude')
     radius = np.sqrt((budget-best@best)/(signal@signal))
     bounds = np.array([max(0.,center-radius),center+radius])
-    assert bounds[1]>0
+    if bounds[1]<=0:
+        raise ValueError("no positive amplitude")
     for amp in bounds:
         residual = pred.copy()
         residual[-ng:] *= amp
         residual -= obs
         score = residual@np.linalg.solve(cov,residual)
+        if amp == 0:  # Physical boundary can lie inside the score ellipse.
+            assert score <= geometry+budget+1e-10
+            continue
         np.testing.assert_allclose(score,geometry+budget,rtol=0,atol=1e-10)
     return bounds
 
@@ -43,7 +47,7 @@ def run(binary,root):
                 x = interval(a,d,c,3,16.919,7.815)
                 y = interval(b,e,m,1,7.815,3.842)
                 joint = [max(x[0],y[0]),min(x[1],y[1])]
-                print(name,'WiggleZ',x,'QSO',y,'intersection',joint,flush=True)
+                print(name,'WiggleZ',x,'QSO',y,'intersection',joint if joint[0]<=joint[1] else 'empty',flush=True)
                 result.append(np.r_[x,y,joint])
         if fine:
             print('max movement',abs(old-result).max())
