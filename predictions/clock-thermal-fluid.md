@@ -1,0 +1,5 @@
+# LV2/P2 · Self-gravity after ideal decoupling
+
+Combine 609 and 621 on [.6,1.5] in x, beginning after the 622 instantaneous split. Keep the original potential, compensated conformal data and resting field law, ideal dust and two separately conserved perfect fluids. One has the equilibrium photon plus massive electron equation of state from 622. The other is massless radiation with the three-pair normalization and no anisotropic stress. Give all initial compensation to the latter. Count suppression of neutrino free streaming as an approximation, not a new microphysical result.
+
+First require a local analytic expansion of the massive fluid pressure in its rest energy, uniformly over the interval, with quantitative nonlinear and differentiated estimates usable in 609. Then test the actual coupled constrained system. Demand a regular positive radicand, fractional conformal metric drift below .001, and increasing timelike field everywhere on [1.25,1.5] with joint probability above .99 under the same synthetic priors. No statement about a prior history, a decoupling surface with perturbations, or subsequent evolution to today.
