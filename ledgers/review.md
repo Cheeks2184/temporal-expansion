@@ -1442,3 +1442,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **763, GPT-6.3 Astra high.** [clock-tension-background](../reviews/2026-12-12-transfer/clock-tension-background.md) Verified radiation floor and geometry scores. The actual drag epoch and abundances need separate treatment.
 
 **764, GPT-6.3 Astra high.** [clock-tension-transfer](../reviews/2026-12-12-transfer/clock-tension-transfer.md) Luna xhigh replay caught the erroneous velocity comparison. Astra verified the repaired trace bound at 2c9a84c. Corrected the heading on the growing mode.
+
+**764 recheck, GPT-6.3 Astra high.** [Corrected velocity barrier](../reviews/2026-12-12-transfer/clock-tension-barrier.md) Independently verified 46<48 and the unchanged endpoint tolerance.
