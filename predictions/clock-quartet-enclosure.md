@@ -1,0 +1,3 @@
+# LV2/P1 · Remove dependence on floating-point evolution at the benchmark
+
+At 701's retrospectively chosen h=10⁶ and N=50 bound the absolute distance of both exact radiation-limit fixed-phase readings from 3i/8 by .03 using analytic estimates and rational arithmetic for any endpoint constants. Include the pair transients and time-dependent potential. For the actual 699 compact branch include 703's comparison and separately compare the normalized outgoing field and its elapsed-time derivative in the declared background field coordinate. Require the original .0375 absolute allowance on both. A failure of a triangle bound alone is inconclusive.
