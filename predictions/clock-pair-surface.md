@@ -1,0 +1,3 @@
+# LV2/P1 · Can a uniform thermal slice replace the incident dark state?
+
+At a=10⁻⁸ set the rolling density uniform and velocity normal to the uniform photon-temperature slice of the resulting data. Preserve the two constraints by compensating only the tightly coupled bath as in 749. Include the surface displacement due to compensation. Compare to 745's finite-gravity reset evolved from 10⁻¹⁰ with all angular moments on 0<x_final≤.07. Require both launch differences below .001 and all five final readings within 10⁻⁸ at a=10⁻⁶ per unit seed. Test continuous equations, without new data or a claim of spontaneous creation.
