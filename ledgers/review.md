@@ -1330,3 +1330,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **703, GPT-6.3 Astra high.** [Benchmark review](../reviews/2026-12-12-transfer/clock-quartet-benchmark.md) confirmed the scalar bounds and pullback, conditional on separately accepted 702. Numerical quadrature remains a separate argument.
 
 **704, GPT-6.3 Astra high.** [Enclosure review](../reviews/2026-12-12-transfer/clock-quartet-enclosure.md) confirmed the endpoint arithmetic and analytic error bounds under independently checked 703. This scope includes the specified background field coordinate.
+
+**705, GPT-6.3 Astra high.** [Radiation-slice review](../reviews/2026-12-12-transfer/clock-quartet-uncertainty.md) verified the symplectic reduction and commutator. The signed-filter counterexample motivates the separate positive-weight check.

@@ -821,3 +821,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · classical fixed parameters.** [703](../research/703-clock-quartet-benchmark.md) closes the dark bound in 702 and limits the normalized Ricci correction below .000005 at the declared standing launch. Conditional proved-math supporting corollary.
 
 **LV2/P1 · classical carrier.** [704](../research/704-clock-quartet-enclosure.md) bounds both fixed-duration errors below .0375 without a numerical evolution assumption. Conditional proved-math supporting corollary. No quantum preparation follows.
+
+**LV2/P1 and P4 · quantum launch.** [705](../research/705-clock-quartet-uncertainty.md) excludes the specified .99 four-site reliability for h≥6 in the linear projected prescription. Conditional proved-math supporting corollary. No inference to the full unfiltered clock.
