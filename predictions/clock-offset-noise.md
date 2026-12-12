@@ -1,0 +1,3 @@
+# LV2/P1 · Independent spectator fluctuations
+
+Add independent Gaussian canonical δq_i on the 593 signed lattice with flat dimensionless power (H_I/2π)² and zero normal velocity perturbation. Compensate radiation through constraints, keeping ordinary initial potentials and velocities. At d=10⁻⁸ and 2×10⁻⁸ and H_I=10⁻¹⁴ and 10⁻¹¹ eV, require probability ≥.99 of |δq|<.05 L_t throughout the same box and time. Permit an upper probability obstruction at one point or an inconclusive result. H_I is an input amplitude inspired by light spectator fluctuations. Do not infer reheating, persistence, inflationary scale or a quantum state from this classical test.
