@@ -1,0 +1,3 @@
+# LV2/P2 · Does tensor evolution distinguish the local replacement?
+
+Take an initially flat expanding torus with spatially rotating transverse traceless shear of fixed norm, nonzero periodic wave number, homogeneous comoving dust and homogeneous dark initial state. Match the two histories at zero shear using 576, keep the action fixed and solve the Hamiltonian constraint by changing the initial expansion equally on both sides. Test whether the measured directional expansion split in a parallel dust frame agrees through cubic order in initial shear. Require exact homogeneous reduction, equal proper time, constraint propagation and nonzero finite-mode interpretation. No survey data.
