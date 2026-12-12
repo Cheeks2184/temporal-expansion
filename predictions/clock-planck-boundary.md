@@ -1,0 +1,5 @@
+# LV3/O1 and O2 · Retrospective PR4 covariance sensitivity
+
+Use 444's refined PT conditional residuals rounded to five decimals, 707's archived whitened PP residuals and pinned release. Reconstruct the marginal PP residual by undoing conditioning. Keep zero direct PP–TT, TT/PT joint and native PP covariance fixed. Rebin inherited PT–PP only from edges [8,40,84] to [8,41,84] under the wrapper's convention. Require positive definiteness, original scores within .0001, and movements below .05 whitened units and .2 χ² for both histories. Repeat the .025 upper-tail decision and 708's .5 nat, .80 power decisions. Propagate rounding below .001 in scores and limits. Preserve all original tests. No new sky measurements.
+
+Also test arbitrary PT–PP cross blocks with conditional canonical correlation ≤.25, allowing all nine rows. Is the nine-band .025 screen uniform? Find the largest guaranteed correlation radius to .001 for each point. Can any positive definite cross block restore .80 power at .5 nat under vacuum truth? This is a sensitivity class, not an inferred uncertainty budget.
