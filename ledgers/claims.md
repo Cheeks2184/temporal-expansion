@@ -893,3 +893,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 and P2 · Baryon and cold stress.** [744](../research/744-clock-pair-matter.md) Retaining matter passes both transfer checks, while omission fails at every tested horizon ratio. Conditional computed supporting corollary.
 
 **LV2/P1 · Finite dark feedback.** [745](../research/745-clock-pair-gravity.md) The passive treatment passes the five-reading budget on the ideal thermal reset interval. Conditional proved-math supporting corollary.
+
+**LV2/P1 · Angular closure.** [747](../research/747-clock-pair-angular.md) The specified continuous histories meet the angular truncation allowance at both orders. Conditional proved-math supporting corollary.

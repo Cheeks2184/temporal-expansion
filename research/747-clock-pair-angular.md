@@ -1,6 +1,6 @@
 # 747 · A round trip through the omitted radiation multipoles
 
-**LV2/P1.** [Protocol 5725bbd](../predictions/clock-pair-angular.md). Take the exact continuous thermal histories of [743](743-clock-pair-band.md) and [744](744-clock-pair-matter.md), including their finite starts, and the finite-gravity reset of [745](745-clock-pair-gravity.md). Compare the continuous equations ending at ℓ=L with G_{L+1}=0 against the complete hierarchy. For the free hierarchy and artificial reflection from a cutoff see [Ma and Bertschinger](https://arxiv.org/abs/astro-ph/9506072). Here a return to low orders is needed to affect any of the five readings.
+**LV2/P1.** [Protocol 5725bbd](../predictions/clock-pair-angular.md). Take the exact continuous thermal histories of [743](743-clock-pair-band.md) and [744](744-clock-pair-matter.md), including their finite starts, and the finite-gravity reset of [745](745-clock-pair-gravity.md). Compare the continuous equations ending at ℓ=L with G_{L+1}=0 against the complete hierarchy. For the free hierarchy and artificial reflection from a cutoff see [Ma and Bertschinger](https://arxiv.org/abs/astro-ph/9506072). For sparse propagation bounds see [Giscard et al.](https://arxiv.org/abs/1410.6637). Here a return to low orders is needed to affect any of the five readings.
 
 ## A norm that propagates through decoupling
 
@@ -28,4 +28,4 @@ The start and the affine forcing have support only in the finite block through �
 
 This is below 2.23·10⁻¹¹ at L=6 and 2.21·10⁻²⁷ at L=10. The latter bound is far below ordinary floating-point precision. Only the angular truncation is controlled at that level.
 
-**Judgments.** Conditional draft pending review. Truncation clears the specified budget for both cosmologies. This supplies no bound on time integration, thermal quadrature, finite hot initialization or the physical validity of the collision law. The gravity and radiation argument is shared with GR. No empirical, predictive or explanatory advantage follows.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-pair-angular.md). Truncation clears the specified budget for both cosmologies. This supplies no bound on time integration, thermal quadrature, finite hot initialization or the physical validity of the collision law. The gravity and radiation argument is shared with GR. No empirical, predictive or explanatory advantage follows.
