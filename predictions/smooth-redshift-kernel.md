@@ -1,0 +1,3 @@
+# LV2/P2 and LV3/O1 · Velocity and redshift-space second order
+
+Keep 543's smooth dust histories. Apply the identical 0.0025 normalized budget at input A=0.2 to the velocity kernel in units of fD² and to the plane-parallel redshift-space density in units of D², with fixed bias b₁=1 and 2, shared higher bias and no velocity bias. Check the supremum over angles at z=0, 0.44, 0.60 and 0.73. Use the fastest growing solution. Require the two independent launch depths a=10⁻³ and 10⁻⁵ and joint tolerance refinement to agree below 10⁻⁷ on kernel errors. Derive which terms cancel in the mapping before scoring. Report failures without changing the proxy budget. This is a theoretical sensitivity test with no observational data.
