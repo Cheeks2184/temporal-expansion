@@ -6,15 +6,15 @@ def rate(c, w=1.0, k=1.0):
     # M_P = 1. Three Gauss points integrate the quartic radial polynomial.
     if w <= c*k:
         return 0.0
-    center = w/(2*c)
+    if k < 0 or c <= 0:
+        raise ValueError("Require nonnegative momentum and positive speed")
     total = 0.0
     for x, weight in ((-math.sqrt(.6), 5/9), (0, 8/9), (math.sqrt(.6), 5/9)):
-        p = center + k*x/2
-        q = w/c - p
-        longitudinal = (p*p + k*k - q*q)/(2*k)
-        vertex_squared = c**4 * (p*p - longitudinal**2)**2
-        total += weight * k/2 * vertex_squared
-    return total/(8*math.pi*c**3*k)/(4*w)
+        # Cancel dp/k before evaluation. The factored transverse momentum
+        # avoids a spurious singularity at k=0 and cancellation near threshold.
+        transverse = (w-c*k)*(w+c*k)*(1-x*x)/4
+        total += weight * transverse**2 / 2
+    return total/(8*math.pi*c**3)/(4*w)
 
 
 if __name__ == "__main__":
@@ -25,3 +25,6 @@ if __name__ == "__main__":
             print(speed, omega, result)
             assert math.isclose(result, exact, rel_tol=1e-10)
     assert rate(1) == rate(1, .8) == 0
+    for k in (0., 1e-16, 2.-2**-50):
+        expected = ((1-k/2)*(1+k/2))**2/(120*math.pi)
+        assert math.isclose(rate(.5, k=k), expected, rel_tol=1e-12)
