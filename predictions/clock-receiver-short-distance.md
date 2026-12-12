@@ -1,0 +1,3 @@
+# LV2/P4 · Does the local Hadamard noise reveal the metric?
+
+Compare the fixed material-coordinate momentum of 670 at a common T for two homogeneous exterior patches with distinct scale factors. Use canonically normalized free minimally coupled fields with Hadamard two-point functions. Test whether a shrinking smooth local smearing has a universal rescaled variance depending on that scale even for a common smooth past. For Gaussian states ask whether the two laws on the full commuting momentum algebra are mutually singular. Check fixed physical rather than material resolution as a control. No extrapolation to a physical cutoff or full quantum gravity.
