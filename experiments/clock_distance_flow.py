@@ -29,13 +29,18 @@ def run(binary,root):
         white = np.linalg.solve(np.linalg.cholesky(cov),np.column_stack([extended,d]))
         cond = np.linalg.cond(white/np.linalg.norm(white,axis=0))
         assert cond < 1e8
-        _,new = contrast(d,extended,cov)
+        # Keep the small difference of the two responses explicit.
+        stable = np.column_stack([templates,flows[:,0],flows[:,1]-flows[:,0]])
+        stable /= np.linalg.norm(np.linalg.solve(np.linalg.cholesky(cov),stable),axis=0)
+        _,new = contrast(d,stable,cov)
         print('condition, sensitivities, L, retained',cond,original@flows,L,new/L,flush=True)
         if new > .9*L:
             mats = [covariance(sky,*p) for p in pair]
             base,_ = minimax(d,templates,cov,mats)
             print('571 sensitivities',base@flows)
-            _,rms = minimax(d,extended,cov,mats,target=L)
+            w,rms = minimax(d,stable,cov,mats,target=L)
+            np.testing.assert_allclose(w@extended,0,atol=1e-9,rtol=0)
+            print('original null error',max(abs(w@extended)))
             results.append((new,rms))
         else:
             assert new < .9*L
