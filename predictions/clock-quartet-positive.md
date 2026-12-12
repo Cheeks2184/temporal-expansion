@@ -1,0 +1,3 @@
+# LV2/P1 and P4 · Positive smoothing and spatial resolution
+
+Challenge 705 by replacing its signed mode projector with nonnegative normalized spatial weights, retaining the fixed mean and equal-time prescription. Require .99 future-timelike success at each test center on separately prepared copies. Test the benchmark without excluding additional modes in the state. Compare the largest achievable commutator for the four equal direction pairs at fixed homogeneous response, allowing unequal phases and weights in the same spectral support. Explain the extent to which any positive averaging test is local and what it implies about the nonlinear field.
