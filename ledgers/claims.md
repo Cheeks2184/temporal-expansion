@@ -689,3 +689,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1–P3 · paired curvature test.** [609](../research/609-clock-boost-curvature.md) and [610](../research/610-clock-boost-paired.md) give probability >.99921 of two regular Einstein developments, one with a spacelike scalar gradient somewhere at x=.3 and the doubled-speed one timelike throughout. Conditional proved-math supporting corollaries with computed inputs. This is a finite prepared event, with independent curvature and compensated radiation.
 
 **LV3/O1 · estimator dependence.** [611](../research/611-eboss-qso-component.md) gives configuration-only passes in both histories and both smoothing conventions. Conditional computed supporting corollary. Preserve the 581 and 582 consensus misses. Require a matching total covariance before scoring Fourier alone.
+
+**LV3/O1 · total error covariance.** [612](../research/612-eboss-qso-consensus.md) rules out the ideal optimal covariance subtraction in both bases. Conditional computed supporting corollary. Obtain the full joint mock and systematic covariance to score the estimator difference.

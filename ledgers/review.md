@@ -1200,3 +1200,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **609–610, GPT-6.3 Astra high.** [Curvature audit](../reviews/2026-12-12-transfer/clock-boost-curvature.md) and [paired evolution](../reviews/2026-12-12-transfer/clock-boost-paired.md) both flagged the loose connection estimate in 609. Applied their single covector contraction, checked √3×1.055×200×.000021 < .00768, tightened replay thresholds and accepted both results. No inference that the original speed begins timelike on every accepted realization.
 
 **611, GPT-6.3 Astra high.** Accepted [configuration-only check](../reviews/2026-12-12-transfer/eboss-qso-component.md). Independent rational rounding enclosures confirm the reversal. Standalone Fourier covariance is absent from the two inspected articles, archive availability unverified.
+
+**612, GPT-6.3 Astra high.** [Independent witness](../reviews/2026-12-12-transfer/eboss-qso-consensus.md) accepted. Both variance differences remain strictly negative under decimal rounding. This tests a shortcut, not the survey's statistical combination.
