@@ -2,7 +2,7 @@
 
 **LV2/P1 and LV3/O1.** [Protocol efa258d](../predictions/clock-tension-transfer.md). Compare the [constant-tension phase](761-clock-tension-release.md) followed by the original action with the unmodified [rolling calculation](745-clock-pair-gravity.md). Use its ideal species and compensated reset at 10⁻¹⁰, the same nonzero comoving harmonic, a_m=10⁻⁸ and 0<x_final≤.07 at 10⁻⁶. The reset includes an imposed dark initial condition, without a claim of pure growing behavior. For barotropic conservation see [Ma and Bertschinger](https://arxiv.org/abs/astro-ph/9506072).
 
-## The earlier sound speed changes the damping sign
+## The free barotrope admits a growing velocity mode
 
 Use [743's variables](743-clock-pair-band.md). Before release the free sector has p=−T²/ρ, so c²=dp/dρ=T²/ρ² is also its rest squared speed. Use d_d=I−3v_d, initially zero. Then
 
@@ -24,6 +24,6 @@ Bound the ordinary difference just before release by [752's comparison](752-cloc
 
 Form an intermediate rolling solution with those dark changes and 749's compensations relative to the unmodified solution. Its endpoint errors are below 5.27·10⁻⁹ times .0667. The actual switched solution has identical dark data to this intermediate one and remaining launch norm below 2·10⁻¹⁸. The post-release propagator and readings cost at most 2500 together, so all five differences are below 3.52·10⁻¹⁰. No hierarchy truncation enters.
 
-**Judgments.** Conditional draft pending review. This preserves an internal linear seed test with a specified initial velocity and density. The amplified independent mode, validity before the reset, nonlinear stability and late growth response still require testing. The calibrated ruler comparison and this transfer do not validate a survey likelihood. Identical stress histories in GR tie. ΛCDM needs no release ratio or independent dark mode. No predictive or explanatory superiority follows.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-tension-transfer.md). This preserves an internal linear seed test with a specified initial velocity and density. The amplified independent mode, validity before the reset, nonlinear stability and late growth response still require testing. The calibrated ruler comparison and this transfer do not validate a survey likelihood. Identical stress histories in GR tie. ΛCDM needs no release ratio or independent dark mode. No predictive or explanatory superiority follows.
 
 **Arithmetic correction.** The initial draft used 1.25·30+5+5<45, which fails at 47.5. The offline replay caught it. The existing trace estimate gives q>1.80, restoring the strict velocity barrier without changing any endpoint allowance.

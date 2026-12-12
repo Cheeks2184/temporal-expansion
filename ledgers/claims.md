@@ -929,3 +929,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Multiplier cap.** [762](../research/762-clock-tension-cap.md) A one-sided variation selects the first winding crossing on a regular expanding branch. Conditional proved-math supporting corollary.
 
 **LV3/O1 and LV2/P1 · Fixed-drag transfer.** [763](../research/763-clock-tension-background.md) Direct expansion and ruler corrections preserve the registered screens for the same thermal history. Conditional proved-math supporting corollary.
+
+**LV2/P1 and LV3/O1 · Thermal seed.** [764](../research/764-clock-tension-transfer.md) The reset transfers below 3.52·10⁻¹⁰ for the free precursor at fixed k. Independent velocity modes remain outside the bound. Conditional proved-math supporting corollary.
