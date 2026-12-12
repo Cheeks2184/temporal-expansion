@@ -26,7 +26,7 @@ Write b=δ ln a_ext, d=δ ln ρ_d, z=N δφ and r=−6hH z at equal geodesic ela
     d′=−3h b′+6g(L+r−d),
     r′=(9g−e)r+6g(L−d).
 
-For example z′=−3g z−δ ln N. The exterior metric is homogeneous for its prescribed multiplier until contact. The curvature reading is
+For example z′=−3g z−(δ ln N)/H. The exterior metric is homogeneous for its prescribed multiplier until contact. The curvature reading is
 
     M² δR = ρ_d[(1−3g)d+6g(L+r)] + (ρ_m−3P_m)′ b.
 
@@ -51,4 +51,6 @@ The ratio of minus the kernel's third derivative to the third derivative of X⁴
 
 Here 6 exp(−.15)−11×.067 exp(.12)>4.3. For general spectra the absolute upper bound uses 7.7 with U replaced by f_B w³. The leading limit 6B has the cubic normalization of 629 by 3M²H₀²=ρ_total,0. No lower speed or component fraction floor enters the normalized estimates on the open branch.
 
-**Judgments.** Conditional draft pending review. The support cost persists on a finite pre-contact interval at linear order for a class of spectra, with a sharply defined invisible subspace. The .01 endpoint requires a regular causal buffer that long. The statement supplies neither an amplitude-independent nonlinear error nor a measurable exclusion. A prescribed common local scalar gives zero exterior response. No predictive or explanatory advantage over ΛCDM follows.
+**Judgments.** Conditional proved-math supporting corollary. The support cost persists on a finite pre-contact interval at linear order for a class of spectra, with a sharply defined invisible subspace. The .01 endpoint requires a regular causal buffer that long. The statement supplies neither an amplitude-independent nonlinear error nor a measurable exclusion. A prescribed common local scalar gives zero exterior response. No predictive or explanatory advantage over ΛCDM follows.
+
+**Scope of the sign.** The [independent review](../reviews/2026-12-12-transfer/clock-relic-duration.md) gives a smooth signed contrast with positive fourth moment and a reversed later response. The third divided-difference condition cannot be replaced by the initial sign alone.

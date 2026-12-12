@@ -40,4 +40,4 @@ For the two-component flat launch of 629, let f_B be the initial fraction of pro
 
 This uses the homogeneous launch densities. No elapsed time has been inserted in place of the limit.
 
-**Judgments.** Conditional draft pending review. The upper bound separates the strict support violation from possible observability. A detector, admissible state change, actual volume and finite-time errors are still required. A common local GR control gives zero. No empirical exclusion or explanatory or predictive advantage follows.
+**Judgments.** Conditional proved-math supporting corollary. The upper bound separates the strict support violation from possible observability. A detector, admissible state change, actual volume and finite-time errors are still required. A common local GR control gives zero. No empirical exclusion or explanatory or predictive advantage follows.

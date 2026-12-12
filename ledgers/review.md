@@ -1224,3 +1224,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **629, GPT-6.3 Astra high.** The [kinetic support audit](../reviews/2026-12-12-transfer/clock-relic-support.md) recovered the sign using the conserved integrals. Narrowed the common currents to particle current and stress tensor. Higher kinetic invariants require a separate argument.
 
 **630–631, GPT-6.3 Astra high.** [Independent shell and packet audit](../reviews/2026-12-12-transfer/clock-relic-rearrangement.md) accepted both constructions. The additional homogeneous-origin obstruction is a separate proposed test. A phase-space permutation is not a dynamical protocol.
+
+**632–633, GPT-6.3 Astra high.** [Moment and duration audit](../reviews/2026-12-12-transfer/clock-relic-duration.md) accepted both after restoring 1/H in the intermediate z equation. The dimensionless system already used it. Preserved the counterexample to inferring a later sign from the fourth moment alone.
