@@ -1334,3 +1334,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **705, GPT-6.3 Astra high.** [Radiation-slice review](../reviews/2026-12-12-transfer/clock-quartet-uncertainty.md) verified the symplectic reduction and commutator. The signed-filter counterexample motivates the separate positive-weight check.
 
 **706, GPT-6.3 Astra high.** [Positive-filter review](../reviews/2026-12-12-transfer/clock-quartet-positive.md) checked both optima and identified the near-uniform exception. Clarified the distinction between a maximum and a supremum for mandatory nonzero gains.
+
+**707–708, GPT-6.3 Astra high.** [PR4 review](../reviews/2026-12-12-transfer/clock-planck-pp.md) replayed the native runs and separately contracted the windows and Schur complement. Corrected the description of the absent direct TT covariance and the L=40 cross-block mismatch. No score changed.
