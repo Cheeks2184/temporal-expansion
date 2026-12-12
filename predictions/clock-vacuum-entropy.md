@@ -1,0 +1,3 @@
+# LV2/P1 · Can the same compact switch keep its temperature and entropy?
+
+Hold 751's Q,W,A,b and vacuum density fixed. Also fix the total separately conserved coupled-bath entropy after decoupling to the homogeneous value. Test whether 752's uniform photon temperature corner can keep exactly its background temperature for a differentiable family through any one nonzero incident reset harmonic. Require an invariant tilt calculation from the incoming solution over the full registered band. If obstructed, test selection by volume along the uniform-temperature foliation, including local uniqueness, direction and order of any temperature adjustment. No fitting or new data.
