@@ -1,0 +1,3 @@
+# LV2/P3 · Global homogeneous basin for the causal replacement
+
+Keep 576's fixed zero-offset flat model with m>0. Test every initially finite field value and every increasing timelike regular velocity, without a small-error expansion. Require future regularity at every finite proper time, an asymptotic rate for the squared rest speed, and a decision on whether the comoving density converges to the same value for all data. Check whether expansion normalized to the same ordinary dust can remain different. This is a classical homogeneous test, separate from extrapolating the effective theory beyond its cutoff. No parameter scan or data.
