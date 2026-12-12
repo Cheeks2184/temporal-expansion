@@ -907,3 +907,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Vacuum precursor.** [751](../research/751-clock-vacuum-corner.md) Relative topological flux and a selected volume permit a homogeneous corner. A plain vacuum with zero current fails the free variation. Conditional proved-math supporting corollary.
 
 **LV2/P1 · Vacuum transfer.** [752](../research/752-clock-vacuum-transfer.md) A prescribed thermal switch preserves the five readings to 9.03·10⁻¹¹ at the linear endpoint. Conditional proved-math supporting corollary.
+
+**LV2/P1 · Fixed entropy.** [753](../research/753-clock-vacuum-entropy.md) Exact background temperature fails at fixed entropy and volume for the reset. A slightly cooler leaf restores compatibility. Conditional proved-math supporting corollary.
