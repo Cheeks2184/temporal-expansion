@@ -600,3 +600,5 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 **522–523, LV3/O1.** [BOSS covariance](research/522-boss-primary-growth.md) has weak proxy reach. Keep its measurements blinded. [6dFGSv](research/523-sixdf-velocity.md) gives an absolute summary screen. [524–525](research/525-velocity-nuisance-angle.md) give sufficient bounds. Obtain the survey covariance response and nuisance space before using those bounds on the observed posterior.
 
 **526–528, LV2/P4.** [Tensor absorption](research/528-clock-tensor-cut.md) fixes a logarithmic coefficient. Derive the FLRW bulk term and vary it at fixed charge before estimating its contribution to the gravitational equation.
+
+**529–532, LV2/P4.** The [fixed-sector variation](research/531-acoustic-lapse-variation.md) and [uniform bound](research/532-acoustic-running-window.md) pass. Establish a simultaneous momentum, adiabatic and interaction window. Independent finite coefficients still require matching.
