@@ -31,11 +31,11 @@ def read_cls(path, requested):
     ell = table[0]
     assert np.array_equal(ell, np.arange(2, ell[-1] + 1)) and ell[-1] >= 2500
     weight = ell * (ell + 1) / (2 * np.pi)
-    return {name: np.r_[0., 0., values / (weight * np.sqrt(ell * (ell + 1)) if name == "dT" else weight)]
+    return {name: np.r_[0., 0., values / (weight * (ell * (ell + 1))**{"dd": 1., "dT": .5}.get(name, 0.))]
             for name, values in zip(requested, table[1:])}
 
 
-def spectra(binary, model, coordinates, refined):
+def spectra(binary, model, coordinates, refined, *, potential=False):
     parameters = list(coordinates[:-1])
     if model == "induced":
         parameters.append(2)
@@ -47,8 +47,9 @@ def spectra(binary, model, coordinates, refined):
         root = Path(tmp)
         run_class(binary, root, dict(inputs, root=root / "sky_"))
         cmb = read_cls(next(root.glob("*cl_lensed.dat")), ("TT", "EE", "TE"))
-        cross = read_cls(next(root.glob("*cl.dat")), ("dT",))
-    return {**{name.lower(): values for name, values in cmb.items()}, "pt": cross["dT"]}
+        cross = read_cls(next(root.glob("*cl.dat")), ("dT", "dd") if potential else ("dT",))
+    return {**{name.lower(): values for name, values in cmb.items()}, "pt": cross["dT"],
+            **({"pp": cross["dd"]} if potential else {})}
 
 
 def conditional(like, cls, gain):
