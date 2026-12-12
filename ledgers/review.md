@@ -1436,3 +1436,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **760, GPT-6.3 Astra high.** [clock-vacuum-heat](../reviews/2026-12-12-transfer/clock-vacuum-heat.md) Verified the Gibbs and bracket argument. Integrated entropy is weaker and a local bath law needs justification.
 
 **761, GPT-6.3 Astra high.** [clock-tension-release](../reviews/2026-12-12-transfer/clock-tension-release.md) Verified the corner and local crossing. Qualified the volume equality to uniform lapse and added the general bound.
+
+**762, GPT-6.3 Astra high.** [clock-tension-cap](../reviews/2026-12-12-transfer/clock-tension-cap.md) Compatible label representatives are needed. The reviewer proposes a distinct auxiliary slack action for separate verification.
