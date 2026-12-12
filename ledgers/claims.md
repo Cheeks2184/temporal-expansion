@@ -781,3 +781,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P3 · excision.** [677](../research/677-clock-trapped-excision.md) changes the initial exterior curvature rate with identical collar, stress, metric, charges and volume by varying trapped interior extrinsic curvature. Conditional proved-math supporting corollary. Complete Cauchy data differ.
 
 **LV2/P3 · finite memory.** [678](../research/678-clock-trapped-memory.md) rules out exact exterior prediction from any fixed finite continuous real summary for unrestricted smooth massive preparations in the trapped core, conditional on smooth development. Proved-math supporting corollary. No finite-error obstruction follows.
+
+**LV2/P3 · influx scale.** [679](../research/679-clock-horizon-scale.md) clears both logarithmic growth screens and M87* supply. Sgr A* lacks a qualifying plasma interval. Conditional computed supporting corollary. No orbital mass derivative measured.

@@ -1290,3 +1290,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **677, GPT-6.3 Astra high.** [Review](../reviews/2026-12-12-transfer/clock-trapped-excision.md) recovered the sign and both charge derivatives. The matched data omit the interior expansion integral.
 
 **678, GPT-6.3 Astra high.** [Moment review](../reviews/2026-12-12-transfer/clock-trapped-memory.md) checked the induction and dimension argument. Removed the unnecessary reference FLRW argument and cited the exact covariant hierarchy.
+
+**679, GPT-6.3 Astra high.** [Review](../reviews/2026-12-12-transfer/clock-horizon-scale.md) reproduced all six SI conversions. Corrected three rounded digits and plasma language. The single Sgr A* simulation remains descriptive.
