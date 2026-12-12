@@ -1,0 +1,3 @@
+# LV2/P2 · Recenter on the cold trajectories
+
+Continue [the registered test](cold-unequal-wave.md) through degree 20 at most. At A=.2 use the Lagrangian map and the pulled-back gravitational acceleration, with a two-dimensional determinant and longitudinal/transverse inversion. First require a convergent series with displacement gradient sum below one. Use the mass pushforward and the transformed divergence to majorize the omitted Fourier coefficients of the two fixed targets. Combine with signed Eulerian intervals only when both use the same growing solution. Keep 0.0025 relative to A separately for each field, angle and mode. Report any unclosed cases. This tests the common Newtonian truncation, with no survey inputs or change of background.
