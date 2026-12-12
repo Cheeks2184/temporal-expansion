@@ -18,7 +18,7 @@ Here σ_γ=0, σ_ν=F₂/2. The dark density equation follows from δρ_d′ in 
 
 ## Launch and failure control
 
-Before the split only one coupled fluid contributes. At decoupling copy its d_i and velocity to both fluids and set all free moments ℓ≥2 to zero. The total constraint and all five readings are continuous. At the separate reset h=v_i=v_d=I=Gℓ=d_ν=0 and d_γ=x²/q_γ. Pure radiation controls start at x_final exp(−hot) with 742's stationary h and G₂=−4h/15, higher moments zero. Start all incoming controls with v_i=v_d=I=0 and d_i=x²(1−h)/q to satisfy the finite-start constraint. Refinement tests this approximation to regular data.
+Before the split only one coupled fluid contributes. On the local uniform-temperature decoupling surface copy its d_i and velocity to both fluids and set all free moments ℓ≥2 to zero. The total constraint and all five readings are continuous. At the separate reset h=v_i=v_d=I=Gℓ=d_ν=0 and d_γ=x²/q_γ. Pure radiation controls start at x_final exp(−hot) with 742's stationary h and G₂=−4h/15, higher moments zero. Start all incoming controls with v_i=v_d=I=0 and d_i=x²(1−h)/q to satisfy the finite-start constraint. Refinement tests this approximation to regular data.
 
 The first coarse run omitted this last d_i term at both hot starts. Its maximum constraint error was 2.10512·10⁻⁸ in the pure radiation control, above 10⁻¹⁰. Dropping a small gradient term allowed a constraint violation to grow. Restoring the required initial term changed the matched Φ difference at .07 from 2.8931·10⁻⁹ to 1.0490·10⁻⁹. The original run is rejected.
 
@@ -32,6 +32,6 @@ Run python -B -m experiments.clock_pair_band with NumPy and SciPy. The [driver](
 | Regular, .40 | .000851366 | .000851295 | .000851138 |
 | Incoming, same bath | 4.206·10⁻¹¹ | 4.461·10⁻¹¹ | 5.023·10⁻¹¹ |
 
-Maximum constraint residual at accepted steps is below 2.8·10⁻¹⁷ and maximum grid movement below 6.8·10⁻¹⁴. The omitted top moment is set to zero at both truncations. Agreement under joint refinement is a numerical check only.
+At revision efd938c the maximum constraint residual at accepted steps is below 2.8·10⁻¹⁷ and maximum grid movement below 6.8·10⁻¹⁴. The omitted top moment is set to zero at both truncations. Agreement under joint refinement is a numerical check only.
 
-**Judgments.** Conditional draft pending review. The matched and same-bath comparisons pass. The .40 template fails at all three wavelengths. The fitted dark law has no effect on the passive metric and ordinary GR with the same material reproduces these readings. The thermal prescription and initial partition remain supplied. This establishes neither an observational exclusion nor a predictive or explanatory advantage.
+**Judgments.** Conditional computed supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-pair-band.md). The matched and same-bath comparisons pass. The .40 template fails at all three wavelengths. The fitted dark law has no effect on the passive metric and ordinary GR with the same material reproduces these readings. The thermal prescription and initial partition remain supplied. This establishes neither an observational exclusion nor a predictive or explanatory advantage.
