@@ -911,3 +911,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Fixed entropy.** [753](../research/753-clock-vacuum-entropy.md) Exact background temperature fails at fixed entropy and volume for the reset. A slightly cooler leaf restores compatibility. Conditional proved-math supporting corollary.
 
 **LV3/O2 · Growth decomposition.** [754](../research/754-growth-conditional-loss.md) DR1 without slope clears the independent observed margin but lacks the required power. DR16 misses the margin. Conditional computed supporting corollary.
+
+**LV2/P4 · Outgoing state.** [755](../research/755-clock-vacuum-quadratures.md) Exact alignment fails as a quantum prescription. A finite shell clears the rms budget at the calibrated point. Conditional proved-math supporting corollary.

@@ -1,6 +1,6 @@
 # 755 · The thermal alignment errors are conjugate
 
-**LV2/P4.** [Protocol 9dc6e1a](../predictions/clock-vacuum-quadratures.md). Interpret [752's match](752-clock-vacuum-transfer.md) as a proposed sharp preparation of the outgoing linear mode. Test a finite set of nonzero harmonics with an irrotational barotropic thermometer. This is a reduced quantum model on the rolling side. No quantization of the topology change in kinetic phase space is assumed. For the role of added canonical modes in quantum channels see [Caruso et al.](https://arxiv.org/abs/1009.1108).
+**LV2/P4.** [Protocol 6b3d4d9](../predictions/clock-vacuum-quadratures.md). Interpret [752's match](752-clock-vacuum-transfer.md) as a proposed sharp preparation of the outgoing linear mode. Test a finite set of nonzero harmonics with an irrotational barotropic thermometer. This is a reduced quantum model on the rolling side. No quantization of the topology change in kinetic phase space is assumed. For the role of added canonical modes in quantum channels see [Caruso et al.](https://arxiv.org/abs/1009.1108).
 
 ## The constraint reduction matters
 
@@ -30,6 +30,6 @@ Take independent centered minimal Gaussian added pairs with equal variances c_d/
 
     n c_d = (1.501102·10⁻⁵/5) f ·10⁻²² (1+r a⁶)^(3/2),
 
-to the precision of the supplied prefactor, since F_d=ρ⋆r a⁶/(1+r a⁶)^(3/2). For its prescribed f≤1.01, r≤1 the rms is below 1.24·10⁻¹⁴, passing 10⁻¹¹. This is an absolute shell fluctuation, distinct from an error per unit incident seed. The two measurements are separate and the result gives no simultaneous precision for the unfiltered field.
+to the precision of the supplied prefactor, since F_d=ρ⋆r a⁶/(1+r a⁶)^(3/2). For its prescribed f≤1.01, r=.178 and ρ⋆=2.72·10⁻¹¹ eV⁴ the rms is below 1.24·10⁻¹⁴, passing 10⁻¹¹. The prefactor varies inversely with ρ⋆r, so the bound is specific to that calibration. This is an absolute shell fluctuation, distinct from an error per unit incident seed. The two measurements are separate and the result gives no simultaneous precision for the unfiltered field.
 
-**Judgments.** Conditional draft pending review. The added state and correlation rule supply new physics if used as a transition prescription. The map has no derivation from [751's action](751-clock-vacuum-corner.md) and generally changes the bath velocity operator, so exact impulse-free matching as an operator has not been achieved. A dynamical source, energy and metric response, shorter modes and a continuum state remain open. A GR scalar with the same Hessian shares this cost. Flat ΛCDM needs no new rolling pair. No empirical, predictive or explanatory advantage follows.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-vacuum-quadratures.md). The added state and correlation rule supply new physics if used as a transition prescription. The map has no derivation from [751's action](751-clock-vacuum-corner.md) and generally changes the bath velocity operator, so exact impulse-free matching as an operator has not been achieved. A dynamical source, energy and metric response, shorter modes and a continuum state remain open. A GR scalar with the same Hessian shares this cost. Flat ΛCDM needs no new rolling pair. No empirical, predictive or explanatory advantage follows.
