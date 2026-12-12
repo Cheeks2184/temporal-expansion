@@ -1,0 +1,3 @@
+# LV2/P2 · Uniform second-order smooth growth test
+
+On the rounded flat dust and rolling history of 541 and a flat ΛCDM control at Ωm0=0.31 with the same H₀, adopt a single Newtonian irrotational dust fluid and smooth dark background. Test the fastest growing second-order kernel for all nonzero input magnitudes and all angles on 0<a≤1 against the EdS kernel with each history's exact linear growth. Require analytic sign and cancellation of all dependence on scale ratio in the difference. Target A|ΔF₂|<0.0025 for incoming cosine amplitudes A≤0.2, as in 463. Distinguish the reduced closure from a nonlinear theorem about the full cosmology. If the analytic envelope misses, retain it and check the actual amplitude with an independently converged growth calculation.
