@@ -931,3 +931,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 and LV2/P1 · Fixed-drag transfer.** [763](../research/763-clock-tension-background.md) Direct expansion and ruler corrections preserve the registered screens for the same thermal history. Conditional proved-math supporting corollary.
 
 **LV2/P1 and LV3/O1 · Thermal seed.** [764](../research/764-clock-tension-transfer.md) The reset transfers below 3.52·10⁻¹⁰ for the free precursor at fixed k. Independent velocity modes remain outside the bound. Conditional proved-math supporting corollary.
+
+**LV2/P4 · Sharp release.** [765](../research/765-clock-tension-ultraviolet.md) On prescribed geometry the inverse-k amplitude prevents continuum number and excitation energy convergence. Conditional proved-math supporting corollary.
