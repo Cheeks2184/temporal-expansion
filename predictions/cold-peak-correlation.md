@@ -1,0 +1,3 @@
+# LV2/P2 · Resolve the redshift-one second moment
+
+Retrospective refinement of 555 on exactly the same Gaussian input. Retain the .95 rule. Bound the continuum moments of the correlation by periodic grid averages using positivity of all Fourier weights, through Hermite order 16 and optionally 32 with the remaining variance charged at the final even order. Use 128³ and 160³ grids, one thread. Require lower bound movement below .002 and no decision reversal under either 542 transfer resolution. Cross-check the first two moments and odd aliases. No extra trials or observational validation. If inconclusive, record it and move to sensitivity of observables after crossing.
