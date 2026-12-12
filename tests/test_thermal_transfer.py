@@ -1,6 +1,6 @@
 """Offline numerical regressions for the thermal and growth error budgets."""
 import csv
-from math import exp, factorial
+from math import exp, factorial, log, sqrt
 from pathlib import Path
 import unittest
 
@@ -32,3 +32,28 @@ class ThermalTransferTest(unittest.TestCase):
             center = more[model,0]-fine[model,0]
             for t,expected in zip((-.01,.01),shifts,strict=True):
                 self.assertAlmostEqual(more[model,t]-fine[model,t]-center,expected,places=7)
+
+    def test_dark_restart_and_incident_tilt(self):
+        # Scaled fast and slow coordinates in 749, including residual mixing.
+        cost = 1.4*(2*.006+.07**2/2)+14e-36
+        self.assertLess(cost,.021)
+        response = 1.4*exp(.021*log(100))
+        self.assertLess(response,1.55)
+        self.assertGreater(1-.021*1.55*log(10),.92)
+        x = .07/100**.994
+        self.assertLess(32*x**2,1.71e-5)
+        self.assertLess(3.4*1.55*1e-6*1.71e-5+5e-15,9.03e-11)
+        self.assertGreater((1-92*x*x)/3,4/13)
+
+    def test_thermal_corner_brackets(self):
+        # Use a deliberately appreciable enthalpy ratio so omitted recoil
+        # is detectable. Rows give outgoing w_g,D_g,w_d,D_d in 755's basis.
+        from fractions import Fraction as F
+        eta = F(2,7)
+        rows = [(1,0,0,-eta/3),(0,1,0,0),(0,F(-1,3),1,0),(0,1,-3,1)]
+        def bracket(a,b):
+            return eta*(a[0]*b[1]-a[1]*b[0])+a[2]*b[3]-a[3]*b[2]
+        for i in range(4):
+            for j in range(i+1,4):
+                self.assertEqual(bracket(rows[i],rows[j]),{(0,1):eta,(2,3):1}.get((i,j),0))
+        self.assertLess(sqrt(1.501103e-5*1.01e-22/10),1.24e-14)
