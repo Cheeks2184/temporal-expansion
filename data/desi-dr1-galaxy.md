@@ -28,3 +28,5 @@ The trial smoothing cosmology takes the massive density from the final CLASS bac
 [746](../research/746-growth-primary-refinement.md) crosses both fine filters with the two fine primary grids. The [six additional scores](growth-primary-refinement.csv) are project calculations from the same [PR3 release](primary-planck.json) without another lensing likelihood. [748](../research/748-growth-paired-loss.md) returns to fixed centers, scoring all retained coordinates. Its sum of marginal scores needs no estimate of the joint determinant. Its confidence bound explicitly depends on the allowed correlation class. No growth, geometry or shape vector in these checks is a new holdout.
 
 [754](../research/754-growth-conditional-loss.md) reuses exactly the 748 blocks, forecasts and ordering. Only the growth row is scored after within-block whitening. No new data or independence assumption enters the unrestricted calculation.
+
+[756](../research/756-growth-calibrated-loss.md) combines 754's blocks with the two PR3 resolutions of 746. The common prior varies over the same three points. One amplitude is shared across measurements conditional on a model.
