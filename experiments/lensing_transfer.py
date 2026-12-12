@@ -11,9 +11,9 @@ MULTIPOLES = (50,100,200,400,750)
 TODAY_POWER_RESCALE = (.8067575056539665/.7910920658656023)**2
 
 
-def convergence(binary, model, fine=False, maximum=None, nonlinear=False, amplitude=1.):
+def convergence(binary, model, fine=False, maximum=None, nonlinear=False, amplitude=1., *, calibrated=None):
     with TemporaryDirectory(prefix="temporal-lensing-") as tmp:
-        inputs = class_inputs(model)
+        inputs = class_inputs(model) if calibrated is None else dict(calibrated)
         # Request temperature sources to start the Weyl sampling before
         # recombination. In this CLASS release lCl alone starts at z_max_pk+1.
         inputs.update(output="tCl,lCl", root=Path(tmp)/"sky_", l_max_scalars=maximum or (2000 if fine else 1200),
