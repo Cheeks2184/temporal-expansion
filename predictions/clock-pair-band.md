@@ -1,0 +1,3 @@
+# LV2/P1 · Finite wavelength transfer through the ideal pair bath
+
+Extend 742 to nonzero harmonics at x=k/ℋ=.01,.04,.07 at a=10⁻⁶. Compare the compensated reset with the same three controls. Use actual 622 thermal expansion in x. Match the pure radiation controls at the endpoint x, treating .40 as a fraction-only change. Compare Φ,Ψ, total enthalpy velocity, passive clock relative velocity V and rest reading I. Use 10⁻⁸ absolute per unit seed at each endpoint, 10⁻¹⁰ for constraint residuals and grid changes. Vary maximum multipole 6→10, omitted moment zero, thermal order 96→192, maximum log cooling step .04→.02 and hot start log(T/T_D) 12→14. Check continuity through decoupling. No survey data, full rate history, matter or finite dark gravity. Retain misses.
