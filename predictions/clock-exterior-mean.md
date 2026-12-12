@@ -1,0 +1,3 @@
+# LV2/P3 · Remove the pointwise positive expansion budget
+
+Retain 682 homogeneous exterior, uniform launch and δ≤.0001 but allow any initial rolling speed. Use only ∫_I₀ exp(B) dV₀ / V₀ ≤ .001, no uniform interior lapse gap or pressure bound beyond regularity. Require |ln(H_e/H_b)|<.001 at equal exterior dust density for the whole protected interval. Test whether the fixed total Q as a sum of kinetic momentum and λW yields a one-sided bound on density even if an unknown fraction of W accumulates inside. Bound the reverse direction by conservation. Check whether pressure control is as strong. Keep the high-concentration counterexample if the technique fails.
