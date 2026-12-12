@@ -53,3 +53,23 @@ class PreparationTest(unittest.TestCase):
             self.assertEqual(active,3)
             self.assertAlmostEqual(maximum,fraction,places=6)
             self.assertAlmostEqual(minimum,cost,places=6)
+
+    def test_external_and_marginal_calibration(self):
+        try:
+            import numpy as np
+            import scipy
+        except ImportError:
+            self.skipTest("Mixture replay requires NumPy and SciPy")
+        from experiments.clock_planck_external import threshold
+        from experiments.clock_planck_mixture import calibration, grid, replay
+
+        for block, primary in zip(grid(),calibration()):
+            active, sigma, costs, separation, power = threshold(block)
+            self.assertEqual(active,3)
+            self.assertTrue(.013527 < sigma < .013530 and power < .638)
+            for prior in ([1,4,1],[1,1,1]):
+                weights, loss = replay(block,primary,prior)
+                np.testing.assert_allclose(weights.sum(axis=1),1)
+                self.assertTrue(.23 < loss[0] < .31)
+                self.assertTrue(.03 < loss[1] < .05)
+                self.assertGreater(loss[2],.69)

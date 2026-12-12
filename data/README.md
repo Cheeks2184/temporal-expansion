@@ -350,3 +350,5 @@ For note 467 run `python -m experiments.unwise_joint_source_allowance NOTE453_AU
 **PR4 common calibration response, 723–724.** Run `python -m experiments.clock_planck_invariant` and `python -m experiments.clock_planck_information` with NumPy and SciPy on [719’s nine whitened residuals](clock-planck-calibration.csv), SHA-256 729897ae3c0006b531176847d1b1181899d486e408a88dd2fb81ce7a36d0f243. Uses both solver grids, three optical depths and two histories. No new observations.
 
 **Offset channel, 727.** Run `python -m experiments.clock_planck_external` with NumPy and SciPy using the same 719 archive as 724. The independent channel is synthetic. No additional survey likelihood enters.
+
+**PR4 predictive averaging, 730.** Run `python -m experiments.clock_planck_mixture` on 719’s hashed calibration CSV using NumPy and SciPy. Two sensitivity priors use three training blocks each and nine conditional whitened residuals. No new observations.
