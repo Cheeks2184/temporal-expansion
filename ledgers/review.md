@@ -1212,3 +1212,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **619–621, GPT-6.3 Astra high.** The [DR1 replay](../reviews/2026-12-12-transfer/desi-dr1-growth.md) accepted both calculations. Limited the tighter tolerance to the two original references. The [onset review](../reviews/2026-12-12-transfer/clock-emergence.md) confirmed the forward estimates and distinguished a null crossing from a singular development.
 
 **622–623, GPT-6.3 Astra high.** [Independent entropy and onset review](../reviews/2026-12-12-transfer/clock-thermal-onset.md) accepted both bounds. Incorporated the incompatible early extrapolation explicitly. No inferred prior on physical initial data.
+
+**624, GPT-6.3 Astra high.** The [independent forced evolution review](../reviews/2026-12-12-transfer/clock-thermal-recovery.md) rejected the use of a small-box density bound at larger offsets. Adopted the direct potential floor and conservation from rest, which hold on the full early interval. The .001 decision survives.

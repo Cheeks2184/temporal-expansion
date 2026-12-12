@@ -628,3 +628,7 @@ For LV2 the [doubled-speed preparation](research/605-clock-offset-boost.md) now 
 ### LV2 and LV3 after 617
 
 The [early energy bound](research/617-clock-boost-energy.md) challenges the clock interpretation even when the homogeneous expansion is acceptable. Stop tightening the same field-prior bound. Next ask when a field that is not initially a clock can become one after reheating, and whether the histories actually used in a fit retain their calibrated perturbation transfer. Separate any new initialization law from the original global action. For DR1 use the [quasar protocol](predictions/desi-dr1-qso-shapefit.md) with [blinded amplitude controls](predictions/desi-dr1-shapefit-theory.md). Keep the estimator dependent DR16 failure and score DR1 separately.
+
+### LV2 after 624
+
+The [resting preparation](research/621-clock-emergence.md) can acquire a clock in a finite interval. The [thermal calculation](research/622-clock-thermal-rate.md) rules out using an uninterrupted ideal bath for the much earlier start under the assumed expansion ceiling. [Homogeneous recovery](research/624-clock-thermal-recovery.md) tolerates the changed physical radiation history. Join the [prescribed metric test](research/623-clock-thermal-onset.md) to the [post-decoupling Einstein problem](predictions/clock-thermal-fluid.md), then test the neutrino approximation separately. For LV3 the reviewed [quasar comparison](research/620-desi-dr1-growth.md) motivates checking growth across tracers with the same released power convention. Register all extra sky access first.
