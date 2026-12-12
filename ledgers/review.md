@@ -1090,3 +1090,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **515–516, GPT-6.3 Astra high.** [Curvature formulation](../reviews/2026-12-11-transfer/curvature-frame.md) cross-checked with wider bootstrap margins. The speed range already follows from 234. [Shell estimates](../reviews/2026-12-11-transfer/compact-vlasov.md) confirmed, with particle number distinguished from energy and no control of a moving massive cusp assumed.
 
 **517, GPT-6.3 Astra high.** [Jacobi derivative audit](../reviews/2026-12-11-transfer/moving-momentum-cusp.md) confirmed convergence and constraints. Added the initial vertical covector's polynomial cost and distinguished particle count from the two conserved clock inputs.
+
+**518, GPT-6.3 Astra high.** [Independent perturbation and phase checks](../reviews/2026-12-11-transfer/kinetic-focal-band.md) verified global coverage and all eight thresholds. Clarified that rounded thresholds cannot serve as strict certificates.
