@@ -1,0 +1,3 @@
+# LV2/P1–P2 · Separate calibrated curvature modes
+
+Use the same launch field and velocity as 605, plus an independent zero-mean Gaussian curvature seed ζ on the full 593 signed lattice with its archived rolling primordial powers. In the 607 slicing prescribe m_s=exp(2ζ)I, B=0 and homogeneous normal dust initially. Compensate the full Hamiltonian constraint with radiation (including spatial scalar curvature) and momentum as in 606. Test whether the probability of a timelike nonlinear Einstein development from x=.3 to 1 exceeds .99, keeping the fractional spatial metric drift from this initial conformal seed below .001. Distinguish a leading adiabatic calibration from the exact growing mode or measured phases. No claim of late continuation.
