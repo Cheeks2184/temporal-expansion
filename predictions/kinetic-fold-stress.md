@@ -1,0 +1,3 @@
+# LV2/P2 · Does folding leave a stress singularity?
+
+Take collisionless fixed-mass Fermi occupation specified in the normal frame of a curved spacelike Cauchy graph in flat spacetime. Exhibit a nondegenerate fold at fixed observation time. Check the energy density in a fixed inertial frame after full momentum integration. Decide whether it remains smooth, which derivative first fails, and whether a smooth-in-energy launch gives the same effect. Give the sign and a local coefficient with a stated measure. Require a regular phase flow and isolate contaminating branches. Do not assume a self-gravitating solution or a caustic at initial launch.
