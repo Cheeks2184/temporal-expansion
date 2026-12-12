@@ -1,0 +1,3 @@
+# LV2/P2 · Is the fold obstruction coordinate dependent?
+
+Given smooth timelike geodesic flow from a spacelike launch surface with the massive Fermi cusp in 517, assume an isolated ordinary fold of the transported central graph projected onto a later slice. Test whether the first nonsmooth term of 519 survives for a positive invariant stress contraction in a general smooth metric. Require a local coordinate normal form, control of integration remainders and a precise hypothesis for the other phase branches. Identify what smoothness of the Einstein solution would be contradicted conditional on such a fold. Do not assume formation in the coupled evolution or infer failure of the physical equations from failure of a high derivative.
