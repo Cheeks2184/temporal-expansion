@@ -1300,3 +1300,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **682, GPT-6.3 Astra high.** [Review](../reviews/2026-12-12-transfer/clock-exterior-expansion.md) verified both integrals. Added the short duration forced by boundary continuity.
 
 **683, GPT-6.3 Astra high.** [Projection review](../reviews/2026-12-12-transfer/clock-exterior-mean.md) verified all factors and signs. Clarified the larger matter class in 678.
+
+**684, GPT-6.3 Astra high.** [Work review](../reviews/2026-12-12-transfer/clock-volume-work.md) verified the sign and bound. Corrected registration hash and retained the restriction to nondecreasing V. Stronger coefficient awaits a separate check.

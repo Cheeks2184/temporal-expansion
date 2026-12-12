@@ -791,3 +791,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P3 · protected exterior.** [682](../research/682-clock-exterior-expansion.md) bounds the log expansion rate error below .000101 with a small exceptional tube and pointwise expansion cap. Conditional proved-math supporting corollary. Boundary continuity limits expansion to a factor below 1.006689.
 
 **LV2/P3 · mean budget.** [683](../research/683-clock-exterior-mean.md) controls exterior expansion to log error below .000501 from a spatially integrated launch-label expansion budget. Conditional proved-math supporting corollary. A homogeneous protected exterior is still required.
+
+**LV2/P2 · nonlinear work.** [684](../research/684-clock-volume-work.md) bounds energy excess plus integrated work deficit by S²/2 for nondecreasing volume with uniform launch. Conditional proved-math supporting corollary. End-to-end net expansion allowing intervening contraction remains outside this proof.
