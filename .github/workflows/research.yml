@@ -29,6 +29,7 @@ jobs:
       - run: python -m experiments.shear_chart
       - run: python -m pip install sympy==1.14.0
       - run: python -m experiments.pressure_certificate
+      - run: python -m experiments.annular_kinetic_control
       - run: python -m experiments.lattice_beat
       - run: python -m experiments.packet_clock
       - run: python -m experiments.rotating_cavities

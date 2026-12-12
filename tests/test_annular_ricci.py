@@ -28,3 +28,20 @@ class AnnularTest(unittest.TestCase):
             ratio = ((1-f)/3)*extra/(1+extra)
             self.assertEqual(1/ratio,5/f+8/(1-f))
             self.assertTrue(0 < ratio < F(39,1000))
+
+    def test_canonical_limit(self):
+        from experiments.annular_canonical import match, kinetic
+        for _, point in CALIBRATIONS.values():
+            dust, limit = match(*point)
+            density, pressure, _ = coefficients(*point)
+            self.assertAlmostEqual(dust+kinetic(1,*point), float(density))
+            self.assertAlmostEqual(kinetic(1,*point), float(pressure))
+            self.assertAlmostEqual(kinetic(limit,*point), 0.)
+            self.assertLess(kinetic(.5,*point), 0.)
+            self.assertGreater(kinetic(limit+.001,*point), 0.)
+            self.assertLess(kinetic(limit-.001,*point), 0.)
+
+    def test_canonical_extreme_inputs(self):
+        from experiments.annular_canonical import match, kinetic
+        self.assertAlmostEqual(match(.3, 1e-19)[1], (.6)**(1/6))
+        self.assertLess(kinetic(.001, .3, 1-1e-12), 0.)

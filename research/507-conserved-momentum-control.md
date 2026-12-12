@@ -1,0 +1,9 @@
+# 507 · A conserved-momentum check of the two kinetic moments
+
+**LV2/P3.** [Registration 61895c4](../predictions/annular-kinetic-control.md). Use a homogeneous diagonal test metric with log scale factors Ht−Eᵢt²/2+λEᵢt³/3, (H,λ)=(2/5,−3/7) in fixed time units and E=diag(−2,1,1). Then θ=3H and the shear is −Et+λEt². E denotes an imposed shear coefficient here. The geometry is external. Subtract the isotropic metric with the same volume history. This checks the redshift terms of [504](504-massive-annular-moments.md) and [506](506-kinetic-stress-reconstruction.md) independently of the differential hierarchy.
+
+Each covariant spatial momentum is constant by translation symmetry. For unit initial particle energy and z equal to the squared speed, write u for the squared initial radial direction cosine. The squared physical momentum is L=z[u/a₁²+(1−u)/a₂²], with radial part L₁=zu/a₁². The energy is e=√(1−z+L). Average e, L/(3e) and (L₁−L/3)/e over initial directions and multiply by exp(−3Ht) for number dilution. The identity ⟨uⁿ⟩=1/(2n+1) follows from uniform radial cosine.
+
+The [symbolic replay](../experiments/annular_kinetic_control.py) expands these expressions through fourth order in t using rational polynomials. Relative to the equal-volume control, energy and pressure first differ by 6Qρ t⁴/4 and 6Qp t⁴/4. The radial stress starts at −2Qρ t², with cubic coefficient 6H(Qρ+Qp)+4λQρ/3. Inverting gives exactly z(5−z)/15 and z(10−9z+3z²)/45. Both vanish at z=0 and become 4/15 and 4/45 at z=1. These are polynomial identities in the speed parameter for this one imposed history.
+
+**Judgments.** Computed conditional supporting check. This confirms a normalization in the kinetic calculation without testing spatial gradients, the gravitational equations or a finite measurement. It uses no observations and gives neither model a predictive or explanatory advantage.
