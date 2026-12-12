@@ -625,3 +625,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · moving coordinates.** [552](../research/552-cold-moving-wave.md) resolves 551 at .2. Only μ=+½ fails the mixed allowance and every third harmonic fails. Conditional proved-math supporting corollary. No crossing is needed to breach the truncation budget.
 
 **LV2/P2 · arbitrary seed phases.** [553](../research/553-cold-volume-flow.md) gives a sufficient displacement-map bound for S≤.4 independent of frequency ratios on a finite periodic seed. Conditional proved-math supporting corollary. Finite variance alone is insufficient.
+
+**LV2/P2 · loss of the cold map.** [554](../research/554-cold-focusing.md) compares each label with spherical collapse at matched linear growth. [555](../research/555-cold-crossing-risk.md) bounds the probability of global smoothness loss above .998 in each specified ensemble today. Conditional proved-math and computed supporting corollaries respectively. No inference of a clock singularity or an observable error size.
