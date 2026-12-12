@@ -1,0 +1,3 @@
+# LV2/P2 · Can exact potential dust realize all regular scalar tangents?
+
+Strengthen 566 by requiring the spatial dust four-velocity one-form to be exact on the torus, including zero circulation around the fundamental cycles, for every family member. Allow a scalar growing seed with arbitrary Fourier phases and no reflection center. Work in an initially conformally flat representative. Test translation compatibility of the integrated momentum constraint, including a mixed-phase negative control. Use the dark lapse and homogeneous expansion to restore the Hamiltonian and compact constraints if possible. Preserve initial V, total dust mass, Q,W and the same finite regular interval. No observational amplitude claim.
