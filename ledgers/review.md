@@ -1372,3 +1372,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **725, GPT-6.3 Astra high.** [Curvature constraints](../reviews/2026-12-12-transfer/clock-curvature-constraint.md) Checked the lattice variance and transverse stress, and recovered the subsidiary system and both norm bounds.
 
 **727, GPT-6.3 Astra high.** [Offset channel](../reviews/2026-12-12-transfer/clock-planck-external.md) Independent thresholds pass. Recorded the asymmetric cross-grid check.
+
+**726, GPT-6.3 Astra high.** [Curved development](../reviews/2026-12-12-transfer/clock-curvature-development.md) Independent algebra, error constants and compatibility pass. Zero initial shear leaves a possible decaying transient.

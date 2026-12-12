@@ -861,3 +861,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 and P2 · Scalar curvature seed.** [725](../research/725-clock-curvature-constraint.md) The independent scalar seed admits the specified exact reset and equivalent constraint adjustment. Initial geometry only. Conditional proved-math supporting corollary.
 
 **LV3/O2 · Offset information.** [727](../research/727-clock-planck-external.md) A shared external offset can restore half retention. At that retention the power ceiling remains below .638. Conditional computed supporting corollary.
+
+**LV2/P1 and P2 · Curved evolution.** [726](../research/726-clock-curvature-development.md) Joint nonlinear continuation through s=10000 passes for the specified independent curvature and ideal radiation. Conditional proved-math supporting corollary.
