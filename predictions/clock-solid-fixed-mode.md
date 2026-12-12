@@ -1,0 +1,3 @@
+# LV2/P2 · Does the instability escape above a fixed cutoff?
+
+Hold the comoving torus harmonic fixed before slowing the canonical clock in 656. Use a regular compact expanding interval with g strictly above 4/9 and ε tending to zero. Test convergence of the longitudinal displacement and velocity to negative-stiffness evolution on the prescribed metric. Keep scalar data explicit and control fast oscillations. Seek a finite-interval lower amplification bound depending on physical wavelength, distinguishing an accessible low-frequency branch from extrapolation of the massive field above a cutoff.
