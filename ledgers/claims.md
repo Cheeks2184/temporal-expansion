@@ -725,3 +725,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1–P4 · finite-band covariance.** [637](../research/637-clock-thermal-uncertainty.md) clears the delayed clock and metric tests with two minimum-determinant Gaussian inputs and compensating massless boost. Conditional proved-math and computed supporting corollary. The constraint completion is classical and no high-frequency conclusion follows.
 
 **LV2/P1–P4 · spatial resolution.** [638](../research/638-clock-resolution.md) rules out .99 pointwise Gaussian clock reliability everywhere for either H-scale filter on the stated fixed metric. Conditional proved-math supporting corollary with computed scales. The narrow-band ensemble and classical stress criteria are different tests.
+
+**LV2/P1–P4 · fixed mean.** [639](../research/639-clock-resolution-mixture.md) separates local from global reliability. [640](../research/640-clock-resolution-global.md) rules out their conjunction at the two resolutions for any normal state of the active linear modes at the specified resting preparation. Conditional proved-math supporting corollaries. No observed clock requires this test.

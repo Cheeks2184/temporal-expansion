@@ -1234,3 +1234,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **637, GPT-6.3 Astra high.** [Covariance review](../reviews/2026-12-12-transfer/clock-thermal-uncertainty.md) accepted both laws. Clarified that the uncorrelated input alone minimizes the marginal momentum variance.
 
 **638, GPT-6.3 Astra high.** [Quantum resolution review](../reviews/2026-12-12-transfer/clock-resolution.md) confirmed commutation, normalization, both probability ceilings and state-dependent location of a failing point. The proposed narrow-band witness remains a separate calculation.
+
+**639–640, GPT-6.3 Astra high.** [Distribution-free audit](../reviews/2026-12-12-transfer/clock-resolution-global.md) confirmed the displaced ensemble and projection argument, including the need for a fixed mean and distinct measurement settings. The test applies existing concentration results.
