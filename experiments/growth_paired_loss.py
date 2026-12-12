@@ -23,10 +23,13 @@ def score(parts, margin):
     power = norm.cdf((margin-v/2)/sigma-norm.ppf(.95))
     # A single robust upper limit uses worst for its cutoff even when
     # the actual score variance is smaller. A closed polygon gives zero noise.
-    if len(parts)>1:
-        assert 2*d.max() < worst
-        if margin-v/2 <= norm.ppf(.95)*worst:
-            power[1] = 0.
+    # Align the largest projection against the rest when a polygon
+    # cannot close. The weakest power is then at the minimum variance
+    # if the decision threshold is at or below the expected loss.
+    gap = margin-v/2-norm.ppf(.95)*worst
+    if gap <= 0:
+        minimum = max(0., 2*d.max()-worst)
+        power[1] = norm.cdf(gap/minimum) if minimum else 0.
     limit = min((margin-t)/norm.ppf(.95),
                 (margin-v/2)/(norm.ppf(.95)+norm.ppf(.80)))
     cap = None
@@ -47,6 +50,8 @@ def run(*paths):
             for i,pred in enumerate(grid):
                 parts = [component(p,*block,ix) for p,block in
                          zip(pred.transpose(1,0,2),blocks,strict=True)]
+                lengths = [d for _, d in parts+[old]]
+                assert 2*max(lengths) < sum(lengths)
                 row,cap = score(parts+[old],margin)
                 results.append(row)
                 if i==1:
