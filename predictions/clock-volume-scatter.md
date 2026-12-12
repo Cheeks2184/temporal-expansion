@@ -1,0 +1,3 @@
+# LV2/P2 · Linear input to the nonlinear work estimate
+
+Before solving, reuse 560, same signed modes, primary endpoint and gauge/grid settings without any new observed data. Integrate from z=1 to 0 in ln a with 32 and 64 equal subintervals. Compute ∫ ensemble rms of δ(Nθ)/(N H) d ln a by clock continuity in both integration gauges. Independently reconstruct from Newtonian potentials and velocity. Compare scalar integrals at 1% fractional tolerance across time, solver grid, gauge and route. Require <.01 for the integral and <10⁻⁴ for the ensemble quadratic energy upper estimate with the actual initial speed variation included. Compare endpoint quadratic energy from 684 directly. Retain failed numerical controls, no nonlinear extrapolation or physical gate closure.
