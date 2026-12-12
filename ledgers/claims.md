@@ -797,3 +797,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · pressure and scatter.** [685](../research/685-clock-volume-scatter.md) passes sampled linear scatter controls, conditional computed. [686](../research/686-clock-volume-reversal.md) reaches .000801 under bounded contraction and .0002 without contraction for the specified budgets, conditional proved-math. [687](../research/687-clock-pressure-formal.md) is proved-formal for the pointwise inequality only. Supporting corollaries. Nonlinear scatter on calibrated solutions remains open.
 
 **LV2/P2 · volume speed.** [688](../research/688-clock-volume-hubble.md) gives a negative short-scale quadratic shift in squared volume speed despite positive acceleration shift. Conditional proved-math and computed supporting corollary. No light-cone transfer.
+
+**LV2/P2 · signed expansion.** [689](../research/689-clock-volume-sampling.md) clears the narrow-window phase and signed residual tests. Conditional computed supporting corollary. No interval-wide error bar follows.

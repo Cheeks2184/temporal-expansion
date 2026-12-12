@@ -18,14 +18,16 @@ def transfers(binary, gauge, fine, x, sampling=None):
     k = kh * pars['H0']/100
     weights = count*2*np.pi**2/(L*kh)**3 * pars['A_s']*(k/.05)**(pars['n_s']-1)
     redshifts = np.expm1(-x)
+    if len(redshifts) > 100:
+        raise ValueError('CLASS output.h supports at most 100 redshifts')
     y = pars['lapse_y0']
     g = y/(y+(1-y)*np.exp(6*x[:,None]))
-    # CLASS FileArg has 1024 bytes including its terminator. Keep the
+    # The input line and FileArg each have 1024 bytes including NUL. Keep the
     # original 65-point inputs byte-identical, compact the 81-point window.
     zs = ','.join(f'{z:.12f}' for z in redshifts)
-    if len(zs) >= 1024:
+    if len(f'z_pk = {zs}\n'.encode('ascii')) >= 1024:
         zs = ','.join(f'{z:.10f}'.removeprefix('0') for z in redshifts)
-    if len(zs) >= 1024:
+    if len(f'z_pk = {zs}\n'.encode('ascii')) >= 1024:
         raise ValueError('CLASS redshift list exceeds FileArg capacity')
     with TemporaryDirectory() as tmp:
         pars.update({'gauge':gauge, 'output':'mPk,dTk,vTk', 'root':Path(tmp)/'work_',
