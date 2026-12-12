@@ -881,3 +881,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Fading scattering.** [738](../research/738-clock-kinetic-tail.md) A cubic rate envelope controls both incoming branches against free transfer. Conditional proved-math supporting corollary.
 
 **LV2/P1 · Thermal domain.** [739](../research/739-clock-kinetic-rate.md) The full output of the unbounded scattering example is bounded on thermal angular profiles. Conditional proved-math supporting corollary. The physical coefficient is external.
+
+**LV3/O1 · Growth calibration.** [740](../research/740-growth-calibration-screen.md) Both histories retain the DR16 crossing under both mixtures. Three equal-prior precision misses prevent a full pass. Conditional computed supporting corollary.
