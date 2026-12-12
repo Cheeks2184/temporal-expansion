@@ -1,0 +1,3 @@
+# LV3/O1 and LV2/P3 · Compare mean normal time to the local Hubble diagram
+
+Use exactly the normal dust on the initially umbilic slices of 562 and 563. Take isotropic sky averages of luminosity distance at fixed observed redshift using geodesic comoving emitters and transparent metric light propagation. Infer the local H and dimensionful acceleration −H²q from the first two coefficients. Then average the latter over proper volume at the observation epoch. Test whether the positive curvature example for volume acceleration survives this observable definition. Keep observer weighting explicit and distinguish a local series from any finite-depth survey statistic. No observational data.
