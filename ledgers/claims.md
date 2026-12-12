@@ -607,3 +607,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · gravitating phase.** [539](../research/539-acoustic-dust-feedback.md) bounds the linear phase-pair transfer difference below 0.000937 including induced dust from zero dust data. Conditional proved-math supporting corollary with interval arithmetic. No matter-driven result follows.
 
 **LV2/P2 · dust-driven transport.** [540](../research/540-acoustic-dust-growth.md) bounds absolute normalized dust and velocity errors below 0.0000624 through the stated band with zero dark launch. Conditional proved-math and computed supporting corollary. Early preparation remains open.
+
+**LV2/P2 · growing boundary.** [541](../research/541-acoustic-growing-bound.md) bounds normalized dust density and velocity errors by 0.00259 and Weyl error by 0.0074 for K≥150 in the formal dust continuation. Conditional proved-math supporting corollary. A finite metric alone is insufficient.
