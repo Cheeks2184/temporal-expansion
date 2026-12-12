@@ -14,7 +14,7 @@ For differences against either the regular branch or the thermal reset write X a
 
     D⁺X ≤ 2.37 x² |ΔZ|,     D⁺J ≤ 2.37 x² |ΔZ|+xX.
 
-The last term bounds streaming into the high angular space by the full norm. No collision leakage is allowed across that split. The same estimates hold by spectral truncation when the angular subspaces reduce the unbounded operator. For an arbitrary extra complementary monopole of weighted size m u² one may replace .94 by .36+m in the launch estimate and repeat the following bounds with that coefficient.
+The last term bounds streaming into the high angular space by the full norm. No collision leakage is allowed across that split. The same estimates hold by spectral truncation when the angular subspaces reduce the unbounded operator. For an arbitrary extra complementary monopole of weighted size m u² one may replace .94 by .36+m in the launch estimate only at launch. For arbitrary m compare to the thermal reset alone and multiply its m=1 difference by m by linearity. The independent review gives explicit scaled estimates. The fixed constants below concern only the stated split.
 
 ## Error on the growth shell
 
@@ -30,4 +30,4 @@ For 10000u≤x≤1 this gives J/x²≤.36·10⁻⁸+7.41U+.94·7·10⁻¹⁰<4.6
 
 For the actual free gas plus perfect fluid the relative mode is not erased. Against the thermal reset consider D,d of 729 up to x=10000u≤.07. Then sup |ΔD|≤sup |Δd|+.211 sup X and |Δd−Δd(u)|≤x² sup |ΔD|/6. For this comparison replace U by u² in the bootstrap on that prefix, since ln(10000)<11.88. Thus X≤.975u² there and sup |ΔD|<.35u². The change in d is below .00029u², compared with its initial magnitude above .136u².
 
-**Judgments.** Conditional draft pending review. The actual partition passes the linear diagnostic despite retained relative entropy. This does not control the finite-amplitude departure from the linear solution, a changing plasma or the radiation perturbations of a specific early production model. The radiation calculation is shared with GR and the same passive field reproduces the dark variables. Neither empirical validation, a predictive advantage nor a derivation of the initial partition follows.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-kinetic-split.md). The actual partition passes the linear diagnostic despite retained relative entropy. This does not control the finite-amplitude departure from the linear solution, a changing plasma or the radiation perturbations of a specific early production model. The radiation calculation is shared with GR and the same passive field reproduces the dark variables. Neither empirical validation, a predictive advantage nor a derivation of the initial partition follows.

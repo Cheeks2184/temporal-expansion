@@ -1394,3 +1394,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **739, GPT-6.3 Astra high.** [Operator normalization](../reviews/2026-12-12-transfer/clock-kinetic-rate.md) Confirmed the factor and rate conversion. Added the integrability argument before splitting test legs.
 
 **740, GPT-6.3 Astra high.** [Growth tails](../reviews/2026-12-12-transfer/growth-calibration-screen.md) All 252 probabilities reproduced. Added the location of the three failures and the distinction between mixture and fixed-offset coverage.
+
+**741, GPT-6.3 Astra high.** [Compensated monopole](../reviews/2026-12-12-transfer/clock-kinetic-split.md) The actual split and retained entropy pass. Clarified scaling for arbitrary complementary monopoles.
