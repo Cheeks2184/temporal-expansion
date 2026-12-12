@@ -1186,3 +1186,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **592–594, GPT-6.3 Astra high.** Accepted [metric closure](../reviews/2026-12-12-transfer/clock-offset-gravity.md), [space-time covering](../reviews/2026-12-12-transfer/clock-offset-box.md) and [independent noise](../reviews/2026-12-12-transfer/clock-offset-noise.md). Preserved the velocity counterexample, corrected the spectator page and documented tail underflow.
 
 **595–596, GPT-6.3 Astra high.** [Temperature convention](../reviews/2026-12-12-transfer/clock-offset-reheating.md) and [gradient test](../reviews/2026-12-12-transfer/clock-offset-timelike.md) accepted with the alternative-prior sensitivity and distinction between clock interpretation and hyperbolicity retained.
+
+**597, GPT-6.3 Astra high.** [Native replay](../reviews/2026-12-12-transfer/act-restricted-resolution.md) reproduced all 80 theoretical powers and 120 lengths. Documented the auxiliary CPL approximation in the nonlinear correction.
