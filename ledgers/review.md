@@ -1264,3 +1264,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **660, GPT-6.3 Astra high.** [Finite replay](../reviews/2026-12-12-transfer/clock-solid-finite.md) reproduced the original constraint failure and independently matched all corrected rows. Clarified scalar momentum.
 
 **661, GPT-6.3 Astra high.** [Receiver check](../reviews/2026-12-12-transfer/clock-receiver-charge.md) accepted both signs, exact flux argument and local ratio allowing receiver backreaction. The plateau and finite domain remain essential.
+
+**662, GPT-6.3 Astra high.** [Rotation review](../reviews/2026-12-12-transfer/clock-sender-rotation.md) confirmed the transport, field variation and program limit. Credited Fewster for the compact rotation and qualified the absent precursor as sign-dependent.

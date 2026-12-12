@@ -755,3 +755,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · finite launches.** [660](../research/660-clock-solid-finite.md) finds relative compression above ten for both smaller speeds at k/H₀=150 in both preparations. Conditional computed supporting corollary. Equal initial number compression does not set scalar momentum to zero.
 
 **LV2/P3 · local matter record.** [661](../research/661-clock-receiver-charge.md) gives a signed stored momentum and a pointwise rate ratio with finite couplings on a short compact slab. Conditional proved-math supporting corollary. A hypothetical preset input and ideal detector suffice. Measurable sensitivity is open.
+
+**LV2/P3 · orientation input.** [662](../research/662-clock-sender-rotation.md) realizes the receiver distinction after externally switched transport or with a fixed-action preset controller. Conditional proved-math supporting corollary. Common incoming state applies only to the external settings. No sign-dependent gravitational effect during the preparation.
