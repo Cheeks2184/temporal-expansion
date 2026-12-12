@@ -635,3 +635,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · transverse dispersion.** [558](../research/558-cold-velocity-moments.md) bounds a redshift amplitude at fixed variance. Both stated caps reduce uncertainty below .01 in the examples. Without a cap the two shorter wavelengths miss it. Conditional proved-math supporting corollary.
 
 **LV3/O1 · radial ratios.** [559](../research/559-cold-radial-ratio.md) cancels separable damping and the unknown spectrum for an ideal β measurement. Window mixing defeats direct use of the ratio. Conditional proved-math supporting corollary. No new survey information.
+
+**LV2/P2–P3 · global stress.** [560](../research/560-clock-volume-spectrum.md) finds a quadratic mean multiplier coefficient below 3×10⁻¹² on the calibrated band. [561](../research/561-clock-average-stress.md) proves a positive mean dark focusing shift for arbitrary nonuniform regular profiles at fixed charge, label volume and physical volume. Conditional computed and proved-math supporting corollaries respectively. These statements do not fix the volume history.
