@@ -1,0 +1,3 @@
+# LV3/O1 and LV2/P1 · Can the constant-tension phase preserve the BBN and ruler background?
+
+At 761's a_m=10⁻⁸ require the matched-state BBN expansion screen of 167 at Tγ≥10 keV in the ideal bath, and compare directly with the unmodified rolling history. Include arbitrarily early a>0 as a mathematical check under a common lower radiation floor ρ_rad a⁴≥10⁻¹⁶ eV⁴, without claiming EFT validity. Bound the log change of the baryon sound horizon at fixed drag endpoint and transfer it to 618's DR1 quasar geometry block. Require |Δ ln r_d|<10⁻⁶ and the same absolute 5.991 decision. State separately what requires recombination physics, perturbations or a fresh fit. No joint likelihood, new vectors or new forecast.
