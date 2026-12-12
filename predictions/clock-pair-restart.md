@@ -1,0 +1,3 @@
+# LV2/P1 · How late can the rolling perturbation be initialized?
+
+Use 745's full linear gravitating model and ordinary matter, no data. At a_m=10⁻⁸ change each of v_d and I by at most .001 per unit curvature seed on a nonzero mode with 0<x_final≤.07 at a_f=10⁻⁶. Compensate only the coupled fluid to keep the two constraints, geometry and total momentum fixed. Keep the full free angular distribution. Require errors below 10⁻⁸ on all five endpoint readings. Challenge the same rule at a_m=10⁻⁷ with the slow radiation eigenvector. A counterexample must use admissible compensated data. This tests boundary sensitivity, without assuming that the permitted data are generated or the bulk EFT is valid.
