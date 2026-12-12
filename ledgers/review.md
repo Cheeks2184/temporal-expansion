@@ -1270,3 +1270,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **663, GPT-6.3 Astra high.** [Power review](../reviews/2026-12-12-transfer/act-paired-loss.md) matched all 256 numbers and confirmed the simple-null optimality argument and its limits.
 
 **664, GPT-6.3 Astra high.** [Finite-duration audit](../reviews/2026-12-12-transfer/clock-receiver-duration.md) confirmed the pressure, time conversions and interval. Explicitly retained the matter-specific p≤ρ condition beyond null energy alone.
+
+**665–667, GPT-6.3 Astra high.** [Energy check](../reviews/2026-12-12-transfer/clock-receiver-quantum.md) and [timing check](../reviews/2026-12-12-transfer/clock-receiver-timing.md) accepted the stated tests. Retained the hard-cutoff locality limit and divergent energy variance. Non-Gaussian two-time discrimination is separate.
