@@ -1,0 +1,3 @@
+# LV2/P2 · Transfer to the unequal input geometry of 463
+
+Use 550's smooth-growing model with the 1:5 wave-number ratio, cosines −1/2,0,1/2 and amplitudes 0.1 and 0.2 of 463. This replaces the equal-length perpendicular geometry only. The single-fluid closure and initial state are not those of the native run. Require the absolute sum-wave remainder divided by A below 0.0025 for density and normalized velocity separately. First use the weighted shell method through order 12. If it fails, use the projection of the known signed orders and bound higher orders with an anisotropic or recentered recursion up to 20. Test the third harmonic at the same time as a negative control. Report inconclusive cases separately from threshold violations.
