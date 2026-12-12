@@ -31,7 +31,7 @@ def contrast(values):
     return best, (i[z.argmax()], j[z.argmax()]), best > cutoff, rho
 
 
-def run(gal, qso, old):
+def inputs(gal, qso, old):
     paths = metadata(gal) + [(geometry(qso)[0], qso)]
     _, obs, cov = release(old)
     root = Path(__file__).resolve().parents[1]
@@ -43,7 +43,12 @@ def run(gal, qso, old):
                        for key in ('qiso', 'qap', 'df', 'dm')]
             blocks.append((np.array(centers), f['covariance/value'][:]))
     assert len(blocks) == 6
-    print('z', [z for z, _ in paths], 'cutoff', norm.isf(.025/21))
+    return [z for z, _ in paths], blocks, grid, obs, cov
+
+
+def run(gal, qso, old):
+    redshifts, blocks, grid, obs, cov = inputs(gal, qso, old)
+    print('z', redshifts, 'cutoff', norm.isf(.025/21))
     for m in range(2):
         prior = estimate(np.array(DR16[m]), obs, cov, [0, 1, 2])
         for order in ([0, 1, 3, 2], [0, 1, 2]):
