@@ -1112,3 +1112,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **533, GPT-6.3 Astra high.** [Original charge and unboosted replay](../reviews/2026-12-11-transfer/clock-derivative-monopole.md) verified the selected vertex and regular threshold. Added the different off-shell expression and explicit forward exception.
 
 **534, GPT-6.3 Astra high.** [Independent phase check](../reviews/2026-12-11-transfer/acoustic-phase-band.md) accepts the canonical transfer and signed kinetic exception. The stronger all-mode objection remains a reviewer proposal.
+
+**536, independent cross-check by lead.** The [GPT-6.3 Astra high proposal](../reviews/2026-12-11-transfer/acoustic-phase-band.md) uses a single-column sine integral. A paired Gram lower bound verifies the result including the quantifiers and phase wrapping. This tests a reference approximation only.

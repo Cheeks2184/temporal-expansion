@@ -595,3 +595,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P4 · derivative monopole.** [533](../research/533-clock-derivative-monopole.md) tightens the regular per-leg threshold to E₂/√5. The specified finite-box quartet retains an extra positive vertex. Conditional proved-math supporting corollary. Only the selected on-shell contraction agrees across charge reductions.
 
 **LV2/P4 · phase transfer.** [534](../research/534-acoustic-phase-band.md) bounds the canonical transfer difference by 0.008071 on one harmonic for |β|≤10⁻¹⁶ M². The negative endpoint of the wider budget fails kinetic positivity for that mode. Conditional proved-math and computed supporting corollary. Neither budget is inferred.
+
+**LV2/P4 · uniform phase accuracy.** [536](../research/536-acoustic-uniform-objection.md) verifies the reviewer proposal with two independent input phases. Every eligible mode fails the 1% free rotation test at some allowed positive coefficient in the wider budget despite r≤0.003. Conditional proved-math supporting corollary. The coefficient may depend on the mode.
