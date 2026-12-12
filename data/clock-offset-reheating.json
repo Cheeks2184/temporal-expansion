@@ -1,0 +1,11 @@
+{
+  "source": "Current constraints on cosmological scenarios with very low reheating temperatures",
+  "doi": "10.1103/j5rj-dz1k",
+  "version": "arXiv:2501.01369v2, 2025-10-10",
+  "url": "https://arxiv.org/pdf/2501.01369v2",
+  "acquisition": "Read Eqs. 1-3 and 9 and sampling discussion on p. 4. Transcribed published summary only. No archive redistributed, no binary checksum or data license assumed.",
+  "definition": "Decay rate Gamma = 3 H_rad(T_RH), g*=10.75, reduced Planck mass rounded to 2.4e18 GeV",
+  "lower_MeV": 5.96,
+  "coverage": "95% reported one-sided, reference prior flat in N_eff, conditional on baseline LCDM and electromagnetic decay, BBN + Planck + lensing + DESI",
+  "uncertainty": "No separate statistical or systematic errors or covariance for this scalar bound. Prior and channel dependent. Do not multiply by overlapping data or transfer as a likelihood."
+}
