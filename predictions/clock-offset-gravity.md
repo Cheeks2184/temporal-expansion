@@ -1,0 +1,3 @@
+# LV2/P1 · Close the metric bootstrap
+
+Use 591 with conserved dust and arbitrary constant fraction of radiation collisionless, a=10⁻¹⁰ to 10⁻⁶, 0<ka/Hᵣ≤.1 at the end. Start the ordinary mode with Ψ_i=5×10⁻⁶, Φ_i=(1+2f/5)Ψ_i, normalized common velocity 1/2 and dust contrast −3/2 in Ψ_i units. Use the leading quadrupole and zero higher moments, correcting the common radiation density by the Hamiltonian and momentum constraints. Keep the 591 independent scalar box. Require both metric assumptions of 591 via the untruncated Einstein system or exhibit a failure. No data, collision physics or claim of exact regular primordial input.
