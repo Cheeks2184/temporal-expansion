@@ -1326,3 +1326,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **701, GPT-6.3 Astra high.** [Exposure review](../reviews/2026-12-12-transfer/clock-quartet-duration.md) independently integrated the three responses to within 6.3×10⁻¹². Fixed-epoch transfer is separate.
 
 **702, GPT-6.3 Astra high.** [Gravity review](../reviews/2026-12-12-transfer/clock-quartet-gravity.md) checked the constraint estimate, TT energy and normal stress convention. Dark input closure requires a separate comparison.
+
+**703, GPT-6.3 Astra high.** [Benchmark review](../reviews/2026-12-12-transfer/clock-quartet-benchmark.md) confirmed the scalar bounds and pullback, conditional on separately accepted 702. Numerical quadrature remains a separate argument.
