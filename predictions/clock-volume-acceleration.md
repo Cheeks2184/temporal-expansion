@@ -1,0 +1,3 @@
+# LV2/P2–P3 · Does the focusing sign transfer to a geometric volume?
+
+Use the fixed-charge dark clock and a flat initially umbilic expanding three-torus with normal dust, conserving total dust rest mass across the homogeneous and compensated members. Compare (d²a_V/dT²)/a_V at equal V where a_V∝V^(1/3) and dT is the proper-volume mean of the normal time increment along dark slices. Include the spatial lapse derivatives, physical change of H required by the constraint and any surviving mean clock acceleration. Require a definite ordering for all admissible profiles or a smooth counterexample. Test whether a small multiplier shift alone bounds the size. Restrict the result to the initial comparison and state any cost of going to large wave number.
