@@ -1356,3 +1356,11 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **716, GPT-6.3 Astra high.** [Winding review](../reviews/2026-12-12-transfer/clock-quartet-winding.md) directly expanded the charge flux to check compatibility with the mean imposed by winding. No overdetermination at quadratic order.
 
 **717, GPT-6.3 Astra high.** [Graph review](../reviews/2026-12-12-transfer/clock-quartet-graph.md) verifies the measure, inverse equation, convergence and constants independently. The charge flux agrees and no general smooth-data result follows.
+
+**718, GPT-6.3 Astra high.** [PR4 competitors](../reviews/2026-12-12-transfer/clock-planck-calibration.md) Full archive replay and independent native CPL check passed.
+
+**719, GPT-6.3 Astra high.** [Optical depth](../reviews/2026-12-12-transfer/clock-planck-calibration.md) Independent native shifted κ=2 and archived pair checks passed. The limits are pointwise.
+
+**720, GPT-6.3 Astra high.** [Exact rolling graph](../reviews/2026-12-12-transfer/clock-quartet-finite-roll.md) Independent flux and derivative budgets pass. The estimates control a common ball, not the distance of solutions.
+
+**721, GPT-6.3 Astra high.** [Tilted compensation](../reviews/2026-12-12-transfer/clock-quartet-geometry.md) ADM and radiation signs, charge and compensation check out. Duration is separate.

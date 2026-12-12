@@ -845,3 +845,11 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 and P2 · tilted winding.** [716](../research/716-clock-quartet-winding.md) determines the homogeneous second-order response from the clock graph. The growth-shell coefficient passes .001. Conditional proved-math supporting corollary. Higher-order feedback is open.
 
 **LV2/P1 and P2 · inverse graph.** [717](../research/717-clock-quartet-graph.md) controls nonlinear compact feedback on the specified analytic classical ensemble in the ideal radiation limit. Conditional proved-math supporting corollary. Constant-time coverage is interior only.
+
+**LV3/O1 and O2 · PR4 competitors.** [718](../research/718-clock-planck-controls.md) Four calibrated histories pass the absolute PP test. Only the flexible lapse comparator clears both paired targets. Conditional computed supporting corollary.
+
+**LV3/O1 and O2 · Optical depth.** [719](../research/719-clock-planck-depth.md) All nine calibration combinations miss .80 power. Two unequal shifts clear the .5 nat upper limit. Conditional computed supporting corollary.
+
+**LV2/P1 and P2 · Exact rolling graph.** [720](../research/720-clock-quartet-finite-roll.md) The exact finite-speed material stays regular in prescribed radiation on the stated ensemble. Conditional proved-math supporting corollary.
+
+**LV2/P1 and P2 · Tilted compensation.** [721](../research/721-clock-quartet-geometry.md) The exact dark charges and Einstein constraints admit the specified tilted preparation. Conditional proved-math supporting corollary.
