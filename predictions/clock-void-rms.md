@@ -1,0 +1,3 @@
+# LV2/P2 · Does the full spherical average rescue an rms-only statement?
+
+Retrospective continuation of 696. Keep its fixed common profile and unit mass normalization, z in (.54,.69), same centered independent error of rms .05 R applied to both distributions. Seek a smooth density and a smooth error density that give total variation greater than .01 after averaging all angles and shells. Permit increasingly fine radial structure because 696 assumed no gradient cutoff. Require no matter crossing through evaluation, no discrete tracer weights and a finite member of the family. Identify where an instrument resolution or physical cutoff would invalidate the construction. A conditional single-particle discrepancy is insufficient.
