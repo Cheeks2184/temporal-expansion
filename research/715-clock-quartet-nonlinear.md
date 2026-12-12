@@ -1,6 +1,6 @@
 # 715 · A nonlinear classical test at the growth-band amplitude
 
-**LV2/P1 and P2.** [Protocol d585be1](../predictions/clock-quartet-nonlinear.md). Use [714](714-clock-quartet-survey-band.md)'s equal-variance Gaussian launch at aᵢ=10⁻¹⁰ in constant ideal radiation. Interpret its positive Wigner function as an ensemble of classical Cauchy data. Propagate the full fractional force of the leading local limit in [700](700-clock-quartet-trace.md). This prescription omits the nonlinear quantum terms, all metric fluctuations and the adjustment of the multiplier on compact clock leaves. In particular it allows a mean field to develop. No Fourier truncation is applied after launch.
+**LV2/P1 and P2.** [Protocol d585be1](../predictions/clock-quartet-nonlinear.md). Use [714](714-clock-quartet-survey-band.md)'s equal-variance Gaussian launch at aᵢ=10⁻¹⁰ in constant ideal radiation. Following the [classical statistical approximation](https://arxiv.org/abs/0905.3384), interpret its positive Wigner function as an ensemble of classical Cauchy data. Propagate the full fractional force of the leading local limit in [700](700-clock-quartet-trace.md). This prescription omits the nonlinear quantum terms, all metric fluctuations and the adjustment of the multiplier on compact clock leaves. In particular it allows a mean field to develop. No Fourier truncation is applied after launch.
 
 ## Initial event
 
@@ -23,10 +23,10 @@ For 1≤t≤10⁴ the free time derivative is at most δ[2G+RG²+6+6RG]<7δ. Dif
 
     ∫₁ᵗ 7As⁴[1+(t−s)G] ds ≤1.59At⁵.
 
-Consequently |Q̇|/μ=|v′−v/t|/(5t⁵)<.047 and |∇_physical Q|/μ≤GAt/5≤.00065. The background gradient remains future timelike after perturbation.
+Consequently |Q̇|/μ=|v′−v/t|/(5t⁵)<.047 and |∇_physical Q|/μ≤GAt/5≤.00065. The total rate stays positive with timelike gradient. With signature −+++ the future-directed vector is −∇ᵃq.
 
 ## Linear error
 
 Taylor's theorem on this strip gives |F−6v/t²|≤3t⁴(v/t⁶)². The difference from the linear solution has zero data. Its supremum is bounded by A²t⁶/8 since (30−6)/8=3. Thus |Q−Q_linear|/D≤.000078125 simultaneously in position and time. This controls the entire field, including the mean and newly generated harmonics. It does not yield a relative error on each weak mode.
 
-**Judgments.** Conditional draft pending review. This gives a classical example in which the large early Taylor coefficient of [165](165-restricted-early-interactions.md) coexists with a small nonlinear response. It is not a loop estimate. The local comparator uses the reconstructed force, the same radiation approximation and a prescribed statistical preparation. The compact law's homogeneous feedback is absent here. Flat ΛCDM needs no such preparation. No sky score, predictive or explanatory advantage follows.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-quartet-nonlinear.md). This gives a classical example in which the large early Taylor coefficient of [165](165-restricted-early-interactions.md) coexists with a small nonlinear response. It is not a loop estimate. The local comparator uses the reconstructed force, the same radiation approximation and a prescribed statistical preparation. The compact law's homogeneous feedback is absent here. Flat ΛCDM needs no such preparation. No sky score, predictive or explanatory advantage follows.

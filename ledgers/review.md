@@ -1346,3 +1346,7 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **712, GPT-6.3 Astra high.** [Endpoint cost](../reviews/2026-12-12-transfer/clock-quartet-endpoint.md) Both bounds pass. The proposed filtered construction remains separate and unverified.
 
 **713, GPT-6.3 Astra high.** [Planck covariance](../reviews/2026-12-12-transfer/clock-planck-boundary.md) Independent reconstruction verifies the rebinning, .25 envelope and power ceiling.
+
+**714, GPT-6.3 Astra high.** [Growth shell](../reviews/2026-12-12-transfer/clock-quartet-survey-band.md) Independent lattice count and propagation check pass. This is a one-site threshold.
+
+**715, GPT-6.3 Astra high.** [Fractional force](../reviews/2026-12-12-transfer/clock-quartet-nonlinear.md) The Kirchhoff and initial-event bounds pass. Clarified the future-directed vector sign.
