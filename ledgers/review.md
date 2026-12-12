@@ -1162,3 +1162,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **567, GPT-6.3 Astra high.** [Optical review](../reviews/2026-12-12-transfer/clock-distance-acceleration.md) accepted the sign, averaging order and observer assumptions. No new data.
 
 **568, GPT-6.3 Astra high.** [Optical review](../reviews/2026-12-12-transfer/clock-distance-growing.md) checked all nine signs with direct angular fits. Added the dust plus Λ precedent. No general novelty claim.
+
+**569, GPT-6.3 Astra high.** [Momentum and circulation challenge](../reviews/2026-12-12-transfer/clock-potential-lift.md) accepted the mixed-phase obstruction, implicit lapse restoration and preserved periods.

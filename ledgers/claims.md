@@ -649,3 +649,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · local distance monopole.** [567](../research/567-clock-distance-acceleration.md) proves a negative change of the dimensionful geodesic sky diagnostic averaged over sites on the curved positive-volume example. Conditional proved-math supporting corollary. Distinct from a finite-depth acceleration measurement.
 
 **LV3/O1 · growing skies.** [568](../research/568-clock-distance-growing.md) finds a negative proper-site mean shift of the fitted local acceleration in all nine growing cases and in the short-scale limit. Opposite to 565 under the stated normalization. Conditional proved-math and computed supporting corollary. Finite-distance transfer is untested.
+
+**LV2/P2 · potential dust.** [569](../research/569-clock-potential-lift.md) admits finite scalar growing tangents with zero dust circulation and identifies a forbidden mixed-phase tangent. Conditional proved-math supporting corollary. No large-amplitude assertion.
