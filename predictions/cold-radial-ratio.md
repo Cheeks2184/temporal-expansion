@@ -1,0 +1,3 @@
+# LV3/O1 · Can the velocity law drop out of an anisotropic diagnostic?
+
+Ask whether the growth-to-bias ratio β is identifiable without a matter-spectrum shape or a specified independent line-of-sight velocity law. Start with noiseless pointwise anisotropic galaxy power at two total wavenumbers and two common radial wavenumbers, known geometry, constant β, deterministic linear Kaiser response times any positive radial damping. Test unrestricted β≥0 and the branch 0≤β≤1. Require an exact inversion or an explicit degeneracy, and test whether an additional radial column suffices. Challenge with finite survey mixing and the actual WiggleZ estimator description. No sky powers, additional fit, or re-use of the 535 vector.
