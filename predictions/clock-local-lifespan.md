@@ -1,0 +1,3 @@
+# LV2/P3 · Does the fixed-action example have solutions?
+
+Remove the differentiable-development hypothesis of 573–574 on any fixed finite regular background slab containing a fixed smooth pulse with the prescribed spacelike buffers. Work on a fixed torus inside the regular speed range. Require classical existence, propagation of constraints, charge and winding, and continuous mixed variations of the actual relational curvature. Identify all derivative losses. A short-time estimate whose lifetime may be shorter than the pulse is insufficient. No claim of uniformity as pulse widths shrink or simultaneous unbounded box limits.
