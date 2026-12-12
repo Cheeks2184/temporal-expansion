@@ -1254,3 +1254,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **653, GPT-6.3 Astra high.** [Pressure-response check](../reviews/2026-12-12-transfer/clock-driven-scalars.md) accepted the sign and receiver factor. Its proposed family approaching the lower bound is not needed here.
 
 **654–655, GPT-6.3 Astra high.** [Independent extraction and interval calculation](../reviews/2026-12-12-transfer/desi-dr1-mock-shifts.md) accepted both sensitivity screens. Favorable shifts remain possible even when the uniform intersection is empty.
+
+**656, GPT-6.3 Astra high.** [Elastic and clock audit](../reviews/2026-12-12-transfer/clock-driven-solid.md) confirmed the bound, identified one-clock prior art and detected finite-wavelength indefiniteness. The latter motivates checking the evolving equations.
