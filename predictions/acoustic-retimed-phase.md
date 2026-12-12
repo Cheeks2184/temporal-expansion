@@ -1,0 +1,3 @@
+# LV2/P4 · Retiming without changing the action
+
+The free rotation criterion in 536 ignores the known local frequency. At k=15000 H₀ and 1≤a≤2 test instead canonical rotation using dν=dσ/√(1+r), including endpoint transformations derived from the action. Require a uniform operator error below 0.01 in transformed coordinates for 0≤β≤10⁻⁸ M² as an exact quadratic model. Independently report the restricted |r|≤0.003 regime if the full test fails. Use a rigorous enclosure and control the endpoint conversion to the original canonical coordinates. Prove a nonzero secular phase shift at a specified positive coefficient or report if the bounds are inconclusive. A pass does not identify β or validate large r as a derivative expansion.
