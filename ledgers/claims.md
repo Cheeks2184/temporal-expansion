@@ -633,3 +633,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · multistream stress.** [557](../research/557-cold-stress-transfer.md) bounds retarded density and tidal errors given total stress history. Equal density and momentum alone permit incompatible one-percent redshift amplitudes. Conditional proved-math supporting corollary.
 
 **LV2/P2 · transverse dispersion.** [558](../research/558-cold-velocity-moments.md) bounds a redshift amplitude at fixed variance. Both stated caps reduce uncertainty below .01 in the examples. Without a cap the two shorter wavelengths miss it. Conditional proved-math supporting corollary.
+
+**LV3/O1 · radial ratios.** [559](../research/559-cold-radial-ratio.md) cancels separable damping and the unknown spectrum for an ideal β measurement. Window mixing defeats direct use of the ratio. Conditional proved-math supporting corollary. No new survey information.

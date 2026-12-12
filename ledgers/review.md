@@ -1146,3 +1146,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **557, GPT-6.3 Astra high.** [Stress review](../reviews/2026-12-12-transfer/cold-stress-transfer.md) accepted the signs and projections. Added the simultaneous relative-error obstruction and explicit small-phase ratio.
 
 **558, GPT-6.3 Astra high.** [Velocity-law review](../reviews/2026-12-12-transfer/cold-velocity-moments.md) accepted all brackets. Credited the Rossberg lower bound and clarified the remaining nonzero uncertainty under either cap.
+
+**559, GPT-6.3 Astra high.** [Ratio review](../reviews/2026-12-12-transfer/cold-radial-ratio.md) accepted β identification and the mixing example. Added the limitation of known matter power at positive columns. A sum of independent uniform displacements has the required characteristic zeros by multiplication of sinc factors.
