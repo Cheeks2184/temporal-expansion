@@ -1268,3 +1268,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **662, GPT-6.3 Astra high.** [Rotation review](../reviews/2026-12-12-transfer/clock-sender-rotation.md) confirmed the transport, field variation and program limit. Credited Fewster for the compact rotation and qualified the absent precursor as sign-dependent.
 
 **663, GPT-6.3 Astra high.** [Power review](../reviews/2026-12-12-transfer/act-paired-loss.md) matched all 256 numbers and confirmed the simple-null optimality argument and its limits.
+
+**664, GPT-6.3 Astra high.** [Finite-duration audit](../reviews/2026-12-12-transfer/clock-receiver-duration.md) confirmed the pressure, time conversions and interval. Explicitly retained the matter-specific p≤ρ condition beyond null energy alone.

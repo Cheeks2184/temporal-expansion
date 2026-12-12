@@ -759,3 +759,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P3 · orientation input.** [662](../research/662-clock-sender-rotation.md) realizes the receiver distinction after externally switched transport or with a fixed-action preset controller. Conditional proved-math supporting corollary. Common incoming state applies only to the external settings. No sign-dependent gravitational effect during the preparation.
 
 **LV3/O2 · paired lensing power.** [663](../research/663-act-paired-loss.md) falls below 80% even at the widest forecast margin for either fixed pair with vacuum truth. Conditional computed supporting corollary. The unrestricted Gaussian null and fixed scores matter. No observed powers read.
+
+**LV2/P3 · finite sensitivity.** [664](../research/664-clock-receiver-duration.md) encloses the linear receiver response within factors .65 and 1.37 of the cubic time moment for H₀t≤.01 under the specified rolling and reference stress. Conditional proved-math supporting corollary. No bound on finite-amplitude corrections.
