@@ -1,0 +1,3 @@
+# LV3/O1 · Noise penalty for the matched contrast
+
+For the common tracer in 547 assume Gaussian disconnected covariance for one generic equilateral flat-sky triangle and its conjugate. Model independent additive tracer noise and convergence noise including disjoint line-of-sight power. Derive the variance relative to the in-band noiseless matter bispectrum estimator. Check by exhaustive Wick products and by expanding in independent latent fields. Test whether varying the four coefficients can reduce the cost while preserving calibration for arbitrary tracer kernels and unit matter response. Include a shared-noise challenge. No survey inputs or forecast.
