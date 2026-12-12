@@ -1,0 +1,3 @@
+# LV2/P1 · Does the passive-clock approximation survive the changing plasma?
+
+Use 744's compensated launch at a=10⁻¹⁰ through 10⁻⁶ and the same comoving k in both equations, with passive endpoint x≤.07. Compare exact restricted linear gravity and clock stress with the spectator system before hierarchy truncation. Use positive plateau ≤5·10⁻¹¹ eV⁴ and transition coefficient ≤1. Require differences in Φ, Ψ, total ordinary enthalpy velocity, relative clock velocity and I below 10⁻¹⁰ per unit seed uniformly. Retain pair thermodynamics, pressureless matter, ideal tight coupling and free angular tail. A bound on linear feedback is separate from nonlinear or quantum control. No fit or sky data.
