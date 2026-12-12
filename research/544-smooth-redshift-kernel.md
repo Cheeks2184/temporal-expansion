@@ -1,4 +1,4 @@
-# 544 · The velocity error matters more than the density error
+# 544 · The maximum velocity error exceeds the maximum density error
 
 **LV2/P2 and LV3/O1.** [Registration 3728f0a](../predictions/smooth-redshift-kernel.md). Continue [543](543-smooth-second-order.md) with its background parameters, irrotational single stream, fastest growing branch and scale-independent growth. Use a fixed line of sight, shared density bias operators and no velocity bias. This is a synthetic kernel test at four epochs. It does not use the WiggleZ measured vector.
 
@@ -31,4 +31,4 @@ The [driver](../experiments/smooth_redshift_kernel.py) starts at a=10⁻³ and 1
 | ΛCDM | .60 | .000661 | .003386 | .003329 | .003989 |
 | ΛCDM | .73 | .000543 | .002771 | .002821 | .003364 |
 
-**Judgments.** Conditional computed result pending review. All registered normalized comparisons lie below 0.0025. The largest velocity discrepancy reaches about 0.00203. These individual checks are not independent allowances for multiple contributions to one observable. Corrections from multistream velocities, selection, additional fields, light-cone terms and higher orders remain unconstrained. Both backgrounds require the same modelling choices and neither earns an empirical or explanatory advantage.
+**Judgments.** Conditional computed supporting corollary. All registered normalized comparisons lie below 0.0025. The largest velocity discrepancy reaches about 0.00203. These individual checks are not independent allowances for multiple contributions to one observable. Corrections from multistream velocities, selection, additional fields, light-cone terms and higher orders remain unconstrained. Both backgrounds require the same modelling choices and neither earns an empirical or explanatory advantage.

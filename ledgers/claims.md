@@ -609,3 +609,7 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · dust-driven transport.** [540](../research/540-acoustic-dust-growth.md) bounds absolute normalized dust and velocity errors below 0.0000624 through the stated band with zero dark launch. Conditional proved-math and computed supporting corollary. Early preparation remains open.
 
 **LV2/P2 · growing boundary.** [541](../research/541-acoustic-growing-bound.md) bounds normalized dust density and velocity errors by 0.00259 and Weyl error by 0.0074 for K≥150 in the formal dust continuation. Conditional proved-math supporting corollary. A finite metric alone is insufficient.
+
+**LV2/P2 · physical species.** [542](../research/542-acoustic-class-transfer.md) passes the 1% calibrated transport screen at all sampled points in both primary fits. Conditional computed supporting corollary, with sensitivity to the massive species hierarchy. No primordial or survey validation.
+
+**LV2/P2 · nonlinear closure.** [543](../research/543-smooth-second-order.md) bounds the EdS density shortcut by 0.002322 for the registered pair. [544](../research/544-smooth-redshift-kernel.md) clears the same budget for velocity and redshift-space kernels at four epochs. Conditional proved-math and computed supporting corollaries under single-stream smooth growth. No general change-of-statistic guarantee.

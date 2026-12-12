@@ -1124,3 +1124,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **540, GPT-6.3 Astra high.** [Independent interval and dynamical check](../reviews/2026-12-12-transfer/acoustic-dust-growth.md) verified both inequalities and identified the same intermediate sign already corrected in 539. Fixed initial data and a prescribed linear closure remain essential.
 
 **541, GPT-6.3 Astra high.** [Growing-mode challenge](../reviews/2026-12-12-transfer/acoustic-growing-bound.md) reproduced the inequalities and identified an excluded singular dark mode with finite metric. Added that qualification.
+
+**542–544, GPT-6.3 Astra high.** [Physical species](../reviews/2026-12-12-transfer/acoustic-class-transfer.md) confirmed the six extrema, with a larger hierarchy sensitivity recorded in 542. [Growth barriers](../reviews/2026-12-12-transfer/smooth-second-order.md) verified the all-angle comparison. [Velocity normalization](../reviews/2026-12-12-transfer/smooth-redshift-kernel.md) reproduced the kernels. Qualified the velocity comparison to maximum errors.
