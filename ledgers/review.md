@@ -1258,3 +1258,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **656, GPT-6.3 Astra high.** [Elastic and clock audit](../reviews/2026-12-12-transfer/clock-driven-solid.md) confirmed the bound, identified one-clock prior art and detected finite-wavelength indefiniteness. The latter motivates checking the evolving equations.
 
 **657, GPT-6.3 Astra high.** [Finite-wavelength review](../reviews/2026-12-12-transfer/clock-solid-relaxation.md) accepted the trial direction, normalization and time limit. Its additional initial-state argument is not needed for this claim.
+
+**658–659, GPT-6.3 Astra high.** [Gravity audit](../reviews/2026-12-12-transfer/clock-solid-gravity.md) accepted 658, rejected the original momentum equation and confirmed the corrected equation and growth result at c3d9bbb. The lead found the same error in the 660 constraint replay.
