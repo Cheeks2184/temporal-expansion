@@ -14,3 +14,7 @@ Use the [CLASS build](class-growth.json), single thread, and the following invoc
 ```sh
 uv run --no-project --with h5py==3.16.0 --with numpy==2.5.5 --with scipy==1.18.1 --with camb==2.0.5 python -B -m experiments.desi_dr1_qso /path/to/class dr1-qso.h5
 ```
+
+## Theory filters and pivot
+
+Use [cosmoprimo](https://github.com/cosmodesi/cosmoprimo/tree/95124ce76f09c86e0f7a3bded89bf30dc4092744) with the above environment. Download https://codeload.github.com/cosmodesi/cosmoprimo/tar.gz/95124ce76f09c86e0f7a3bded89bf30dc4092744 into te-cpr.tar.gz and verify SHA-256 c885b0c24efb24489741af0fa82f277c0faf548370f69dac5cea669ee24e4de8. Add --with /absolute/path/te-cpr.tar.gz to the uv command before python. Use module experiments.desi_dr1_shapefit with only the CLASS path for the blinded smooth test. [desilike extractor](https://github.com/cosmodesi/desilike/blob/4c77845a48fe444b1e8f7f4ce406072071b0ed01/desilike/theories/galaxy_clustering/power_template.py#L653-L693) and [release likelihood](https://github.com/cosmodesi/desi-kp-cosmological-likelihoods/blob/7d51f4f86dc3bee6bf10f1a684913c943a89a844/dr1/cobaya/desi_shapefit_bao_all.py#L147-L196) use different pivot conventions. The latter Python source has SHA-256 f492d1fdfe44ed1bf331a8801b93af728c067b746cd53e5ef813f3c58bb39431.
