@@ -1,0 +1,3 @@
+# LV2/P2 · Lift the scalar tangent to an actual development
+
+For any finite nonzero Fourier growing data of 541 on a fixed compact interval 0<a_i≤a≤1, test whether the tangent assumed in 565 belongs to a differentiable family with exact winding, clock charge and dust mass. Require a nonlinear constraint construction, propagation of the compact constraint, common existence on the fixed interval for sufficiently small amplitude, and an equal-volume comparison. Explicitly account for possible zero modes and the analytic norm cost. No uniformity in wavelength or initial epoch and no claim of nonlinear growing preparation at the singular endpoint.
