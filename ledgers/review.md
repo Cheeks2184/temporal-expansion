@@ -1298,3 +1298,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **681, GPT-6.3 Astra high.** [Budget review](../reviews/2026-12-12-transfer/clock-interior-budget.md) confirmed the inequalities. Clarified that the full shifted momentum fails even on the whole leaf.
 
 **682, GPT-6.3 Astra high.** [Review](../reviews/2026-12-12-transfer/clock-exterior-expansion.md) verified both integrals. Added the short duration forced by boundary continuity.
+
+**683, GPT-6.3 Astra high.** [Projection review](../reviews/2026-12-12-transfer/clock-exterior-mean.md) verified all factors and signs. Clarified the larger matter class in 678.

@@ -4,7 +4,7 @@
 
     ε = ∫_I₀ exp(B) dV₀ / V₀ ≤ .001,    δ=V_I₀/V₀≤.0001.
 
-Here B is accumulated positive logarithmic volume expansion on a clock normal, as in [681](681-clock-interior-budget.md). The condition must hold on the interval being estimated. No interior pointwise distance from c=1 is specified. The obstruction to an exact exterior closure remains. Use the [compact charge reduction](175-compact-scalar-lift.md) and the [restricted homogeneous law](131-induced-volume.md).
+Here B is accumulated positive logarithmic volume expansion on a clock normal, as in [681](681-clock-interior-budget.md). The condition must hold on the interval being estimated. No interior pointwise distance from c=1 is specified. The stronger exact obstruction in 678 requires an additional freely variable massive gas and is not proved for dust alone. Use the [compact charge reduction](175-compact-scalar-lift.md) and the [restricted homogeneous law](131-induced-volume.md).
 
 ## The global charge is a projection
 
@@ -33,4 +33,4 @@ The projection gives v_b·v_e≥(1−ε)(1−δ). In two dimensions the differen
 
 This argument does not deliver the stronger pressure accuracy of 682, nor does it prove saturation. In particular the integrated identity for ln r could hide brief pressure changes. Relative errors in very small pressures require separate analysis.
 
-**Judgments.** Conditional draft pending review. The exterior expansion estimate on regular solutions survives concentration under a spatially integrated budget. It does not yet cover an evolved structure population, an arbitrary exterior or data after a singularity. The homogeneous comparator is the restricted model itself. No direct empirical verdict against flat ΛCDM or predictive or explanatory advantage follows.
+**Judgments.** Conditional proved-math supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-exterior-mean.md). The exterior expansion estimate on regular solutions survives concentration under a spatially integrated budget. It does not yet cover an evolved structure population, an arbitrary exterior or data after a singularity. The homogeneous comparator is the restricted model itself. No direct empirical verdict against flat ΛCDM or predictive or explanatory advantage follows.
