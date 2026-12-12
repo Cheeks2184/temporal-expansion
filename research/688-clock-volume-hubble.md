@@ -36,4 +36,4 @@ Run python -m experiments.clock_volume_hubble with SymPy, NumPy and SciPy. In or
 
 The largest refinement change is below 1.1×10⁻¹⁵ using the same divided variables and solver tolerances as 565. This is a repeatability test. The two runs share equations and algorithms. All nine signs and both tolerances pass.
 
-**Judgments.** Conditional draft pending review. This controls a quadratic coefficient on a mathematical dust history, without a nonlinear remainder, thermal transfer or measurement on the past light cone. A constrained GR fluid with the same clock and sector ties. ΛCDM needs a declared comparison slicing. No empirical or explanatory advantage follows.
+**Judgments.** Conditional proved-math and computed supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-volume-hubble.md). This controls a quadratic coefficient on a mathematical dust history, without a nonlinear remainder, thermal transfer or measurement on the past light cone. A constrained GR fluid with the same clock and sector ties. ΛCDM needs a declared comparison slicing. No empirical or explanatory advantage follows.
