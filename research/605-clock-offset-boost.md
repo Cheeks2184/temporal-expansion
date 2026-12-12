@@ -9,7 +9,7 @@ Put x=a/b∈[.3,1], S=√r d b², Y₀=√r d⁵/Hᵣ, D=b∇/(L Hᵣ) on unit t
     Z=(Y−Y_b(d))/Y₀,   G=∇Y/(LbS),   U=x³v/(S√Q),
     F=√Q=√(1+S²G·G/x²)/√(1+S²U²/x⁶),   v=S U F/x³.
 
-The spatial momentum flux of [602](602-clock-offset-past.md) is a² V times the physical gradient divided by L F. Divide the divergence equation by V. The potential terms combine by F+(v²−|DY|_physical²)/F=1/F, where the physical gradient is SG/x. Thus
+The proper-time spatial momentum flux of [602](602-clock-offset-past.md) is a² V times the physical gradient divided by L F. For evolution in a it carries the lapse N. Divide the divergence equation by V. The potential terms combine by F+(v²−|DY|_physical²)/F=1/F, where the physical gradient is SG/x. Thus
 
     Z_x=(b/d)⁴ UF/x²,       G_x=D(UF)/x²,
     U_x=x² D·(G/F)+6 x⁴ (t/d)√g(t) W(t)/F,
@@ -44,4 +44,4 @@ On the real torus each differentiated flux is bounded by 6.23×10⁻⁶×201/(.0
 
 The velocity condition is UF>x²|G|. Since x⁻²+x³ has minimum above 1.96 and .053<.045×1.2, UF/x²>2.24 throughout. Thus the constructed solution is strictly timelike. At fixed launch field and gradient the normal energy V(1+|DY|_physical²)/√Q increases by a fractional 1.5 v_b²+O(S⁴), v_b the original speed. This is below 3S² uniformly by the radicand bounds, although the kinetic contribution changes substantially in relative terms.
 
-**Judgments.** Conditional mathematical and computed draft pending review. The prescribed radiation geometry supports a repair for this interval and launch distribution. The exact initial speed choice has changed and is not predicted. No Einstein constraints, thermal generation, continuation outside the interval or survey agreement has been demonstrated. A GR scalar with identical inputs reproduces the repair. Flat ΛCDM needs no momentum preparation. No predictive or explanatory advantage follows.
+**Judgments.** Conditional proved-math and computed supporting corollary. The prescribed radiation geometry supports a repair for this interval and launch distribution. The exact initial speed choice has changed and is not predicted. The [independent review](../reviews/2026-12-12-transfer/clock-offset-boost.md) finds earlier normalized momentum above 473, well outside the ceiling of 2. No Einstein constraints, thermal generation, continuation outside the interval or survey agreement has been demonstrated. A GR scalar with identical inputs reproduces the repair. Flat ΛCDM needs no momentum preparation. No predictive or explanatory advantage follows.
