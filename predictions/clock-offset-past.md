@@ -1,0 +1,3 @@
+# LV2/P1 and P3 · Nonlinear clock past
+
+Take the 596 6 MeV canonical noise as exact field data Y_i=Y_b(t_i)+δq_i/√V(t_i) at a_i=10⁻¹⁰. Ask if even .01 probability can admit an everywhere future-oriented timelike past continuation in the separate local action with vanishing integrated comoving momentum toward the origin. Allow general compact near-radiation geometries with uniform volume and lapse bounds, test using the fixed radiation torus as a baseline. Require t≤2d at launch or count violations separately. Seek an obstruction from one nonzero Fourier coefficient of the launch and give the exact cost of replacing the zero endpoint by a finite initial boundary. No inference about validity of the scalar above its cutoff.
