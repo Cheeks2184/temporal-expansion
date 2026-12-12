@@ -767,3 +767,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · common growth null.** [668](../research/668-growth-common-null.md) finds that the DR1 ELG and DR16 QSO contrast crosses the retrospective pair threshold at independence in both histories but lacks a robust rejection under unrestricted correlation. Conditional computed supporting corollary. No common covariance was measured.
 
 **LV3/O1 · residual covariance.** [669](../research/669-growth-correlation-transfer.md) shows a .01 bound on all raw intersurvey correlation entries would force the ELG contrast across the retrospective threshold, while .05 would leave it unresolved. Conditional computed supporting corollary. Neither bound is observed.
+
+**LV2/P4 · material-coordinate noise.** [670](../research/670-clock-receiver-covariance.md) gives a covariance response and [671](../research/671-clock-receiver-short-distance.md) separates Gaussian laws with unlimited material resolution. Conditional proved-math supporting corollaries. Fixed proper resolution cancels the leading scale signal. This is not a detector model with physical bandwidth.
