@@ -829,3 +829,11 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 and O2 · PR4 potential power.** [707](../research/707-clock-planck-pp.md) passes both nine-band conditional screens under release assumptions. [708](../research/708-clock-planck-paired.md) misses even the .5 nat margin with .318 power under vacuum truth. Conditional computed supporting corollaries. Overlapping training, cross-covariance approximation and predictive parity remain open.
 
 **LV2/P1 and P4 · positive one-site preparation.** [709](../research/709-clock-quartet-band.md) brackets the interval threshold and excludes K/H≥14.049 for the two specified resolutions. Conditional proved-math supporting corollary. No physical cutoff follows.
+
+**LV2/P1 and P4 · Gaussian optimization.** [710](../research/710-clock-quartet-gaussian.md) One Gaussian state passes three tests at 11.80 and none in the symmetric class passes at 11.85. Conditional computed supporting corollary.
+
+**LV2/P1 and P4 · Gaussian transport.** [711](../research/711-clock-quartet-transport.md) The filtered witness persists on prescribed ideal radiation. The raw pair fails already at launch. Conditional proved-math supporting corollary.
+
+**LV2/P1 and P4 · Endpoint cost.** [712](../research/712-clock-quartet-endpoint.md) The raw one-sided overshoot test exceeds its kinetic allowance even at .01. Conditional proved-math supporting corollary.
+
+**LV3/O1 and O2 · Planck covariance.** [713](../research/713-clock-planck-boundary.md) Matching the inherited boundary preserves both absolute passes. No admissible PT–PP completion restores .80 power with the fixed marginal blocks. Conditional computed supporting corollary.

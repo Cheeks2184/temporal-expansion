@@ -10,6 +10,8 @@ Translation symmetry separates inequivalent wavevector pairs and assigns equal v
 
 The inequality is modewise uncertainty using [705](705-clock-quartet-uncertainty.md). Equality holds for independent pure squeezed pairs with zero symmetric field-rate covariance, extended by arbitrary independent compatible spectator states in canonical coordinates. This counts the two real modes once each. Neither entangling the spectator nor a field-rate shear lowers the bound. The two intervals demand d,u≤1/q. Constant v gives the exact two-interval optimum h≤(1/(Cq²))^(1/3)=12.918834 approximately.
 
+The two-interval Gaussian product also appears in [Lin et al., Table III](https://arxiv.org/pdf/2605.04484v2).
+
 ## Timelike reading
 
 Rate and gradient at a center commute by parity. Their symmetric cross-covariance vanishes by reflections and cubic symmetry makes the gradient isotropic. The probability is therefore
@@ -30,4 +32,4 @@ Run python -m experiments.clock_quartet_gaussian with NumPy and SciPy. The [driv
 
 At fixed n the inverse of C scales as μ²Z/H⁴, proportional to a¹⁴/√(1+x) on the ideal radiation history of [165](165-restricted-early-interactions.md). The field and rate limit thus grows initially as a^(14/3). Without the displacement requirement the minimum ug is Ch⁴⟨t⟩/√75, attained with v proportional to 1/t and freely adjustable overall scale. For the rate interval and timelikeness alone the boundary therefore scales as C^(−1/4), initially a^(7/2). Requiring all three selects a crossover controlled by the displacement cap. These are instantaneous optimizations, with no implied transport of one state.
 
-**Judgments.** Conditional draft pending review. Neither a sky measurement nor an instability follows. The calibration, filter, canonical prescription, Gaussian symmetries and squeezing are supplied. GR with the matched scalar gives the same test and ΛCDM has no such dark rate. No predictive or explanatory advantage follows. A state that propagates through the radiation epoch and has a controlled stress is still needed.
+**Judgments.** Conditional computed supporting corollary with [independent review](../reviews/2026-12-12-transfer/clock-quartet-gaussian.md). Neither a sky measurement nor an instability follows. The calibration, filter, canonical prescription, Gaussian symmetries and squeezing are supplied. GR with the matched scalar gives the same test and ΛCDM has no such dark rate. No predictive or explanatory advantage follows. A state that propagates through the radiation epoch and has a controlled stress is still needed.

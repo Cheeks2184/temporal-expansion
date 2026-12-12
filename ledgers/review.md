@@ -1338,3 +1338,11 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **707–708, GPT-6.3 Astra high.** [PR4 review](../reviews/2026-12-12-transfer/clock-planck-pp.md) replayed the native runs and separately contracted the windows and Schur complement. Corrected the description of the absent direct TT covariance and the L=40 cross-block mismatch. No score changed.
 
 **709, GPT-6.3 Astra high.** [Concentration review](../reviews/2026-12-12-transfer/clock-quartet-band.md) independently bounded the eigenvalue using its trace and a test polynomial. Added the close prior calculation of the same threshold.
+
+**710, GPT-6.3 Astra high.** [Gaussian optimization](../reviews/2026-12-12-transfer/clock-quartet-gaussian.md) Independent sums check the brackets. Added prior art on the two-interval optimum.
+
+**711, GPT-6.3 Astra high.** [Gaussian transport](../reviews/2026-12-12-transfer/clock-quartet-transport.md) Independent evolution and Fourier concentration confirm the different outcomes.
+
+**712, GPT-6.3 Astra high.** [Endpoint cost](../reviews/2026-12-12-transfer/clock-quartet-endpoint.md) Both bounds pass. The proposed filtered construction remains separate and unverified.
+
+**713, GPT-6.3 Astra high.** [Planck covariance](../reviews/2026-12-12-transfer/clock-planck-boundary.md) Independent reconstruction verifies the rebinning, .25 envelope and power ceiling.
