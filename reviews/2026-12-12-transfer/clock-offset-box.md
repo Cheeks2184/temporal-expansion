@@ -1,0 +1,31 @@
+# Independent review of note 593 at c36a00451bc1d86838ac8a8546e68280f7add898
+
+**LV2/P1 · Accept as conditional proved-math with computed constants, supporting corollary.** GPT-6.3 Astra, high effort. I tried to break the [registered .99 test](../../predictions/clock-offset-box.md) through the real-field variance, the change of norm at the offset, and correlations in the continuum maximum. I found no blocking error in [593](../../research/593-clock-offset-box.md) or the [driver](../../experiments/clock_offset_box.py). The bound concerns the linear field excursion in Newtonian gauge for each fixed allowed background and radiation fraction.
+
+## Calibration and independent replay
+
+I ran `python -m experiments.clock_offset_box` with one numerical thread, Python 3.12.3, NumPy 2.5.5 and SciPy 1.18.1. No solver or observations were used. The [training archive](../../data/induced-primary-fits.json) SHA-256 matches the check in [inputs](../../experiments/boss_primary_growth.py). Reading the refined induced parameters directly gives h=.6716280741178966, A_s=exp(3.0446774833543175)×10⁻¹⁰ and n_s=.9718726110112191. The pivot is .05 Mpc⁻¹. The band limits are in h/Mpc.
+
+Independently, I enumerated triples in [−34,34]³ lexicographically above zero with (25/π)²≤|n|²≤(100/π)². There are 66,470 conjugate pairs on 793 occupied shells, squared radii 64 through 1013. For physical side D=1000/h Mpc and k=2π|n|/D I summed twice 2π² A_s (k/.05)^(n_s−1)/(k³D³) per pair with 50-digit decimal arithmetic. Indeed for one circular coefficient c of variance E|c|²=w, the real contribution 2 Re(c exp(iθ)) has variance 2w. Treating w as the variance of each quadrature would double the result. The [555 prescription](../../research/555-cold-crossing-risk.md) uses the complex variance.
+
+I obtain variance 2.889927207604186×10⁻⁹, rms 5.375804318987239×10⁻⁵, 11σ=.001991038636662 and 86σ=.01556630206845. The driver agrees well within the required 10⁻¹⁰ relative tolerance. The largest physical k is .1343115721 Mpc⁻¹. With the stated conversion and [rounded Hᵣ](../../research/165-restricted-early-interactions.md), u at a=10⁻⁶ is at most .062240080. Thus the whole interval lies inside [592](../../research/592-clock-offset-gravity.md).
+
+[Ma and Bertschinger, Eq. (98)](https://arxiv.org/pdf/astro-ph/9506072v1#page=31) give Φᵢ=(1+2f/5)Ψᵢ and ℋθ/k²=Ψᵢ/2 at leading radiation order. With the chosen curvature sign this gives the stated denominator, minimized at f=0. The finite constraint correction and zero independent scalar data are imposed. In particular Uᵢ=0 means Z′ᵢ=vᵢΨᵢ/Hᵢ, so the coordinate derivative need not vanish. The training fit supplies a spectrum for this synthetic box without establishing that preparation.
+
+## Transfer and continuum challenge
+
+The original metric estimate applies first because zero scalar data obey its initial bounds. Linearity then permits division by the initial lapse amplitude separately for each nonzero mode. In [591](../../research/591-clock-offset-forcing.md) the new W stays positive at finite launch and nondecreasing. With μ=6.2x⁴, the mixed term costs at most (μ+M)/(2W)≤√μ. The two source numerators are 2.5×1.11=2.775 and 9×1.11+7.5×.25=11.865. Integrating before d gives N/S_Y≤10.683680. Afterwards the comparison equilibrium is (2.775+11.865/√6.2)/(5−√6.2)<3.005. Thus 11 holds throughout. Differentiating the quotient costs at most 2.5×11+2.775+5×11=85.275 before dividing by .198. The switch is continuous with bounded one-sided slopes. By [590](../../research/590-clock-offset-interactions.md), δq/L_t=√g(t)[max(a,d)/t]⁵ X at linear order. This common factor is at most one and commutes with the spatial sum.
+
+At each position X is a finite Gaussian sum with absolutely continuous paths in s=ln a. The transfer bounds apply in quadrature across independent pairs. Neither different times nor X and X′ need be independent. Pathwise, the increase of (|X|−.04)₊ from zero to .005 requires at least .005 of integrated |X′| on |X|≥.04. Tonelli and Cauchy–Schwarz bound the expected integrand by 86σ times the square root of the two-sided tail, including at degenerate variance by continuity. The switch has zero integration measure. This gives failure probability at most 6.119831×10⁻⁴³ per fixed site over ln(10⁴).
+
+At the maximizing time the signed coefficient estimate retains ≥.95990624 of the absolute maximum at a nearest grid site. The site can depend on the realization because the union covers every site over the full interval. Multiplying by 10²⁷ reproduces 6.11983090042×10⁻¹⁶, below 7×10⁻¹⁶. This is an upper bound, with no estimate of the actual failure rate or simultaneous event over the background family.
+
+## Prior art and relevance
+
+[Kratz, §2.1](https://arxiv.org/pdf/math/0612577#page=15) reviews crossing bounds for Gaussian maxima. The variation argument here avoids stationary or nondegenerate crossing assumptions. As an independent spatial check, [Queffélec and Zarouf, Theorem 1.1](https://arxiv.org/pdf/1903.10801#page=3) give the classical Bernstein inequality. Applying it along each unit-period coordinate removes the mode count from the derivative bound. Even J=3200 retains 1−3π×32/3200>.9 and yields a union bound below 2.01×10⁻³². No sharpening is needed for the decision. Retain the application because it closes the gap between a single imposed mode and a simultaneous field margin on this finite band.
+
+**Empirical viability.** P1 remains open. The test covers a=10⁻¹⁰ to 10⁻⁶ in the specified ideal bath. It does not evaluate a thermal likelihood, propagate calibration uncertainty, include independent scalar noise or other bands, or control nonlinear evolution and clock invertibility.
+
+**Predictive superiority.** Equal-input GR with the reconstructed local scalar gives the same transfer and probability bound. Flat ΛCDM has no analogous rolling-field requirement. No withheld comparison or advantage over it follows.
+
+**Explanatory superiority.** Unsupported. Both scalar accounts use Einstein gravity, minimally coupled dust and radiation, the same reconstructed square-root action and scales, displaced homogeneous branch, finite angular and scalar preparation, and periodic Gaussian spectrum. Both derive this margin from those inputs. Neither selects the displacement or primordial state. The result does not transfer to the compact winding theory.

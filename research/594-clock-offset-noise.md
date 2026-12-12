@@ -1,6 +1,6 @@
 # 594 · Independent field noise can defeat the finite preparation margin
 
-**LV2/P1.** [Registration fa7b834](../predictions/clock-offset-noise.md). Add a statistically independent, scale-invariant canonical field perturbation on the [593 box](593-clock-offset-box.md). The amplitude per logarithmic interval H_I/(2π) is motivated by the [light spectator formula](https://arxiv.org/pdf/1905.13580#page=7). We impose it directly at a_i=10⁻¹⁰ with U_i=0. This supplies no derivation of superhorizon transfer or inflationary history. The scalar perturbs neither initial metric potential nor the ordinary velocities. Adjust the common radiation density as in [592](592-clock-offset-gravity.md). The spatial zero mode remains fixed.
+**LV2/P1.** [Registration fa7b834](../predictions/clock-offset-noise.md). Add a statistically independent, scale-invariant canonical field perturbation on the [593 box](593-clock-offset-box.md). The amplitude per logarithmic interval H_I/(2π) is motivated by the [light spectator formula](https://arxiv.org/pdf/1905.13580v1#page=8). We impose it directly at a_i=10⁻¹⁰ with U_i=0 (zero perturbation of the normal derivative of Y). This supplies no derivation of superhorizon transfer or inflationary history. The scalar perturbs neither initial metric potential nor the ordinary velocities. Adjust the common radiation density as in [592](592-clock-offset-gravity.md). The spatial zero mode remains fixed.
 
 ## Independent response
 
@@ -26,7 +26,7 @@ Zero variance is immediate. Thus replace the earlier motion estimate by this bou
 
 ## Results
 
-[Replay](../experiments/clock_offset_noise.py) with python -m experiments.clock_offset_noise. Each row bounds success over the entire spacetime domain, conditional on a fixed background.
+[Replay](../experiments/clock_offset_noise.py) with python -m experiments.clock_offset_noise. The low-noise initial tails underflow in double precision. The [independent high-precision check](../reviews/2026-12-12-transfer/clock-offset-noise.md) bounds them below 5×10⁻⁹⁸⁸ before covering. Each row bounds success over the entire spacetime domain, conditional on a fixed background.
 
 | d | H_I in eV | ν | Simultaneous decision |
 | --- | --- | --- | --- |
@@ -35,4 +35,4 @@ Zero variance is immediate. Thus replace the earlier motion estimate by this bou
 | 10⁻⁸ | 10⁻¹¹ | .594 | Success below .00451 |
 | 2×10⁻⁸ | 10⁻¹¹ | .0186 | Success below .98596 |
 
-**Judgments.** Conditional draft pending review. The two high-noise preparations fail the registered .99 criterion already at launch. Exceeding five percent of a guaranteed radius need not imply reaching the cusp or any instability. The classical Gaussian field is a test of prospective data even when samples are too large for subsequent linearization. There is no observed constraint on H_I here. The identical GR scalar shares the result and vacuum energy needs no extra scalar state. No predictive or explanatory advantage follows.
+**Judgments.** Conditional computed supporting corollary. The two high-noise preparations fail the registered .99 criterion already at launch. Exceeding five percent of a guaranteed radius need not imply reaching the cusp or any instability. The classical Gaussian field is a test of prospective data even when samples are too large for subsequent linearization. There is no observed constraint on H_I here. The identical GR scalar shares the result and vacuum energy needs no extra scalar state. No predictive or explanatory advantage follows.
