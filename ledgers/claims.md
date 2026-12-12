@@ -643,3 +643,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · general first variations.** [564](../research/564-clock-volume-general.md) eliminates unknown second-order means from the volume acceleration comparison for one dust species plus the rolling fluid, at equal conserved inputs and physical volume. Conditional proved-math supporting corollary. No fixed-clock-time equivalence follows.
 
 **LV2/P2 · growing volume sign.** [565](../research/565-clock-growing-acceleration.md) derives a positive asymptotic coefficient at fixed late epoch and finds positive signs at nine points for a regular dust-past branch. Conditional proved-math and computed supporting corollary. Perturbative volume response is distinct from light propagation.
+
+**LV2/P2 · finite-interval lift.** [566](../research/566-clock-growing-lift.md) constructs constrained analytic families through finite scalar tangents with conserved dust mass, charge and winding for any fixed regular interval and sufficiently small amplitude. Conditional proved-math supporting corollary. No observational amplitude margin or fixed nonlinear circulation is supplied.
