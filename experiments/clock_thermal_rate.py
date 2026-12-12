@@ -11,13 +11,13 @@ def history(order):
     a_dec = (entropy/plasma(START,order)[1])**(1/3)
     coupled = entropy + 4*nu/3*(a_dec*START)**3
     rows = []
-    for x in (.3, 1., 1.2, 1.5):
+    for x in (.3, 1., 1.2, 1.5, 1e4):
         a = x*1e-10
         if a < a_dec:
             t = brentq(lambda t: (plasma(t,order)[1]+4*nu/3*t**3)*a**3/coupled-1, START, 20)
             tn = t
         else:
-            t = brentq(lambda t: plasma(t,order)[1]*a**3/entropy-1, .01, START)
+            t = brentq(lambda t: plasma(t,order)[1]*a**3/entropy-1, 1e-6, START, xtol=1e-17)
             tn = a_dec*START/a
         rho = plasma(t,order)[0] + nu*tn**4
         h = 1e6*np.sqrt(8*np.pi*GN*rho/3)*a*a/1.38e-35
@@ -33,7 +33,10 @@ def check():
     def decisions(r):
         h = r[:,3]
         return h[0]>=.99, h[1]>=.9, np.all((h>=.85)&(h<=1.05))
-    assert decisions(a) == decisions(b)
+    assert decisions(a) == decisions(b) == (False, True, True)
+    for order, rows in ((96,a),(192,b)):
+        hot,cold = limits(order)
+        assert .90 < hot < rows[0,3] and .997 < rows[-1,3] < 1 and cold < 1
     # Relax the early lapse only. Keep the 617 initial scale condition.
     p = 3.4
     rhs = 2.30012*.99/.85 + 2.75e-9 + .23704*p**(2/3)
@@ -41,8 +44,6 @@ def check():
     cost = .000284 + 5.518e-6/(np.sqrt(2/np.pi)-threshold)**2
     print(decisions(b),rhs,threshold,cost)
     assert rhs < p and threshold < np.sqrt(2/np.pi) and cost < .01
-
-
 
 
 def limits(order):
