@@ -1,0 +1,3 @@
+# LV2/P1 and P4 · Can a smooth earlier lapse evade thermal alignment noise?
+
+On the entire continuous regular stable subluminal lapse branch of 101, match density and equation of state to 714's κ=2 calibration at a_m=10⁻⁸. Use 755's thermal canonical variables and 714's shell, H a² ≥ .90 Hᵣ. Test whether any such earlier change permits separate 99% probabilities of |R|≤1/5 and |I|≤1 at a=3·10⁻¹¹ on one normal state. Also derive a necessary scale factor for both rms errors below 10⁻¹¹ and compare the unchanged 10⁻⁸ preparation. These are diagnostics for the same variables, not an identification with 714's rate operator. No sky data or inference about the quantum validity of the extrapolation.
