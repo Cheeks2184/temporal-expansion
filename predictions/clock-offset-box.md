@@ -1,0 +1,3 @@
+# LV2/P1 · Calibrated finite-volume fluctuation margin
+
+Reuse the 555 signed lattice, fixed rolling A_s, n_s and h, with primordial curvature normalization Ψ_i=ℛ/(1.5+.4f) for the 592 finite launch. Verify u≤.1 via the rounded 165 Hᵣ. Set Z=U=0 at launch to isolate retarded forcing. Demand a probability lower bound ≥.99 that |δq| is below .05 of the 590 guaranteed radius everywhere in space and throughout the 592 interval. Use a continuum maximal bound and compare two independent counts of signed modes and variance within 10⁻¹⁰ relative. Retrospective synthetic ensemble, no new sky observations. Keep physical calibration and state limitations explicit.
