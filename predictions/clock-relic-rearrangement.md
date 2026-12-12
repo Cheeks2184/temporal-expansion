@@ -1,0 +1,3 @@
+# LV2/P3 · Stronger phase-space criterion
+
+In a separate extension of the Casimir test relax isotropy of the distribution to signed-permutation symmetry in momentum, keeping isotropic stress and the same local constraints. Require one compactly supported Hamiltonian isotopy on the launch cotangent bundle mapping the complete plus distribution to the minus distribution. Test whether a strict 629 coefficient survives. The intermediate canonical maps are a test of membership in the same phase-space orbit. They must not be described as physical Einstein–Vlasov time evolution, a conserved isolated laboratory process or a signaling protocol.
