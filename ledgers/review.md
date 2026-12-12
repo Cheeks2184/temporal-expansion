@@ -1100,3 +1100,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **522, GPT-6.3 Astra high.** [BOSS replay](../reviews/2026-12-11-transfer/boss-primary-growth.md) confirmed both refinements, independent top-hat integration and the shared spectra helper refactor. The conditional design reveals distance noise, distinct from conditioning on measured geometry.
 
 **523, GPT-6.3 Astra high.** [Source and CLASS replay](../reviews/2026-12-11-transfer/sixdf-velocity.md) matched Table 3 and the six derivatives. The lower integration limit of the single-amplitude fit is not uniquely specified by the nearby analyses. Keep both supports for sensitivity.
+
+**524–525, GPT-6.3 Astra high.** [Velocity spectra](../reviews/2026-12-11-transfer/sixdf-shape.md) confirmed the matrix argument and numerical screen. Corrected rounding to 0.1965. [Fitted dispersion](../reviews/2026-12-11-transfer/velocity-nuisance-angle.md) confirmed all six sufficient thresholds and supplied an equality case. Neither establishes transfer to the actual survey.

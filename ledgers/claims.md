@@ -583,3 +583,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · primary-normalized growth reach.** [522](../research/522-boss-primary-growth.md) gives a maximum proxy separation of 0.391 BOSS covariance units across the specified two noise designs and three conventions. Conditional computed supporting corollary. Central values remain blinded. This does not bound the joint geometry likelihood.
 
 **LV3/O1 · 6dFGSv.** [523](../research/523-sixdf-velocity.md) compares six derivative proxies with one published velocity compression. All fall within 0.222 quoted widths of the median. Conditional computed supporting corollary. Weak leverage, no native estimator transfer or independent predictive preference.
+
+**LV3/O1 · velocity calibration.** [524](../research/524-sixdf-shape.md) brackets expected amplitudes on the four discrete fixed-noise designs within 0.197 smaller widths of the proxies. [525](../research/525-velocity-nuisance-angle.md) shows how fitted dispersion weakens this guarantee through the signal angle. Conditional proved-math and computed supporting corollaries. The survey angle is unknown.

@@ -597,4 +597,4 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 
 **521, LV2/P1–P2.** [Instantaneous massive equilibrium](research/521-relic-mass-rounding.md) avoids the test cusp. Reopen for a collision-derived low-momentum profile or bounded differences in independently evolved metrics. For O1 test whether primary normalization restores information in the archived BOSS covariance without reading the measured growth vector.
 
-**522–523, LV3/O1.** [BOSS covariance](research/522-boss-primary-growth.md) has weak proxy reach. Keep its measurements blinded. [6dFGSv](research/523-sixdf-velocity.md) gives an absolute summary screen. Test transfer under spectral weighting and dispersion before assuming a recalibrated velocity likelihood.
+**522–523, LV3/O1.** [BOSS covariance](research/522-boss-primary-growth.md) has weak proxy reach. Keep its measurements blinded. [6dFGSv](research/523-sixdf-velocity.md) gives an absolute summary screen. [524–525](research/525-velocity-nuisance-angle.md) give sufficient bounds. Obtain the survey covariance response and nuisance space before using those bounds on the observed posterior.
