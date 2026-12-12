@@ -1,0 +1,3 @@
+# LV2/P2 · Does the 2/3 sound-speed restriction survive a curvature formulation?
+
+Extend 231 on the same smooth expanding-box class with positive perfect radiation, timelike clock and fixed integrated winding and charge on each box. Ask for a local time uniform over box sizes on any compact 0<1−A/N²<1 range, particularly 1/2. Permit higher initial derivative norms, but require explicit principal blocks, no loss at spatial connection or stress derivatives, and a constraint argument compatible with a time-dependent global multiplier. A bound requiring a box-dependent norm, inverse spatial Laplacian, or an uncontrolled derivative fails this route. No claim at either speed endpoint or of cosmological duration.
