@@ -1,0 +1,30 @@
+# 526 · A shape-sensitive quantum energy of the reduced material clock
+
+**LV2/P4.** [Registration 559bcef](../predictions/clock-casimir.md). Work on prescribed static rectangular flat tori of sides L dᵢ, ∏dᵢ=1. No gravitational equations are imposed. Use the fixed positive Q,W Gaussian reduction of [418](418-homogeneous-clock-measure.md) and [419](419-clock-mode-matching.md). Quantize one real clock oscillator of frequency c|k| per nonzero real Laplacian mode with periodic boundary conditions and its proper-time ground state. c here is the measured material speed in matter light units. The homogeneous cyclic coordinate has fixed momentum and adds no oscillator. The nonzero longitudinal labels solve a constraint. We assume transverse relabellings are quotiented out and use the canonical reduced measure. Compare [static torus sums](https://arxiv.org/abs/hep-th/0003158) and [periodic scalar Casimir stress](https://arxiv.org/abs/1812.00663). The scalar sum is standard. The comparison concerns the ensemble and calibrated material dispersion.
+
+## Subtraction
+
+The energy density before subtraction is ℏ/(2L³) times the sum of frequencies over all integer lattice vectors with kᵢ=2πnᵢ/(Ldᵢ). The pair ±n counts the cosine and sine oscillators. The zero term vanishes. Apply exp(−ε|k|) and subtract the continuum integral with the same regulator. Poisson summation leaves nonzero direct lattice images a=L(d₁j₁,d₂j₂,d₃j₃). The Fourier kernel for |k| with measure d³k/(2π)³ is
+
+    [1/(2π²r)] ∫₀^∞ k² exp(−εk) sin(kr) dk
+      = (3ε²−r²)/[π²(ε²+r²)³],   r=|a|.
+
+It is bounded by a constant times r⁻⁴, summable in three dimensions. Thus with Z_d(s)=Σ_{j≠0}|d j|^(−2s),
+
+    ρ_shape=−ℏ c Z_d(2)/(2π² L⁴).
+
+This is the finite image part for an exactly linear branch. Equivalently it is the leading large-L term under the smooth separation below. It is independent of the kinetic normalization of the canonical oscillator. At fixed charge the one-loop shift of a stationary auxiliary variable multiplies the zero classical first derivative of the Routhian. This does not justify a different ensemble or supply a proof of the full functional measure.
+
+Equal-volume shapes at fixed Q,W have identical local metric, clock gradient, multiplier and homogeneous label density. The constant spatial label gradients are locally related by determinant-one linear relabelling, realized locally by volume-preserving maps. Therefore local invariant density counterterms evaluated at this order on these backgrounds agree. There are no walls. A counterterm already modifying the tree dispersion is a different comparison. Explicit cycle data, a material reference shape tensor, extra fields or nonlocal measure factors could invalidate cancellation. A full constrained path-integral determinant and ordering prescription have not been derived.
+
+## Stress and effective range
+
+For the unmodified branch c=W/√(W²+AV²/b²), V=L³. The isotropic stress from varying V at fixed shape and fixed Q,W is −∂(Vρ_shape)/∂V=(4/3−c²)ρ_shape. This is the mean of the three principal pressures. A fixed-speed derivative would omit the volume response of the material. A [quadratic multiplier term](416-multiplier-matching.md) changes the speed at fixed inputs, but matching measured c makes the leading shape energy identical. Identical speed at one volume does not fix its volume derivative. The same Q,W,A,b,V do not give identical c for g>0 and g=0.
+
+For the isolated [423 operator](423-clock-acceleration-matching.md) put B=βc²/(ρ+p) in squared length units. Then ω=c k−cB k³/2+O(k⁵). The image transform of k³ is minus the Laplacian of that of k, giving +12/(π²r⁶) away from the origin. Thus the additional density is −3ℏcB Z_d(3)/(π²L⁶). For this asymptotic statement retain fixed local coefficients by scaling extensive inputs with volume between pairs. Multiply the low-frequency dispersion by a smooth cutoff equal to one near zero and supported below any pole or cutoff of the theory. In the radial sine transform integrate the smooth one-sided function kω(k) times this cutoff by parts. Its second and fourth derivatives at zero give the displayed terms. A seventh integration with integrable seventh derivative bounds the remainder after the outside 1/r by O(r⁻⁸). The sum is absolutely convergent at this order. This assumes that other ultraviolet contributions after local subtraction have sufficiently rapidly decaying image kernels. A sharp cutoff or other gapless modes need separate treatment. The calculation neither fixes β nor extrapolates a negative kinetic branch.
+
+## Reproduction
+
+Run python -m experiments.clock_casimir. The [driver](../experiments/clock_casimir.py) integrates the nonzero heat sum Θ_d(t)−1 with weight πˢt^(s−1)/Γ(s). Below the split use Θ_d(t)=t^(−3/2)Θ_{1/d}(1/t), isolating the two elementary integrals. With splits 0.75 and 1.5 the smallest Gaussian exponent coefficient on the retained integrals is π/6. Each one-dimensional truncation after n=12 has a tail bounded by twice the n=13 term divided by 1−exp(−27π/6), with additional exponential decay in integration time. Both computations agree within 10⁻¹². The cube gives Z(2)=16.53231596 and Z(3)=8.40192397. The elongated shape (2,1/√2,1/√2) gives 29.27496224 and 37.69633783. Elongated minus cubic density in units ℏc/L⁴ is therefore −0.645550002−8.90443406 B/L² to the stated order.
+
+**Judgments.** Conditional proved-math and computed supporting corollary. See also [Edery](https://arxiv.org/abs/hep-th/0510238) for periodic acoustic dispersion and the volume derivative of the speed. Matching c at one volume need not match the pressure. The material contribution is absent for a pure classical vacuum and identical for a periodic scalar with the same spectrum and state. No measurement or cosmological state selection follows. The quantization, shape, winding, charge, field content and matching assumptions are supplied. This finite nonlocal difference neither derives the vacuum prescription nor bounds the independent local operators.
