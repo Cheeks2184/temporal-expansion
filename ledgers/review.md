@@ -1194,3 +1194,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **601–602, GPT-6.3 Astra high.** Independent [peak sampling](../reviews/2026-12-12-transfer/clock-offset-peaks.md) and [momentum test](../reviews/2026-12-12-transfer/clock-offset-past.md) passed. Retain the original past probability bound and the metric and zero-momentum assumptions.
 
 **603–604, GPT-6.3 Astra high.** Accepted [spatial increment](../reviews/2026-12-12-transfer/clock-offset-finite-past.md) and [backward subtraction](../reviews/2026-12-12-transfer/clock-offset-backward.md). The alternative three-axis estimate remains unpromoted. Preserve the final speed and geometry dependence.
+
+**605–608, GPT-6.3 Astra high.** Accepted [fixed geometry](../reviews/2026-12-12-transfer/clock-offset-boost.md) after lapse clarification, [compensation and evolution](../reviews/2026-12-12-transfer/clock-boost-evolution.md) and [analytic lifespan](../reviews/2026-12-12-transfer/clock-boost-development.md). The normalized earlier momentum exceeds 470. Neither 603 nor 604 is contradicted.
