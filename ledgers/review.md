@@ -1382,3 +1382,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **730, GPT-6.3 Astra high.** [Mixture loss](../reviews/2026-12-12-transfer/clock-planck-mixture.md) Scores and accuracy checked. Independent Jensen bounds reproduce the decision without quadrature. The planning truth is Gaussian.
 
 **731–732, GPT-6.3 Astra high.** [Opacity](../reviews/2026-12-12-transfer/clock-curvature-opacity.md) Bounded solution and changed-history failure verified including a truncated numerical challenge. The latter failure is at the first endpoint only.
+
+**733–734, GPT-6.3 Astra high.** [Entropy projection](../reviews/2026-12-12-transfer/clock-kinetic-projection.md) Projection, continuation and scattering forms pass. Clarified the thermal component of the conserved number invariant.

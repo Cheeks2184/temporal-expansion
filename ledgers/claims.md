@@ -871,3 +871,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O2 · Primary-weighted mixture.** [730](../research/730-clock-planck-mixture.md) Both discrete priors admit the adverse null witness and power below .790 at the fixed vacuum center. Conditional computed supporting corollary.
 
 **LV2/P1 and P2 · Radiation opacity.** [731](../research/731-clock-curvature-opacity.md) The same-law reset passes uniformly over the prescribed dissipation class. [732](../research/732-clock-curvature-substitution.md) Substitution of another history fails at the first endpoint throughout the shell. Conditional proved-math supporting corollaries.
+
+**LV2/P1 · Momentum redistribution.** [733](../research/733-clock-kinetic-projection.md) The conserved projection keeps the same-law bound at fixed massless equilibrium. [734](../research/734-clock-kinetic-balance.md) Detailed balance gives examples with energy redistribution. Conditional proved-math supporting corollaries.
