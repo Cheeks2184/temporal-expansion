@@ -747,3 +747,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · DR1 mock sensitivity.** [654](../research/654-desi-dr1-mock-shifts.md) and [655](../research/655-desi-dr1-joint-stress.md) retain both fixed histories. Only ΛCDM with slope keeps a common amplitude with unshifted DR16 uniformly across both stress boxes. Conditional computed supporting corollaries on reused summaries. The boxes are proxies, with no measured cross-survey covariance.
 
 **LV2/P3 · mixed media.** [656](../research/656-clock-driven-solid.md) bounds the rapid compression modulus below by −4W/3 under positive principal energy and causal transverse propagation. Conditional proved-math supporting corollary. Sharpness for principal constraints leaves finite-frequency stability separate.
+
+**LV2/P2 · relaxation band.** [657](../research/657-clock-solid-relaxation.md) proves arbitrarily large linear amplification in the canonical slow-clock sequence on a prescribed metric with controlled coefficient derivatives. Conditional proved-math supporting corollary. This band alone may lie beyond a fixed cutoff.

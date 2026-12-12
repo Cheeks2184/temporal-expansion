@@ -1256,3 +1256,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **654–655, GPT-6.3 Astra high.** [Independent extraction and interval calculation](../reviews/2026-12-12-transfer/desi-dr1-mock-shifts.md) accepted both sensitivity screens. Favorable shifts remain possible even when the uniform intersection is empty.
 
 **656, GPT-6.3 Astra high.** [Elastic and clock audit](../reviews/2026-12-12-transfer/clock-driven-solid.md) confirmed the bound, identified one-clock prior art and detected finite-wavelength indefiniteness. The latter motivates checking the evolving equations.
+
+**657, GPT-6.3 Astra high.** [Finite-wavelength review](../reviews/2026-12-12-transfer/clock-solid-relaxation.md) accepted the trial direction, normalization and time limit. Its additional initial-state argument is not needed for this claim.
