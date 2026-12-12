@@ -1,0 +1,3 @@
+# LV2/P2 · Three-dimensional cold flow
+
+Generalize 552 to any finite periodic real seed without a common inversion center. Require a convergent growing solution with displacement gradient Fourier norm strictly below one through evaluation. Test the sum of absolute linear Fourier amplitudes S=.4, independent of frequency ratio, orientation, phases and number of modes. Compare 549's 1/e equal-length ceiling. Use the cubic cofactor and a finite rational supersolution through at most degree 20. If the full .4 bound fails, retain .3 as a control. Account explicitly for the mean gravitational acceleration and the irrotational solution. Do not infer that measured spectra meet an absolute Fourier budget.
