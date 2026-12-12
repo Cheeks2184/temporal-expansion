@@ -809,3 +809,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · shell response.** Corrected [694](../research/694-clock-void-envelope.md) bounds relative calibration below 1%. [695](../research/695-clock-void-wall.md) shows that a redshift inverse can fail before crossing. [696](../research/696-clock-void-smoothing.md) bounds absolute probability differences below .00564 for the stated Gaussian. Conditional proved-math supporting corollaries.
 
 **LV2/P2 · dispersion.** [697](../research/697-clock-void-rms.md) defeats a uniform full-mass event bound at fixed rms alone under unrestricted resolution. Conditional proved-math supporting corollary.
+
+**LV2/P2, LV3/O1 · finite cells.** [698](../research/698-clock-void-cylinder.md) controls a cylindrical event under common shell-dependent radial dispersion and separation-angle rectangles only in the cold limit. Conditional proved-math supporting corollary.
