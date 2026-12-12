@@ -1,0 +1,3 @@
+# LV2/P1 · Metric-driven excursion
+
+For 589 and the 590 epoch, test a single nonzero scalar Fourier mode in longitudinal gauge with |Ψ|, |dΦ/d ln a|≤ε=10⁻⁵ (lapse and spatial curvature respectively). Allow |δY| and |δv|/H at a=10⁻¹⁰ up to ε√r d⁵/Hᵣ and 0.1 times that, where δv is the perturbed proper normal derivative. Require |δq| below .01 of the 590 guaranteed Taylor radius through a=10⁻⁶ uniformly in k. Include the actual negative potential curvature and both potentials separately. This is a linear forced estimate, no assertion that the metric solves its own equations or that the prescribed amplitudes follow from data.
