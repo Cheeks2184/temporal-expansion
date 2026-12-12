@@ -1204,3 +1204,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **612, GPT-6.3 Astra high.** [Independent witness](../reviews/2026-12-12-transfer/eboss-qso-consensus.md) accepted. Both variance differences remain strictly negative under decimal rounding. This tests a shortcut, not the survey's statistical combination.
 
 **613–614, GPT-6.3 Astra high.** Accepted [background recovery](../reviews/2026-12-12-transfer/clock-boost-recovery.md) and [homogeneous preparation obstruction](../reviews/2026-12-12-transfer/clock-boost-origin.md). The latter review supplies a prescribed-history counterexample below the expansion floors, outside the claim. No transfer to a physical decay history without new evidence.
+
+**615–617, GPT-6.3 Astra high.** Accepted [field multiplier](../reviews/2026-12-12-transfer/clock-boost-inhomogeneous.md), [Hessian interpolation](../reviews/2026-12-12-transfer/clock-boost-hessian.md) and [mixed moment](../reviews/2026-12-12-transfer/clock-boost-energy.md). Smoothness gives no common Hessian ceiling. The energy hypothesis itself bounds the radicand away from zero. Clarified that no separate floor is required.

@@ -15,6 +15,9 @@ jobs:
       - run: python -m experiments.ptb_clock
       - run: python -m experiments.clock_transfer
       - run: python -m experiments.eboss_qso_consensus
+      - run: python -m experiments.clock_boost_origin
+      - run: python -m experiments.clock_boost_inhomogeneous
+      - run: python -m experiments.clock_boost_energy
       - run: python -m experiments.boulder_ratios
       - run: python -m experiments.external_clock_ratios
       - run: python -m experiments.tidal_response
