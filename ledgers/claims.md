@@ -805,3 +805,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV3/O1 · five lower void bins.** [691](../research/691-clock-void-redshift.md) and [692](../research/692-clock-void-error.md) pass simultaneous screens for both histories. The .54 pointwise joint miss depends on conflicting growth errors. Conditional computed supporting corollaries.
 
 **LV2/P2 · spherical void outflow.** [693](../research/693-clock-void-shell.md) misses 1% absolute linearity and clears 1% relative calibration at six prescribed points. Conditional computed supporting corollary.
+
+**LV2/P2 · shell response.** Corrected [694](../research/694-clock-void-envelope.md) bounds relative calibration below 1%. [695](../research/695-clock-void-wall.md) shows that a redshift inverse can fail before crossing. [696](../research/696-clock-void-smoothing.md) bounds absolute probability differences below .00564 for the stated Gaussian. Conditional proved-math supporting corollaries.
