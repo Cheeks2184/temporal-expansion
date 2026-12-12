@@ -921,3 +921,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P4 · Interface rank.** [758](../research/758-clock-vacuum-labels.md) A stationary surface alone cannot supply the incoming symplectic flux required for the full linear exchange. Conditional proved-math supporting corollary.
 
 **LV2/P1 · Lapse envelope.** [759](../research/759-clock-lapse-noise.md) Stable subluminal smooth changes miss both early preparation criteria at the prescribed calibration. Conditional proved-math supporting corollary.
+
+**LV2/P1 · Thermal composition.** [760](../research/760-clock-vacuum-heat.md) Independent composition alone cannot realize arbitrary outgoing data with a reversible background and separate local entropy law. Conditional proved-math supporting corollary.

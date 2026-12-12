@@ -1432,3 +1432,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **758, GPT-6.3 Astra high.** [clock-vacuum-labels](../reviews/2026-12-12-transfer/clock-vacuum-labels.md) Verified rank and strengthened the label obstruction using the normal clock equation. Boundary state selection is a distinct question.
 
 **759, GPT-6.3 Astra high.** [clock-lapse-noise](../reviews/2026-12-12-transfer/clock-lapse-noise.md) Confirmed the uniform bounds. Narrowed the title because small improvements are possible.
+
+**760, GPT-6.3 Astra high.** [clock-vacuum-heat](../reviews/2026-12-12-transfer/clock-vacuum-heat.md) Verified the Gibbs and bracket argument. Integrated entropy is weaker and a local bath law needs justification.
