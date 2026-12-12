@@ -57,3 +57,42 @@ class ThermalTransferTest(unittest.TestCase):
             for j in range(i+1,4):
                 self.assertEqual(bracket(rows[i],rows[j]),{(0,1):eta,(2,3):1}.get((i,j),0))
         self.assertLess(sqrt(1.501103e-5*1.01e-22/10),1.24e-14)
+
+    def test_stress_exchange_preserves_brackets_and_total_flux(self):
+        from fractions import Fraction as F
+        # Basis w0, D0, y, j. An appreciable ratio probes the recoil terms.
+        eta = F(2,7)
+        a = 1/(1+eta)
+        w = (a,-eta*a/3,-eta*a,0)
+        d = (0,1,0,-eta*a)
+        v = (a,-eta*a/3,a,0)
+        i = (0,1,0,a)
+        def total(x,y):
+            return tuple(u+eta*z for u,z in zip(x,y,strict=True))
+        self.assertEqual(total(w,v),(1,-eta/3,0,0))
+        self.assertEqual(total(d,i),(0,1+eta,0,0))
+        def bracket(x,y):
+            return (eta*(x[0]*y[1]-x[1]*y[0])+
+                    (1+eta)*(x[2]*y[3]-x[3]*y[2]))
+        self.assertEqual(bracket(w,d),eta)
+        self.assertEqual(bracket(v,i),1)
+        for left in (w,d):
+            for right in (v,i):
+                self.assertEqual(bracket(left,right),0)
+
+    def test_constant_tension_crossing(self):
+        from fractions import Fraction as F
+        # Charge subtraction at the calibrated release loses the entire
+        # kinetic part in double precision. Use exact rational arithmetic.
+        r = F(178,1000)
+        xm = r*F(1,10**8)**6
+        tension_ratio = 1/(1+xm)
+        kinetic = 1-tension_ratio
+        self.assertEqual(kinetic/tension_ratio,xm)
+        for u in (F(1,10**12),F(1,2),F(1),F(2)):
+            free = tension_ratio**2*(1+xm/u)
+            rolling = 1/(1+xm*u)
+            self.assertEqual(free/rolling-1, xm*(1-u)**2/u/(1+xm)**2)
+        # Error margins at the switch and after rolling propagation.
+        self.assertLess(125*.00073**2,6.67e-5)
+        self.assertLess(5.27e-9*.0667+5e-15,3.52e-10)

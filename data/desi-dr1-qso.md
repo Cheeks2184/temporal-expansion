@@ -22,3 +22,5 @@ Use [cosmoprimo](https://github.com/cosmodesi/cosmoprimo/tree/95124ce76f09c86e0f
 ## Growth block for 620
 
 Use the same pinned environment with module experiments.desi_dr1_full_pivot, CLASS binary and dr1-qso.h5. Omitting the file runs only the theory controls. After the controls pass read observable/shapefit/df/value and covariance/value[:3,:3] in the already verified order. The packaged dimensionless df is 1.11164288 with total variance .0128781873. Its covariances with qiso and qap are .000656801870 and −.00377621250. Use full file precision. It is the ratio of the velocity-to-density rms times the square root of rescaled linear cb power at the dilated pivot to that same product in the fiducial cosmology. It is neither f alone nor a direct velocity observation. The shape coordinate dm is marginalized and its value is never read.
+
+[763](../research/763-clock-tension-background.md) uses only the released marginal geometry block from 618. The analytic bound transfers the fixed-drag comparison without a new likelihood evaluation or new measurements.
