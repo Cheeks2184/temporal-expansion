@@ -1,0 +1,3 @@
+# LV3/O1 · Dust sky response of regular growing waves
+
+Extend 567 to the same actual scalar tangent as 565, using a geodesic dust emitter and observer, a uniform-direction average of D_L at fixed z on each sky, fitting H and q from that sky before averaging −H²q over sites with proper volume on the clock leaf. At order two include angular drift, tidal coupling, shear, vorticity assumptions and the observer tilt contribution to Ricci. Compare the sign with the volume response on the nine 565 points and in its short-scale limit. Require absolute numerical movement below 10⁻⁵ in the shift normalized by background H² times mean linear M². Preserve both controls of 565. This is a vertex-series test, not a finite-depth extrapolation.
