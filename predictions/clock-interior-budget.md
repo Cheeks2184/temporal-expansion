@@ -1,0 +1,3 @@
+# LV2/P3 · Can a contracting interior have a bounded instantaneous effect?
+
+For the original regular dark action try to bound the contribution omitted in Q=J+|K|W when a tube transported by the clock normal is dropped from J. Supply exterior canonical momentum and spatial geometry on each leaf. Seek a bound proportional to launch charge fraction, uniform over arbitrary multiplier derivatives, density concentration and duration of nonpositive normal expansion. Test the signs by conservation and recover the homogeneous limit. Treat expanding regions and moving boundaries separately. Distinguish an instantaneous evaluation with exact exterior data from propagating the exterior with an approximate source. A finite nonzero error is compatible with 678.
