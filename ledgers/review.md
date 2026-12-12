@@ -1414,3 +1414,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **749, GPT-6.3 Astra high.** [clock-pair-restart](../reviews/2026-12-12-transfer/clock-pair-restart.md) Both decisions verified. The limiting exponents already occur in 443.
 
 **750, GPT-6.3 Astra high.** [clock-pair-surface](../reviews/2026-12-12-transfer/clock-pair-surface.md) Gauge signs and constrained compensation verified. Distinct preparations do not imply a dynamical switch.
+
+**751, GPT-6.3 Astra high.** [clock-vacuum-corner](../reviews/2026-12-12-transfer/clock-vacuum-corner.md) Verified free variations. Clarified the global volume form and piecewise matter regularity. Physical selection and kinetic onset remain open.

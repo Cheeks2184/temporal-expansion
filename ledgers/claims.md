@@ -903,3 +903,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P1 · Finite restart.** [749](../research/749-clock-pair-restart.md) At 10⁻⁸ the compensated box passes. At 10⁻⁷ a slow dark mode fails while metric errors stay small. Conditional proved-math supporting corollary.
 
 **LV2/P1 · Thermal alignment.** [750](../research/750-clock-pair-surface.md) Uniform density and normal flow on the photon slice meet the five-reading budget for the stated incident reset. Conditional proved-math supporting corollary.
+
+**LV2/P1 · Vacuum precursor.** [751](../research/751-clock-vacuum-corner.md) Relative topological flux and a selected volume permit a homogeneous corner. A plain vacuum with zero current fails the free variation. Conditional proved-math supporting corollary.
