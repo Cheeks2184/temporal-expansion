@@ -14,7 +14,7 @@ def background(a,k):
     return b, f, g, k**2/(a*a*e2)
 
 
-def solve(k,fine):
+def states(k,fine):
     def rhs(time, state):
         b,f,g,q2 = background(exp(time),k)
         m,p,d,z = state
@@ -28,13 +28,17 @@ def solve(k,fine):
     assert sol.success
     for time,(m,p,d,z) in zip(sol.t,sol.y.T):
         b,f,g,q2 = background(exp(time),k)
+        yield b,f,g,q2,m,p,d,z,rhs(time,(m,p,d,z))[2]+d
+
+
+def solve(k,fine):
+    for b,f,g,q2,m,p,d,z,dp in states(k,fine):
         l = -g*d
         div = q2*z-p
         t = div+3*b*z
         curvature = 4*(b*m+f*d-div)
         # The Hamiltonian constraint uses dust density on the clock slice.
         np.testing.assert_allclose(curvature/4+t,b*(m+3*z)+f*d,atol=1e-11)
-        dp = rhs(time,(m,p,d,z))[2]+d
         np.testing.assert_allclose(-g*dp+6*g*(1-g)*d,g*t-3*(2+g)*l,atol=1e-11)
         terms = np.array([(2+3*g)*t*t/9-(7+3*g)*l*t/3-1.5*l*l,
                           -2*div**2/9, -l*curvature/6, -q2*l*l/3,
