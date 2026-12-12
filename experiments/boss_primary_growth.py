@@ -52,7 +52,7 @@ def inputs(name):
     return pars
 
 
-def spectra(binary, name, fine, zs):
+def spectra(binary, name, fine, zs, *, radii=None):
     pars = inputs(name)
     with TemporaryDirectory(prefix="growth-522-") as tmp:
         pars.update({"root": Path(tmp)/"model_", "z_pk": ",".join(map(str,zs)),
@@ -69,8 +69,10 @@ def spectra(binary, name, fine, zs):
             k, power = np.loadtxt(path, unpack=True)
             window = 3*spherical_jn(1, k*radius)/(k*radius)
             return np.sqrt(trapezoid(k**3*power*window**2, np.log(k))/(2*np.pi**2))
+        if radii is None:
+            radii = (("_cb",8), ("",8), ("_cb",8*pars["H0"]/68))
         samples = [[sigma(i, suffix, r) for i in range(len(zs))]
-                   for suffix,r in (("_cb",8), ("",8), ("_cb",8*pars["H0"]/68))]
+                   for suffix,r in radii]
     return np.array(samples)
 
 

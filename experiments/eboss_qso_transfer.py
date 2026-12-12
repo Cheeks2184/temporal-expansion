@@ -27,7 +27,7 @@ def release(root):
     return 1.48,rows[:,1].astype(float),cov
 
 
-def model(binary,name,z,fine):
+def model(binary,name,z,fine,*,both=False):
     pars = inputs(name)
     with TemporaryDirectory() as tmp:
         pars.update({'root':Path(tmp)/'qso_', 'write background':'yes',
@@ -40,10 +40,12 @@ def model(binary,name,z,fine):
         red,h,d = class_columns(path,('z','H [1/Mpc]','comov. dist.'))
         hub,chi = CubicSpline(red[::-1],np.column_stack([h,d])[::-1])(z)
     step = .005 if fine else .01
-    p = spectra(binary,name,fine,[(1+z)*exp(sign*step)-1 for sign in (-1,1)])
+    # CLASS tabulates k in h/Mpc. Multiply a fixed Mpc radius by h.
+    radii = [(s,r) for r in (8,12*pars['H0']/100) for s in ('','_cb')]
+    p = spectra(binary,name,fine,[(1+z)*exp(sign*step)-1 for sign in (-1,1)],radii=radii)
     rates = (p[:,0]-p[:,1])/(2*step)
     print(name,'drag Mpc',rd,flush=True)
-    return np.array([[chi/rd,1/(hub*rd),rates[i]] for i in (1,0)])
+    return np.array([[chi/rd,1/(hub*rd),rates[i]] for i in range(4 if both else 2)])
 
 
 def run(binary,root):

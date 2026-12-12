@@ -15,3 +15,7 @@ sha256sum sdss_DR16_BAOplus_QSO_FSBAO_DMDHfs8*
 Mean SHA-256 cddd6cbbca7dadc910a5e8742f1f2144c066cb347b8ba03ae0bd4876fa06d8ed. Total covariance SHA-256 88f844447fb546792769cdf09b4df7b7a7f77a948f02ef371f54a6f7dddb3d41. No raw redistribution or license grant assumed. Follow [SDSS acknowledgment](https://www.sdss.org/collaboration/citing-sdss/).
 
 The dimensionless measurements in file order are transverse comoving distance / drag horizon, Hubble distance / drag horizon and fσ₈, with combined widths .79, .47 and .045. Use the full total covariance in that order. No additional mock or instrumental error is added. Hou discusses redshift errors, modeling, mock catalogues and observational weights. The consensus includes statistical and systematic errors, without separate matrices in these two files. These are template inferences from the same tracer sample. They cannot be combined as independent with either component fit, the alternative σ₁₂ basis or BAO-only results.
+
+## Alternative radius for 582
+
+[Hou et al. v2, 30 December 2020, Appendix D2.2](https://arxiv.org/pdf/2007.08998v2#page=21). Download the PDF and verify SHA-256 31bb680ff630cecc5c4787d624cf3302ca6cde818b586cb94ecbed73b3dfaafc for the inspected copy. D15–18 give dimensionless (30.21,13.23,.458) with combined statistical and systematic widths (.79,.47,.044) and the total covariance transcribed in the driver. The third coordinate uses a fixed 12 Mpc comoving radius. The table is rounded. D11–14 are configuration-only and are not used. This is the same sample as 581. No article redistribution.
