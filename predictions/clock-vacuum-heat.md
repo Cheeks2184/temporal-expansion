@@ -1,0 +1,3 @@
+# LV2/P1 · Does independent baryon entropy permit reversible quantum exchange?
+
+Allow outgoing composition perturbations in the ideal plasma of 744 with fixed incoming adiabat, fixed incident thermal surface of 757, conserved baryon flux and the same equilibrium background on both sides. Require a local entropy inequality for the ordinary bath on a two-sided differentiable family and no surface storage. Test whether this permits a nonzero linear thermal energy jump or a full outgoing canonical transfer after adding a precursor pair. Compare to a counterexample with an entropy sink. Distinguish thermodynamic conditions on classical histories from quantum inequalities. No survey comparison.
