@@ -1136,3 +1136,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **550–551, GPT-6.3 Astra high.** [Equal](../reviews/2026-12-12-transfer/cold-sum-wave.md) and [unequal](../reviews/2026-12-12-transfer/cold-unequal-wave.md) independent interval checks accepted. Clarified the signed comparison. The unequal .2 shell test fails at every order with these weights.
 
 **552, GPT-6.3 Astra high.** [Moving-coordinate review](../reviews/2026-12-12-transfer/cold-moving-wave.md) accepted convergence and all twelve decisions. Added the termwise reality argument before summing the complex exponential.
+
+**553, GPT-6.3 Astra high.** [Three-dimensional review](../reviews/2026-12-12-transfer/cold-volume-flow.md) accepted the complex norm, curl compatibility and all four checks. Distinguished the tail slack from the gradient margin.
