@@ -624,3 +624,7 @@ The [ACT cross-band covariance](research/467-unwise-joint-source-allowance.md) p
 ### Finite preparation and survey response after 608
 
 For LV2 the [doubled-speed preparation](research/605-clock-offset-boost.md) now has a [constrained nonlinear development](research/608-clock-boost-development.md). Test independent curvature, the original speed on the same draw and recovery of the calibrated background. Distinguish a local scalar from a usable clock. Neither result transfers to the original compact constraint. For LV3 test whether the [quasar residual](research/581-eboss-qso-transfer.md) persists in the published individual estimators. Keep overlapping catalogue analyses separate and reserve blinded lensing vectors for calibrated comparisons.
+
+### LV2 and LV3 after 617
+
+The [early energy bound](research/617-clock-boost-energy.md) challenges the clock interpretation even when the homogeneous expansion is acceptable. Stop tightening the same field-prior bound. Next ask when a field that is not initially a clock can become one after reheating, and whether the histories actually used in a fit retain their calibrated perturbation transfer. Separate any new initialization law from the original global action. For DR1 use the [quasar protocol](predictions/desi-dr1-qso-shapefit.md) with [blinded amplitude controls](predictions/desi-dr1-shapefit-theory.md). Keep the estimator dependent DR16 failure and score DR1 separately.
