@@ -1,0 +1,3 @@
+# LV2/P3 · Finite duration and sensitivity of the ordinary record
+
+Normalize the 573 expanding rolling and reference-field background by its launch Hubble rate H₀. For any nonnegative smooth U and any later plateau receiver on 0≤H₀t≤.01 with strict spacelike buffers, seek a uniform two-sided factor-of-two enclosure on the linearized volume Jacobian at fixed T relative to 6ph I₃/M⁴ at the observation time. Use only positivity of all background energies and ordinary null energy. Check both dark time conversions and the T shift. Convert to a relative weak receiver signal for a source of bounded mean amplitude. No assertion about finite coupling remainders or a noise model.
