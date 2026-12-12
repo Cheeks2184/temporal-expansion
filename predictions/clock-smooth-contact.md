@@ -1,0 +1,3 @@
+# LV2/P1 · Does the smooth law keep the quartic small?
+
+Use 165's fixed radiation calibration, a_m=10⁻⁸, the field coordinate dq=√T dψ and 766's law. Sample width fractions 1/2, 1/10, 1/100, 1/1000, 1/10000, 1/1000000 at t=1/n, n=2,...,32. Reject uniform passage at that width on this history if any interior |d⁴T/dq⁴| exceeds 8π. Subthreshold samples alone leave the continuum open. Require 45 and 70 decimal working places to agree within 10⁻¹⁰ relative on each sampled maximum and its maximizing index. Use the exact implicit scale factor and nonzero speed. Keep the potential diagnostic distinct from an amplitude or a physical cutoff. No sky data.
