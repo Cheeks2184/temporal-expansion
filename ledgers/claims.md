@@ -709,3 +709,5 @@ These rows originate in the [independent review](../reviews/2026-12-08-independe
 **LV2/P2 · gravitating plasma.** [625](../research/625-clock-thermal-pressure.md) controls equilibrium pressure derivatives at all positive temperatures. [626](../research/626-clock-thermal-development.md) establishes clock onset on [1.25,1.5] in x with probability above .999495 under the registered two-fluid preparation. Conditional proved-math supporting corollaries. The field law and neutrino perfect-fluid approximation are supplied.
 
 **LV3/O1 · five galaxy bins.** [627](../research/627-desi-dr1-galaxy.md) passes the registered simultaneous screens for both histories. Middle LRG crosses the pointwise full threshold for both. Conditional computed supporting corollary. Shared training and small separation limit predictive interpretation.
+
+**LV2/P2 · free streaming.** [628](../research/628-clock-thermal-streaming.md) retains the 626 clock and metric margins with collisionless massless matter. Conditional proved-math supporting corollary. No measured distribution or multipole-accuracy claim.

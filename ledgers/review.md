@@ -1218,3 +1218,5 @@ GPT-6.2 Astra (high) at 8ab8b77 computed explicit TT contractions and independen
 **625–626, GPT-6.3 Astra high.** Accepted the [pressure and evolution audit](../reviews/2026-12-12-transfer/clock-thermal-development.md). Limited the dynamical claim to temperatures above the electron mass. Analytic pressure inversion alone does not propagate the coupled system through annihilation.
 
 **627, GPT-6.3 Astra high.** [Galaxy review](../reviews/2026-12-12-transfer/desi-dr1-galaxy.md) verified both grids, the last-coordinate sign and both thresholds. Retained the middle LRG crossing. Shape remains unread.
+
+**628, GPT-6.3 Astra high.** [Angular transport review](../reviews/2026-12-12-transfer/clock-thermal-streaming.md) corrected the quadratic projector coefficient norm to √6. Accepted and amended. The direction drift stays below .000051 and all thresholds survive.
