@@ -1,0 +1,3 @@
+# LV3/O1 · Shared linear amplitude across redshift
+
+Retrospective use of 535 and 581. At fixed distances and spectrum shape solve the exact scalar intervals for a common positive scaling of all fσ₈ predictions allowed by both full and conditional screens of each survey separately. Use both growth proxies and both primary fits, comparing endpoints on the existing numerical grids within .001. No independence assumption or combined score. Compare the intervals with unity, a ten percent enhancement and each other. Keep measured correlations inside each release. Report explicitly if the two data sets admit a single rescaling even if the primary calibration conflicts.
