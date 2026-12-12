@@ -1,0 +1,3 @@
+# LV2/P4 · Does uncertainty in the time of measurement defeat 666?
+
+Keep the particular 666 cube smearing, displacement and benchmark in a static free-field control. Require ≥.99 equal-prior success at either of two possible measurement times separated by 10^−40 L, with one common Gaussian input prepared before knowing the time. Allow a different scalar threshold for each time, but no ancillary readout or rotation of the measured quadrature. Test also 10^−80 L with the stated squeezed witness. Treat the mean displacement as supplied at either time. Bound the exact infinite-mode commutator and variance drift, without expanding a divergent spectral moment. Distinguish timing requirements for this observable from a no-go theorem for alternate probes.
