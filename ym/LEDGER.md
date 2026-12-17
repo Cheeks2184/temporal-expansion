@@ -11,6 +11,10 @@ flowchart LR
   X --> A[Actual infrared bounds]
   W -. open seed .-> P[One short-axis purity at fixed physical size]
   W --> UV[Microscopic Wilson comparison]
+  W --> ST[Transported strip moments]
+  ST --> HT[Microscopic thermal counting]
+  X -. open bounded access .-> NE[Local heat row inequality]
+  NE -. open exponential pressure upper .-> G
   UV --> LR[Trial range obstruction]
   W -. open total electric error .-> EV[Variance test]
   EV --> P
@@ -56,13 +60,15 @@ flowchart LR
 | ST | Sharp fourth moment of a thin Wilson rectangle, comparable to min(1, r²/β²) up to a full period r | [Transported source proof](reviews/wilson-strip-moments.md), [analytic audit and numerical correction](reviews/wilson-strip-audit.md). Actual Wilson law for fixed faithful positive-dimensional compact matrix groups. The further density and conditional Haar assertions in the audit await review. |
 | LR | Short-range positive density trials and their small finite mixtures lose all affinity to a full Wilson slice | [Analytic consequence](proofs/trial.md) of UV, the [planar-curl proof](reviews/mesoscopic-markov.md) and its [independent audit](reviews/mesoscopic-audit.md). The [fixed-range version](reviews/slice-markov.md) treats other support conditions. EX below supplies a separate whole-slice argument in a smaller range. |
 | EX | On the full spatial slice, affinity ≤ exp(−c V₃/(R+1)³) under (1). Constant affinity for a local mixture costs extensive mutual information in these units | [Analytic proof](proofs/extensive.md) and [independent audit](reviews/extensive-audit.md). The [wider-range information argument](reviews/extensive-information.md) has an additive remainder and awaits separate audit. No implication for the actual thermal vacuum weight without a trial approximation. |
+| HT | In sites, s ≥ ⌊β^(1/4)⌋ and 1 ≪ q ≪ β^(1/16), the vacuum-normalized thermal log trace is asymptotic to (dim G) π² s³/(45 q³) | [Wilson proof, §§3–6](reviews/purity-uv-audit.md#3-a-direct-wilson-estimate-with-time-kept-periodic) and [independent audit](reviews/thermal-wilson-audit.md). Use the same Cartesian cuts for every q, including each based plaquette at q=2. Also gives a bound C s³ β^(−3/16) on this log trace at longer times. The bound diverges for a fixed physical box. |
+| NE | Exponential suppression of local heat pressure at rate m implies a physical gap at least m, assuming bounded local access | [Analytic implication](proofs/local-entropy.md), [independent derivation](reviews/nuclearity-edge.md) and [adversarial check](reviews/local-entropy-audit.md). [Euclidean slab analysis](reviews/bounded-net.md) rules out a direct identification. The alternative moment test and low-temperature upper bound remain open. |
 | K | Local four-slice control and a large-scale estimate against freezing would imply a physical gap | [Conditional argument](reviews/pressure-route.md) and [independent audit](reviews/pressure-audit.md) including bounded approximants on the specific published run. A discrete counterexample defeats the fixed-width additive tests alone. Both Wilson inputs remain open. |
 | I | Positive threshold for an energy-density or spatial shear token on a physical Wilson trajectory | **Open, decisive.** [Internal audit](reviews/internal-infrared.md) locates an inverse-square result for compact smeared words. The stress-specific powers above follow by covariance. The zero interval, exponential rate or all-order scores remain missing. |
-| G | E, S, M and a positive physical lower bound via P, K, or D combined with I for all groups | **Open.** A particular phase needs all identification requirements there. No unique global limit or confinement claim. |
+| G | E, S, M and a positive physical lower bound via P, K, NE, or D combined with I for all groups | **Open.** A particular phase needs all identification requirements there. No unique global limit or confinement claim. |
 
 ## Failed shortcuts and reopening tests
 
-* The [source audit of the vacuum scalar](reviews/purity-rg.md) finds no comparison of its values per cell at fixed bare action across periods. Reopen with control of the winding contribution before changing the coupling. An [equal-side counterexample](reviews/purity-cube.md) concerns abstract ordinary traces and awaits independent audit. It leaves the shorter-period test intact.
+* The [source audit of the vacuum scalar](reviews/purity-rg.md) finds no comparison of its values per cell at fixed bare action across periods. The [one-step audit](reviews/purity-uv-audit.md) isolates transport across the kinetic reset. Reopen with control of regular and forced terms at that step and the winding contribution at unchanged bare coupling. An [equal-side counterexample](reviews/purity-cube.md) concerns abstract ordinary traces and awaits independent audit. It leaves the shorter-period test intact.
 
 * A good exponential fit, any fixed bound on the size of the time matrices, positivity alone or a power law can miss an arbitrarily weak soft tail. Reopen with a uniform analytic radius or a full support argument. See [controls](reviews/bounded-window.md).
 * Arbitrary isolated probes or rates tending to zero as the probe changes can miss an entire sector. [Examples](reviews/spectral-alternatives.md). The energy density is special only because of local charge implementation. The *trace* alone does not have that implementation.
