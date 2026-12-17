@@ -34,30 +34,30 @@ column is in [MATHEMATICAL-AUDIT.md](MATHEMATICAL-AUDIT.md),
 | **ST** thin-rectangle fourth moment | Correct; verified ×1 | Incremental extension | Low | E | Medium–high | Gaussian-domination lineage not cited |
 | **HT** lattice Stefan–Boltzmann law in a microscopic window | No error found; verified ×1 | Incremental extension | Low | D | Medium | Needs β ≳ 10^5 to 10^18; counts unconstrained modes |
 | **WD** coupling-response bound | Correct; verified ×1 | Immediate corollary | Low | E | Medium–high | The bound is never small |
-| **CG** annealed decay of the covariant Green kernel, length O(√β) | Correct; verified ×2 plus lead | Potentially novel | Moderate in random operators | C (Paper 3) | High for correctness, medium for novelty | Certified constant numerically empty; Brydges–Fröhlich–Seiler and Bałaban not read in full |
+| **CG** annealed decay of the covariant Green kernel, length O(√β) | Correct; verified ×2 plus lead | Potentially novel | Moderate in random operators | C (Paper 3) | High for correctness, medium for novelty | Certified constant numerically empty and dependent on the representation; Brydges–Fröhlich–Seiler and Bałaban not read in full |
 | **CT** Lifshitz-type tail; no spectral gap | Correct; verified ×2 | Incremental extension; the β-uniform lower bound potentially novel | Moderate | C (Paper 3) | High / medium | Lower bound needs a stationary state |
-| **BS** centre-star obstruction to a β-uniform Langevin gap, SU(n ≥ 5) | Correct; verified ×1 | Known result plus incremental extension | Low | E | High | Published by Eriksson three days earlier; classical input from 1982; ledger lacks attribution |
-| **N** finite stress data cannot detect a gap | Correct; verified ×1 | Immediate corollary | Low | E | High | Refutes an inference nobody proposes |
+| **BS** centre-star obstruction to a β-uniform Langevin gap, SU(n ≥ 5) | Correct; verified ×1 | Known result plus incremental extension | Low | E | High | Self-published by Eriksson about four days earlier; classical input from 1982; ledger lacks attribution |
 | Counterexamples (scan-entropy, shield-poincare, purity-cube) | Correct or no error found; verified ×1 | Potentially novel (minor) | Low | E | Medium | Engineered examples |
 
 ## General results in axiomatic field theory (need no external construction)
 
 | Result | Correctness | Novelty | Significance | Publication potential | Confidence | Remaining concerns |
 | --- | --- | --- | --- | --- | --- | --- |
-| **D** stress-channel hole (0,m) implies gap m/2 | Correct; verified ×2 plus lead | Potentially novel | Modest: a clean sharp statement, folklore in content | C (short note) | High for correctness, medium for novelty | An equivalence, not a reduction; Xu (13 Dec 2026) uncited; Łopuszański 1974 unread |
+| **D** stress-channel hole (0,m) implies gap m/2 | Correct; verified ×1 plus lead; geometry re-derived by a second track | Potentially novel | Modest: a clean sharp statement, folklore in content | C (short note) | High for correctness, medium for novelty | An equivalence, not a reduction; Xu (13 Dec 2026) uncited; Łopuszański 1974 unread |
 | **U** shear channel, d ≤ m₂ ≤ 2d | Correct; verified ×1 | Incremental extension | Modest | With D | Medium–high | Same as D |
 | **TF-s** massless projection forces polynomial spin-two weight | No error found; partial | Potentially novel | Low to modest | D | Medium–low | Not fully verified; thin literature search |
 | **B** compact-sphere Ward bootstrap | No error found; verified ×1 | Potentially novel (routine) | Low | D/E | Medium | Hypothesis close to the conclusion |
 | **C**, **MH** | Correct; verified ×1 | Immediate corollaries | Low | E | High | — |
+| **N** finite stress data cannot detect a gap | Correct; verified ×1 | Immediate corollary | Low | E | High | Refutes an inference nobody proposes |
 
 ## Finite-volume and thermal criteria (hypotheses open)
 
 | Result | Correctness | Novelty | Significance | Publication potential | Confidence | Remaining concerns |
 | --- | --- | --- | --- | --- | --- | --- |
-| **P** one-box purity ≥ .943 implies a gap | Lattice bootstrap correct (verified ×1, tested on exact models); continuum step no error found | Incremental extension | Low to modest | E | Medium–high | Same ratio in five earlier 2026 manuscripts; threshold asymptotic in n; continuum step needs the external construction |
+| **P** one-box purity ≥ .943 implies a gap | Lattice bootstrap correct (verified ×1, tested on exact models); continuum step no error found | Incremental extension | Low to modest | E | Medium–high | Same ratio in two earlier 4D manuscripts and one 3D, and the method in five; threshold asymptotic in n; continuum step needs the external construction |
 | **LP** log-period trace criterion | Lattice inequality correct; gap conclusion no error found | Potentially novel | Modest | D | Medium | Hypothesis is a uniform free-energy bound; continuum step class C |
-| **TF-t** three-trace fidelity | Correct | Known identity; routine bound | Low | E | High | Hypothesis contains a uniform transfer gap |
-| **EV** variational certificate | Correct; verified ×2 | Immediate corollary | Low | E | High | The project's own EX, LR exclude local trials |
+| **TF-t** three-trace fidelity | Correct | Known identity; routine bound | Low | E | High | For a thermally dominant non-degenerate vacuum the hypothesis contains a uniform transfer gap |
+| **EV** variational certificate | Correct; verified ×1, a regularity assumption accepted | Immediate corollary | Low | E | High | The project's own EX, LR exclude local trials |
 | **NE** local pressure criterion | No error found | Incremental extension | Low | E | Medium | No lattice-to-continuum bridge |
 | **FS, MI, K, CQ** | Correct or no error found | Known or routine | Low | E | Medium | MI, K at least as hard as the gap |
 
@@ -66,9 +66,9 @@ column is in [MATHEMATICAL-AUDIT.md](MATHEMATICAL-AUDIT.md),
 | Result | Correctness | Novelty | Significance | Publication potential | Confidence | Remaining concerns |
 | --- | --- | --- | --- | --- | --- | --- |
 | **RB** low band lives on one retained grid | No error found; verified ×1 | Potentially novel | Modest: the one structural statement | D (needs axiomatising) | Medium–low | All inputs from an unvalidated construction; one project-specific input at highest risk |
-| **SG, RF** one-grid contraction or multiplicity implies a gap | Correct as implications | Incremental extension | Low | E | Medium–high | The gap restated; skeleton in two earlier manuscripts |
+| **SG, RF** one-grid contraction or multiplicity implies a gap | No error found; inputs taken as given | Incremental extension | Low | E | Medium–high | The gap restated for the retained law; SG's hypothesis is stronger and cannot be certified from finitely many lags; skeleton in two earlier manuscripts |
 | **CS** conditional information decays through a shell | No error found; verified ×1 | Incremental extension | Low | E | Medium | Depth threshold β̂ ≳ 10^79000; carries no infrared information |
-| **PA, SL, MS** | No error found (MS partial) | Incremental extensions | Low | E | Medium | Supporting only |
+| **PA, SL, MS** | No error found (PA and MS partial) | Incremental extensions | Low | E | Medium | Supporting only |
 | **CL** information per length implies a gap | No error found | Potentially novel (routine) | Low | E | Medium | Hypothesis plausibly harder than the gap |
 | **LD, LO, SW, FB** functional inequalities imply a gap | No error found | Incremental extensions | Low | E | Medium | Hypotheses strictly stronger than the gap |
 | **ED** o(volume) log-Sobolev defect tightens | No error found; verified ×1 | Potentially novel (routine) | Low to modest | D as a general lemma | Medium | Must be separated from the construction |
@@ -80,7 +80,7 @@ column is in [MATHEMATICAL-AUDIT.md](MATHEMATICAL-AUDIT.md),
 
 | Result | Correctness | Novelty | Significance | Publication potential | Confidence | Remaining concerns |
 | --- | --- | --- | --- | --- | --- | --- |
-| Eriksson: "β-uniform log-Sobolev bound is false" | Mathematics sound; the challenge does not hold against the theorem as stated | Already published by the target's author | None | F as a refutation | High | The project's audit misstates what the paper claims |
+| Eriksson: "β-uniform log-Sobolev bound is false" | Mathematics sound; the challenge does not hold against the paper read as a whole | Already self-published by the target's author | None | F as a refutation | High | The project's audit reads Theorem 1.1 literally and does not report the paper's contrary passages |
 | Eriksson: gaps in the proof | Three verified | Paper already retracted | Low | E | Medium–high | — |
 | Jacobsen (arXiv:2506.00284v1) | Allegations checked are correct | Paper withdrawn in June 2025 | Low | E | High | — |
 | Faizal–Shabir (10.55), sign and scale direction | Credible error in a published paper | Not in the one earlier public critique | Low | D/E as a comment | Medium–high | Only §10 read; the square-sum point was already public (Liu, 1 Nov 2026) |

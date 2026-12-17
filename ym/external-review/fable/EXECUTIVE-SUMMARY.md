@@ -24,8 +24,9 @@
 4. **Those results could become one to three research papers**, but only after
    the proofs are written out in full and checked by a human expert. None is
    ready to submit.
-5. **Several results the project presents as its own were already public**,
-   some only days earlier and some written by the same AI model family.
+5. **Several results were already public**, some only days earlier and one
+   written by the same AI model family. Two are not cited at all and two are
+   credited only in part.
 6. **The research framework is honest and locally reliable, and it drifts.**
    It never claims a solution, and it has no mechanism that asks whether a
    result matters, is new, or moves the central question.
@@ -40,7 +41,7 @@ I split the work into 27 independent tracks. Sixteen audited the mathematics:
 each read a theorem statement first, tried to prove or break it, then read the
 proof, and only at the end read the project's own reviews. Two of these were
 adversarial second referees told to assume an error exists. Five searched the
-literature (243 logged queries). Four examined the external constructions and
+literature (243 logged search rows). Four examined the external constructions and
 the project's challenges to other authors. One reran the project's experiments,
 one analysed the research process from the Git history, and I replayed the
 formal proofs. I then read the three most important arguments myself.
@@ -60,7 +61,7 @@ exponentially fast in β.
 
 **The 2026 external construction.** In October and November 2026 OpenAI
 submitted computer-checked proofs claiming the first half, existence, to a
-committee of physicists. Nobody claims the mass gap. The earlier submission has
+five-member committee hosted at KITP. Nobody claims the mass gap. The earlier submission has
 a favourable assessment by the committee. The later one, which this project
 builds on, was released marked "unassessed" and "not an endorsement"
 ([EXTERNAL-DEPENDENCIES.md](EXTERNAL-DEPENDENCIES.md)).
@@ -78,7 +79,7 @@ weak bare interaction has become effectively strong.
 | Estimates for the lattice theory at weak coupling, with no unproved assumption | A plaquette bound uniform in boundary conditions (WM); a "filling" inequality and the fact that lowest-energy lattice fields are flat (WF); a Gaussian limit for local fluctuations (MC, UV); decay of a random Green function (CG) | Correct on two readings. Apparently new. Valid only at distances that shrink to zero in physical units, and only for β beyond thresholds such as 10^300 |
 | "If X, then there is a mass gap" | A single stress-tensor measurement (D); a "purity" test on one box (P); about twenty others | Correct implications. In every case X is unproved and as hard as the gap, or harder |
 | "This shortcut cannot work" | Short-range trial states fail (EX); a stochastic-dynamics route fails for larger gauge groups (BS) | Correct. Modest value; some already known |
-| Challenges to other authors' claims | Three manuscripts | Two targets were already withdrawn; one challenge misstates what its target claimed; one sign error in a published paper is credible |
+| Challenges to other authors' claims | Three manuscripts | Two targets were already withdrawn; one challenge reads its target more strongly than the paper as a whole supports; one sign error in a published paper is credible |
 
 The full list is in [CLAIM-INVENTORY.md](CLAIM-INVENTORY.md) and the complete
 table in [RESULTS-TABLE.md](RESULTS-TABLE.md).
@@ -87,15 +88,17 @@ table in [RESULTS-TABLE.md](RESULTS-TABLE.md).
 
 ### Correctness ([MATHEMATICAL-AUDIT.md](MATHEMATICAL-AUDIT.md))
 
-- No significant error was found. The 18 corrections listed are wording slips,
-  one missing condition on a constant, and ledger entries that omit a
-  hypothesis.
-- The strongest results (WF, WM, CG, D) each passed two independent referees
-  and my own reading, and agree with small computer simulations written for
-  this review.
+- No significant error was found. The 21 corrections listed are wording slips,
+  one missing condition on a constant, and ledger or status entries that omit
+  a hypothesis. Four had already been found by the project's own audits and
+  never applied.
+- The strongest lattice results (WF, WM, CG) each passed two independent
+  referees and my own reading, and agree with small computer simulations
+  written for this review. The stress-tensor result D passed one full referee,
+  a partial second reading and my own.
 - The estimates carry no usable numbers. One theorem's constant is at least
-  10^8 by its own proof; another only starts to say anything when β exceeds
-  10^301. Simulations suggest the true constants are ordinary, so the weakness
+  10^8 by its own proof; another cannot say anything until β exceeds 10^301,
+  and by one track's reading not until far beyond that. Simulations suggest the true constants are ordinary, so the weakness
   is in the proofs.
 - The proofs are terse sketches. "No error found" by AI reviewers is not the
   same as verified by a specialist.
@@ -105,13 +108,18 @@ table in [RESULTS-TABLE.md](RESULTS-TABLE.md).
 - Apparently new: the boundary-uniform lattice estimates and the Green-function
   decay. No earlier statement was found, within stated limits on access to
   older journals.
-- Already public before the project and not properly credited:
-  - the stress-tensor argument (a preprint of 13 December 2026, itself written
-    by the same AI model family);
-  - the one-box purity test (five manuscripts from September to November 2026);
-  - the stochastic obstruction (published by another author on 13 December;
-    the underlying fact dates from 1982);
-  - the core of a plaquette-repair lemma (30 October 2026).
+- Already public before the project:
+  - the stress-tensor argument, in a preprint of 13 December 2026 on
+    supersymmetric Yang–Mills theory, itself written by the same AI model
+    family. Not cited by the project.
+  - the one-box purity test. The method is in five manuscripts from September
+    to November 2026, and the same ratio on the same box is in two of them.
+    The project credits three of these and claims no priority; it omits the
+    others.
+  - the stochastic obstruction, self-published by another author on
+    13 December; the underlying fact dates from 1982. The project's detailed
+    files credit him; its ledger and status page do not.
+  - the core of a plaquette-repair lemma (30 October 2026). Not cited.
 - Most conditional results are standard tools applied to the external
   construction.
 
@@ -136,9 +144,10 @@ none should mention the Millennium problem in its title.
   second objection to the same paper had already been published by someone
   else and is not credited.
 - **One challenge does not hold as stated**: the project says a claimed
-  "uniform" inequality is false, but the target paper explicitly did not claim
-  that uniformity. The author had already retracted the paper and published
-  the same obstruction himself.
+  "uniform" inequality is false. The target theorem can be read that way in
+  isolation, but the same paper says elsewhere that its constant depends on
+  the coupling, and the project did not report those passages. The author had
+  already retracted the paper and self-published the same obstruction.
 - **One correct critique of a paper already withdrawn** eighteen months ago.
 
 None of the three targets was regarded as established work.
@@ -184,7 +193,8 @@ note on the stress-tensor criterion is possible.
 **4. Has it exposed any credible errors in existing research?**
 One: a sign error in the renormalisation recursion of a published 2026 paper
 claiming the mass gap. Its other challenges concern papers already withdrawn,
-and one of them misstates what the target claimed.
+and one of them reads its target more strongly than the paper as a whole
+supports.
 
 **5. Has it made meaningful progress toward the Yang–Mills mass gap?**
 No. It has produced an accurate map of equivalent formulations and closed a few
@@ -202,8 +212,9 @@ In this order:
    A probabilist or mathematical physicist who works on lattice gauge theory is
    the right reader. This is the single most valuable next step.
 4. **Fix attribution now**, in the repository: cite the earlier work for the
-   stress-tensor argument, the purity test, the stochastic obstruction and the
-   repair lemma, and correct the statement about the retracted external paper.
+   stress-tensor argument and the repair lemma, carry the existing credits for
+   the purity test and the stochastic obstruction into the ledger, and report
+   the passages of the retracted external paper that limit its claim.
 5. **State the limits in the project's own documents**: the external
    construction it relies on is unassessed; the estimates are asymptotic only;
    the reductions are reformulations.
@@ -220,9 +231,13 @@ In this order:
 - All reviewers were AI systems of one family (different from the family that
   wrote the research). No human mathematician took part.
 - Two groups of results (ledger row SF and the warm-capacity analysis) were not
-  examined, and about 34 internal review files with new unreviewed claims were
-  not audited.
-- The external construction was not compiled or checked by anyone here.
+  examined. Of about 34 internal review files flagged as carrying new claims
+  that no later review names, this review examined two.
+- The proofs of the external construction were not compiled or checked by
+  anyone here. The project compiled only its public statement files.
+- The committee's October assessment of the external construction records that
+  it used Anthropic's Fable for feedback on that document. The model family
+  doing this review therefore had a small part in one source it cites.
 - Older journals were largely inaccessible to the literature search.
 - The review covers one checkpoint. Seven newer uncommitted files existed in
   the research worktree and are outside it.

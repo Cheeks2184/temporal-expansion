@@ -34,7 +34,7 @@ F incorrect, unsupported or unsuitable.
 | Paper 2 | UV, WE, MC, with EX and LR as an application | B−/C+, conditional | No |
 | Paper 3 | CG, CT | C | No |
 | Note 4 | D, U | C (short note) | Closest: a 6–10 page note could be drafted directly |
-| — | EX and LR standalone; LP; ED as a general lemma; HT with ST; RB axiomatised | D | No |
+| — | EX and LR standalone; LP; ED as a general lemma; HT with ST; RB axiomatised; TF-s; B | D | No |
 | — | P, EV, TF-t, NE, BS, SB, MH, C, N, R, WD, CQ, the reductions SG, CL, LD, LO, SW, MI, K | E | — |
 | — | "Eriksson's uniform log-Sobolev theorem is false" as a published claim | F | — |
 
@@ -49,7 +49,8 @@ inequality: the link field in a box can be replaced, without changing any
 boundary link, by a field whose action is at most C min{H, H^{3/4}}, where H is
 a scale-invariant measure of the action in a surrounding annulus. As a
 consequence every configuration on Z⁴ whose action cannot be lowered by a
-finite modification is flat; this fails for non-simply-connected groups.
+finite modification is flat; this fails for quotients by a nontrivial finite
+central subgroup.
 Second, we prove a gauge-invariant small-energy regularity estimate for
 almost-minimisers. Third, for the Gibbs measure at inverse coupling β in a box
 of radius n with arbitrary boundary links, we show that the central plaquette
@@ -68,8 +69,11 @@ cube of radius R.
    box Q with B_R ⊂ Q ⊂ B_{R+w} and a field on Q with the same boundary links
    and action at most C min{H, H^{3/4}}, H = (R/w)²A.
 2. *Ground states* (WF corollary). A field on Z⁴ that no finite modification
-   improves is flat. For G/Γ with Γ a nontrivial central subgroup, and for
-   U(1), nonflat such fields exist.
+   improves is flat. For G/Γ with Γ a nontrivial finite central subgroup,
+   nonflat such fields exist. (Review track M3 argues the same for U(1); that
+   argument is not in the project and would have to be written and checked.)
+   The statement concerns global improvement only: local minima in the usual
+   sense need not be flat.
 3. *Small-energy regularity* (WC (1)). If E(B_{8R}) ≤ ε, the central plaquette
    chord is at most C R^{-2}E(B_{8R})^{1/2} plus a dyadic sum of energies and
    square roots of available action drops.
@@ -138,7 +142,7 @@ read in a tree gauge on a fixed finite patch, converges in total variation to
 lattice Maxwell theory: a centred Gaussian whose covariance is the projection
 onto exact two-forms, with independent colour components. On a periodic torus
 with sides at least M, log β ≤ M ≤ β^{1/6}, the distance on a k-cube is at most
-C(k⁴/M)^{1/2}, for every compact matrix group. In a box of radius n with
+C(k⁴/M)^{1/2}, for every compact matrix group of positive dimension. In a box of radius n with
 arbitrary boundary links and a simply connected group, the limit holds
 uniformly in the boundary if and only if n/β^{1/4} → ∞; at any fixed ratio the
 boundary can sustain a coherent curvature of the size of thermal fluctuations.
@@ -192,9 +196,10 @@ Laplacians in weakly coupled lattice gauge fields*
 unitary representation, without invariant vectors, of a connected compact Lie
 group, where the link variables U are distributed by a Wilson lattice gauge
 measure at inverse coupling β. We prove that the Green kernel decays
-exponentially in every moment, (E‖G_U(x,y)‖^p)^{1/p} ≤ C|x−y|^{-2}
+exponentially in every moment, (E‖G_U(x,y)‖^p)^{1/p} ≤ C(1+|x−y|)^{-2}
 exp(−c|x−y|(log(1+p/β)/p)^{1/2}), uniformly in the volume, the boundary
-condition and the Gibbs state; in particular the annealed screening length is
+condition and the Gibbs state, with constants depending on the group and the
+representation; in particular the annealed screening length is
 O(β^{1/2}). The operator nevertheless has no spectral gap: its integrated
 density of states N(s) satisfies −log N(s) ≍ s^{-2} log(1/(βs)), and its lowest
 Dirichlet eigenvalue in a box of side R is of order (log log R/log R)^{1/2}.
@@ -287,19 +292,21 @@ three days earlier, needs a frank statement.
 | LP | A converse to known forward results. Needs an instance where the hypothesis can be verified |
 | ED as a general lemma | Restate for any translation-invariant Gibbs measure with a surface-order exchange bound: a log-Sobolev defect of order o(volume) tightens with the same constant. If that holds in generality it is a clean statement for the functional-inequality literature; it must be separated from the external construction and compared with the Rothaus-lemma literature |
 | HT with ST | A rigorous lattice Stefan–Boltzmann law in a microscopic window. Correct; of limited interest by itself |
+| TF-s | A full verification (it was only partly checked) and a proper literature search |
+| B | Its hypothesis is close to its conclusion; of interest only if the hypothesis can be verified somewhere |
 | RB | Axiomatise the properties of a blocked lattice law that are used, prove the band statement from them, and test on a solvable model |
 
 ## 7. Items rated E or F
 
-- **E.** P (only a better threshold constant over five earlier 2026
-  manuscripts); EV, TF-t, NE (known or elementary); BS (published by Eriksson
-  three days earlier, classical input from 1982); SB (routine once BS and the
+- **E.** P (only a better threshold constant over the earlier 2026 purity
+  manuscripts); EV, TF-t, NE (known or elementary); BS (self-published by Eriksson
+  about four days earlier, classical input from 1982); SB (routine once BS and the
   blocking channel are given); MH, C, N, R (standard); WD (the bound is never
   small); CQ (standard physics); SG, CL, LD, LO, SW, MI, K (restatements of the
   gap or stronger).
 - **F.** Presenting the centre-star bound as a refutation of Eriksson's
-  theorem. The external paper does not claim β-uniformity and was retracted by
-  its author before the project's review. A comment on Faizal–Shabir §10 would
+  theorem. The external paper, read as a whole, does not claim β-uniformity, and
+  it was retracted by its author before the project's review. A comment on Faizal–Shabir §10 would
   be accurate but should cite Liu's earlier comment and is of low value.
 
 ## 8. AI disclosure, verification and accountability

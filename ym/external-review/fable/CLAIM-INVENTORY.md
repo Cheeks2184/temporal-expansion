@@ -49,13 +49,13 @@ shrink to zero in physical units along an asymptotically free trajectory.
 | --- | --- | --- | --- | --- | --- |
 | DF | `proofs/plaquette-healing.md` | Supporting | G sc; periodic 4D lattice; union of boxes of side in [R,2R], R = ⌈A/√t⌉; interface plaquette chords ≤ ct | The union can be refilled, interface links fixed, with all plaquette chords ≤ t/2; changes stay within distance O(t^{-1/2}) of the defect set | π₀, π₁, π₂ of G trivial |
 | WF | `proofs/wilson-filling.md` | **Primary** | G sc; any link field; 1 ≤ w ≤ R; A = action in the annulus B_{R+w} minus the interior of B_R | (1) Some box between B_R and B_{R+w} can be refilled, boundary links fixed, at action ≤ C min{H, H^{3/4}}, H = (R/w)² A. (2) E(B_R) ≤ C(1 + 𝔡(B_{2R})), 𝔡 the largest available action decrease. (3) Decay E(B_r) ≤ C(r/R)^σ(1+𝔡) + C𝔡. Corollary: every field on Z⁴ that no finite modification improves is flat | DF §§2–3 |
-| WF-q | `reviews/wilson-quotient-ground-audit.md` | Counterexample | G = sc group modulo a nontrivial central subgroup, faithful action downstairs | Nonflat absolute ground states exist; WF and WM fail without simple connectivity | — |
+| WF-q | `reviews/wilson-quotient-ground-audit.md` | Counterexample | G = sc group modulo a nontrivial finite central subgroup, faithful action downstairs | Nonflat absolute ground states exist; WF and WM fail without simple connectivity | — |
 | WC | `proofs/wilson-curvature.md` | **Primary** | Any compact matrix group; E(B_{8R}) ≤ ε | Central plaquette chord ≤ C R^{-2} √E(B_{8R}) + C Σ_{dyadic r ≤ R} r^{-2}(E(B_{8r}) + √𝔡(B_{8r})). Equations (4), (6), (7), (8) are used downstream | Lattice Sobolev inequality, covariant Green function, Kato inequality |
 | WB | `proofs/wilson-boundary.md` | Supporting, superseded by WM | G sc; arbitrary exterior; β ≥ β₀; C(log β)^{3/2}/√β ≤ t ≤ 2; R ≥ C t^{-1/2} | P(chord > t) ≤ C e^{−cβt²}, with a matching lower bound; the collar power 1/2 cannot be improved | WF, WC |
 | WM | `proofs/wilson-moments.md` | **Primary** | G sc; box B_n with arbitrary boundary links; β ≥ 2; p ≥ 2 | ‖M(0)‖_{L^p} ≤ C_G(n^{-2} + √(p/β)), M(0) the largest central plaquette chord. Both terms are necessary | WF (1), WC (4),(6),(7); Schwinger–Dyson identity |
 | WE | `proofs/wilson-interior-entropy.md` | Supporting | As WM; n ≥ 32 β^{1/4}; blocks of side m = ⌊β^{1/1000}⌋ | β^{-1} Σ_{x∈B_r} (relative entropy density against free-boundary blocks) ≤ C(r/T)^σ for β^{1/5} ≤ r ≤ T | WM, WF |
-| MC | `proofs/wilson-centered.md`; "only if" in `reviews/wilson-centered-independent.md` §6 | **Primary** | As WM | Scaled holonomy logarithms on a fixed central tree converge in total variation to centred lattice Maxwell theory, uniformly in the boundary, if and only if n/β^{1/4} → ∞. Bound: C j^{24} u^{1/3} | WE, WM |
-| UV | `proofs/maxwell-local.md`, `proofs/maxwell-scale.md` | **Primary** | Any compact matrix group; periodic torus with all sides ≥ M; log β ≤ M ≤ β^{1/6}; k-cube with k ≤ M/4 | Tree-gauge fluctuation field on the k-cube is within total variation C√(k⁴/M) of lattice Maxwell theory | Chatterjee-type partition-function bounds; Gaussian entropy projection |
+| MC | `proofs/wilson-centered.md`; "only if" in `reviews/wilson-centered-independent.md` §6 | **Primary** | As WM, stated for simple G, n ≥ 32β^{1/4}, β large | Scaled holonomy logarithms on a fixed central tree converge in total variation to centred lattice Maxwell theory, uniformly in the boundary, if and only if n/β^{1/4} → ∞. Bound: C j^{24} u^{1/3} | WE, WM |
+| UV | `proofs/maxwell-local.md`, `proofs/maxwell-scale.md` | **Primary** | Any compact matrix group of positive dimension; periodic torus with all sides ≥ M; log β ≤ M ≤ β^{1/6}; k-cube with k ≤ M/4 | Tree-gauge fluctuation field on the k-cube is within total variation C√(k⁴/M) of lattice Maxwell theory | Chatterjee-type partition-function bounds; Gaussian entropy projection |
 | ST | `reviews/wilson-strip-moments.md` | Primary (stated in a review file) | Any periodic 4-torus with sides ≥ 2; 1 ≤ r ≤ N | E‖1 − U_{1×r}‖⁴ ≤ C min(1,(r/β)²); matching lower bound for dim G > 0, β ≥ 1 | Gaussian domination along the transfer direction |
 | HT | `reviews/purity-uv-audit.md` §§3–6 | Primary (stated in a review file) | Spatial side s ≥ ⌊β^{1/4}⌋; 2 ≤ q ≤ ⌊β^{1/4}⌋ | log Tr(T/λ₀)^q = Φ(q) + O(q s³ β^{-1/4}); hence ∼ (dim G)π² s³/(45 q³) for 1 ≪ q ≪ β^{1/16} | ST |
 | WD | `reviews/thermal-dynamics.md` | Supporting (stated in a review file) | All sides ≥ 4(2b)^{1/3} | ∫_b^{2b} t² K_t du ≤ C V b^{−7/6} for a midpoint action covariance K_t | ST |
@@ -63,12 +63,13 @@ shrink to zero in physical units along an asymptotically free trajectory.
 | CT | `proofs/covariant-tail.md` | **Primary** | As CG; for the lower bound a stationary state | −log N_X(s) is of order s^{-2} log(1/(Xs)) for Xs small; the lowest Dirichlet eigenvalue in a box of side R is of order √(log log R / log R) almost surely | CG (3); WM §1 for the sharp lower bound |
 | BS | `reviews/lsi-claim.md` §§3–4 | Known, plus an incremental lemma (stated in a review file) | Defining SU(n), n ≥ 5; fundamental Wilson action | (i) Parity-free joint exponential-moment bound for selected plaquette actions. (ii) Dirichlet-form spectral gap ≤ C β^{6n²+2} e^{−β m_n/n}. (iii) With four adjacent cubes the bound beats D^{-2} along β ∼ b log D when n ≥ 10 | Classical centre-vortex local minimum |
 | EX | `proofs/extensive.md` | **Primary** | Periodic 4D Wilson measure; time-slice link law W; any a.e.-positive density Q whose one-link conditionals have range R; conditions (1) on M, β, R | Affinity ∫√(dW dQ) ≤ exp[−c V₃/(R+1)³] | UV internals; time-replication inequality; planar-curl test |
-| LR | `proofs/trial.md` §2; `reviews/mesoscopic-markov.md` | Primary | As EX; mixtures of J components | Affinity ≤ C k/T_* + √J e^{−c(k/L)³}; vanishing overlap for R = o(β^{1/24}) | UV headline statement |
+| LR | `proofs/trial.md` §2; `reviews/mesoscopic-markov.md` | Primary | Mixtures of J components; log β ≤ M ≤ β^{1/6}; all four periods ≥ M; C₀L ≤ k ≤ M^{1/4} | Affinity ≤ C k/T_* + √J e^{−c(k/L)³}; vanishing overlap for R = o(β^{1/24}) | UV headline statement |
 
 ## 2. General results in axiomatic quantum field theory (class B)
 
 These hold for any Wightman theory with the stated extra structure. They do not
-need the external construction. Their hypotheses are open for Yang–Mills.
+need the external construction. Their hypotheses are open for Yang–Mills. The
+Lean lemma F and the counterexample N are class A.
 
 | ID | Where | Type | Hypotheses | Conclusion |
 | --- | --- | --- | --- | --- |
@@ -83,8 +84,8 @@ need the external construction. Their hypotheses are open for Yang–Mills.
 
 ## 3. Finite-volume, thermal and purity criteria
 
-Each has a class A lattice inequality and a class C passage to the continuum
-Hamiltonian. Every hypothesis is open (class D).
+Each except NE has a class A lattice inequality and a class C passage to the
+continuum Hamiltonian; NE has no lattice bridge. Every hypothesis is open (class D).
 
 | ID | Where | Type | Hypothesis | Conclusion |
 | --- | --- | --- | --- | --- |
@@ -92,7 +93,7 @@ Hamiltonian. Every hypothesis is open (class D).
 | EV | `proofs/trial.md` §1 | Known | Trial state with Poincaré constant C and crossed electric error E, C E ≤ .028 | Purity ≥ .972² = .944784, hence P |
 | LP | `proofs/log-period.md`, `proofs/log-packing.md` | Primary | log Tr(T/λ₀)^b = O(L^α), α < 1, at b = ⌈c log(L)/a⌉ | Physical gap ≥ 3(1−α)/(c ℓ₀) |
 | TT | `formal/MassGap/Thermal.lean` | Supporting (formal) | Abstract Gram-row and trace hypotheses | The spectral summation step of LP §2 |
-| TF-t | `proofs/thermal-fidelity.md` | Reformulation | log(Z_b Z_{2n−b}/Z_n²) ≤ L^{−γ+o(1)} | Physical gap ≥ γ/(c ℓ₀). The hypothesis already contains a uniform finite-volume transfer gap |
+| TF-t | `proofs/thermal-fidelity.md` | Reformulation | log(Z_b Z_{2n−b}/Z_n²) ≤ L^{−γ+o(1)} | Physical gap ≥ γ/(c ℓ₀). For a thermally dominant non-degenerate vacuum the hypothesis already contains a uniform finite-volume transfer gap |
 | NE | `proofs/local-entropy.md` | Primary, no lattice bridge | Exponential suppression of a local heat pressure at rate m; a bounded local net | Physical gap ≥ m |
 | FS | `reviews/bulk-comparison.md` | Counterexample plus a small rescue lemma | Exponential decay of spatial thermodynamic pressure alone | Does not give LP; a strictly positive spin example keeps an area term |
 | MI | `reviews/information-pressure.md` | Reformulation | Exponential suppression of the parent log trace per spatial volume; a vanishing small-noise prediction test | Gap at the pressure rate |
@@ -113,9 +114,9 @@ renormalisation-group construction at a fixed depth k.
 | CL | `proofs/coarse-line.md` | Reformulation | Information per length ≤ e^{−2ms+o(s)} on two strips at cofinal depths implies gap ≥ m/ℓ₀ |
 | MS | `reviews/coarse-source.md` | Supporting | Two bounded stress readings can be pushed from any higher level to a fine fixed stop |
 | RB | `proofs/retained-band.md` | **Primary structural statement**, conditional | The mixed physical word space embeds isometrically in the limit of retained spaces, and its whole spectral band below g_k = 3D_k/(8X_k²) lies in one fixed retained grid |
-| RF | `reviews/retained-converse.md` §4 | Reformulation | Finite absolutely continuous energy multiplicity on a positive-measure subset of the low band implies a gap |
+| RF | `reviews/retained-converse.md` §§4–5 | Reformulation | Finite absolutely continuous energy multiplicity on a positive-measure subset of the low band implies a gap |
 | SG | `proofs/retained-gap.md` | Reformulation | A common one-step contraction rate m for all local time differences in one retained law implies gap ≥ (1/2ℓ₀) min{m, D_k/(4X²)} |
-| SE | `formal/MassGap/Retained.lean`, `Band.lean` | Supporting (formal) | A log-convex sequence lemma and a fifteen-line operator lemma used by SG and RB |
+| SE | `formal/MassGap/Retained.lean`, `Band.lean` | Supporting (formal) | A log-convex sequence lemma and a short operator lemma used by SG and RB |
 | LD | `proofs/diffusion.md` | Reformulation (hypothesis stronger than the gap) | A uniform one-link log-Sobolev constant at one fine retained level implies a physical gap |
 | LO | `proofs/diffusion-limit.md` | Reformulation | Static entropy control on the limiting law, or Poincaré plus an energy price for rare chains, suffices |
 | ED | `proofs/entropy-volume.md` | Primary as an equivalence | A log-Sobolev defect that is o(volume) on limiting cubes forces the tight inequality with the same constant |
@@ -143,7 +144,7 @@ renormalisation-group construction at a fixed depth k.
 
 | Target | Project claim | Where |
 | --- | --- | --- |
-| L. Eriksson, ai.viXra 2602.0041v2, uniform log-Sobolev inequality | A β-uniform constant is false for SU(n ≥ 5); the proof of Theorem 1.1 has specific gaps | `reviews/lsi-claim.md`, `reviews/lsi-claim-audit.md` |
+| L. Eriksson, ai.viXra 2602.0041v2, uniform log-Sobolev inequality | The literal joint uniformity of Theorem 1.1 fails: for SU(n ≥ 5) by the centre star, and at every rank by a small-volume winding bound; the proof of Theorem 1.1 has specific gaps | `reviews/lsi-claim.md`, `reviews/lsi-claim-audit.md` |
 | Jacobsen, arXiv:2506.00284v1, orbifold lattice mass gap | Specific failures in the polymer estimate, the reduction and the spectral projection | `reviews/orbifold-claim.md` |
 | M. Faizal, A. Shabir, arXiv:2606.19362 §10 | Wrong sign in (10.55) for the stated scale direction; the square sum is uncontrolled; an absorption step fails | `reviews/lattice-frontier.md` §4, `sources/frontier.md` |
 
@@ -156,7 +157,7 @@ Assessments are in [MATHEMATICAL-AUDIT.md](MATHEMATICAL-AUDIT.md) §7.
   (two cells, four bits, three-state transfer matrices), plus two Arb interval
   certificates for constants (`purity_threshold.py`, `stress_pair.py`). None
   tests a four-dimensional Wilson measure. See [REPRODUCTION.md](REPRODUCTION.md).
-- **Lean.** Twenty theorems in five modules: one geometric inequality (F), four
+- **Lean.** Twenty theorems in five modules: four geometric lemmas (F), four
   dyadic-iteration lemmas, four trace-summation lemmas (TT), six sequence
   lemmas (SE) and two operator lemmas. All are elementary real analysis or
   linear algebra. No Lean statement mentions a gauge field, a lattice measure
@@ -166,7 +167,8 @@ Assessments are in [MATHEMATICAL-AUDIT.md](MATHEMATICAL-AUDIT.md) §7.
 
 The project's review files introduce new claims of their own. Track G1 counted
 85 of 138 reviews that declare new material needing review. For 34 of them
-(887 KB) no later review examines the file. The ledger itself flags 14 items
+(887 KB) no later review names the file in its preamble, which is a keyword
+proxy for "unreviewed". The ledger itself flags 14 items
 as awaiting review. Examples named in the ledger: the switching extensions of
 B; the positive-data criteria in `thermal-filter-audit.md`; the displacement
 extensions in `coarse-line-audit.md`; §§3–5 of `bare-star-information.md`;

@@ -26,7 +26,7 @@ checkpoint and are not covered.
 | [CLAIM-INVENTORY.md](CLAIM-INVENTORY.md) | Every claim with hypotheses, conclusion, dependencies and scope |
 | [MATHEMATICAL-AUDIT.md](MATHEMATICAL-AUDIT.md) | Correctness audit, errors found, thresholds, challenges to external papers |
 | [NOVELTY-REVIEW.md](NOVELTY-REVIEW.md) | Novelty classification with the closest prior work |
-| [LITERATURE.md](LITERATURE.md) | Search record: sources, verified bibliography, 243 logged queries, access limits |
+| [LITERATURE.md](LITERATURE.md) | Search record: sources, verified bibliography, 243 logged search rows, access limits |
 | [EXTERNAL-DEPENDENCIES.md](EXTERNAL-DEPENDENCIES.md) | Status of the 2026 external construction and which results need it |
 | [PUBLICATION-CANDIDATES.md](PUBLICATION-CANDIDATES.md) | Four candidate papers with titles, abstracts, obligations and venues; AI disclosure |
 | [YANG-MILLS-PROGRESS.md](YANG-MILLS-PROGRESS.md) | Progress toward the Millennium problem |
@@ -36,7 +36,10 @@ checkpoint and are not covered.
 ## Supporting material
 
 `work/` holds the reports of the 27 review tracks. Each records what was read,
-what was run and what was not examined.
+what was run and what was not examined. The E1 report was written up by the
+lead from the worker's returned results. `work/V1-factcheck.md` is an
+independent fact-check of the top-level documents against these reports; its
+corrections have been applied.
 
 | Track | Report | Scope |
 | --- | --- | --- |

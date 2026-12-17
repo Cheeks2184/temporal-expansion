@@ -44,20 +44,21 @@ evidence. Sixteen external audit tracks found no false theorem and no
 fabricated citation. 143 of 162 file digests quoted by reviewers match real
 file versions and none was found fabricated. The mechanism that works is the
 statement-stage challenge: about a dozen proposed statements or routes were
-refuted or narrowed by a reviewer before the lead wrote a proof (for example
+refuted or narrowed by a reviewer before or while the lead wrote a proof (for example
 the repair lemma's failure on thin tori, and the wrong sign in a one-sided
 entropy bound). Three committed files were corrected within five to eight
 minutes after post-commit audits (the Wick sign in `stress.md`, a comment and
 label in `purity_threshold.py`, two errors in `plaquette-healing.md`).
 
-**Does it preserve negative results?** Yes. The ledger has a section "Failed
-shortcuts and reopening tests", and 53 reviews contain counterexamples. One
-defect: a correction to `shield-bootstrap.md` §5 was published as a separate
-file and the source was never fixed.
+**Does it preserve negative results?** Mostly. The ledger has a section "Failed
+shortcuts and reopening tests", and 53 reviews contain counterexamples. Two
+defects. A correction to `shield-bootstrap.md` §5 was published as a separate
+file and the source was never fixed. And no ledger row is classified rejected,
+withdrawn or superseded, so every route formally stays alive.
 
 **Does it prevent redundant experimentation?** No. The Maxwell comparison
-appears in two proofs and six reviews with four different exponents (1/32,
-1/10, 1/6, 1/4). The purity criterion is spread over six or more files. More
+appears in two proofs and six reviews with five different exponents (1/160,
+1/32, 1/10, 1/6, 1/4). The purity criterion is spread over six or more files. More
 importantly, the framework re-derived results that were already public (the
 centre-star obstruction, the one-box purity ratio, the single-cube repair
 lemma, the stress-curl Ward argument) because nothing requires a literature
@@ -87,14 +88,18 @@ sense:
 
 What the 138 internal reviews never caught, and this review did: thresholds of
 order β ≥ 10^300; hypotheses as strong as the conclusion in D, U, LP, TF-t, NE;
-that the target of the log-Sobolev challenge does not claim what it was said to
-claim; four cases of unattributed prior art; the stale and duplicated ledger
-entries. These are failures of relevance, quantitative content and novelty,
+that the target of the log-Sobolev challenge says elsewhere that its constant
+depends on the coupling; two cases of prior art that no internal review found
+(Xu; the Bhattacharjee et al. repair lemma) and two that reviews found but the
+ledger does not carry (Eriksson; the purity literature); the stale and
+duplicated ledger entries. A related weakness: four of the corrections listed
+in the audit had already been found by internal audits and were never applied
+to the source. These are failures of relevance, quantitative content and novelty,
 not of logic. They are shared blind spots of one model family, which is why
 more reviews of the same kind did not help.
 
 **Does it encourage original exploration?** Partly. The unconditional lattice
-estimates (WF, WM, MC, CG) are original and came late in the run. But they
+estimates (WF, WM, MC, CG) appear to be original and came late in the run. But they
 appeared as a drift, not a decision: the system moved toward what it could
 prove.
 
@@ -104,8 +109,8 @@ maintained everywhere, and that honesty is the framework's best property. But
 16 proofs and 5 review-only rows are conditional reductions, each recorded as a
 result, and nothing records that their hypotheses are as hard as the target.
 `STATUS.md` opens with "Current target", "Attempt next" and "Alternative"
-paragraphs that read as a live plan, although every target is the original
-problem restated.
+paragraphs that read as a live plan, although several of the targets are the
+original problem restated.
 
 **Does it allocate resources effectively?** No. Effort followed productivity,
 not consequence: the microscopic Maxwell comparison has eight files, the
@@ -146,8 +151,8 @@ stopping rule, volume is the equilibrium.
 5. **Novelty not tracked.** The ledger has no novelty field. Its row for the
    centre-star obstruction lacks the attribution that the project's own audit
    records.
-6. **Presentation that resists verification.** Proofs have no theorem
-   numbering; primary claims sit in files named as reviews; a result often
+6. **Presentation that resists verification.** 31 of 36 proofs have no labelled
+   theorem block; primary claims sit in files named as reviews; a result often
    cannot be checked without reading three or more files. `STATUS.md` has 17
    paragraphs and 76 links.
 7. **Lost provenance.** The drafts that were actually audited exist for 34
@@ -183,7 +188,10 @@ prior art for D and U (Xu, arXiv:2612.20720) was written by the same family
 three days earlier. The project's ecosystem is therefore unusually closed.
 
 This review was done by a different model family, which removes that
-correlation; my own tracks share a family with each other, so their agreement
+correlation, with one caveat: the committee's October assessment of the
+external construction records "We used Anthropic's Fable to give feedback on
+this document", so this reviewer's family had a small part in one source the
+review cites. My own tracks share a family with each other, so their agreement
 with one another is weaker evidence than their number suggests. The two
 adversarial second referees, the numerical experiments and my own reading are
 the checks that do not rest on agreement alone.

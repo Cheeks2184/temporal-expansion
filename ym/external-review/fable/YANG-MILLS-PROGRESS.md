@@ -36,7 +36,7 @@ zero. The same is true of every unconditional estimate in the branch:
 
 | Result | Length scale in lattice sites | Physical length as β → ∞ |
 | --- | --- | --- |
-| UV | k = o(β^{1/24}) | → 0 |
+| UV | k = o(β^{1/24}), on tori with sides ≥ β^{1/6} | → 0 |
 | WM, WE, MC | β^{1/4} | → 0 |
 | CG | β^{1/2} | → 0 |
 | HT | time extent between 1 and β^{1/16} | → 0 |
@@ -50,8 +50,9 @@ that is, about exp(+cβ) lattice sites.
 Reading the project's own dependency graph, the shortest chain is:
 
 1. **E**: existence and identification of the theory. Supplied only by the
-   external November 2026 construction, which is officially unassessed, not
-   replayed locally, and whose perturbative identification is still under
+   external November 2026 construction, which is officially unassessed, replayed
+   locally only as far as its public statements, and whose perturbative
+   identification is still under
    review ([EXTERNAL-DEPENDENCIES.md](EXTERNAL-DEPENDENCIES.md)).
 2. **S and T**: point words are total; the stress tensor implements
    translations. Class C: correct readings of the external Lean text.
@@ -98,13 +99,17 @@ criteria would have to hold in every phase.
 They relocate it. Details are in
 [MATHEMATICAL-AUDIT.md](MATHEMATICAL-AUDIT.md) §6.
 
-- **Equivalences up to a constant:** D, U, B, ED, MI, K (for free fields).
+- **Equivalent to the gap up to a constant, or close to it:** D, U, B; MI and K
+  (equivalent for free fields).
 - **Restatements for another object:** SG, RF (the gap of the retained law).
-- **Hypothesis contains the conclusion:** TF-t.
-- **Hypothesis stronger than the gap:** LD, LO, SW, CL (they imply clustering
-  and a unique phase as well).
-- **Single-scale but equivalent in strength:** P (it forces a gap and a single
-  phase).
+  SG's hypothesis is stronger still, since it also excludes unphysical slow
+  modes of the retained law.
+- **Hypothesis contains a transfer gap when the vacuum dominates the thermal
+  state:** TF-t.
+- **Hypothesis stronger than the gap:** LD, LO, SW (they imply clustering and a
+  unique phase as well). ED is an equivalent form of the inequality they need.
+- **Hypothesis implies the gap and is plausibly harder:** CL.
+- **Single-scale; implies the gap and a single phase:** P.
 
 Some reformulations have practical value. D and U say that a single
 gauge-invariant correlator suffices, which tells a lattice simulation what to

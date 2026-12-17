@@ -30,7 +30,7 @@ the worker ran the scripts and produced the logs.
 | star_tensor | 0 | 0.09 s | exact Fraction | qualitative (star-band.md:147) | 48/25 envelope not attained (8809/4608) |
 | stress_pair | 0 | 0.34 s | Arb 300-bit | yes: all thresholds (finite-stress.md:52-62) | profile formulas hand-coded |
 | sweep_pair | 0 | 0.02 s | exact Fraction | yes: 1/18, 5/108 → 0 (replay.md:89) | one 4-bit toy, one insertion |
-| thermal_fidelity | 0 | 0.41 s | float64 | yes: 40 pairs; observed 1.04e-17 against "within 1.1e-17" (replay.md:64) | near-static bounds loose |
+| thermal_fidelity | 0 | 0.41 s | float64 | yes: 40 pairs on four models; observed 1.04e-17 against "within 1.1e-17" (replay.md:64) | near-static bounds loose |
 | wilson_forest | 0 | 0.30 s | exact int and sets | yes: sides 2–8 (wilson-moments.md:141) | counts checked against closed forms |
 | wilson_strip | 0 | 1.27 s | float64, complex128, longdouble sums | values match; 8.97e-14 observed against 9.1e-14 quoted (replay.md:60) | "reported" literals pin earlier outputs |
 
@@ -77,7 +77,8 @@ the worker ran the scripts and produced the logs.
     identity (9) has both sides equal to 1/18; the statistic moves from 5/108
     to 0.
 11. **thermal_fidelity.py.** 40 comparisons of total variation against the
-    bound on three transfer models, n = 8, 9, b = 2, 3. Brute-force endpoint
+    bound on four transfer models (Z3-U1-potential, Gram-3, Gram-4, Gram-5),
+    n = 8, 9, b = 2, 3. Brute-force endpoint
     cross-check at n = 6: maximum entry error 1.04e-17. Maximum total variation
     0.289 against bounds 0.41–0.76.
 12. **wilson_forest.py.** Exact incidence counts on [0,m]⁴ for m = 2..8: free
