@@ -52,3 +52,36 @@ example :
   · exact Summable.of_finite
 
 end ThermalWitness
+
+#print axioms MassGap.polynomial_late
+#print axioms MassGap.late_ratio
+#print axioms MassGap.late_chord
+#print axioms MassGap.even_to_all
+#print axioms MassGap.endpoint_chord
+#print axioms MassGap.endpoint_hole
+
+namespace RetainedWitness
+open MeasureTheory Filter Set
+
+/-- An atom exactly at the desired edge. The comparison sequence depends
+on the tolerance and its zero-lag value strictly exceeds the literal one. -/
+example (m : ℝ) : (Measure.dirac m) (Iio m) = 0 := by
+  let q := Real.exp (-m)
+  have hq : 0 < q := Real.exp_pos _
+  apply MassGap.endpoint_hole (Measure.dirac m) (fun n => q^n)
+  · intro t ε hε
+    refine ⟨fun n => (1+ε)*q^n, fun n => by positivity, ?_, ?_, ?_, ?_⟩
+    · intro n
+      dsimp only
+      rw [pow_succ q (n+1), pow_succ q n]
+      exact le_of_eq (by ring)
+    · apply MassGap.polynomial_late _ (K := 1+ε) hq.le 0
+      exact (Eventually.of_forall fun n => by simp).frequently
+    · simp
+    · nlinarith [mul_nonneg hε.le (pow_nonneg hq.le t)]
+  · intro n
+    exact integrable_dirac (by simp)
+  · intro n
+    rw [integral_dirac]
+
+end RetainedWitness

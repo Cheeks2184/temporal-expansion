@@ -62,3 +62,18 @@ Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 ym/experiments/wilson_stri
 ## Two-slab fidelity
 
 Run `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 ym/experiments/thermal_fidelity.py` from the root (NumPy 1.26.4). An independent Luna regression tests [the slab bound](../proofs/thermal-fidelity.md) on a three-state cosine transfer with potential and three positive Gram examples. It checks 40 gap pairs, both period parities, overall scalar rescaling, and up to three nearly frozen tensor factors. For period six, enumeration of all paths and the endpoint formula agreed within $1.1\times10^{-17}$ per entry. The integrated positive pair formula tests an additional close pair and a widely separated pair without subtracting large nearly equal traces. This is floating-point evidence for conventions only.
+
+## One retained grid
+
+[Retained.lean](../formal/MassGap/Retained.lean) uses the same pinned Mathlib and the finite-measure lemma of [Dyadic.lean](../formal/MassGap/Dyadic.lean). From the formal directory run
+```sh
+export LEAN_NUM_THREADS=1 RAYON_NUM_THREADS=1
+lake build && lake env leanchecker -v MassGap && lake env lean -j1 Audit.lean
+```
+The build, kernel replay and [axiom printout](../formal/Audit.lean) passed. The six new theorems use only Lean's standard `propext`, `Classical.choice`, `Quot.sound`. A separate Luna check at module SHA-256 `d08817a89f06e8d6e78385f9404883fd5698d621d961c5f1f186d3b7c245cacb` compiled the source afresh, replayed that module and checked the endpoint witness and correspondence. The example uses a unit atom at the edge and an approximant whose zero-lag value exceeds the limiting value by the tolerance.
+
+* In [the single-grid argument](../proofs/retained-gap.md), positive transfer gives log convexity and nonnegativity. The root bound implies the late test by choosing a strictly intermediate ratio and absorbing its geometric difference from the larger ratio. The formal polynomial variant also permits an arbitrary fixed loss in powers of the lag on a cofinal set. For (8), at lags at least one use $(1+n)^2\le4n^2$, increasing the probe constant as needed.
+* Apply the endpoint theorem to a fixed-probe ordered accumulation of all integer pairings. Obtain such an accumulation by diagonal extraction at fixed probe and before improving the tolerance. The endpoint target is the positive Laplace transform of the time-differenced word. Its finite measure includes the multiplier $(1-e^{-E})^2$. Use the common $q=e^{-\mu}$ with the coordinate rate of the proof. The resulting exclusion below $\mu$ is for this weighted measure. The even-offset lemma covers the interleaving in (10).
+* The Lean statements verify the sequence logic and measure exclusion. They do not supply the local history, signed estimates, matched approximation, root bound, reconstruction, or passage to every physical sector.
+
+Run `python3 -B ym/experiments/defect_replica.py` and `python3 -B ym/experiments/conditional_swap.py` from the repository root. Both use exact rational arithmetic. The latter checks the two relative entropy orientations by formal prime-log sums, an example of hiding a separating spin, and the two weighted ratio estimates on a signed finite gas. Neither checks four-dimensional dynamics.
