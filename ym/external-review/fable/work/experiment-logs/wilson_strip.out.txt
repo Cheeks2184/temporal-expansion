@@ -1,0 +1,37 @@
+# script: ym/experiments/wilson_strip.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/wilson_strip.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:45:02Z
+----- begin stdout+stderr -----
+numpy=1.26.4 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+partition Z_3=0.001745819693456549; independent enumeration Z_3=0.001745819693456548
+cube-root finite transfer, N=3:
+  weights=(1.0, 1.0, 1.0): enumeration=0.75091885988054 transfer=0.75091885988054 absdiff=3.331e-16
+  weights=(1.0, -0.75, 0.3): enumeration=1.12487347730453 transfer=1.12487347730453 absdiff=6.661e-16
+  weights=(1.0, -1.0): enumeration=1.78970745952010 transfer=1.78970745952010 absdiff=1.110e-15
+  full-period N=r=2: enumeration=0.41246657175473
+  full-period N=r=4: enumeration=1.06109407561013
+  partition N=2: enumeration=0.0173051596056905 transfer=0.01730515960569051 absdiff=6.94e-18
+  partition N=3: enumeration=0.001745819693456548 transfer=0.001745819693456549 absdiff=1.08e-18
+  partition N=4: enumeration=0.0001915552826204804 transfer=0.0001915552826204805 absdiff=1.36e-19
+  reversed g-phase control=2.14919925 (reported 2.14919925)
+  omitted angular reset=0.48601212 (reported 0.48601212)
+cube-root compressed Fourier controls, modes [-4,4], N=3:
+  44-term series vs 96-angle DFT max entry diff=1.735e-18
+  complex-source ratio=0.9171690687 (reported 0.9171690687)
+  imaginary-source ratio=0.9730742953 (reported 0.9730742953)
+  trace K_ib^3/(9Z)=0.9213783457 (reported 0.9213783457)
+  K_ib Hermitian residual=5.079e-16, min eigenvalue=-8.447e-17
+  K_z^*=K_(-conj z) residual=5.187e-16
+  trace ratio minus norm ratio cubed=8.882e-16
+noncommuting reduced check, S3 polynomial modes degree <=2:
+  direct transported sum=2.749166392088155 (reported 2.749166392088245)
+  compressed fourth derivative=2.749166392088245 (reported 2.749166392088250)
+  abs direct/compressed diff=8.971e-14
+  reversed transport direct=1.818710115642771
+  reversed transport compressed=1.818710115642815 (reported 1.818710115642815)
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:01.27
+# max_rss_kb: 102244

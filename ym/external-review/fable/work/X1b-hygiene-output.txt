@@ -1,0 +1,416 @@
+## revision
+c1bb5a5566b2bad9d593980d470439f815895317
+## tracked-file status (should be empty)
+?? lean/.lake/
+## file and line counts
+YangMills: 908 lean files, 69655 lines
+YM: 36716 lean files, 3305684 lines
+Solution: 12 lean files, 2501 lines
+Comparators: 4 lean files, 111 lines
+ComparatorChallenges: 0 lean files, 0 lines
+top-level lean files: 17
+all lean files: 37657
+build products present (.lake dirs): 1
+## token counts (whole-word, anywhere incl. comments/strings)
+sorry :: regex /\bsorry\b/ :: 2 matching lines in 2 files
+admit :: regex /\badmit\b/ :: 742 matching lines in 249 files
+axiom :: regex /\baxiom\b/ :: 240 matching lines in 127 files
+native_decide :: regex /\bnative_decide\b/ :: 0 matching lines in 0 files
+unsafe :: regex /\bunsafe\b/ :: 3 matching lines in 3 files
+implemented_by :: regex /\bimplemented_by\b/ :: 0 matching lines in 0 files
+opaque :: regex /\bopaque\b/ :: 64 matching lines in 64 files
+extern :: regex /@\[extern/ :: 0 matching lines in 0 files
+partial_def :: regex /^\s*(private\s+|protected\s+)?partial\s+def\b/ :: 2 matching lines in 1 files
+csimp :: regex /@\[csimp/ :: 0 matching lines in 0 files
+ofReduceBool :: regex /ofReduceBool|reduceBool|Lean\.trustCompiler/ :: 0 matching lines in 0 files
+sorryAx :: regex /sorryAx/ :: 0 matching lines in 0 files
+decide_kernel :: regex /decide\s*\+kernel|decide!/ :: 3 matching lines in 3 files
+set_option_debug :: regex /debug\.skipKernelTC|bootstrap\./ :: 6 matching lines in 6 files
+run_cmd :: regex /^\s*(run_cmd|run_meta|run_elab)\b/ :: 0 matching lines in 0 files
+elab_macro :: regex /^\s*(elab|macro|syntax|macro_rules|elab_rules|declare_syntax_cat|initialize|builtin_initialize)\b/ :: 11 matching lines in 10 files
+open_private :: regex /open\s+private|import\s+private/ :: 1155 matching lines in 924 files
+print_axioms :: regex /^\s*#print\s+axioms/ :: 5 matching lines in 4 files
+local_notation_sorry :: regex /notation.*sorry/ :: 0 matching lines in 0 files
+## declaration-position occurrences
+axiom_decl :: regex /^\s*(private\s+|protected\s+|noncomputable\s+)*axiom\s/ :: 2 matching lines in 2 files
+opaque_decl :: regex /^\s*(private\s+|protected\s+|noncomputable\s+)*opaque\s/ :: 0 matching lines in 0 files
+unsafe_decl :: regex /^\s*(private\s+|protected\s+|noncomputable\s+)*unsafe\s/ :: 0 matching lines in 0 files
+## exact locations: sorry
+Comparators/Existence/Challenge.lean:8:  sorry
+Comparators/Matching/Challenge.lean:11:  sorry
+## exact locations: admit
+YangMills/WilsonProof/NativeSupport/JointUVAdmission.lean:37:    (band:g^2 ≤ 4/x) (order:2*(2*d+1) ≤ p) (admit:2*c*4^(2*d+1) ≤ x) :
+YangMills/WilsonProof/NativeSupport/JointUVAdmission.lean:44:    _ ≤ x/x^(2*d+1) := div_le_div_of_nonneg_right admit (pow_nonneg xp.le _)
+YangMills/WilsonProof/NativeSupport/JointPhysicalTariff.lean:58:  obtain ⟨u,admit⟩:=admitted x q blank w o (a/M) hpay
+YangMills/WilsonProof/NativeSupport/JointPhysicalTariff.lean:59:  have pr:=probe_regular H Θ U f hx hw admit room occ pos (0:ℝ) (by norm_num) i
+YangMills/WilsonProof/NativeSupport/JointPhysicalTariff.lean:60:  have pf:=probe_forced H Θ simple U f hx hw admit room occ pos (0:ℝ) (by norm_num) i
+YM/Pert/Parity/EvenLow.lean:4:Through five first order (and each odd order) is already zero exactly before large volume, since only even-slot labels occur in those horizons. With a fair position solve this persists for the centered output series (not asserting all its other orders admit a regulator limit).
+YM/AlbaMS/Nexus/Folio.lean:39:lemma Quill.admit {x : G.Color}(h:Quill x) : ContDiffAt ℝ ω G.plog (R x):=by obtain ⟨U,s,h,H⟩:=h; exact h.2.2.2.2.2.2 _ (h.2.2.2.2.2.1 H)
+YM/AlbaMS/Nexus/Folio.lean:43:  simp_rw [archs]; exact ((h.admit.fderiv_right (m:=ω) (by simp)).comp (f:=R) x G.exp_jet.contDiffAt).clm_apply
+YM/AlbaMS/Nexus/Folio.lean:48:  have hx:=DFunLike.congr_fun ((fderiv_comp (𝕜:=ℝ) (g:=G.plog) (f:=R) x (h.admit.differentiableAt (by simp)) (G.exp_jet.differentiable (by simp) _)).symm.trans he.fderiv_eq) y
+YM/AlbaMS/Nexus/Folio.lean:60:  rw [archs]; have ht:= (h.admit.differentiableAt (by simp)).hasFDerivAt; rw [R,← warp_zero p (G.lieExp x)] at ht
+YM/RemainderComparison/Herbal/Patch.lean:20: `t`: admit physical f (c for AUX formal projection) mesh threshold.
+YM/RemainderComparison/Cadenza/Cord.lean:9:* SECOND admit horizons `Rays` on an L, with Q costs and P heights etc
+YM/RemainderComparison/Seedlings/Tuft.lean:57:   admit : ∀ i∈hub X y H b E x₁ r n, I.supportP (K.f i)=(H.supportP i).image K.halo
+YM/RemainderComparison/Seedlings/Binge.lean:66:     rw [← (he hi).2, show t (K.f (t i))=t i from hp' _ (he hi).1, hp.admit _ (he hi).1, Finset.image_image]; symm; calc
+YM/RemainderComparison/Seedlings/Binge.lean:75:   · intro hi; obtain ⟨s,hs,hv⟩:=mem_biUnion.mp hi; obtain ⟨j,hj,rfl⟩:=mem_image.mp hs; rw [hp.admit j (he hj)] at hv; obtain ⟨i,h',rfl⟩:=mem_image.mp hv; exact mem_image_of_mem _ (mem_biUnion.mpr ⟨j,hj,h'⟩)
+YM/RemainderComparison/Seedlings/Binge.lean:76:   intro he'; obtain ⟨i,hi,rfl⟩:=mem_image.mp he'; obtain ⟨j,hj,hv⟩:=mem_biUnion.mp hi; exact mem_biUnion.mpr ⟨_,mem_image_of_mem _ hj, (hp.admit j (he hj)).symm ▸ mem_image_of_mem _ hv⟩
+YM/QuadraticLocal/Tariff/Scope.lean:34:        have hh:u i≠u j:=fun hV=> hb ((Replica.admit u R s|>.separate) hi hj hV); rw [update_of_ne hb]; exact update_of_ne hh ..
+YM/QuadraticLocal/Tariff/Readings.lean:79:    change _ = Launch.index (Replica u R) (η' ∘u) j.val + 1; rw [ ← he ]; congr 1; unfold Launch.index Replica.bill; exact Finset.sum_image ( fun a ha b hb h=>( Replica.admit u R j.val |>.separate ) ha hb h )
+YM/QuadraticLocal/Tariff/Pins.lean:42:   unfold Poly.toll Replica.bill; rw [ prod_image (fun _ ha _ hb ht=> (Replica.admit u R s|>.separate) ha hb ht )]; rfl
+YM/QuadraticLocal/Fk/Civil.lean:22: uses increasing stage delay, to always admit large-enough periods at that physical history point.
+YM/QuadraticLocal/Fk/Station.lean:14:markers on far ends of the torus, many of which don't admit those same cuts.
+YM/Org/Input.lean:108:/-- For each weight bound, arbitrarily fine grid levels admit anti-pair coverings for every eligible generic placement. -/
+YM/RG01/Vacuum/Exchange.lean:34:/-- Existing theory estimates discussed as order p+1-eta in the admit band.
+YM/AnalyticBridge/VERIFIED_RESET_STEP/Inputs.lean:60:shapes and support relations really admit such an atlas at the bought costs
+YM/AnalyticBridge/ANNULUS_RATIO_INSERTIONS/Flare.lean:46:Here we admit any values with individual bounds; no assumption of
+YM/AnalyticBridge/ANNULUS_GAUSSIAN_INTERFACE/Map.lean:21:automatically admit it just from their type. No finite norm of the
+YM/WilsonCoeffUV/Root/UV/LimitRecurrence.lean:3:# Aggregate marks admit exact boot over limiting step/ward. Bare out-of-horizon unconstrained. -/
+YM/WilsonCoeffUV/Emit/ReportingClocks.lean:4:# The estimates admit the logarithmic reporting layout
+YM/Pier/Scene/Integral.lean:88:payment on every input before OPE conversion. Width exponent must admit
+YM/XSpace/Spume.lean:8:slope-mesh estimate to admit gaps dividing to degree negative two. Use tiny leash to
+YM/XSpace/Sequence.lean:3:/-! # These regulator choices admit every fixed geometry. -/
+YM/Integration/AllOrderOPE.lean:174:/-- Finite insertion lists on the existing family admit all-order normalized
+YM/Integration/NativeCappedPathBounds.lean:3:/-! The original path rows admit a smaller analytic width without changing
+YM/Integration/NativeWeightedColors.lean:40:  (Replica.admit u (Stock.census V) q).separate ha hb he
+YM/Integration/OriginalQuadraticVacuum.lean:71:order and support exponent up to the initial reserve admit the same physical
+YM/Integration/QlocalPageAggregation.lean:61:      exact h (hv ▸ (Replica.admit u (Stock.census V) j).separate)
+YM/Integration/WilsonAddressedWeakPointGram.lean:103:  obtain ⟨admit,price⟩ := within ball
+YM/Integration/WilsonAddressedWeakPointGram.lean:104:  exact ⟨(Matrix.isUnit_iff_isUnit_det _).mpr (isUnit_iff_ne_zero.mpr admit),price⟩
+YM/Integration/WilsonAddressedWeakSingletonRoot.lean:51:theorem axes {d:ℕ} (x₀:Points 2) (admit:x₀∈conf 2):
+YM/Integration/WilsonAddressedWeakSingletonRoot.lean:64:        ((conf_open 2).mem_nhds admit)
+## exact locations: axiom (first 60)
+YM/SchemeConversionRG11/FirstW/Calx/BondM.lean:9:abbrev Weather (G:Gauge) := Field4 G→ₗ[ℝ] Field4 G→ₗ[ℝ]ℂ -- not an axiom
+YM/RG04B/Envelope.lean:8:axiom of temperance. Physical instances below including version with
+YM/AnalyticBridge/LOCAL_GAUSSIAN_MULTIPLIER/Domination.lean:9:manuscript axiom of smoothness beyond the stencil on arbitrarily large
+YM/WilsonCoeffUV/Emit/PhysicalLease.lean:8:axiom on some already picked unrelated Family/Holo/RG. This adapter supplies,
+YM/Integration/ActualRunCouplingComposition.lean:111:/-- No reset axiom: the original adjacent maps compose by the proved
+YM/UVNext/COUPLING_RESET/Stability.lean:4:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Stability.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Normalized.lean:4:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Normalized.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Survival.lean:3:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Survival.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Tuning.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Tuning.lean:9:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Compare.lean:3:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Compare.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Regular.lean:3:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Regular.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Root.lean:3:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Root.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Reset.lean:5:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Reset.lean:8:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Sectors.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Sectors.lean:10:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Prices.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Prices.lean:9:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Probe.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Probe.lean:10:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Advance.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Advance.lean:9:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Precision.lean:3:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Precision.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Catalog.lean:4:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Catalog.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Prefix.lean:4:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/COUPLING_RESET/Prefix.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/FREE_STRESS_CERTIFICATE/Choose.lean:11:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/FREE_STRESS_CERTIFICATE/Pressure.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Peak.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Peak.lean:10:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Sector.lean:5:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Sector.lean:8:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Read.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Read.lean:10:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/TopLinear.lean:5:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/TopLinear.lean:8:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Degree.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Degree.lean:9:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Basin.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Basin.lean:10:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/MatrixTip.lean:4:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/MatrixTip.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Crews.lean:5:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Crews.lean:8:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Addresses.lean:4:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Addresses.lean:7:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Assembly.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Assembly.lean:9:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/MaskE.lean:9:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/MaskE.lean:12:-- Stylistic lint is not part of kernel or axiom acceptance.
+YM/UVNext/PRICED_KERNELS/Seats.lean:6:-- Stylistic lint is not part of kernel or axiom acceptance.
+## exact locations: native_decide
+## exact locations: unsafe
+YM/QuadraticLocal/Relative/Ginger.lean:53:-- Born for the next step. Subtract tag-clean unsafe sectors as rough errors with the reference estimates.Enrollment.E.M. Upper not at the queried α factor l
+YM/OS/Halves.lean:10:No unsafe L calculation. Enough to prove only selected ball of small K/r relative s.
+YM/UVExtension/Orchard/Barrel.lean:63:    | _=> throwError "refusing unsafe vintage: {n}"
+## exact locations: implemented_by / extern / csimp
+## exact locations: opaque (first 60)
+YM/RemainderComparison/Gear/Pennon.lean:10: roots projected by activation of opaque lamps. Only
+YM/RemainderComparison/Gear/Class.lean:7: Do not absorb a loss in the power of the norm of opaque, inherited
+YM/RemainderComparison/Profile/Grant.lean:4: # Numerical program of synchronized analytic probes. No opaque oracle
+YM/QuadraticLocal/Tint/Lounge.lean:60:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Tint/Increases.lean:6: including opaque test bounds. F(point-of-origin) binding included for kernels.
+YM/QuadraticLocal/Tint/Mesh.lean:69:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Tint/Ever.lean:71:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Tint/Solids.lean:70:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Tint/Monday.lean:69:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Tint/Skylark.lean:73:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Tint/Boost.lean:7: along with longitude tolls on opaque old vacuum. Estimate does not assert
+YM/QuadraticLocal/Tint/Air.lean:61:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Aperture/Endow.lean:53:-- Receipts for formal finite models calibrated to opaque footing BEFORE lifting. Include full analytic orientation.Body.Lending.P.MARK price.Ap.D.Roll`. Forec
+YM/QuadraticLocal/Aperture/Over.lean:53:-- Receipts for formal finite models calibrated to opaque footing BEFORE lifting. Include full analytic orientation.Body.Lending.P.MARK price.Ap.D.Roll`. Foreca
+YM/QuadraticLocal/Aperture/Dew.lean:53:-- Receipts for formal finite models calibrated to opaque footing BEFORE lifting. Include full analytic orientation.Body.Lending.P.MARK price.Ap.D.Roll`. Forecas
+YM/QuadraticLocal/Germ/Wander.lean:69:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Germ/Event.lean:74:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Neighborhood/ModeEstimate.lean:84: supported geometry with K retained. Center/hybrid.T.For grow.opaque.
+YM/QuadraticLocal/Sunrise/Power.lean:5:No opaque label equivalence; COST of Mark identities only appears after SPEC revenue.
+YM/QuadraticLocal/Shelter/Place.lean:68:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Shelter/Stage.lean:71:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Shelter/Adage.lean:74:-- cost in both.Here track opaque vacuum pieces separately all along step.H.A.Frame.Sensor.StepController
+YM/QuadraticLocal/Fk/Run.lean:10:need to earn opaque account.Appraise doesn't itself make estimates on the re-expression.Pass.Ticks.OK
+YM/MultiNext/VACUUM_STABILITY/Localized/Cascade.lean:42:-- help was originally opaque `Choices` product
+YM/Agora26/Marks/Poly.lean:84:        funext x; conv_lhs=> rw [← hP]; -- may rewrite r=P.erase i inside? `r` opaque
+YM/Integration/FVA1Physical/MixedResets/SchoolTerm.lean:21:represented Attire/Ribbon at b, even already carrying opaque inherited unknowns and force.
+YM/FormalBulk08/Sound/Tetra.lean:25:def restoration (T:Pot G):=stone T (n*(W.pat x).L) -- opaque
+YM/RG01Estimate/Yonder.lean:42:-- solar permissions. selected ports: don't expose projections in opaque Equality!
+YM/RG05Readout/Records/Packet.lean:49:-- track not opaque cutoff cap.Keep terminal inside N
+YM/Primitives/TWO_WAVE_TRACE_DENSITY/Parameter.lean:49:-- point, despite Choice opaque walk on wrap representatives.
+YM/PhysicalNext/AFTERNOON_INTERACTING_RANK_COMPARISON/Opacity/Plotter.lean:5:# Value readout for the opaque body
+YM/OPE/Polar/Halo.lean:64:    · exact fun i j hij=>sub_pos.mp (hb.trans_le (hz z hu _ _ hij)) -- repeated synthetic opaque?
+YM/LocalLTE/Keels/Spark.lean:91:-- ceremony exposure. One family across all epochs, at declared pre cutoff. Inputs opaque actual ports.Ppt
+YM/LocalLTE/Orbit/Run.lean:90:-- ceremony exposure. One family across all epochs, at declared pre cutoff. Inputs opaque actual ports.Ppt
+YM/LocalLTE/Orbit/Sky.lean:90:-- ceremony exposure. One family across all epochs, at declared pre cutoff. Inputs opaque actual ports.Ppt
+YM/Next/STATIONARY/Loops/HessianMatch.lean:406:# Genuine alias order suppression modulo longitudinal. A qualitative opaque
+YM/Next/RANK/Concord.lean:26:not claiming a proof from an opaque Producer.fields nor from UV of unnormalized labels.
+YM/Next/RANK/Flux/Grain.lean:8:carry opaque post-L walls; upcoming monotone delay lemmas separately. Hits core
+YM/RG12/Arche/Illuminate.lean:75:    unfold illumination polished; simp only [LinearMap.compl₂_apply]; rw [show glowH M k (Z i) w=S.project i (D' w) from rfl, ha,h1,pair_at,pair_at,Shapes.scaling,sh
+YM/LocalTaylorR2/Kiln/Enfold.lean:4:/-! # Clutched on all legal modes: even with moving argument, mask read itself held. Non-main fallback allows baseline analytic data for opaque molecules. -/
+YM/LocalTaylorR2/Marigold/Shipping.lean:90:        change ((d / Q.goal L x)/y * _)*(collars G (δ0.one/2) x A'.order A'.power * (w * (1-1/2)⁻¹))=_ -- RHS h opaque. unfold
+YM/LocalTaylorR2/Graft1/Level.lean:54:    change ((d / Q.goal L x)/y * _)*(collars G (δ0.one/2) x A'.order A'.power * (w * (1-1/2)⁻¹))=_ -- RHS h opaque. unfold
+YM/LocalTaylorR2/Marker/Usage.lean:50:    change ((d / Q.goal L x)/y * _)*(collars G (δ0.one/2) x A'.order A'.power * (w * (1-1/2)⁻¹))=_ -- RHS h opaque. unfold
+YM/LocalTaylorR2/Sails/Kobalt.lean:79:        change ((d / Q.goal L x)/y * _)*(collars G (δ0.one/2) x A'.order A'.power * (w * (1-1/2)⁻¹))=_ -- RHS h opaque. unfold
+YM/Contacts/Barrage/Flight.lean:51:   let j:= e.J (i+1); let v:=e.J i; have hi: (censure e.T G j v k (r+1) hk (by omega)).choose ≤ L.val:= by exact (occupied e.T G hk (by omega) (by omega) (by omega
+YM/Contacts/Tempo/Hunt.lean:38:       rw [show f (j+1)=♮ v*f j+ Υ+ (P+F) i v j from T.tollRuns x (P+F) v () j,ih,T.shout_equal hF hy hi H heP hx hv.le,show Q () (j+1)=♮ v*Q () j+Υ+ P i v j from 
+YM/RG08/Slate/Centric.lean:48:    rw [← Work.F05.order_exposed B h 0 s hc (fun x h=> (hv x h).1),hh,order_exposed B h 0 (X '' s) hV (by rintro _ ⟨i,hi,rfl⟩;exact (hv i hi).2.1)] -- F opaque
+YM/MS/Rake/Regalia.lean:3:# Low, mid, far univ clocks. Parameters may be path-indexed for opaque compact costs. 
+YM/AveragedStep/Formal/Wicks.lean:40: simp_rw [Finset.mul_sum,← mul_assoc]; rw [← Finset.sum_mul,Finset.sum_comm (s:=Finset.univ) (t:=Finset.univ)]; -- sum_comm may matched mean? after ←sum_mul,
+YM/FVA2/Position/Favors.lean:43:-- as Roll frames. Keep this exact, not opaque.
+YM/UVExtension/Hearth/Tureen.lean:118:-- avoid transporting schedule casts through opaque calibration in this proof
+YM/FullVolume/Sector/Clout.lean:35:-- same C ceiling as armK with (stage)constant enlargement. growth → μ opaque exponential
+YM/FullVolume/Luna/YardP.lean:117:-- opaque def.P
+YM/FullVolume/Luna/Stool.lean:125:-- opaque def.P
+YM/FullVolume/Luna/OrbitP.lean:124:-- opaque def.P
+YM/FullVolume/Luna/Ocho.lean:125:-- opaque def.P
+YM/FullVolume/Luna/Table.lean:133:-- opaque def.P
+YM/FullVolume/Spiral/Hill.lean:120:-- opaque def.P
+YM/FullVolume/Spiral/Stone.lean:99:-- payer REAL stages. opaque Calendar Repo cost.T^ preknown.Provides graph analytic LEGS per leaf.Book.Balance.Bit.
+YM/Qlocal/Dialect/Legislature.lean:109:-- opaque launch wrapper avoids defeq meltdown.H.Header.S.Pledge Width. κ Merger Frame.SQ
+## exact locations: elab/macro/syntax/initialize (first 40)
+YM/Progress/STATIONARY_SCENES/Frames.lean:21:macro-size payment on the same torus `f`. `macro_room` shows e.g. that the region
+YM/Planned/ATOM_REGULAR_ESTIMATE/Translations.lean:4:initialize using actual `SolvesLink`, not endpoint fitting. -/
+YM/SignedWilsonExpansion/Radial.lean:67:macro "reduce_twist" : tactic => `(tactic| simp [ Momentum.sq,AxisChoice.disk, show Finset.univ (α:=Axis)={0,1,2,3} from rfl ])
+YM/OPE/Compatible/Niche/Mine.lean:63:elab "filedEngineType% " t:term : term => do
+YM/OPE/Compatible/Song/Div.lean:58:elab "originalOutputType% " t:term : term => do
+YM/OPE/Compatible/Song/Amt.lean:64:elab "postedBillType% " t:term : term => do
+YM/OPE/Compatible/Song/Dollar.lean:26:elab "match_account_types " h:ident : tactic => withMainContext do
+YM/FVA2/Lambda/SelectBV.lean:95:macro "triples_core" : tactic => `(tactic| simp only [cross_false,cross_false', Bool.false_xor,Bool.true_xor,Bool.not_false,Bool.not_true,cross_true, degree_cons, degre
+YM/UVExtension/Orchard/Barrel.lean:42:initialize registerTraceClass `aging
+YM/UVExtension/Orchard/Barrel.lean:66:elab "vintage" i:ident : command => do
+YM/Qlocal/Canopy/Port.lean:6: syntax matches Aura at compact auxiliary period. Opportunity to quantify before summing other
+## exact locations: #print axioms (first 40)
+YangMills/LatticeSections.lean:63:#print axioms YangMills.Wilson.WilsonData.AdjointOn.orthogonalSection
+Solution/Research/IssuedBridge/FieldQuotient.lean:33:#print axioms IssuedBridge.FieldQuotient.adjoints
+Solution/Research/IssuedRuns/CutoffTrajectory.lean:52:#print axioms realizes
+Solution/Research/IssuedRuns/CutoffTrajectory.lean:53:#print axioms funded
+Solution/Research/IssuedRuns/FinalWilsonData.lean:18:#print axioms latticeData
+## non-lean files under lean/ (by extension)
+      1 cache/ym-research/OpenAI-YM-20261104/lean/lean-toolchain
+      3 json
+      1 toml
+## scripts or executables anywhere in checkout (excluding .git)
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/FieldMeasurements.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/WilsonLattice.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/Geometry.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/OPECoefficientLaws.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/Wightman.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/VacuumReconstruction.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/PhysicalOPE/Tree.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/PhysicalOPE/PowerTrees.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/Existence.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/CorrelationHierarchy.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/StressTensor.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/LatticeFields.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/VolumeLimit.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/FiniteVolume.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/CutoffTrajectory.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/Phases.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/FreeFields.c
+/home/joshua/.cache/ym-research/OpenAI-YM-20261104/lean/.lake/build/ir/YangMills/ShortDistance.c
+=================== hygiene2.sh ===================
+## tactic-level and metaprogramming probes (matching-line counts)
+admit in tactic position :: /(^|[;·]|\bby|<;>)\s*admit\s*($|;|--)/ :: 0
+line-initial 'stop' (identifier or Mathlib tactic) :: /^\s*stop\s*$|^\s*stop\s+[a-z]/ :: 23
+#exit :: /^\s*#exit/ :: 0
+mkSorry/admitGoal/SyntheticSorry :: /mkSorry|admitGoal|SyntheticSorry|elabSorry/ :: 0
+axiomDecl/mkAxiom/addAxiom :: /axiomDecl|mkAxiom|addAxiom|AxiomVal/ :: 0
+addDecl family :: /addDecl|addAndCompile|addDeclWithoutChecking|Environment\.add\b/ :: 2
+unsafe casts / lcProof :: /opaqueDecl|\.unsafe\b|unsafeCast|unsafeIO|unsafeBaseIO|lcProof|lcUnreachable|ptrAddrUnsafe/ :: 0
+IO / process / filesystem :: /IO\.Process|IO\.FS|System\.FilePath|IO\.getEnv|\bIO\./ :: 1
+evalExpr/evalDecl/compileDecl :: /evalExpr|evalDecl|compileDecl|evalConst/ :: 0
+import Lean (metaprogramming) :: /^\s*import\s+Lean\b/ :: 1
+#eval :: /^\s*#eval/ :: 0
+debug.skipKernelTC :: /skipKernelTC/ :: 0
+## locations: addDecl family
+YM/UVExtension/Orchard/Barrel.lean:30:`Lean.addDecl` (checked as for definitions/lemmas), propagates errors.
+YM/UVExtension/Orchard/Barrel.lean:55:      try addDecl decl
+## locations: import Lean
+YM/UVExtension/Orchard/Barrel.lean:1:import Lean
+## locations: custom elab/macro/initialize commands
+YM/Progress/STATIONARY_SCENES/Frames.lean:21:macro-size payment on the same torus `f`. `macro_room` shows e.g. that the region
+YM/Planned/ATOM_REGULAR_ESTIMATE/Translations.lean:4:initialize using actual `SolvesLink`, not endpoint fitting. -/
+YM/SignedWilsonExpansion/Radial.lean:67:macro "reduce_twist" : tactic => `(tactic| simp [ Momentum.sq,AxisChoice.disk, show Finset.univ (α:=Axis)={0,
+YM/OPE/Compatible/Niche/Mine.lean:63:elab "filedEngineType% " t:term : term => do
+YM/OPE/Compatible/Song/Div.lean:58:elab "originalOutputType% " t:term : term => do
+YM/OPE/Compatible/Song/Amt.lean:64:elab "postedBillType% " t:term : term => do
+YM/OPE/Compatible/Song/Dollar.lean:26:elab "match_account_types " h:ident : tactic => withMainContext do
+YM/FVA2/Lambda/SelectBV.lean:95:macro "triples_core" : tactic => `(tactic| simp only [cross_false,cross_false', Bool.false_xor,Bool.true_xor,Bool.not_
+YM/UVExtension/Orchard/Barrel.lean:42:initialize registerTraceClass `aging
+YM/UVExtension/Orchard/Barrel.lean:66:elab "vintage" i:ident : command => do
+## uses of the custom 'vintage' command
+23
+YM/UVExtension/Orchard/Muesli.lean
+YM/UVExtension/Orchard/Vanilla.lean
+YM/UVExtension/Orchard/Pours.lean
+YM/UVExtension/Orchard/Shears.lean
+YM/UVExtension/Orchard/Tarts.lean
+YM/UVExtension/Orchard/Apple.lean
+## all line-initial 'stop' hits (inspect: identifiers vs tactic)
+YM/Pert/Lattice/Difference.lean:13:    stop x (walk r s) = x + ∑ i ∈ s, (step (r i) : Four X) := by
+YM/AlbaMS/Inlay/Receipt.lean:24:  stop i : (Ω.foot i).bind node= if flip i then H.head (parcel i) else H.foot
+YM/AlbaMS/Odom/Hearth.lean:41: stop e:= by simp [blush,slur,recede,selects]
+YM/AlbaMS/Odom/Echo.lean:88: stop e:=by simp only [blush,Token.pick,typeFlip,decide_eq_true_eq]; split_ifs wit
+YM/AlbaMS/Odom/Nomad.lean:51: stop e:=by change some (affine s x (e.1+step e.2))=_; unfold deck blockN mande S
+YM/Planned/CALIBRATED_MIXED_HISTORY/Bridge.lean:17:stop at a very large arity bound because of the absence of 
+YM/WilsonCoeffUV/Wick/Horizontal.lean:88:    stop m (Q:Fin m→Woods G n) a: ∑ i:Woods G n, (tensor G (d 0 n
+YM/Integration/ActualNextLocalDatum.lean:23:    stop x ((forest C m period).hike x) =
+YM/Integration/WilsonIndependentMatchedInheritedCensus.lean:121:    stop whereAt Z upper N' (K' ▸ buffer) fi
+YM/Integration/WilsonOriginalGeneralRosterHomeStops.lean:5:stop address on the one common physical K. Its peri
+YM/Integration/WilsonOriginalProjectedCurvaturePassport.lean:17:    stop x (outward y) = x + wrap c y := by
+YM/Integration/WilsonOriginalTwoFlatIRPoolMovingShelf.lean:125:stop of the purchased compact test on the origi
+YM/Integration/WilsonOriginalWardContraction.lean:139:    stop e.1 (path e z)=stop (wrap n (lift e.1)) (path e
+YM/Integration/WilsonPhysicalElementaryPaidHearing.lean:102:    stop window q (show f=reporter F books ρ from
+YM/RG17/Lull.lean:6: stop by literal SINGLETON regular product. Don't interpret it as gaussian dominance on pe
+YM/Lattice/Box.lean:64:    stop z (axisRoute x y l) = fun i => z i + if i ∈ l then y i - x i else 0 := by
+YM/Branch/Predict.lean:103:    stop x (S.repath i) = x + S.patch.L.val • step i := by
+YM/Branch/Pick.lean:19:    stop p (axisRoute p x l)=x := by
+YM/Work/E03.lean:135:    stop x (route (lift (S.ratio.residue x)) (S.patch.L.val • i) 1) =
+YM/Work/E03.lean:140:    stop x (route (lift r) (S.patch.L.val • i) 1) =
+YM/Work/E02.lean:55:    stop x w ∈ box r ∧ G.chord (travel U x w) ≤ w.length * edges (box r) U := by
+YM/Push/STATIONARY_UNIFORM/LCharge.lean:55:    stop x w ∈ box r ∧ G.chord (travel U x w) ≤ w.length * ed
+YM/FormalOPE/RG10/Horizon/Procure.lean:13:stop projector b→s for that comparison). Requires from generator: 
+## modules importing a Comparators.* module
+0
+## set_option inventory
+  36833 set_option autoImplicit
+   8761 set_option quotPrecheck
+   7121 set_option maxHeartbeats
+   3323 set_option warningAsError
+   1178 set_option maxRecDepth
+    912 set_option linter.unusedSectionVars
+    400 set_option linter.unnecessarySeqFocus
+    342 set_option linter.unusedVariables
+    230 set_option synthInstance.maxHeartbeats
+    165 set_option linter.unusedSimpArgs
+    138 set_option backward.isDefEq.respectTransparency
+     73 set_option linter.unusedTactic
+     67 set_option Elab.async
+     35 set_option synthInstance.maxSize
+      9 set_option pp.universes
+      9 set_option pp.proofs
+      4 set_option pp.explicit
+      4 set_option format.width
+      3 set_option linter.defProp
+      2 set_option pp.maxSteps
+      2 set_option pp.instances
+      2 set_option pp.funBinderTypes
+      2 set_option pp.fullNames
+      2 set_option pp.all
+      1 set_option trace.Meta.debug
+      1 set_option pp.deepTerms
+      1 set_option linter.unusedFintypeInType
+      1 set_option linter.unnecessarySimpa
+      1 set_option linter.flexible
+      1 set_option linter.constructorNameAsVariable
+      1 set_option backward.privateInPublic
+      1 set_option backward.defeqAttrib.useBackward
+## local build products in the checkout (.olean files)
+YangMills/CorrelationHierarchy.olean
+YangMills/CutoffTrajectory.olean
+YangMills/Existence.olean
+YangMills/FieldMeasurements.olean
+YangMills/FiniteVolume.olean
+YangMills/FreeFields.olean
+YangMills/Geometry.olean
+YangMills/LatticeFields.olean
+YangMills/OPECoefficientLaws.olean
+YangMills/Phases.olean
+YangMills/PhysicalOPE/PowerTrees.olean
+YangMills/PhysicalOPE/Tree.olean
+YangMills/ShortDistance.olean
+YangMills/StressTensor.olean
+YangMills/VacuumReconstruction.olean
+YangMills/VolumeLimit.olean
+YangMills/Wightman.olean
+YangMills/WilsonLattice.olean
+## manifest check
+37673
+sha256sum exit=0
+## git status of checkout
+?? lean/.lake/
+=================== import_closure.py ===================
+local .lean modules: 37657
+Existence solution closure: 9997 {'YM': 9898, 'YangMills': 83, 'Solution': 12, 'MaxwellBridge': 1, 'TraceBridge': 1, 'WardBridge': 1, 'Comparators': 1}
+Matching solution closure: 37638 {'YM': 36715, 'YangMills': 908, 'MSGradeProjection': 1, 'MSFormalSeries': 1, 'MSPositionFrame': 1, 'MSReference': 1, 'MSOrdinaryOPE': 1, 'MSScalarReverse': 1, 'FormalConversion': 1, 'MSPositionLabels': 1, 'MSPositionScreens': 1, 'MSConversion': 1, 'MSNumericalAdjustment': 1, 'MSPositionPrescription': 1, 'MSPositionCubic': 1, 'Comparators': 1, 'MSScalarInverse': 1}
+union: 37655  intersection: 9980
+not in either closure: 2
+YangMills.Existence (statement) closure: 18 {'YangMills': 18}
+YangMills.PerturbativeMatching (statement) closure: 330 {'YM': 281, 'YangMills': 35, 'MSNumericalAdjustment': 1, 'MSPositionScreens': 1, 'MSScalarReverse': 1, 'MSPositionPrescription': 1, 'MSScalarInverse': 1, 'MSGradeProjection': 1, 'FormalConversion': 1, 'MSPositionFrame': 1, 'MSFormalSeries': 1, 'MSOrdinaryOPE': 1, 'MSReference': 1, 'MSConversion': 1, 'MSPositionLabels': 1, 'MSPositionCubic': 1}
+Existence challenge closure: 19  Matching challenge closure: 331
+challenge modules inside a solution closure: []
+external imports outside Mathlib/Lean/Std families: []
+external import roots: ['Batteries', 'Lean', 'Mathlib']
+YM.RG.Block: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=True
+YM.RG.History: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=True
+YM.RG.Activities: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=True
+YM.RG.Masks: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=True
+YM.RG.PathActions: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=True
+YM.Lattice.Support: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=True
+YM.OPE.Therm.Request: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.OPE.Therm.Law: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Integration.WilsonThermalReplicaChessboard: exists=True inExistence=False inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.EveryPhase.Extension: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.EveryPhase.Light: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Push.GRID_APPROXIMATION.Telescope: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Push.GRID_APPROXIMATION.Cone: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Push.GRID_APPROXIMATION.Iterate: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.MergeProof.South.Dine: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.MergeProof.South.FinalG: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Next.UV_STRESS.Atom: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Cells.Packing: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.FullVolume.Cross: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.FullVolume.Discrete: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Source.Construction: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=True
+YM.SignedWilsonExpansion.Public.World: exists=True inExistence=False inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.SignedWilsonExpansion.Warehouse.Election: exists=True inExistence=False inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.R2I.Campaign.Accepted: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.UVExtension.Orchard.Barrel: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Slice.Positive: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.Gauge.MatrixGroup: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=True
+YM.RG05Readout.Address.Lit: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YM.MergeProof.South.Window: exists=True inExistence=True inMatching=True inExistenceStatement=False inMatchingStatement=False
+YangMills.WilsonProof.PublishedLattice: exists=True inExistence=False inMatching=True inExistenceStatement=False inMatchingStatement=False
+YangMills.WilsonProof.Construction: exists=True inExistence=False inMatching=True inExistenceStatement=False inMatchingStatement=False
+Solution.PhaseReconstruction: exists=True inExistence=True inMatching=False inExistenceStatement=False inMatchingStatement=False
+YM.Independent.ConstructionRun: exists=True inExistence=True inMatching=False inExistenceStatement=False inMatchingStatement=False

@@ -1,0 +1,5 @@
+n=3 beta=2000  A |F12|^2              = +1.5007 +- 0.0181   infinite-lattice Maxwell: +1.5000
+n=3 beta=2000  B stacked              = +0.2155 +- 0.0104   infinite-lattice Maxwell: +0.2066
+n=3 beta=2000  C in-plane             = -0.2205 +- 0.0131   infinite-lattice Maxwell: -0.2066
+n=3 beta=2000  D 12 vs 13 same base   = +0.3312 +- 0.0092   infinite-lattice Maxwell: +0.3233
+# 60s

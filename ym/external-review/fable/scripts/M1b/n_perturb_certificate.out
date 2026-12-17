@@ -1,0 +1,6 @@
+unperturbed: ['[1.05742e-37 +/- 1.26e-43]', '[3.19860e-56 +/- 6.93e-63]', '[1.83671e-40 +/- 7.71e-48]']
+shift 1e-10: rejected (Residual test failed)
+shift 1e-20: rejected (Residual test failed)
+shift 1e-40: rejected (Residual test failed)
+shift 1e-45: rejected (Residual test failed)
+shift 1e-60: ACCEPTED  defect [1.0574e-37 +/- 1.88e-42] step [3.1986e-56 +/- 6.94e-63]

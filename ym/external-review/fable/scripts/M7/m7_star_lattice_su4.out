@@ -1,0 +1,9 @@
+=== SU(4) on periodic 3^4, 324 links, 4860 real dof ===
+[1] star action 6.000000000000   exact 6(1-cos(2pi/n)) = 6.000000000000   |grad|^2 = 0.000e+00
+[2] lowest Ritz values of Hessian at star: [-1.66002206e-07 -1.44685383e-07 -4.73152011e-08 -6.55120415e-09]   (cos(2pi/n) = +0.000000; PSD expected iff > 0)
+    single-link Rayleigh quotient at star: 0.000000   predicted 6*cos(2pi/n) = 0.000000
+[3] perturbation scale 0.02: S_start =   7.42752 (excess +1.42752), after flow S = 0.000000198  |grad|^2 = 1.6e-09  -> vacuum
+[3] perturbation scale 0.05: S_start =  15.00758 (excess +9.00758), after flow S = 0.000001516  |grad|^2 = 8.5e-09  -> vacuum
+[3] perturbation scale 0.10: S_start =  40.31748 (excess +34.31748), after flow S = 0.000015380  |grad|^2 = 7.8e-08  -> vacuum
+[3] perturbation scale 0.20: S_start = 132.09753 (excess +126.09753), after flow S = 0.000015001  |grad|^2 = 1.2e-07  -> vacuum
+[3] perturbation scale 0.40: S_start = 356.88318 (excess +350.88318), after flow S = 0.000000019  |grad|^2 = 6.9e-10  -> vacuum

@@ -1,0 +1,113 @@
+== 0. Permutation symmetry of Z (needed by purity.md section 1)
+   log Z for the four choices of time axis on a 3x4x5x6 torus: -362.5144958845145 -362.5144958845145 -362.5144958845145 -362.5144958845144
+== 1. Purity P(n) = Z(2n,2n,2n,2n)/Z(n,2n,2n,2n)^2 = prod_k tanh(n w_k/2), spatial (2n)^3, time n
+   rows: m*l (physical mass x time extent); columns: n (lattice sites in the short direction, a = l/n)
+   m*l    n=4           n=8           n=16          n=32          CE_exact_vacuum(n=32)
+     0.5  0.049803      0.085349      0.093184      0.095028      5.58031
+     1.0  0.105020      0.176337      0.191814      0.195440      2.46850
+     2.0  0.243526      0.381331      0.409643      0.416178      0.88514
+     3.0  0.410967      0.589448      0.623496      0.631187      0.38058
+     4.0  0.574776      0.756071      0.787849      0.794838      0.16895
+     5.0  0.709048      0.865747      0.890813      0.896149      0.07486
+     6.0  0.807075      0.929289      0.947022      0.950651      0.03283
+     7.0  0.873974      0.963508      0.975210      0.977493      0.01423
+     8.0  0.918024      0.981263      0.988650      0.990010      0.00610
+     9.0  0.946551      0.990337      0.994869      0.995648      0.00259
+    10.0  0.964928      0.994965      0.997696      0.998129      0.00109
+   smallest m*l with P >= S_*: n=8: 6.3095  n=16: 5.8851  n=32: 5.7953
+   smallest m*l with P >= .943: n=8: 6.3279  n=16: 5.9015  n=32: 5.8112
+   smallest m*l with P >= .99: n=8: 8.9479  n=16: 8.1603  n=32: 7.9987
+   smallest m*l with P >= .999: n=8: 12.5837  n=16: 11.0381  n=32: 10.7345
+   smallest m*l with C*E <= .028 for the exact vacuum trial (n=32): 6.1912
+   massless controls (k=0 dropped; with it P = 0):
+     n=  4: one massless scalar P' = 0.195357;  free Maxwell (2 polarisations, no torons) <= 0.038164
+     n=  8: one massless scalar P' = 0.337184;  free Maxwell (2 polarisations, no torons) <= 0.113693
+     n= 16: one massless scalar P' = 0.368619;  free Maxwell (2 polarisations, no torons) <= 0.135880
+     n= 32: one massless scalar P' = 0.376025;  free Maxwell (2 polarisations, no torons) <= 0.141395
+== 2. Bootstrap inequality purity.md (7) on the free massive scalar at fixed lattice mass (fixed 'coupling')
+   F(n) = -log P(n);  drift n*(F(n+1)-F(n)) must be <= Psi(F(n)) + O(1/n) while eta <= F <= F_*
+   n   M*n    F(n)        n*(F(n+1)-F(n))   Psi(F(n))    ok
+   14   3.50  3.419780e-01  -7.849578e-01   +1.153359e+00   yes
+   16   4.00  2.384489e-01  -6.409759e-01   +5.855293e-01   yes
+   18   4.50  1.646724e-01  -5.092469e-01   +2.755949e-01   yes
+   20   5.00  1.127090e-01  -3.950367e-01   +1.112189e-01   yes
+   22   5.50  7.651970e-02  -3.001933e-01   +2.824670e-02   yes
+   24   6.00  5.157408e-02  -2.241099e-01   -1.018234e-02   yes
+   26   6.50  3.453607e-02  -1.647647e-01   -2.508021e-02   yes
+   28   7.00  2.299320e-02  -1.195315e-01   -2.821660e-02   yes
+   30   7.50  1.522915e-02  -8.571198e-02   -2.601108e-02   yes
+   32   8.00  1.003994e-02  -6.083410e-02   -2.183166e-02   yes
+   34   8.50  6.591203e-03  -4.278652e-02   -1.734230e-02   yes
+   36   9.00  4.310717e-03  -2.985038e-02   -1.328246e-02   yes
+   38   9.50  2.809544e-03  -2.067472e-02   -9.910294e-03   yes
+   40  10.00  1.825388e-03  -1.422616e-02   -7.249040e-03   yes
+   42  10.50  1.182558e-03  -9.731106e-03   -5.219982e-03   yes
+   doubling step (10): 81 F(2n) <= (81 F(n))^2 once F(n) <= 1/1000
+   n=36: F(n)=4.3107e-03  F(2n)=1.3918e-06  81F(n)^2=1.5052e-03  precondition F(n)<=1e-3: False  inequality holds: True
+   n=40: F(n)=1.8254e-03  F(2n)=2.1947e-07  81F(n)^2=2.6990e-04  precondition F(n)<=1e-3: False  inequality holds: True
+   n=44: F(n)=7.6408e-04  F(2n)=3.4152e-08  81F(n)^2=4.7289e-05  precondition F(n)<=1e-3: True  inequality holds: True
+   n=48: F(n)=3.1672e-04  F(2n)=5.2562e-09  81F(n)^2=8.1251e-06  precondition F(n)<=1e-3: True  inequality holds: True
+   intermediate rectangles, purity.md (5) at r = 2:  F_{j+1} <= 2 F_j + D_2(q_j)
+   j=0: F_j=3.781660e-01  F_(j+1)=7.560801e-01  2F_j + D_2(q_j)=7.571713e-01  ok=True
+   j=1: F_j=7.560801e-01  F_(j+1)=1.511666e+00  2F_j + D_2(q_j)=1.513824e+00  ok=True
+   j=2: F_j=1.511666e+00  F_(j+1)=3.022359e+00  2F_j + D_2(q_j)=3.026631e+00  ok=True
+== 3. Log-period (LP) and thermal-fidelity (TF) hypotheses, physical mass m = 1 (units of 1/l_0)
+   b = ceil(c log L / a) steps, n = L/a sites per side, X_b = log Tr T^b, Y = X_b + X_(2n-b) - 2 X_n
+   gas estimate X ~ L^3 (m/(2 pi beta))^(3/2) e^(-m beta), beta = b a;  predicted exponent 3 - c m (up to logs)
+   a=0.5  c=1.0:   L     n     b    X_b          gas est.     X_b/est  Y(b,n)       alpha_eff(X)  -gamma_eff(Y)
+                     8    16     5  1.83616e+00  6.75078e-01   2.720   1.83462e+00  
+                    16    32     6  5.69124e+00  2.49187e+00   2.284   5.69124e+00  +1.632        +1.633
+                    32    64     7  1.95122e+01  9.59505e+00   2.034   1.95122e+01  +1.778        +1.778
+                    64   128     9  3.42364e+01  1.93698e+01   1.768   3.42364e+01  +0.811        +0.811
+                   128   256    10  1.35604e+02  8.02477e+01   1.690   1.35604e+02  +1.986        +1.986
+   a=0.5  c=2.5:   L     n     b    X_b          gas est.     X_b/est  Y(b,n)       alpha_eff(X)  -gamma_eff(Y)
+                     8    16    11  1.71071e-02  1.03000e-02   1.661   1.56065e-02  
+                    16    32    14  1.94946e-02  1.28051e-02   1.522   1.94933e-02  +0.188        +0.321
+                    32    64    18  1.38063e-02  9.50968e-03   1.452   1.38063e-02  -0.498        -0.498
+                    64   128    21  1.91989e-02  1.34708e-02   1.425   1.91989e-02  +0.476        +0.476
+                   128   256    25  1.58115e-02  1.12283e-02   1.408   1.58115e-02  -0.280        -0.280
+   a=0.5  c=3.0:   L     n     b    X_b          gas est.     X_b/est  Y(b,n)       alpha_eff(X)  -gamma_eff(Y)
+                     8    16    13  4.74102e-03  2.94928e-03   1.608   3.33330e-03  
+                    16    32    17  3.12771e-03  2.13530e-03   1.465   3.12642e-03  -0.600        -0.092
+                    32    64    21  2.39986e-03  1.68385e-03   1.425   2.39986e-03  -0.382        -0.382
+                    64   128    25  1.97644e-03  1.40354e-03   1.408   1.97644e-03  -0.280        -0.280
+                   128   256    30  9.84460e-04  7.01142e-04   1.404   9.84460e-04  -1.005        -1.005
+   a=0.5  c=4.0:   L     n     b    X_b          gas est.     X_b/est  Y(b,n)       alpha_eff(X)  -gamma_eff(Y)
+                     8    16    17  4.32246e-04  2.66912e-04   1.619   2.83663e-04  
+                    16    32    23  9.56044e-05  6.75549e-05   1.415   9.43199e-05  -2.177        -1.589
+                    32    64    28  4.63702e-05  3.30267e-05   1.404   4.63702e-05  -1.044        -1.024
+                    64   128    34  1.38537e-05  9.83084e-06   1.409   1.38537e-05  -1.743        -1.743
+                   128   256    39  7.47473e-06  5.25492e-06   1.422   7.47473e-06  -0.890        -0.890
+   a=0.25  c=1.0:   L     n     b    X_b          gas est.     X_b/est  Y(b,n)       alpha_eff(X)  -gamma_eff(Y)
+                     8    32     9  2.22396e+00  1.01523e+00   2.191   2.22259e+00  
+                    16    64    12  4.56474e+00  2.49187e+00   1.832   4.56473e+00  +1.037        +1.038
+                    32   128    14  1.62648e+01  9.59505e+00   1.695   1.62648e+01  +1.833        +1.833
+                    64   256    17  4.22840e+01  2.70979e+01   1.560   4.22840e+01  +1.378        +1.378
+   a=0.25  c=2.5:   L     n     b    X_b          gas est.     X_b/est  Y(b,n)       alpha_eff(X)  -gamma_eff(Y)
+                     8    32    21  2.08827e-02  1.41813e-02   1.473   1.95435e-02  
+                    16    64    28  1.71618e-02  1.28051e-02   1.340   1.71607e-02  -0.283        -0.188
+                    32   128    35  1.63029e-02  1.27377e-02   1.280   1.63029e-02  -0.074        -0.074
+                    64   256    42  1.67369e-02  1.34708e-02   1.242   1.67369e-02  +0.038        +0.038
+   a=0.25  c=3.0:   L     n     b    X_b          gas est.     X_b/est  Y(b,n)       alpha_eff(X)  -gamma_eff(Y)
+                     8    32    25  5.72366e-03  4.01642e-03   1.425   4.44650e-03  
+                    16    64    34  2.74775e-03  2.13530e-03   1.287   2.74666e-03  -1.059        -0.695
+                    32   128    42  2.09212e-03  1.68385e-03   1.242   2.09212e-03  -0.393        -0.393
+                    64   256    50  1.70501e-03  1.40354e-03   1.215   1.70501e-03  -0.295        -0.295
+   a=0.25  c=4.0:   L     n     b    X_b          gas est.     X_b/est  Y(b,n)       alpha_eff(X)  -gamma_eff(Y)
+                     8    32    34  3.83186e-04  2.66912e-04   1.436   2.50536e-04  
+                    16    64    45  1.10364e-04  8.96496e-05   1.231   1.09278e-04  -1.796        -1.197
+                    32   128    56  3.96491e-05  3.30267e-05   1.201   3.96491e-05  -1.477        -1.463
+                    64   256    67  1.52711e-05  1.29067e-05   1.183   1.52711e-05  -1.376        -1.376
+   massless control (k=0 dropped), a = 0.5, c = 3:  X_b versus the black-body value (pi^2/90) L^3 / beta^3
+     L=   8 b=  13  X_b=5.14863e-02  black-body=2.04450e-01  Y=2.69236e-02  
+     L=  16 b=  17  X_b=3.90783e-01  black-body=7.31409e-01  Y=3.64638e-01  alpha_eff=+2.924
+     L=  32 b=  21  X_b=2.46880e+00  black-body=3.10413e+00  Y=2.44267e+00  alpha_eff=+2.659
+     L=  64 b=  25  X_b=1.37383e+01  black-body=1.47186e+01  Y=1.37122e+01  alpha_eff=+2.476
+     L= 128 b=  30  X_b=6.69132e+01  black-body=6.81418e+01  Y=6.68871e+01  alpha_eff=+2.284
+   implied gap bounds for the massive scalar (true gap m = 1):
+     c=  2.2: alpha=3-cm=0.80  LP bound 3(1-alpha)/c=0.273   TF gamma=cm-3=-0.8  TF bound gamma/c=nan
+     c=  2.5: alpha=3-cm=0.50  LP bound 3(1-alpha)/c=0.600   TF gamma=cm-3=-0.5  TF bound gamma/c=nan
+     c=  3.0: alpha=3-cm=0.00  LP bound 3(1-alpha)/c=1.000   TF gamma=cm-3=+0.0  TF bound gamma/c=nan
+     c=  4.0: alpha=3-cm=0.00  LP bound 3(1-alpha)/c=0.750   TF gamma=cm-3=+1.0  TF bound gamma/c=0.250
+     c=  6.0: alpha=3-cm=0.00  LP bound 3(1-alpha)/c=0.500   TF gamma=cm-3=+3.0  TF bound gamma/c=0.500
+     c= 12.0: alpha=3-cm=0.00  LP bound 3(1-alpha)/c=0.250   TF gamma=cm-3=+9.0  TF bound gamma/c=0.750

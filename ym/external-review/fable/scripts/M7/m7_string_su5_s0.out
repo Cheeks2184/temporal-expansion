@@ -1,0 +1,11 @@
+=== string method SU(5) 3^4, 33 images, sigma=0.0, kind=single, iters=500 ===
+star action 4.145898034; single-link saddle excess 6 m_n/n = 0.054101966; initial fine max excess = 0.054092282
+it     0: max image excess +0.053508607  (image 5), |grad|^2 there 2.960e-03, S(end images) +0.00e+00 0.00e+00
+it   250: max image excess +0.054089909  (image 5), |grad|^2 there 5.995e-05, S(end images) +0.00e+00 0.00e+00
+it   500: max image excess +0.054089754  (image 5), |grad|^2 there 6.072e-05, S(end images) +0.00e+00 0.00e+00
+final: fine-resolution max excess along the string = 0.054089754   vs 6 m_n/n = 0.054101966   ratio 0.999774
+       path length 3.4774; largest action jump between consecutive images 0.42784 (a jump comparable to the star action 4.146 would mean the string broke)
+
+real	1m43.477s
+user	1m39.438s
+sys	0m3.233s

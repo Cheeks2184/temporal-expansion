@@ -1,0 +1,4 @@
+n=4 bseed=1 chain=11: E_final=14523.0214  M(0)=0.029462  M(0)*n^2=0.4714  rms central chord*n^2=0.2566  (73s)
+n=4 bseed=1 chain=22: E_final=14523.0748  M(0)=0.033858  M(0)*n^2=0.5417  rms central chord*n^2=0.3258  (44s)
+n=4 bseed=2 chain=11: E_final=14468.4619  M(0)=0.022144  M(0)*n^2=0.3543  rms central chord*n^2=0.2468  (49s)
+n=4 bseed=2 chain=22: E_final=14468.1298  M(0)=0.021795  M(0)*n^2=0.3487  rms central chord*n^2=0.2432  (42s)

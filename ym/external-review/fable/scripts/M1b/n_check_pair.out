@@ -1,0 +1,42 @@
+(a) closed profile vs direct Wick contraction, (4 pi^2)^2 t^8 C_s(t) - f(st):
+    worst relative difference over 24 (s,t) pairs: 4.888e-67
+    massless: (4 pi^2)^2 t^8 C_0(t) = 24.0 (claimed f(0)=24)
+
+(b) independent Newton solve from the 8-digit masses in the text
+    root 1.93131624553317796424290023757023927284368581   |root - centre| = 4.0335e-57
+    root 2.58629381039330865041326550768755782540622188   |root - centre| = 3.9092e-57
+    root 9.4191767476251844702839093137313157494206689   |root - centre| = 2.4554e-57
+    root 26.5502507342656522714486960050565159976897155   |root - centre| = 3.1986e-56
+    residuals at the four panel times: ['8.3457e-68', '1.9937e-67', '9.0991e-68', '1.5984e-66']
+    Jacobian determinant: 4.812496981   cond_inf: 38.387
+    gapless masses > g=1 apart from the massless one: True
+
+(c) scope: normalized T44 pair value, gapped vs gapless theory
+          t                 gapped                gapless     difference
+      0.125       86.2610290547949       86.2610290547949     8.3457e-68
+       0.25       70.7270926983517       70.7270926983517     2.0053e-67
+        0.5       54.2771810143685       54.2771810143685    -9.0991e-68
+          1       34.6697905651417       34.6697905651417    -1.5984e-66
+        0.1       91.1232773792753        91.303840847696       -0.18056
+       0.33       64.2293160025441       64.3756727250109       -0.14636
+       0.75       43.2517287693043       42.7216558430703        0.53007
+          2        13.178954784707       24.7379341089965        -11.559
+          5      0.227246426268567       24.0000602528301        -23.773
+         10    5.66850485386866e-5       24.0000000000017          -24.0
+    other component <T11 T11> at the panel times (not part of the panel):
+    t= 0.125  gapped     97.8239136478115  gapless     98.2982900590386  diff -0.47438
+    t=  0.25  gapped     83.1816099503848  gapless     82.8999322940788  diff 0.28168
+    t=   0.5  gapped     67.1268437119031  gapless     67.5044510488136  diff -0.37761
+    t=   1.0  gapped     50.6706908964172  gapless     49.8932163490318  diff 0.77747
+
+(d) size-1 window score for the energy density (g=1, target m=1.5, tau=1):
+    score(s) = q C(s) - (1+q) C(s+tau) + C(s+2 tau), s = 2 t0 + 2 h
+        s   massless score   one heavy (1.02)   copies needed
+      0.5          1369.78            1234.24               0
+        1          5.24411            3.59962               0
+        2        0.0168105          0.0052633               0
+        3      0.000429722         5.61831e-5               0
+        4       2.08526e-5         1.29564e-6               0
+        6      -4.73317e-7         2.02221e-9           234.1
+        8      -1.22746e-7        6.54548e-12        1.875e+4
+       10      -2.75763e-8        3.13402e-14        8.799e+5

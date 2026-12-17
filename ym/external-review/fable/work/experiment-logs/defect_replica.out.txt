@@ -1,0 +1,17 @@
+# script: ym/experiments/defect_replica.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/defect_replica.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:44:54Z
+----- begin stdout+stderr -----
+signed forced-cover path: 4 vertices, 3 bonds, negative dimer activity -1/20, monomer-dimer factor 2
+positive normalized defect weights: 16/16; negative vacuum cover terms: 3
+two-mark replica identity: 16/16 subsets pass (A=empty and A=S included)
+opposite-sign one-mark identity: 16/16 subsets pass
+connected endpoint [z1 z2] log H_empty = -1280/58081
+middle-bond cut endpoint [z1 z2] log H_empty = 0
+vacuum-ratio control at S={1}: lhs=4/5, c_empty=2/3, c_S/w^2=2/15, unweighted sum=6/5 (fails)
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:00.01
+# max_rss_kb: 12192

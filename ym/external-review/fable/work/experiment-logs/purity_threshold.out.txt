@@ -1,0 +1,15 @@
+# script: ym/experiments/purity_threshold.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /home/joshua/.cache/ym-research/ym-venv/bin/python -B ym/experiments/purity_threshold.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /home/joshua/.cache/ym-research/ym-venv/bin/python (python 3.12.3)
+# started_utc: 2026-12-17T14:45:01Z
+----- begin stdout+stderr -----
+0.943 extended integral lower [4.313479490 +/- 4.60e-10] extended integral upper [4.368325006 +/- 4.38e-10] rate lower [0.03184974386 +/- 1.69e-12]
+0.95 extended integral lower [2.584173131 +/- 3.61e-10] extended integral upper [2.588559509 +/- 3.08e-10] rate lower [0.1888201240 +/- 1.55e-11]
+0.96 extended integral lower [1.905926328 +/- 5.81e-11] extended integral upper [1.907473994 +/- 2.53e-10] rate lower [0.3731126380 +/- 1.76e-11]
+0.98 extended integral lower [1.109331360 +/- 1.94e-10] extended integral upper [1.109698704 +/- 4.97e-10] rate lower [0.8285321506 +/- 3.7e-14]
+0.99 extended integral lower [0.7108251724 +/- 3.64e-12] extended integral upper [0.7109605652 +/- 1.68e-11] rate lower [1.234466018 +/- 3.11e-10]
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:00.11
+# max_rss_kb: 24588

@@ -1,0 +1,27 @@
+dim S_B^ex = 513; patches = 16; min eig Sigma_i over patches = 0.72320 (1/c = 1.3827)
+frame constant || sum W_i^* W_i || = 1.38275;  || sum R_i^* R_i || = 1.00000 (<= 1 by disjoint faces)
+  mean shift 0.01 along top frame vector                  D(rho||gamma)=     0.00005  sum of marginal D=     0.00007  ratio=1.38275
+  variance inflation 1+0.01 along top frame vector        D(rho||gamma)=     0.00002  sum of marginal D=     0.00000  ratio=0.14022
+  variance deflation 1/(1+0.01) along top frame vector    D(rho||gamma)=     0.00002  sum of marginal D=     0.00000  ratio=0.13858
+  mean shift 0.1 along top frame vector                   D(rho||gamma)=     0.00500  sum of marginal D=     0.00691  ratio=1.38275
+  variance inflation 1+0.1 along top frame vector         D(rho||gamma)=     0.00234  sum of marginal D=     0.00035  ratio=0.14751
+  variance deflation 1/(1+0.1) along top frame vector     D(rho||gamma)=     0.00220  sum of marginal D=     0.00029  ratio=0.13178
+  mean shift 1.0 along top frame vector                   D(rho||gamma)=     0.50000  sum of marginal D=     0.69137  ratio=1.38275
+  variance inflation 1+1.0 along top frame vector         D(rho||gamma)=     0.15343  sum of marginal D=     0.03246  ratio=0.21154
+  variance deflation 1/(1+1.0) along top frame vector     D(rho||gamma)=     0.09657  sum of marginal D=     0.00905  ratio=0.09375
+  mean shift 10.0 along top frame vector                  D(rho||gamma)=    50.00000  sum of marginal D=    69.13743  ratio=1.38275
+  variance inflation 1+10.0 along top frame vector        D(rho||gamma)=     3.80105  sum of marginal D=     2.07360  ratio=0.54553
+  variance deflation 1/(1+10.0) along top frame vector    D(rho||gamma)=     0.74440  sum of marginal D=     0.03093  ratio=0.04156
+  random covariance #0                                    D(rho||gamma)=    14.78716  sum of marginal D=     0.25030  ratio=0.01693
+  random covariance #1                                    D(rho||gamma)=   573.58874  sum of marginal D=   264.43083  ratio=0.46101
+  random covariance #2                                    D(rho||gamma)=  3150.42710  sum of marginal D=  1640.27126  ratio=0.52065
+  random covariance #3                                    D(rho||gamma)=   594.87678  sum of marginal D=   292.90282  ratio=0.49238
+  random covariance #4                                    D(rho||gamma)=    17.10459  sum of marginal D=     1.50375  ratio=0.08791
+  random covariance #5                                    D(rho||gamma)=    17.22319  sum of marginal D=     1.55862  ratio=0.09050
+  random covariance #6                                    D(rho||gamma)=  3134.46942  sum of marginal D=  1633.47031  ratio=0.52113
+  random covariance #7                                    D(rho||gamma)=  3149.63056  sum of marginal D=  1645.31656  ratio=0.52238
+  random covariance #8                                    D(rho||gamma)=   319.91830  sum of marginal D=   144.67380  ratio=0.45222
+  random covariance #9                                    D(rho||gamma)=   267.94402  sum of marginal D=   124.07287  ratio=0.46306
+  random covariance #10                                   D(rho||gamma)=   576.59447  sum of marginal D=   275.92937  ratio=0.47855
+  random covariance #11                                   D(rho||gamma)=   587.34009  sum of marginal D=   285.10769  ratio=0.48542
+max ratio over tests = 1.38275  <=  frame constant 1.38275: True

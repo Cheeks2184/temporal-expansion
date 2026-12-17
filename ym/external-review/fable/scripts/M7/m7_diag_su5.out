@@ -1,0 +1,11 @@
+gradient check eps=0.001: FD dS = -8.6127085193   <X,grad> = -8.6128703955
+gradient check eps=0.0001: FD dS = -8.6128687767   <X,grad> = -8.6128703955
+gradient check eps=1e-05: FD dS = -8.6128703792   <X,grad> = -8.6128703955
+saddle Hessian symmetry eps=0.01: <X,HY> = -0.0656531355  <Y,HX> = -0.0656531189  diff = -1.66e-08
+saddle Hessian symmetry eps=0.001: <X,HY> = -0.0656531878  <Y,HX> = -0.0656531876  diff = -1.66e-10
+saddle Hessian symmetry eps=0.0001: <X,HY> = -0.0656531883  <Y,HX> = -0.0656531883  diff = -2.71e-12
+saddle Hessian symmetry eps=1e-05: <X,HY> = -0.0656531883  <Y,HX> = -0.0656531883  diff = -3.33e-12
+Lanczos k=160, eps=0.001: lowest Ritz values [-2.51258221e+00 -2.82625619e-06 -2.84725044e-07 -2.15438525e-07
+ -1.73958856e-07 -8.06771435e-08]
+Lanczos k=160, eps=1e-05: lowest Ritz values [-2.51258380e+00 -1.34346755e-02 -4.06460776e-03 -8.64030959e-04
+ -9.44142555e-05 -2.21435599e-05]

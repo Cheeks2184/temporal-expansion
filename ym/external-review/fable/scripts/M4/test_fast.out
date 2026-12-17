@@ -1,0 +1,14 @@
+n=1: max staple mismatch 0.00e+00, action mismatch 0.00e+00, central r^2 mismatch 0.00e+00
+n=2: max staple mismatch 0.00e+00, action mismatch 0.00e+00, central r^2 mismatch 0.00e+00
+n=3: max staple mismatch 0.00e+00, action mismatch 0.00e+00, central r^2 mismatch 0.00e+00
+timing n=1: 7.2 ms per sweep (1 HB + 1 OR)
+timing n=2: 5.4 ms per sweep (1 HB + 1 OR)
+timing n=3: 18.3 ms per sweep (1 HB + 1 OR)
+timing n=4: 65.9 ms per sweep (1 HB + 1 OR)
+timing n=5: 122.2 ms per sweep (1 HB + 1 OR)
+T4 n=1 beta=    50.0: beta<E> =   10.4993 +- 0.0230   3h/2 = 10.5
+T4 n=1 beta=   400.0: beta<E> =   10.4837 +- 0.0269   3h/2 = 10.5
+T4 n=1 beta=  3200.0: beta<E> =   10.4644 +- 0.0217   3h/2 = 10.5
+T4 n=2 beta=   200.0: beta<E> =  526.9045 +- 0.2434   3h/2 = 526.5
+T4 n=2 beta=  3200.0: beta<E> =  526.2178 +- 0.2298   3h/2 = 526.5
+T4 n=3 beta=  3200.0: beta<E> = 3563.3917 +- 1.3142   3h/2 = 3562.5

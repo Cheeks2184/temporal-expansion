@@ -1,0 +1,54 @@
+== 0. Kaufman formula versus brute-force transfer matrices
+   max |log Tr(V/L0)^M brute - Kaufman| over K in (0.25, Kc, 0.6), N<=8, M<=8: 3.664e-15
+== 1. LP and TF hypotheses, spatial ring of L spins (a = 1), b = ceil(c log L), n = L
+   disordered K=0.30:  |g_0| = 0.63336   (correlation length 1/|g_0| = 1.579)
+     c*|g_0|=0.5: L=64: b=4 X_b=1.0027e+00 Y=1.0027e+00 a_eff=+nan -g_eff=+nan | L=256: b=5 X_b=1.8375e+00 Y=1.8375e+00 a_eff=+0.44 -g_eff=+0.44 | L=1024: b=6 X_b=3.4767e+00 Y=3.4767e+00 a_eff=+0.46 -g_eff=+0.46 | L=4096: b=7 X_b=6.7168e+00 Y=6.7168e+00 a_eff=+0.48 -g_eff=+0.48
+     c*|g_0|=1.0: L=64: b=7 X_b=1.0495e-01 Y=1.0495e-01 a_eff=+nan -g_eff=+nan | L=256: b=9 X_b=1.0190e-01 Y=1.0190e-01 a_eff=-0.02 -g_eff=-0.02 | L=1024: b=11 X_b=1.0231e-01 Y=1.0231e-01 a_eff=+0.00 -g_eff=+0.00 | L=4096: b=14 X_b=5.3452e-02 Y=5.3452e-02 a_eff=-0.47 -g_eff=-0.47
+     c*|g_0|=1.5: L=64: b=10 X_b=1.2721e-02 Y=1.2721e-02 a_eff=+nan -g_eff=+nan | L=256: b=14 X_b=3.3407e-03 Y=3.3407e-03 a_eff=-0.96 -g_eff=-0.96 | L=1024: b=17 X_b=1.7963e-03 Y=1.7963e-03 a_eff=-0.45 -g_eff=-0.45 | L=4096: b=20 X_b=9.8408e-04 Y=9.8408e-04 a_eff=-0.43 -g_eff=-0.43
+     c*|g_0|=3.0: L=64: b=20 X_b=1.5376e-05 Y=1.5376e-05 a_eff=+nan -g_eff=+nan | L=256: b=27 X_b=6.2234e-07 Y=6.2234e-07 a_eff=-2.31 -g_eff=-2.31 | L=1024: b=33 X_b=5.0109e-08 Y=5.0109e-08 a_eff=-1.82 -g_eff=-1.82 | L=4096: b=40 X_b=2.1529e-09 Y=2.1529e-09 a_eff=-2.27 -g_eff=-2.27
+   critical K=Kc:  |g_0| = 0.00000   (correlation length 1/|g_0| = inf)
+     c=0.5: L=64: b=3 X_b=6.0314e+00 Y=5.4704e+00 a_eff=+nan -g_eff=+nan | L=256: b=3 X_b=2.4171e+01 Y=2.3606e+01 a_eff=+1.00 -g_eff=+1.05 | L=1024: b=4 X_b=6.9994e+01 Y=6.9428e+01 a_eff=+0.77 -g_eff=+0.78 | L=4096: b=5 X_b=2.2016e+02 Y=2.1959e+02 a_eff=+0.83 -g_eff=+0.83
+     c=1.0: L=64: b=5 X_b=3.4196e+00 Y=2.8631e+00 a_eff=+nan -g_eff=+nan | L=256: b=6 X_b=1.1360e+01 Y=1.0796e+01 a_eff=+0.87 -g_eff=+0.96 | L=1024: b=7 X_b=3.8776e+01 Y=3.8209e+01 a_eff=+0.89 -g_eff=+0.91 | L=4096: b=9 X_b=1.2002e+02 Y=1.1946e+02 a_eff=+0.82 -g_eff=+0.82
+     c=2.0: L=64: b=9 X_b=1.8422e+00 Y=1.2948e+00 a_eff=+nan -g_eff=+nan | L=256: b=12 X_b=5.5955e+00 Y=5.0346e+00 a_eff=+0.80 -g_eff=+0.98 | L=1024: b=14 X_b=1.9202e+01 Y=1.8637e+01 a_eff=+0.89 -g_eff=+0.94 | L=4096: b=17 X_b=6.3204e+01 Y=6.2637e+01 a_eff=+0.86 -g_eff=+0.87
+     c=4.0: L=64: b=17 X_b=9.6850e-01 Y=4.4032e-01 a_eff=+nan -g_eff=+nan | L=256: b=23 X_b=2.8938e+00 Y=2.3389e+00 a_eff=+0.79 -g_eff=+1.20 | L=1024: b=28 X_b=9.5743e+00 Y=9.0106e+00 a_eff=+0.86 -g_eff=+0.97 | L=4096: b=34 X_b=3.1553e+01 Y=3.0986e+01 a_eff=+0.86 -g_eff=+0.89
+   ordered K=0.60:  |g_0| = 0.57834   (correlation length 1/|g_0| = 1.729)
+     c*|g_0|=0.5: L=64: b=4 X_b=1.2697e+00 Y=5.7655e-01 a_eff=+nan -g_eff=+nan | L=256: b=5 X_b=2.3096e+00 Y=1.6165e+00 a_eff=+0.43 -g_eff=+0.74 | L=1024: b=6 X_b=4.6035e+00 Y=3.9103e+00 a_eff=+0.50 -g_eff=+0.64 | L=4096: b=8 X_b=4.8708e+00 Y=4.1776e+00 a_eff=+0.04 -g_eff=+0.05
+     c*|g_0|=1.0: L=64: b=8 X_b=6.9581e-01 Y=2.6612e-03 a_eff=+nan -g_eff=+nan | L=256: b=10 X_b=6.9660e-01 Y=3.4497e-03 a_eff=+0.00 -g_eff=+0.19 | L=1024: b=12 X_b=6.9766e-01 Y=4.5092e-03 a_eff=+0.00 -g_eff=+0.19 | L=4096: b=15 X_b=6.9491e-01 Y=1.7591e-03 a_eff=-0.00 -g_eff=-0.68
+     c*|g_0|=1.5: L=64: b=11 X_b=6.9320e-01 Y=5.5794e-05 a_eff=+nan -g_eff=+nan | L=256: b=15 X_b=6.9315e-01 Y=6.6710e-06 a_eff=-0.00 -g_eff=-1.53 | L=1024: b=18 X_b=6.9315e-01 Y=2.7836e-06 a_eff=-0.00 -g_eff=-0.63 | L=4096: b=22 X_b=6.9315e-01 Y=3.5322e-07 a_eff=-0.00 -g_eff=-1.49
+     c*|g_0|=3.0: L=64: b=22 X_b=6.9315e-01 Y=7.2838e-11 a_eff=+nan -g_eff=+nan | L=256: b=29 X_b=6.9315e-01 Y=2.9976e-13 a_eff=-0.00 -g_eff=-3.96 | L=1024: b=36 X_b=6.9315e-01 Y=1.1102e-15 a_eff=-0.00 -g_eff=+nan | L=4096: b=44 X_b=6.9315e-01 Y=0.0000e+00 a_eff=-0.00 -g_eff=+nan
+== 2. Two-dimensional purity P_2(n) = Z(2n,2n)/Z(n,2n)^2  (2D threshold S_*^(2) = 0.750850, F_* = 0.286549)
+   critical point: CFT prediction Z(i)/Z(2i)^2 = 0.4561 (Ising, c = 1/2)
+     K=Kc n=    8: P_2 = 0.453408
+     K=Kc n=   32: P_2 = 0.455947
+     K=Kc n=  128: P_2 = 0.456098
+     K=Kc n=  512: P_2 = 0.456107
+     K=Kc n= 2048: P_2 = 0.456108
+   K=0.300 (disordered, xi=    1.58):  P_2(n), n=4..1024: 0.78123 0.97464 0.99978 1.00000 1.00000 1.00000 1.00000 1.00000 1.00000
+   K=0.400 (disordered, xi=    5.96):  P_2(n), n=4..1024: 0.47976 0.59290 0.82198 0.98174 0.99988 1.00000 1.00000 1.00000 1.00000
+   K=0.430 (disordered, xi=   23.22):  P_2(n), n=4..1024: 0.44665 0.46566 0.49781 0.60364 0.83238 0.98408 0.99991 1.00000 1.00000
+   K=0.435 (disordered, xi=   43.78):  P_2(n), n=4..1024: 0.44461 0.45793 0.46933 0.50327 0.61900 0.85238 0.98826 0.99995 1.00000
+   K=0.445 (ordered, xi=   58.14):  P_2(n), n=4..1024: 0.44290 0.45251 0.45512 0.46043 0.47532 0.49421 0.49985 0.50000 0.50000
+   K=0.450 (ordered, xi=   27.02):  P_2(n), n=4..1024: 0.44306 0.45358 0.46109 0.47741 0.49550 0.49992 0.50000 0.50000 0.50000
+   K=0.600 (ordered, xi=    1.73):  P_2(n), n=4..1024: 0.49317 0.49988 0.50000 0.50000 0.50000 0.50000 0.50000 0.50000 0.50000
+   2D bootstrap drift test: n (F(n+1) - F(n)) <= Psi_2(F(n)) + O(1/n) whenever eta <= F(n) <= F_*^(2)
+     K=0.300 xi=   1.58: first n with P_2 >= S_*: 8 (n/xi = 5.07); 6 steps checked; max[drift - Psi_2] = +7.1628e-04 at n=12  ->  CHECK
+     K=0.400 xi=   5.96: first n with P_2 >= S_*: 14 (n/xi = 2.35); 37 steps checked; max[drift - Psi_2] = -9.2593e-04 at n=50  ->  consistent
+     K=0.430 xi=  23.22: first n with P_2 >= S_*: 52 (n/xi = 2.24); 146 steps checked; max[drift - Psi_2] = -1.2727e-03 at n=197  ->  consistent
+     K=0.435 xi=  43.78: first n with P_2 >= S_*: 97 (n/xi = 2.22); 275 steps checked; max[drift - Psi_2] = -1.3625e-03 at n=371  ->  consistent
+     K=0.438 xi=  92.87: first n with P_2 >= S_*: 205 (n/xi = 2.21); 584 steps checked; max[drift - Psi_2] = -1.3931e-03 at n=788  ->  consistent
+   ordered phase and critical point: does P_2 ever exceed S_*^(2)?
+     K=0.4407: max_(2<=n<1500) P_2(n) = 0.456107  (< 0.75085: True)
+     K=0.4450: max_(2<=n<1500) P_2(n) = 0.500000  (< 0.75085: True)
+     K=0.4500: max_(2<=n<1500) P_2(n) = 0.500000  (< 0.75085: True)
+     K=0.5000: max_(2<=n<1500) P_2(n) = 0.500000  (< 0.75085: True)
+     K=0.6000: max_(2<=n<1500) P_2(n) = 0.500000  (< 0.75085: True)
+     K=0.8000: max_(2<=n<1500) P_2(n) = 0.500000  (< 0.75085: True)
+   minimal box for the 2D seed in the disordered phase, in units of the correlation length:
+     K=0.20: xi=  0.82  first n=3  n/xi=3.67
+     K=0.30: xi=  1.58  first n=4  n/xi=2.53
+     K=0.40: xi=  5.96  first n=14  n/xi=2.35
+     K=0.43: xi= 23.22  first n=52  n/xi=2.24
+
+real	0m6.369s
+user	0m5.945s
+sys	0m0.412s

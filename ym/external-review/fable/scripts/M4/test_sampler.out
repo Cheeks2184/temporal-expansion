@@ -1,0 +1,17 @@
+T1 quaternion product error 1.11e-16, inverse error 2.29e-16
+T2 n=1 m=2: free links 8 (formula 8), h=7
+T2 n=2 m=4: free links 432 (formula 432), h=351
+T2 n=3 m=6: free links 3000 (formula 3000), h=2375
+T3 staple check: global dE 1.705637438558  staple-predicted dE 1.705637438558
+T5 alpha=    0.0: sample mean -0.00076 exact +0.00000; sample var 0.250610 exact 0.250000
+T5 alpha=    0.3: sample mean +0.07418 exact +0.07472; sample var 0.247492 exact 0.247214
+T5 alpha=    1.5: sample mean +0.34580 exact +0.34414; sample var 0.192902 exact 0.193277
+T5 alpha=    3.0: sample mean +0.56599 exact +0.56792; sample var 0.110240 exact 0.109539
+T5 alpha=   20.0: sample mean +0.92622 exact +0.92599; sample var 0.003614 exact 0.003649
+T5 alpha=  400.0: sample mean +0.99625 exact +0.99625; sample var 0.000009 exact 0.000009
+T4 n=1 beta=    50.0: beta<E> =   10.4993 +- 0.0230   3h/2 = 10.5
+T4 n=1 beta=   400.0: beta<E> =   10.4837 +- 0.0269   3h/2 = 10.5
+T4 n=1 beta=  3200.0: beta<E> =   10.4644 +- 0.0217   3h/2 = 10.5
+T4 n=2 beta=   200.0: beta<E> =  527.0964 +- 0.2641   3h/2 = 526.5
+T4 n=2 beta=  3200.0: beta<E> =  526.0172 +- 0.3705   3h/2 = 526.5
+all sampler checks passed (T4 is to be compared by eye: limit 3h/2 as beta grows)

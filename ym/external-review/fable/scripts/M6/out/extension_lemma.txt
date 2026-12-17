@@ -1,0 +1,18 @@
+# m=4  cube side 17 vertices, 61 centres z sampled from Q_2 (625 total)
+constant F01=0.02            E(U)=    14.7963  E(W_z)/E(U): mean=3.252 min=3.113 max=3.449  core flat=True boundary kept=True max path len=9
+constant F01=0.5             E(U)=  9056.9317  E(W_z)/E(U): mean=2.768 min=2.574 max=2.906  core flat=True boundary kept=True max path len=9
+iid N(0,0.3^2) links         E(U)= 72961.5605  E(W_z)/E(U): mean=1.000 min=0.981 max=1.020  core flat=True boundary kept=True max path len=9
+single hot link at origin    E(U)=     2.7582  E(W_z)/E(U): mean=13.672 min=0.000 max=108.000  core flat=True boundary kept=True max path len=9
+smooth random                E(U)= 14267.3522  E(W_z)/E(U): mean=2.225 min=2.091 max=2.291  core flat=True boundary kept=True max path len=9
+# m=6  cube side 25 vertices, 61 centres z sampled from Q_3 (2401 total)
+constant F01=0.02            E(U)=    71.9976  E(W_z)/E(U): mean=3.223 min=3.110 max=3.382  core flat=True boundary kept=True max path len=9
+constant F01=0.5             E(U)= 44070.2777  E(W_z)/E(U): mean=2.779 min=2.676 max=2.882  core flat=True boundary kept=True max path len=9
+iid N(0,0.3^2) links         E(U)=355943.1220  E(W_z)/E(U): mean=0.986 min=0.972 max=1.008  core flat=True boundary kept=True max path len=9
+single hot link at origin    E(U)=     2.7582  E(W_z)/E(U): mean=12.415 min=0.000 max=221.000  core flat=True boundary kept=True max path len=9
+smooth random                E(U)= 30586.3105  E(W_z)/E(U): mean=2.697 min=2.606 max=2.772  core flat=True boundary kept=True max path len=9
+# m=8  cube side 33 vertices, 61 centres z sampled from Q_4 (6561 total)
+constant F01=0.02            E(U)=   223.0198  E(W_z)/E(U): mean=3.223 min=3.125 max=3.361  core flat=True boundary kept=True max path len=11
+constant F01=0.5             E(U)=136512.0923  E(W_z)/E(U): mean=2.798 min=2.726 max=2.882  core flat=True boundary kept=True max path len=11
+iid N(0,0.3^2) links         E(U)=1101860.6466  E(W_z)/E(U): mean=0.983 min=0.974 max=0.993  core flat=True boundary kept=True max path len=11
+single hot link at origin    E(U)=     2.7582  E(W_z)/E(U): mean=17.481 min=0.000 max=374.000  core flat=True boundary kept=True max path len=11
+smooth random                E(U)= 50884.2314  E(W_z)/E(U): mean=2.821 min=2.743 max=2.887  core flat=True boundary kept=True max path len=11

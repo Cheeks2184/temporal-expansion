@@ -1,0 +1,9 @@
+rep (dim_C)            J   b0   M(b0)        P0^b0(0,0)  8^-b0      c=1/(8JM)   certified m^2*X <=   length >= (units sqrt X)
+U(1) charge 1 (1)        5   18  4.271e+13  2.371e-03  5.551e-17  5.853e-16  3.084e-18           5.69e+08
+SU(2) fund (2)           7   22  1.182e+17  1.602e-03  1.355e-20  1.510e-19  6.160e-22           4.03e+10
+SU(2) adjoint (3)        9   26  3.490e+20  1.155e-03  3.309e-24  3.979e-23  1.273e-25           2.80e+12
+SU(3) fund (3)           9   26  3.490e+20  1.155e-03  3.309e-24  3.979e-23  1.273e-25           2.80e+12
+SU(3) adjoint (8)       19   46  1.306e+38  3.749e-04  2.870e-42  5.036e-41  6.239e-44           4.00e+21
+N=32: int 1/khat^2 = 0.15480,  3*I = 0.46439  (Landau-gauge <A^2> * beta, predicts beta*lambda_1)
+N=48: int 1/khat^2 = 0.15487,  3*I = 0.46462  (Landau-gauge <A^2> * beta, predicts beta*lambda_1)
+N=64: int 1/khat^2 = 0.15490,  3*I = 0.46470  (Landau-gauge <A^2> * beta, predicts beta*lambda_1)

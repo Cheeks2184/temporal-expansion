@@ -1,0 +1,27 @@
+=== SU(5) on periodic 3^4, 324 links, 7776 real dof ===
+[1] star action 4.145898033750   exact 6(1-cos(2pi/n)) = 4.145898033750   |grad|^2 = 7.889e-31
+[2] lowest Ritz values of Hessian at star: [-5.86164890e-08 -3.84636515e-08 -8.42099011e-09 -2.64628706e-09]   (cos(2pi/n) = +0.309017; PSD expected iff > 0)
+    single-link Rayleigh quotient at star: 1.854101   predicted 6*cos(2pi/n) = 1.854102
+[3] perturbation scale 0.02: S_start =   5.93003 (excess +1.78413), after flow S = 4.145898131  |grad|^2 = 9.3e-11  RETURNS to star
+[3] perturbation scale 0.05: S_start =  15.71200 (excess +11.56610), after flow S = 4.145900843  |grad|^2 = 6.9e-09  RETURNS to star
+[3] perturbation scale 0.10: S_start =  47.00660 (excess +42.86071), after flow S = 4.145911887  |grad|^2 = 6.1e-08  RETURNS to star
+[3] perturbation scale 0.20: S_start = 160.62808 (excess +156.48218), after flow S = 4.145913388  |grad|^2 = 1.2e-07  RETURNS to star
+[3] perturbation scale 0.40: S_start = 389.39055 (excess +385.24465), after flow S = 0.000000021  |grad|^2 = 7.3e-10  -> vacuum
+[4] saddle action 4.200000000000   exact 4.200000000000   barrier above star 0.054101966   6 m_n/n = 0.054101966   |grad|^2 = 2.021e-31
+    lowest Ritz values of Hessian at saddle: [-2.512582e+00 -1.711198e-06 -1.431180e-06 -2.231853e-07 -1.699145e-07]   -> 1 negative eigenvalue(s) found
+    deflated run (operator restricted to the complement of the negative mode): lowest Ritz values [-9.80438577e-07 -2.81980360e-07 -1.98740577e-07 -3.28137038e-10]  -> second negative direction: none found (threshold 1e-4)
+    weight of the negative mode on the star link itself: 0.7323
+[5] flow from saddle +1*0.05*negative mode: S_start = 4.197140820, S_end = 4.145898034  |grad|^2 = 9.3e-11 -> star
+[5] flow from saddle -1*0.05*negative mode: S_start = 4.196587735, S_end = 0.000000000  |grad|^2 = 9.0e-11 -> vacuum
+[6] NEB: initial straight single-link path max action 4.197349192 (excess 0.051451158)
+    after random perturbation of interior images: max action 8.320737
+    NEB it     0: max action 6.349735840  excess over star 2.203837806   (6 m_n/n = 0.054101966)
+    NEB it   500: max action 4.145955013  excess over star 0.000056979   (6 m_n/n = 0.054101966)
+    NEB it  1000: max action 4.145906429  excess over star 0.000008395   (6 m_n/n = 0.054101966)
+    NEB it  1500: max action 4.145903130  excess over star 0.000005097   (6 m_n/n = 0.054101966)
+    NEB it  2000: max action 4.145902107  excess over star 0.000004074   (6 m_n/n = 0.054101966)
+    NEB it  2500: max action 4.145901403  excess over star 0.000003369   (6 m_n/n = 0.054101966)
+    NEB it  2999: max action 4.145901083  excess over star 0.000003049   (6 m_n/n = 0.054101966)
+    final image actions: [4.14590e+00 4.14590e+00 4.14590e+00 8.72609e-07 1.02459e-06 1.04750e-06
+ 1.85112e-06 8.61637e-07 1.42124e-06 1.68652e-06 1.18745e-06 1.90429e-06
+ 1.49372e-06 6.40437e-07 9.13330e-07 2.24539e-07 0.00000e+00]

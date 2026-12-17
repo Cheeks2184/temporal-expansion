@@ -1,0 +1,14 @@
+# script: ym/experiments/replication.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/replication.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:44:58Z
+----- begin stdout+stderr -----
+random PSD/nonnegative matrices=120; exact comparisons=60480; nondivisible=21840; failures=0
+extreme PSD case: L=1000000, N=5,d=2,m=2,r=1, compressed_commutator_nonzero=True
+positive-spectrum condition ratio lower bound=1000000000001/101; exact inequality pass=True
+non-PSD counterexample: T=[[0,1],[1,0]], E={0}, N=2,d=1; a=1, b=2, c=0; lhs=1, rhs=0
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:02.86
+# max_rss_kb: 10904

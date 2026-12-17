@@ -1,0 +1,18 @@
+# script: ym/experiments/star_tensor.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/star_tensor.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:45:02Z
+----- begin stdout+stderr -----
+exact rational star-tensor regression: PASS
+cells=2, centers=4, max centers/cell=2; degrees=1..4
+center rare-event cap r=1/64; channel L=2; max exact ratio=8809/4608
+non-identical center rare probabilities: A=1/64, B=1/80, C=1/64, D=1/96
+arbitrary-combination bound L^2*((1+4r)^B-1)=33/64 (<1)
+input products: exact diagonal Gram; all nonempty outputs remain centered
+one-cell HS and two-cell 15x15 rational PSD checks: PASS
+parity control: agreement=2/3; either individual bit gives uniform parity output
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:00.09
+# max_rss_kb: 12208

@@ -1,0 +1,14 @@
+# script: ym/experiments/sweep_pair.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/sweep_pair.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:45:01Z
+----- begin stdout+stderr -----
+PASS: recoupled full-field marginals match all 16 exterior pairs
+PASS: same-exterior component swap preserves each record density
+PASS: finite identity (9), both sides = 1/18
+PASS: 1[long off and provisional X3!=Y3] changes after recoupling: 5/108 -> 0
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:00.02
+# max_rss_kb: 11904

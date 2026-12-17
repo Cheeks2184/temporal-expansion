@@ -1,0 +1,9 @@
+# n=3 kappa=0.8 a=kappa/n=0.26667  plane flux 4 n^2 a=9.600 rad  uniform-flux chord=0.26588  n^-2=0.11111  beta 0.8->5000.0
+U(1) : E_uniform=62.3492  E_final=62.3492  central 12 chord=0.26588 (angle +0.26667; a=0.26667)  chord*n=0.7976  chord*n^2=2.3929  monopole cubes hot/final=356/0  (2s)
+SU(2): E_uniform=62.3492  E_final=62.3492  central 12 chord=0.26588  M(0)=0.26588  chord*n=0.7976  M*n^2=2.3929  (30s)
+# n=4 kappa=0.8 a=kappa/n=0.20000  plane flux 4 n^2 a=12.800 rad  uniform-flux chord=0.19967  n^-2=0.06250  beta 0.8->5000.0
+U(1) : E_uniform=103.3349  E_final=103.3349  central 12 chord=0.19967 (angle +0.20000; a=0.20000)  chord*n=0.7987  chord*n^2=3.1947  monopole cubes hot/final=1972/0  (9s)
+SU(2): E_uniform=103.3349  E_final=101.8788  central 12 chord=0.08906  M(0)=0.08906  chord*n=0.3563  M*n^2=1.4250  (93s)
+# n=5 kappa=0.8 a=kappa/n=0.16000  plane flux 4 n^2 a=16.000 rad  uniform-flux chord=0.15983  n^-2=0.04000  beta 0.8->5000.0
+U(1) : E_uniform=154.5499  E_final=154.5499  central 12 chord=0.15983 (angle +0.16000; a=0.16000)  chord*n=0.7991  chord*n^2=3.9957  monopole cubes hot/final=6001/0  (25s)
+SU(2): E_uniform=154.5499  E_final=154.4533  central 12 chord=0.01322  M(0)=0.05799  chord*n=0.0661  M*n^2=1.4498  (214s)

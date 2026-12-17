@@ -1,0 +1,12 @@
+# script: ym/experiments/filling_geometry.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/filling_geometry.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:44:54Z
+----- begin stdout+stderr -----
+PASS: padded-side regression; 300 (R,w,pitch) cases, 130992 shell normal pairs, 6095 direct seam enumerations; 24 distinct non-dyadic side lengths; max normalized multiplicity=3.1944 at (6, 5, 1, -6, -6); finite bound checked against 64.
+Scope: exact lattice combinatorics for 2<=R<=10 and 1<=w<=R; does not verify connection fillings, Lipschitz pullback paths, continuum limits, or the theorem's analytic action estimates.
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:03.55
+# max_rss_kb: 12728

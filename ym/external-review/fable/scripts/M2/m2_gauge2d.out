@@ -1,0 +1,19 @@
+== (a) 2D SU(2) Wilson lattice gauge theory on a torus
+   beta=   1: a_1/2=0.24019 sigma=1.42631  P_2(n=1,2,4,8,16)= 0.8942 1.0000 1.0000 1.0000 1.0000  first n with P_2 >= S_*^(2): 1  (sigma n^2 = 1.426)
+   beta=   4: a_1/2=0.65805 sigma=0.41848  P_2(n=1,2,4,8,16)= 0.4850 0.9340 1.0000 1.0000 1.0000  first n with P_2 >= S_*^(2): 2  (sigma n^2 = 1.674)
+   beta=  16: a_1/2=0.90781 sigma=0.09671  P_2(n=1,2,4,8,16)= 0.2187 0.4729 0.9167 1.0000 1.0000  first n with P_2 >= S_*^(2): 4  (sigma n^2 = 1.547)
+   beta=  64: a_1/2=0.97666 sigma=0.02362  P_2(n=1,2,4,8,16)= 0.1042 0.2173 0.4673 0.9110 1.0000  first n with P_2 >= S_*^(2): 7  (sigma n^2 = 1.157)
+   beta= 256: a_1/2=0.99415 sigma=0.00587  P_2(n=1,2,4,8,16)= 0.0509 0.1040 0.2167 0.4658 0.9096  first n with P_2 >= S_*^(2): 13  (sigma n^2 = 0.992)
+   sigma*n^2 at the threshold stays of order one as beta grows (n is rounded up to an integer): the seed is a fixed-physical-area condition.
+   LP / TF on a ring of L links (a = 1), b = ceil(c log L), beta = 4:
+     c=0.5 L=   8 b= 2: X_b = 0.00123554  Y = 0.00123554
+     c=0.5 L=  32 b= 2: X_b = 2.3359e-12  Y = 2.3359e-12
+     c=0.5 L= 128 b= 3: X_b = 0.0  Y = 0.0
+     c=2.0 L=   8 b= 5: X_b = 5.37383e-8  Y = 5.37336e-8
+     c=2.0 L=  32 b= 7: X_b = 0.0  Y = 0.0
+     c=2.0 L= 128 b=10: X_b = 0.0  Y = 0.0
+== (b) 4D SU(2) strong coupling, leading order (heuristic): F(n) ~ 48 n^3 u^(4n), m0 = -4 log u
+   beta=0.5: u=0.1237 m0=8.359  smallest n with 48 n^3 u^(4n) <= F_*: 1  (m0*n = 8.36);  LP exponent alpha = 3 - c*m0 < 1 iff c > 0.239
+   beta=1.0: u=0.2402 m0=5.705  smallest n with 48 n^3 u^(4n) <= F_*: 2  (m0*n = 11.41);  LP exponent alpha = 3 - c*m0 < 1 iff c > 0.351
+   beta=1.5: u=0.3441 m0=4.267  smallest n with 48 n^3 u^(4n) <= F_*: 3  (m0*n = 12.80);  LP exponent alpha = 3 - c*m0 < 1 iff c > 0.469
+   beta=2.0: u=0.4331 m0=3.347  smallest n with 48 n^3 u^(4n) <= F_*: 3  (m0*n = 10.04);  LP exponent alpha = 3 - c*m0 < 1 iff c > 0.598

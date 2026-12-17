@@ -1,0 +1,16 @@
+A  log-period (3): min relative slack (RHS-LHS)/RHS = 5.310e-01
+B  log-period (4): min relative slack (RHS-LHS)/RHS = 2.489e-03
+C  padded differences v in {1,2,6}: max ||.||/bound = 0.5262 (claim <= 1)
+D  thermal-fidelity (2): max TV/bound = 0.5410 (claim <= 1); tightest case (TV,(m,n,b,w1,w2,q,q',Y,bound)) = (0.07975428086844433, (4, 8, 2, 2, 2, 1, 3, 0.02138467191274783, 0.14741274966486195))
+D' two-level sharpness, m=1, c=2, a=1/8:  L, n, b, Y, L^(-mc), pairing change q=b/2 -> n/2, sqrt(Y), bound
+    L=8 n=64 b=34 Y=1.3501e-02 L^-mc=1.5625e-02 dPair=8.5582e-02 sqrtY=1.1619e-01 bound=1.1678e-01
+    L=32 n=256 b=56 Y=9.1147e-04 L^-mc=9.7656e-04 dPair=3.0197e-02 sqrtY=3.0191e-02 bound=3.0201e-02
+    L=128 n=1024 b=78 Y=5.8293e-05 L^-mc=6.1035e-05 dPair=7.6351e-03 sqrtY=7.6350e-03 bound=7.6351e-03
+    L=512 n=4096 b=100 Y=3.7266e-06 L^-mc=3.8147e-06 dPair=1.9305e-03 sqrtY=1.9305e-03 bound=1.9305e-03
+E  purity (4): min[D_r(p)-D_r(b)] = -5.551e-16  min[(r-1)H(b(x^2))-D_r(p^[2])] = 5.988e-15  min[sum p^2r - binary] = -4.441e-16 (claims: all >= 0)
+F  purity (9): min[(e^F-1)^2/2 - (1-sum q^2)] = -3.130e-16  min[F^2 - D_2(q)] = 4.413e-15 (claims: >= 0)
+G  purity (12): min relative slack = 1.547e-01   (13): min relative slack = 0.000e+00 (claims: >= 0)
+
+real	0m13.247s
+user	0m13.169s
+sys	0m0.031s

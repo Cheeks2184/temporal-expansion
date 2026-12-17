@@ -1,0 +1,15 @@
+# script: ym/experiments/stress_pair.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /home/joshua/.cache/ym-research/ym-venv/bin/python -B ym/experiments/stress_pair.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /home/joshua/.cache/ym-research/ym-venv/bin/python (python 3.12.3)
+# started_utc: 2026-12-17T14:45:02Z
+----- begin stdout+stderr -----
+defect [1.05741874919e-37 +/- 3.82e-49]
+step [3.19860069277e-56 +/- 2.29e-68]
+radius [1.83670992316e-40 +/- 1.76e-53]
+gapped(10) [5.66850485387e-5 +/- 1.35e-17]
+gapless(10) [24.0000000000 +/- 1.69e-12]
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:00.34
+# max_rss_kb: 26652

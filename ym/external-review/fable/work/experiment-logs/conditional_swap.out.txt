@@ -1,0 +1,26 @@
+# script: ym/experiments/conditional_swap.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/conditional_swap.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:44:54Z
+----- begin stdout+stderr -----
+conditional swap, binary A/B and common context C:
+  both crossed pairs have the exact product-marginal law qA qB in each context
+  c0: E[D] = 2(KL(q||qAqB)+KL(qAqB||q)) = ln(3^1/2)
+       forward=ln(2^-1 * 3^3/4); reverse=ln(2^1 * 3^-1/2)
+  c1: E[D] = 2(KL(q||qAqB)+KL(qAqB||q)) = ln(3^-1/4 * 5^1/4)
+       forward=ln(2^-2 * 3^3/8 * 5^5/8); reverse=ln(2^2 * 3^-1/2 * 5^-1/2)
+  context-averaged identity: exact prime-log vectors agree; E[D]=ln(5^1/6)
+  positivity witness: (5/1)^(1/6) > 1
+hidden-spin shielding, fair Z with two independent 3/4 noisy copies:
+  I(X:Y|Z=z)=0 exactly for each z; all conditional joint cells factor
+  after hiding Z: I(X:Y) = ln(2^-2 * 3^3/8 * 5^5/8) > 0, witnessed by 84375>65536 at root 8
+weighted nilpotent reassembly, 4 defect variables:
+  signed 4-site cover: 16/16 positive forced-cover sums; 3 negative vacuum terms
+  exact exp(log Q-log P)*P=Q; forward full-coefficient ratio=159941919/160000000, deletion weight base=1, log norm=62167809425040731317/1686701280500000000000, rational exp upper=1686701280500000000000/1624533471074959268683
+  reverse full-coefficient ratio=160000000/159941919, deletion weight base=129658081/129600000, log norm=1950929619214742762464348314349296691467518143832173/52870774370414129971200000000000000000000000000000000, rational exp upper=52870774370414129971200000000000000000000000000000000/50919844751199387208735651685650703308532481856167827
+all exact rational conditional-swap regressions passed
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:00.01
+# max_rss_kb: 13896

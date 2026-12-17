@@ -1,0 +1,25 @@
+# script: ym/experiments/area_exchange.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/area_exchange.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:44:54Z
+----- begin stdout+stderr -----
+finite area-exchange regression (exact rationals; regression only):
+  dependent 2x3 spin law: 64 states, 7 edges, partition=1122; disconnected A=(0, 5)
+  swap identity (6): E[D_A] = 2(KL(mu||mu_A mu_B)+KL(mu_A mu_B||mu))
+    E[D_A]=ln(2^276/187)
+    forward KL=ln(2^9/17 * 5^-230/187 * 11^1 * 13^-104/187 * 17^1 * 83^-83/187); reverse KL=ln(2^39/187 * 5^230/187 * 11^-1 * 13^104/187 * 17^-1 * 83^83/187)
+  exterior tilts: w1(b)=1+sum(b_i), w2(b)=2+sum((i+1)b_i), both positive and distinct
+    exp(D2(P||S_*P))=3603173933/375986688; exp(D2(S_*P||P))=3603173933/375986688
+    first interior: forward=97169826257/97124381640 < 3603173933/375986688; reverse=3043519/3042116 < 3603173933/375986688
+    first swapped marginal: forward=3065259841/2164090500 < 3603173933/375986688; reverse=52348207669/30760410912 < 3603173933/375986688
+    second swapped marginal: forward=4232629/3021200 < 3603173933/375986688; reverse=4027713847/2396915136 < 3603173933/375986688
+  degenerate empty A: D_A=0; both KL terms=0
+  degenerate full A: D_A=0; both KL terms=0
+  inhomogeneous weighted-sum delta=(Fraction(1, 20), Fraction(1, 15), Fraction(-1, 15), Fraction(1, 6), Fraction(-1, 10), Fraction(-1, 20))
+    sum(delta^2)=31/600; M2=67507/54675; rational H<=M2-1=12832/54675; optimized quadratic=31/1200 <= H
+  all exact-rational assertions passed
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:00.13
+# max_rss_kb: 15372

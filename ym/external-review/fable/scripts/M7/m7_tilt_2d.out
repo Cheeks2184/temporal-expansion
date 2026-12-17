@@ -1,0 +1,8 @@
+U(1): 220 cases, all satisfy (1); worst log(lhs)/log(rhs) = 0.58239214  (must be <= 1; Gaussian large-beta value for a full tilt is about (dim G)/D = 1/2)
+SU(2): 220 cases, all satisfy (1); worst log(lhs)/log(rhs) = 0.35972858  (must be <= 1; Gaussian large-beta value for a full tilt is about (dim G)/D = 3/8)
+mixed tilts (6), SU(2) 2x3 torus, beta=30: 1083.585717 <= 2729529363.0 True
+truncation check: last retained coefficient / first, SU(2) beta=150: 3.6048e-35
+
+real	0m5.443s
+user	0m4.577s
+sys	0m0.047s

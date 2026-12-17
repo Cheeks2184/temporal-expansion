@@ -1,0 +1,30 @@
+# 2D U(1) Neumann box 3x3 sites, k=4 plaquettes, 2000000 samples; predicted slope k/2 = 2.0
+X=4.0: median lambda_min = 2.9142e-02  (X*median = 0.117)
+   X*s =  0.4000   P(lambda_min <= s) = 9.560e-01  (count 1912075)
+   X*s =  0.2000   P(lambda_min <= s) = 7.575e-01  (count 1515087)  local slope = 0.34
+   X*s =  0.1000   P(lambda_min <= s) = 4.271e-01  (count 854132)  local slope = 0.83
+   X*s =  0.0500   P(lambda_min <= s) = 1.741e-01  (count 348184)  local slope = 1.29
+   X*s =  0.0250   P(lambda_min <= s) = 5.674e-02  (count 113473)  local slope = 1.62
+   X*s =  0.0125   P(lambda_min <= s) = 1.637e-02  (count 32735)  local slope = 1.79
+X=16.0: median lambda_min = 6.6926e-03  (X*median = 0.107)
+   X*s =  0.4000   P(lambda_min <= s) = 9.748e-01  (count 1949617)
+   X*s =  0.2000   P(lambda_min <= s) = 8.018e-01  (count 1603674)  local slope = 0.28
+   X*s =  0.1000   P(lambda_min <= s) = 4.663e-01  (count 932544)  local slope = 0.78
+   X*s =  0.0500   P(lambda_min <= s) = 1.934e-01  (count 386850)  local slope = 1.27
+   X*s =  0.0250   P(lambda_min <= s) = 6.368e-02  (count 127358)  local slope = 1.60
+   X*s =  0.0125   P(lambda_min <= s) = 1.833e-02  (count 36658)  local slope = 1.80
+# 2D U(1) Neumann box 4x4 sites, k=9 plaquettes, 2000000 samples; predicted slope k/2 = 4.5
+X=4.0: median lambda_min = 4.4571e-02  (X*median = 0.178)
+   X*s =  0.4000   P(lambda_min <= s) = 9.380e-01  (count 1875938)
+   X*s =  0.2000   P(lambda_min <= s) = 5.824e-01  (count 1164740)  local slope = 0.69
+   X*s =  0.1000   P(lambda_min <= s) = 1.616e-01  (count 323181)  local slope = 1.85
+   X*s =  0.0500   P(lambda_min <= s) = 2.097e-02  (count 41943)  local slope = 2.95
+   X*s =  0.0250   P(lambda_min <= s) = 1.715e-03  (count 3429)  local slope = 3.61
+   X*s =  0.0125   P(lambda_min <= s) = 1.110e-04  (count 222)  local slope = 3.95
+X=16.0: median lambda_min = 1.0231e-02  (X*median = 0.164)
+   X*s =  0.4000   P(lambda_min <= s) = 9.595e-01  (count 1919039)
+   X*s =  0.2000   P(lambda_min <= s) = 6.460e-01  (count 1292029)  local slope = 0.57
+   X*s =  0.1000   P(lambda_min <= s) = 1.934e-01  (count 386806)  local slope = 1.74
+   X*s =  0.0500   P(lambda_min <= s) = 2.643e-02  (count 52864)  local slope = 2.87
+   X*s =  0.0250   P(lambda_min <= s) = 2.106e-03  (count 4211)  local slope = 3.65
+   X*s =  0.0125   P(lambda_min <= s) = 1.210e-04  (count 242)  local slope = 4.12

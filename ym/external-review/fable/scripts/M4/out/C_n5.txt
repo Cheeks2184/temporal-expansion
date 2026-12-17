@@ -1,0 +1,2 @@
+n=5 bseed=1 chain=11: E_final=28600.5282  M(0)=0.014835  M(0)*n^2=0.3709  rms central chord*n^2=0.2898  (76s)
+n=5 bseed=1 chain=22: E_final=28605.5180  M(0)=0.014380  M(0)*n^2=0.3595  rms central chord*n^2=0.2490  (45s)

@@ -1,0 +1,15 @@
+=== SU(10) on periodic 3^4, 324 links, 32076 real dof ===
+[1] star action 1.145898033750   exact 6(1-cos(2pi/n)) = 1.145898033750   |grad|^2 = 1.011e-30
+[2] lowest Ritz values of Hessian at star: [-1.64807707e-07 -1.07382982e-07 -3.51708232e-08 -9.62411337e-09]   (cos(2pi/n) = +0.809017; PSD expected iff > 0)
+    single-link Rayleigh quotient at star: 4.854100   predicted 6*cos(2pi/n) = 4.854102
+[3] perturbation scale 0.02: S_start =   4.96098 (excess +3.81508), after flow S = 1.145898765  |grad|^2 = 9.4e-10  RETURNS to star
+[3] perturbation scale 0.05: S_start =  24.66907 (excess +23.52317), after flow S = 1.145905600  |grad|^2 = 2.7e-08  RETURNS to star
+[3] perturbation scale 0.10: S_start =  88.89218 (excess +87.74628), after flow S = 1.145918811  |grad|^2 = 1.0e-07  RETURNS to star
+[3] perturbation scale 0.20: S_start = 271.63742 (excess +270.49152), after flow S = 1.145928120  |grad|^2 = 2.1e-07  RETURNS to star
+[3] perturbation scale 0.40: S_start = 472.60475 (excess +471.45885), after flow S = 0.000000000  |grad|^2 = 1.0e-10  -> vacuum
+[4] saddle action 1.565378243946   exact 1.565378243946   barrier above star 0.419480210   6 m_n/n = 0.419480210   |grad|^2 = 1.011e-31
+    lowest Ritz values of Hessian at saddle: [-6.328357e+00 -6.472101e-07 -3.602521e-07 -1.678115e-07 -6.113275e-09]   -> 1 negative eigenvalue(s) found
+    deflated run (operator restricted to the complement of the negative mode): lowest Ritz values [-4.01241153e-07 -2.50455705e-07 -4.55406415e-10  2.29871714e-08]  -> second negative direction: none found (threshold 1e-4)
+    weight of the negative mode on the star link itself: 0.7186
+[5] flow from saddle +1*0.05*negative mode: S_start = 1.557267336, S_end = 0.000000000  |grad|^2 = 7.5e-11 -> vacuum
+[5] flow from saddle -1*0.05*negative mode: S_start = 1.557718190, S_end = 1.145898034  |grad|^2 = 7.6e-11 -> star

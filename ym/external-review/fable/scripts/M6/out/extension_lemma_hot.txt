@@ -1,0 +1,6 @@
+# m=2  cube side 9 vertices, 81 centres z sampled from Q_1 (81 total)  [hot-link config only, unbiased centres]
+single hot link at origin    E(U)=     2.7582  E(W_z)/E(U): mean=2.568 min=0.000 max=39.000  core flat=True boundary kept=True max path len=9
+# m=4  cube side 17 vertices, 625 centres z sampled from Q_2 (625 total)  [hot-link config only, unbiased centres]
+single hot link at origin    E(U)=     2.7582  E(W_z)/E(U): mean=12.888 min=0.000 max=124.000  core flat=True boundary kept=True max path len=9
+# m=6  cube side 25 vertices, 300 centres z sampled from Q_3 (2401 total)  [hot-link config only, unbiased centres]
+single hot link at origin    E(U)=     2.7582  E(W_z)/E(U): mean=9.250 min=0.000 max=75.333  core flat=True boundary kept=True max path len=9

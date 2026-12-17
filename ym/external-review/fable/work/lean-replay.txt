@@ -1,0 +1,42 @@
+# Lean replay at c9669cc763c3d613305dfeec9759d7e3b05e153e on 2026-12-17T08:37:06-06:00
+## toolchain
+Lean (version 4.32.0, x86_64-unknown-linux-gnu, commit 8c9756b28d64dab099da31a4c09229a9e6a2ef35, Release)
+## lake build
+✔ [1670/1716] Built MassGap.CausalStrip (4.1s)
+✔ [2519/2549] Built MassGap.Dyadic (2.6s)
+✔ [2544/2549] Built MassGap.Retained (1.2s)
+✔ [2546/2549] Built MassGap.Band (1.4s)
+✔ [2547/2549] Built MassGap.Thermal (1.4s)
+✔ [2548/2549] Built MassGap (926ms)
+Build completed successfully (2549 jobs).
+exit=0
+## leanchecker
+replaying MassGap.Retained
+replaying MassGap.Dyadic
+replaying MassGap.Band
+replaying MassGap.CausalStrip
+replaying MassGap.Thermal
+replaying MassGap
+## Audit.lean
+'MassGap.lower_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.center_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.upper_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.misses_complex_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.double_iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.double_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.dyadic_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.nonlinear_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.gram_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.thermal_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.thermal_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.packed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.polynomial_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.late_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.late_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.even_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.endpoint_chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.endpoint_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.orbit_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassGap.retained_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+## forbidden tokens
+none found

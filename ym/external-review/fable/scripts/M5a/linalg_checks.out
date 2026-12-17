@@ -1,0 +1,47 @@
+== A. trace identity for open boxes
+  n=(2, 2, 2, 2): chords m_B=17 rank d1=17 faces=24 lhs=5.0 rhs=5.0 ok=True
+  n=(3, 3, 3, 3): chords m_B=136 rank d1=136 faces=216 lhs=28.0 rhs=28.0 ok=True
+  n=(3, 4, 5, 2): chords m_B=207 rank d1=207 faces=329 lhs=42.5 rhs=42.5 ok=True
+  n=(4, 4, 4, 4): chords m_B=513 rank d1=513 faces=864 lhs=81.0 rhs=81.0 ok=True
+  n=(5, 3, 4, 6): chords m_B=739 rank d1=739 faces=1253 lhs=112.5 rhs=112.5 ok=True
+-- building P table from N=32 torus (proxy for Z^4), |dx|<= 6
+== B. restriction estimate (8) for the infinite lattice: spectrum of res_D P res_D^* on S_D^ex
+  k=2: dim S_D^ex=17 faces=24 diag(P) in [0.500000,0.500000] leak outside exact space=4.86e-16  eig min=0.65767 max=0.76435
+  k=3: dim S_D^ex=136 faces=216 diag(P) in [0.500000,0.500000] leak outside exact space=9.99e-16  eig min=0.56992 max=1.00000
+  k=4: dim S_D^ex=513 faces=864 diag(P) in [0.500000,0.500000] leak outside exact space=1.11e-15  eig min=0.50912 max=1.00000
+  k=5: dim S_D^ex=1376 faces=2400 diag(P) in [0.500000,0.500000] leak outside exact space=2.33e-15  eig min=0.46653 max=1.00000
+== B'/C. open box B and patches: Sigma_i=R_i R_i^*, and P_B - res_B P res_B^* >= 0
+  B=(5, 5, 5, 5): m_B=1376 min eig(P_B - res P res^*)=-7.20e-15  trace=176.00114 formula=176.00000
+    k=2 offset=(0, 0, 0, 0): eig(R R^*) in [0.72295,1.00000] leak=1.8e-16  min eig(Sigma_i-Sigma_inf)=1.4e-02 tr=2.3938  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.2040
+    k=2 offset=(1, 1, 1, 1): eig(R R^*) in [0.66761,0.76615] leak=1.8e-16  min eig(Sigma_i-Sigma_inf)=9.2e-04 tr=0.0979  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.0005
+    k=2 offset=(3, 3, 3, 3): eig(R R^*) in [0.72295,1.00000] leak=2.5e-16  min eig(Sigma_i-Sigma_inf)=1.4e-02 tr=2.3938  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.2040
+    k=2 offset=(0, 2, 1, 1): eig(R R^*) in [0.67925,0.83227] leak=1.2e-16  min eig(Sigma_i-Sigma_inf)=1.4e-03 tr=0.6357  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.0265
+  B=(5, 5, 5, 5): m_B=1376 min eig(P_B - res P res^*)=-7.20e-15  trace=176.00114 formula=176.00000
+    k=3 offset=(0, 0, 0, 0): eig(R R^*) in [0.62280,1.00000] leak=5.0e-16  min eig(Sigma_i-Sigma_inf)=-2.3e-15 tr=13.5149  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=1.0613
+    k=3 offset=(1, 1, 1, 1): eig(R R^*) in [0.61499,1.00000] leak=8.3e-16  min eig(Sigma_i-Sigma_inf)=-1.6e-15 tr=1.0348  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.0157
+    k=3 offset=(2, 2, 2, 2): eig(R R^*) in [0.62280,1.00000] leak=4.4e-16  min eig(Sigma_i-Sigma_inf)=-8.8e-16 tr=13.5149  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=1.0613
+    k=3 offset=(0, 2, 1, 1): eig(R R^*) in [0.61120,1.00000] leak=5.2e-16  min eig(Sigma_i-Sigma_inf)=-1.3e-15 tr=7.0851  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.4163
+  B=(6, 5, 5, 4): m_B=1311 min eig(P_B - res P res^*)=-6.54e-15  trace=171.50109 formula=171.50000
+    k=2 offset=(0, 0, 0, 0): eig(R R^*) in [0.72295,1.00000] leak=1.4e-16  min eig(Sigma_i-Sigma_inf)=1.4e-02 tr=2.3948  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.2041
+    k=2 offset=(1, 1, 1, 1): eig(R R^*) in [0.66810,0.76675] leak=1.3e-16  min eig(Sigma_i-Sigma_inf)=9.9e-04 tr=0.1159  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.0006
+    k=2 offset=(4, 3, 3, 2): eig(R R^*) in [0.72295,1.00000] leak=1.9e-16  min eig(Sigma_i-Sigma_inf)=1.4e-02 tr=2.3948  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.2041
+    k=2 offset=(0, 2, 1, 1): eig(R R^*) in [0.67972,0.83346] leak=1.4e-16  min eig(Sigma_i-Sigma_inf)=1.6e-03 tr=0.6554  KL(N(0,Sigma_i)||N(0,Sigma_inf))/color=0.0274
+== D. boundary Schur complement vs boundary Gram matrix (maxwell-scale section 2)
+  n=(3, 3, 3, 3): edges w/ both endpoints on bdry all in bdry complex: True;  #bdry chords=129 #interior chords=7
+     min eig Gram_bdry=0.0472 (integer matrix: True) logdet Gram=102.988 logdet Schur=109.972 min eig(Schur-Gram)=-1.20e-15
+  n=(4, 4, 4, 4): edges w/ both endpoints on bdry all in bdry complex: True;  #bdry chords=433 #interior chords=80
+     min eig Gram_bdry=0.0158 (integer matrix: True) logdet Gram=355.625 logdet Schur=394.207 min eig(Schur-Gram)=-2.29e-15
+  n=(4, 3, 5, 3): edges w/ both endpoints on bdry all in bdry complex: True;  #bdry chords=305 #interior chords=35
+     min eig Gram_bdry=0.0236 (integer matrix: True) logdet Gram=248.898 logdet Schur=272.521 min eig(Schur-Gram)=-2.32e-15
+== E. diagonal of open-box edge Hodge Green function Delta_1^{-1} (direction-0 edges)
+  n=4: max sampled diagonal entry = 0.27155 at (edge pos, transverse pos)=(1, 0)
+  n=8: max sampled diagonal entry = 0.28559 at (edge pos, transverse pos)=(3, 0)
+  n=16: max sampled diagonal entry = 0.28934 at (edge pos, transverse pos)=(7, 0)
+  n=24: max sampled diagonal entry = 0.29005 at (edge pos, transverse pos)=(11, 0)
+  n=32: max sampled diagonal entry = 0.29029 at (edge pos, transverse pos)=(15, 0)
+== F. variance of unit-norm patch average of F_01 on the periodic M-torus (exact part only)
+  M=8 k=3: var=0.49804688  claimed (1-(k-1)^4/M^4)/2=0.49804688
+  M=8 k=5: var=0.46875000  claimed (1-(k-1)^4/M^4)/2=0.46875000
+  M=12 k=4: var=0.49804687  claimed (1-(k-1)^4/M^4)/2=0.49804688
+  M=12 k=7: var=0.46875000  claimed (1-(k-1)^4/M^4)/2=0.46875000
+  M=16 k=5: var=0.49804688  claimed (1-(k-1)^4/M^4)/2=0.49804688

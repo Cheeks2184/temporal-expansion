@@ -1,0 +1,40 @@
+# script: ym/experiments/thermal_fidelity.py
+# command: env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONUNBUFFERED=1 timeout 900 /usr/bin/python3 -B ym/experiments/thermal_fidelity.py
+# cwd: /home/joshua/.t3/worktrees/temporal-expansion/t3-5fb43ba8-89400410aba7d684
+# interpreter: /usr/bin/python3 (python 3.12.3)
+# started_utc: 2026-12-17T14:45:02Z
+----- begin stdout+stderr -----
+transfer matrices: entrywise positive, symmetric, positive definite
+models=[('Z3-U1-potential', 3), ('Gram-3', 3), ('Gram-4', 4), ('Gram-5', 5)]
+slabs Z3-U1-potential n=8 b=2 q=[1, 2, 3]: max-TV=0.234243, bound=0.687315, Y=0.360106 PASS
+slabs Z3-U1-potential n=9 b=2 q=[1, 2, 3, 4]: max-TV=0.272685, bound=0.694819, Y=0.366292 PASS
+slabs Z3-U1-potential n=9 b=3 q=[2, 3]: max-TV=0.0778432, bound=0.468811, Y=0.190456 PASS
+slabs Gram-3       n=8 b=2 q=[1, 2, 3]: max-TV=0.231975, bound=0.748479, Y=0.410915 PASS
+slabs Gram-3       n=9 b=2 q=[1, 2, 3, 4]: max-TV=0.274588, bound=0.760394, Y=0.420901 PASS
+slabs Gram-3       n=9 b=3 q=[2, 3]: max-TV=0.079731, bound=0.531551, Y=0.236488 PASS
+slabs Gram-4       n=8 b=2 q=[1, 2, 3]: max-TV=0.255594, bound=0.759982, Y=0.420556 PASS
+slabs Gram-4       n=9 b=2 q=[1, 2, 3, 4]: max-TV=0.28881, bound=0.764179, Y=0.424078 PASS
+slabs Gram-4       n=9 b=3 q=[2, 3]: max-TV=0.0769132, bound=0.482264, Y=0.200086 PASS
+slabs Gram-5       n=8 b=2 q=[1, 2, 3]: max-TV=0.247938, bound=0.718375, Y=0.385803 PASS
+slabs Gram-5       n=9 b=2 q=[1, 2, 3, 4]: max-TV=0.27146, bound=0.719707, Y=0.38691 PASS
+slabs Gram-5       n=9 b=3 q=[2, 3]: max-TV=0.0657505, bound=0.411351, Y=0.151051 PASS
+slab inequality cases: 40 PASS (even n=8; odd n=9)
+brute n=6 w=1 b=2 q=1,3: max-entry-errors={1: 1.0408340855860843e-17, 3: 6.938893903907228e-18}, TV(endpoint)=0.181332717675, TV(brute)=0.181332717675, bound=0.642918606036 PASS
+scale K -> 37K: |dY|=1.11e-16, max|dP|=1.39e-17 PASS
+near-static eps=0.0001 copies=1: Y=1.59999939e-07, TV=3.99999936e-08, bound=0.000399999948 PASS
+tensor eps=0.0001 copies=1: Y=0.323856, TV=0.181333, bound=0.642919, |dY_add|=2.22e-16, dTV_from_base=2.58e-08, max|dP_factor|=2.78e-17 PASS
+near-static eps=0.0001 copies=2: Y=3.19999878e-07, TV=7.9999984e-08, bound=0.000565685385 PASS
+tensor eps=0.0001 copies=2: Y=0.323856, TV=0.181333, bound=0.642919, |dY_add|=3.89e-16, dTV_from_base=5.15e-08, max|dP_factor|=2.78e-17 PASS
+near-static eps=0.0001 copies=3: Y=4.79999818e-07, TV=1.19999971e-07, bound=0.000692820316 PASS
+tensor eps=0.0001 copies=3: Y=0.323856, TV=0.181333, bound=0.642919, |dY_add|=1.67e-16, dTV_from_base=7.73e-08, max|dP_factor|=1.56e-17 PASS
+near-static eps=1e-08 copies=1: Y=1.59999998e-15, TV=4e-16, bound=3.99999997e-08 PASS
+tensor eps=1e-08 copies=1: Y=0.323855, TV=0.181333, bound=0.642919, |dY_add|=2.22e-16, dTV_from_base=2.22e-16, max|dP_factor|=1.39e-17 PASS
+near-static eps=1e-08 copies=2: Y=3.20000004e-15, TV=8e-16, bound=5.65685428e-08 PASS
+tensor eps=1e-08 copies=2: Y=0.323855, TV=0.181333, bound=0.642919, |dY_add|=2.22e-16, dTV_from_base=5.55e-16, max|dP_factor|=2.08e-17 PASS
+near-static eps=1e-08 copies=3: Y=4.79999994e-15, TV=1.2e-15, bound=6.92820318e-08 PASS
+tensor eps=1e-08 copies=3: Y=0.323855, TV=0.181333, bound=0.642919, |dY_add|=2.78e-16, dTV_from_base=6.66e-16, max|dP_factor|=1.04e-17 PASS
+ALL REGRESSIONS PASS
+----- end stdout+stderr -----
+# exit_code: 0
+# wall_clock: 0:00.41
+# max_rss_kb: 50808

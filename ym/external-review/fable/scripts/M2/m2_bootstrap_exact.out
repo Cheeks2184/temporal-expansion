@@ -1,0 +1,46 @@
+== d = 4, free massive scalar, lattice mass M fixed; r = (n+1)/n and r = 2
+   M=0.25: 35 single steps with finite bound; max[F(n+1) - B_4] = -3.4304e-05  ->  consistent
+      n= 13 F(n)=4.08049e-01 F(n+1)=3.41978e-01 B_4=5.67776e-01 (bound decreasing: False)
+      n= 18 F(n)=1.64672e-01 F(n+1)=1.36381e-01 B_4=1.81023e-01 (bound decreasing: False)
+      n= 23 F(n)=6.28745e-02 F(n+1)=5.15741e-02 B_4=6.30131e-02 (bound decreasing: False)
+      n= 28 F(n)=2.29932e-02 F(n+1)=1.87242e-02 B_4=2.19749e-02 (bound decreasing: True)
+      n= 33 F(n)=8.13887e-03 F(n+1)=6.59120e-03 B_4=7.55773e-03 (bound decreasing: True)
+      n= 38 F(n)=2.80954e-03 F(n+1)=2.26547e-03 B_4=2.55796e-03 (bound decreasing: True)
+      n= 43 F(n)=9.50865e-04 F(n+1)=7.64081e-04 B_4=8.53017e-04 (bound decreasing: True)
+   M=0.5: 16 single steps with finite bound; max[F(n+1) - B_4] = -8.6377e-05  ->  consistent
+      n=  8 F(n)=2.79619e-01 F(n+1)=1.90557e-01 B_4=4.16129e-01 (bound decreasing: False)
+      n= 10 F(n)=1.29359e-01 F(n+1)=8.73782e-02 B_4=1.46659e-01 (bound decreasing: False)
+      n= 12 F(n)=5.87143e-02 F(n+1)=3.92538e-02 B_4=5.83865e-02 (bound decreasing: True)
+      n= 14 F(n)=2.61185e-02 F(n+1)=1.73018e-02 B_4=2.40643e-02 (bound decreasing: True)
+      n= 16 F(n)=1.14147e-02 F(n+1)=7.50264e-03 B_4=1.00044e-02 (bound decreasing: True)
+      n= 18 F(n)=4.91439e-03 F(n+1)=3.20887e-03 B_4=4.15570e-03 (bound decreasing: True)
+      n= 20 F(n)=2.08916e-03 F(n+1)=1.35651e-03 B_4=1.71876e-03 (bound decreasing: True)
+      n= 22 F(n)=8.78610e-04 F(n+1)=5.67766e-04 B_4=7.06999e-04 (bound decreasing: True)
+   doubling r = 2:
+      M=0.5 n=  8 (M n= 4.0) F(n)=2.7962e-01 F(2n)=1.1415e-02 B_4(F,2)=inf ok=True
+      M=0.5 n= 10 (M n= 5.0) F(n)=1.2936e-01 F(2n)=2.0892e-03 B_4(F,2)=inf ok=True
+      M=0.5 n= 12 (M n= 6.0) F(n)=5.8714e-02 F(2n)=3.6611e-04 B_4(F,2)=4.1146e-01 ok=True
+      M=0.5 n= 14 (M n= 7.0) F(n)=2.6118e-02 F(2n)=6.2129e-05 B_4(F,2)=5.1963e-02 ok=True
+      M=0.5 n= 16 (M n= 8.0) F(n)=1.1415e-02 F(2n)=1.0287e-05 B_4(F,2)=8.6085e-03 ok=True
+      M=0.5 n= 20 (M n=10.0) F(n)=2.0892e-03 F(2n)=2.6703e-07 B_4(F,2)=2.6633e-04 ok=True
+== d = 2, Ising (Kaufman), r = (n+1)/n
+   K=0.3000 (disordered): 48 steps with finite bound, 47 of them in the contracting range; max[F(n+1) - B_2] = -3.7441e-15  ->  consistent
+   K=0.4000 (disordered): 184 steps with finite bound, 178 of them in the contracting range; max[F(n+1) - B_2] = -8.5099e-16  ->  consistent
+   K=0.4300 (disordered): 725 steps with finite bound, 696 of them in the contracting range; max[F(n+1) - B_2] = -5.5990e-17  ->  consistent
+   K=0.4350 (disordered): 1371 steps with finite bound, 1311 of them in the contracting range; max[F(n+1) - B_2] = +1.5493e-16  ->  consistent
+   K=0.4380 (disordered): 1428 steps with finite bound, 1296 of them in the contracting range; max[F(n+1) - B_2] = -7.1588e-10  ->  consistent
+   K=0.4407 (critical): 0 steps with finite bound, 0 of them in the contracting range; max[F(n+1) - B_2] = -inf  ->  consistent
+   K=0.4450 (ordered): 0 steps with finite bound, 0 of them in the contracting range; max[F(n+1) - B_2] = -inf  ->  consistent
+   K=0.4500 (ordered): 0 steps with finite bound, 0 of them in the contracting range; max[F(n+1) - B_2] = -inf  ->  consistent
+   K=0.6000 (ordered): 0 steps with finite bound, 0 of them in the contracting range; max[F(n+1) - B_2] = -inf  ->  consistent
+   doubling r = 2 in the disordered phase:
+      K=0.3 n=   6 F(n)=8.1174e-02 F(2n)=2.4229e-03 B_2(F,2)=2.3586e-02 ok=True
+      K=0.3 n=  10 F(n)=7.9477e-03 F(2n)=1.9220e-05 B_2(F,2)=1.9256e-04 ok=True
+      K=0.4 n=  20 F(n)=1.1137e-01 F(2n)=5.3293e-03 B_2(F,2)=4.7840e-02 ok=True
+      K=0.4 n=  40 F(n)=5.3293e-03 F(2n)=8.9672e-06 B_2(F,2)=8.6121e-05 ok=True
+      K=0.43 n=  80 F(n)=1.0239e-01 F(2n)=4.4763e-03 B_2(F,2)=3.9519e-02 ok=True
+      K=0.43 n= 160 F(n)=4.4763e-03 F(2n)=6.2779e-06 B_2(F,2)=6.0656e-05 ok=True
+
+real	0m7.525s
+user	0m7.128s
+sys	0m0.389s
