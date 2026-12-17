@@ -32,6 +32,7 @@ checkpoint and are not covered.
 | [YANG-MILLS-PROGRESS.md](YANG-MILLS-PROGRESS.md) | Progress toward the Millennium problem |
 | [METHODOLOGY-REVIEW.md](METHODOLOGY-REVIEW.md) | Assessment of the autonomous research framework |
 | [REPRODUCTION.md](REPRODUCTION.md) | Lean replay, experiment reruns, independent numerical tests |
+| [RESEARCH-HANDOFF.md](RESEARCH-HANDOFF.md) | What to correct, whom to credit, exact statements of the best result, open obligations, framework changes, and how to develop the first paper |
 
 ## Supporting material
 
