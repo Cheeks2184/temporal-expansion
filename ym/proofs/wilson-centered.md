@@ -128,3 +128,13 @@ Smooth any bounded test of absolute value at most one by a product probability m
 **What it proves.** The use of the free lattice projection, the common frame and the beta-dependent cutoff distance is essential. The [earlier periodic estimate](maxwell-scale.md) covers a larger explicit patch range under translation invariance. Here we retain arbitrary boundary data. In an infinite bare Gibbs state conditioning on an exterior leaves exactly the box law, so the same estimate holds uniformly among states by averaging. A vanishing preferred boundary effect as $\beta$ grows at microscopic observation sizes gives no positive decay exponent in distance at fixed $\beta$. It also does not bound the law under unbounded repetitions of renormalization.
 
 **Sharpness and review.** A [separate derivation and adverse-boundary construction](../reviews/wilson-centered-independent.md#6-sharpness-at-every-finite-positive-ratio) gives a strict worst-case separation for every finite positive limiting ratio $n/a$, already on one fundamental square. This is [independently audited](../reviews/wilson-centered-audit.md). The [quantitative review](../reviews/wilson-centered-quantitative-audit.md) checks (1) and explains why one cannot replace the chord vector by the full redundant array of projected plaquettes.
+
+## 5. Stronger estimate and information about the boundary
+
+A [corrected set of variations](../reviews/wilson-centered-quantitative-audit.md#61-put-the-leading-error-in-the-face-norm) and an [independent audit](../reviews/wilson-score-audit.md) improve the TV bound to $Cj^2 w$, where $w=(a/T)^{2\sigma/(8-\sigma)}$. For $1\le j\le\beta^{1/32}$, write $Q_j$ for the probability law obtained by taking the Gaussian chords above, exponentiating after division by $\sqrt\beta$, adjoining independent Haar tree links and undoing the tree gauge. Use the same fixed tree for all exteriors. For the actual internal links $A$ of $B_j$ and any random exterior $\mathcal E$ off the free links of $B_n$ followed by the specified Wilson conditional kernel,
+\[
+      I(A;\mathcal E)+D(\mathcal L(A)\Vert Q_j)
+      =\mathbb E D(\mathcal L(A\mid\mathcal E)\Vert Q_j)
+      \le Cj^4 w^2 .
+\]
+Use the **full group-valued links** in relative entropy. The Gaussian assigns zero probability to a log-chart failure mark. The law being estimated includes that part of the group through a separate integration bound. This controls the bare specification only. Even as $n\to\infty$ at fixed $\beta$, the chosen $T$ stays bounded. An exponential bound in physical separation would require further input.
