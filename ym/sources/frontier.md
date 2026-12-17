@@ -38,6 +38,10 @@ The [single-ratio derivation](../proofs/purity.md) compares the total purity, th
 
 The [spectral counterexamples](../reviews/spectral-alternatives.md) distinguish positivity, rate, density, source topology and order of limits. The [bounded-window review](../reviews/bounded-window.md) gives a gapless measure passing every test up to any predetermined matrix-size cap, even for continuous choices of nodes. The new [stress reduction](../proofs/stress.md) uses a charge-generation identity to avoid an arbitrary-observable assumption. No source reviewed here provides its missing positive threshold.
 
+## Stochastic propagation and compactification
+
+The [December source review](../reviews/stochastic-frontier.md) checks the finite projection argument, the remaining dynamical hypotheses in the public follow-ups, and the fixed-size and magnetic-flux restrictions in [Misumi](https://arxiv.org/abs/2612.00849v1). The new alternating-slice and random-shell proposals in the review await independent verification. [Shen, Zhu and Zhu](https://arxiv.org/abs/2204.12737) address the strong-coupling local model. [Piazza and Shen](https://arxiv.org/abs/2610.35286) prove a volume-uniform inequality for two-dimensional Wilson measures at fixed coupling. The [short path proof](../proofs/diffusion.md) targets a different measure, the full marginal on one fixed four-dimensional retained grid along the matched sequence. No source cited here proves the required entropy bound there.
+
 ## Replay boundary
 
 See [commands and qualifications](replay.md). The [dependency graph](../LEDGER.md) separates the physics identification, analytic implications and unavailable Yang–Mills estimate. The working judgment is open under the [official listing](https://www.claymath.org/millennium/yang-mills-the-maths-gap/). No general assertion about every circulating manuscript is intended.
