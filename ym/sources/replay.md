@@ -1,0 +1,41 @@
+# Verification boundary and replay
+
+Use an external directory, by default $HOME/.cache/ym-research. [audit.py](audit.py) pins full Git revisions and document hashes. The public archive names are preserved. October and November Lean archives and the October group repository carry Apache 2.0 licenses with notices. Inspect third-party licenses as well. No permission to redistribute the manuscript or other PDFs is assumed. No externally licensed sources or build products are copied into this project.
+
+From the project root, with Python 3.10+, Git and curl, fetch into a **new** directory. Skip the fetch for existing checkouts.
+
+```bash
+export YMC="$HOME/.cache/ym-research"
+mkdir -p "$YMC"
+curl --fail --location https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf -o "$YMC/jaffe-witten.pdf"
+python3 - <<'PY'
+import os, pathlib, runpy, subprocess
+for name, rev in runpy.run_path("ym/sources/audit.py")["PINS"].items():
+    dest = pathlib.Path(os.environ["YMC"]) / name
+    dest.mkdir(exist_ok=False)
+    subprocess.run(["git", "init", "-q", dest], check=True)
+    for args in (["fetch", "--depth=1", "https://github.com/yang-mills-group/" + name, rev],
+                 ["checkout", "--detach", rev]):
+        subprocess.run(["git", "-C", dest, *args], check=True)
+PY
+python3 ym/sources/audit.py "$YMC"
+```
+
+**Local outcomes.** The public October and November manifests match all 9,507 and 37,673 entries respectively. October's challenge manifest matches 8/8. Its historical verified-sources record matches 19/20. PublicTheory.lean hashes to 94111ad2… in both public copies and in the group's pre-comparison snapshot. The older record and joint-check log use 3940e8dd…. Full hashes and the expected mismatch are explicit in the script. A separate Luna check found no matching earlier bytes in the two local shallow repositories. Cause unresolved. Do not equate the historical replay with proof of these exact bytes or infer that a current theorem failed. The currently archived group inputs also passed the group's integrity stage, including the four normalized OS declaration comparisons.
+
+```bash
+export LEAN_NUM_THREADS=1 RAYON_NUM_THREADS=1
+OCT="$YMC/OpenAI-YM-20261028"
+NOV="$YMC/OpenAI-YM-20261104/lean"
+(cd "$YMC/YM/submissions/openai-20261028" && python3 scripts/verify.py integrity --source "$OCT")
+(cd "$OCT" && lake exe cache get && lake build WilsonPublic &&
+ lake env lean -j1 verification/CompactCheck.lean)
+(cd "$NOV" && lake exe cache get && lake build +YangMills.Existence &&
+ lake env leanchecker --verbose YangMills)
+(cd ym/formal && lake exe cache get && lake build &&
+ lake env leanchecker --verbose MassGap && lake env lean -j1 Audit.lean)
+```
+
+Lean 4.32.0, Mathlib 81a5d257c8e410db227a6665ed08f64fea08e997. Locally the three projects reused the same pinned dependency checkouts and Mathlib cache by a symlink under ignored .lake directories. The October public library and both auxiliary compact coefficient and remainder results compiled. Their audit returned propext, Classical.choice and Quot.sound. The November public **definitions** imported by YangMills.Existence compiled and leanchecker replayed the 18 locally built YangMills modules in their import environments. The project's own geometry proofs also built, replayed and printed only those three standard axioms. The local checker uses Lean's kernel, with imported declarations trusted in ordinary mode. It is not a second kernel.
+
+**No full local existence or matching replay.** The supplied comparator challenge files contain admitted reference targets by design. They are not accepted as proofs. The separate solution targets, actual public structures, standard-axiom reports and recorded comparator controls must be distinguished. See [October verification](https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/checks.md) and [November tools and memory limits](https://github.com/yang-mills-group/OpenAI-YM-20261104/blob/c1bb5a5566b2bad9d593980d470439f815895317/NOTES.md). The October joint log reports 100,168 project declarations and 17 endpoints. The independent [November records](https://github.com/yang-mills-group/submissions/tree/923ac56b962c3981c9068f0b47ef47eb6ae3e9d7/reviews/openai-20261104) describe repeat checks including a Lean 4.34 checking kernel. These are external reports. The recorded October build tree alone occupied around 52 GiB before temporary comparator files. With about 50 GiB free and 15 GiB host RAM at this pass the local work targets specific interfaces and deductions. No host limits were changed.
