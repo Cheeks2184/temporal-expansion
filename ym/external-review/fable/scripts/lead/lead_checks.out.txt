@@ -1,0 +1,22 @@
+[D] admissible samples: 16618; min(M-|a|) = 0.536060; claimed lower bound m-2P0 = 0.400000
+[WF] sup of dyadic sum / min(H, H^(3/4)) over tested range = 2.1424
+[WF] sup_R z_0 for C=5 over R = 2^1..2^199: 80.000 (bounded: 16C + small)
+[BS] n= 2 cos(2pi/n)=-1.0000 local min=no  A=12.0000 b=0.3715 xi=4.4581
+[BS] n= 3 cos(2pi/n)=-0.5000 local min=no  A=9.0000 b=0.8359 xi=7.5231
+[BS] n= 4 cos(2pi/n)=+0.0000 local min=no  A=6.0000 b=1.4860 xi=8.9163
+[BS] n= 5 cos(2pi/n)=+0.3090 local min=yes A=4.1459 b=2.3219 xi=9.6265
+[BS] n= 6 cos(2pi/n)=+0.5000 local min=yes A=3.0000 b=3.3436 xi=10.0308
+[BS] n= 7 cos(2pi/n)=+0.6235 local min=yes A=2.2591 b=4.5510 xi=10.2810
+[BS] n= 8 cos(2pi/n)=+0.7071 local min=yes A=1.7574 b=5.9442 xi=10.4461
+[BS] n= 9 cos(2pi/n)=+0.7660 local min=yes A=1.4037 b=7.5231 xi=10.5604
+[BS] n=10 cos(2pi/n)=+0.8090 local min=yes A=1.1459 b=9.2878 xi=10.6428
+[BS] n=11 cos(2pi/n)=+0.8413 local min=yes A=0.9525 b=11.2382 xi=10.7042
+[BS] n=12 cos(2pi/n)=+0.8660 local min=yes A=0.8038 b=13.3744 xi=10.7510
+[BS] SU(5): min second derivative at centre element over 2000 directions = +0.06180; predicted cos(2pi/n)/n = +0.06180
+[BS] SU(4): min second derivative at centre element over 2000 directions = +0.00000; predicted cos(2pi/n)/n = +0.00000
+[BS] SU(3): min second derivative at centre element over 2000 directions = -0.16667; predicted cos(2pi/n)/n = -0.16667
+[FS] g=0.05: coarse step (g'-g)/g^3 = +0.04829; fine step = -0.04827; beta0 log b = 0.04828
+[FS] g=0.1: coarse step (g'-g)/g^3 = +0.04832; fine step = -0.04825; beta0 log b = 0.04828
+[FS] g=0.2: coarse step (g'-g)/g^3 = +0.04842; fine step = -0.04814; beta0 log b = 0.04828
+[HT] photon-gas log Z / (V T^3) = 0.21932454; pi^2/45 = 0.21932454
+ALL LEAD CHECKS PASSED
