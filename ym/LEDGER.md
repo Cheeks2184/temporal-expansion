@@ -9,6 +9,16 @@ flowchart LR
   X --> T[Local translation generator]
   X --> Y[Field and UV identification audit]
   X --> A[Actual infrared bounds]
+  W -. open seed .-> P[One short-axis purity at fixed physical size]
+  P --> TR[Transfer gap and vanishing excited trace]
+  TR --> L[Four separated slabs]
+  S --> L
+  L --> G
+  W -. open bridge estimates .-> K[Local correlation and control of freezing]
+  K --> L2[Bounded translated words]
+  L2 --> G
+  T --> B[Compact sphere Ward law]
+  B -. open third moment and small initial value .-> I
   A --> C[Conserved tensor spectral powers]
   C -. missing dynamics .-> I[Positive stress or shear threshold]
   T --> U[Spatial moment of a local derivative]
@@ -35,8 +45,11 @@ flowchart LR
 | C | Centered energy density decays at least as the sixth power, with a positive null contribution possible | [Conditional derivation](proofs/stress-power.md) and [independent boost calculation](reviews/stress-power.md). General spectral kinematics. The bound is insufficient. |
 | U | Zero-spatial-momentum shear edge lies between the physical edge and twice it. A positive Taylor radius of the subtracted-time transform suffices | [Conditional derivation](proofs/shear.md) and [independent local divergence](reviews/shear-channel.md). The spatial integral must follow the two Wilson limits, absent additional estimates. |
 | N | Exact equality on prescribed finite stress tests and simultaneous passing of every fixed matrix-size cap do not ensure a gap in the general axioms | [Proof, five-field Arb certificate and commands](proofs/finite-stress.md), [nonlinear matching](reviews/finite-stress-data.md), [rank and matrix review](reviews/finite-stress-rank.md). Free-field controls only. |
+| B | A normalized third moment on a compact sphere at every doubling scale plus one small value suffices | [Conditional Ward bootstrap](proofs/sphere.md), [independent check](reviews/sphere-bootstrap.md). [Lean](formal/MassGap/Dyadic.lean) proves the abstract iteration and Laplace exclusion only. [The gauge tests](reviews/stress-triangle-gauge.md) are under review. |
+| P | At the actual coupling a one-direction purity of .943 at bounded physical length would imply a common physical gap | [Analytic implication](proofs/purity.md) and [independent integer proof](reviews/purity-short-axis.md). [Arb replay](experiments/purity_threshold.py) checks constants. [Integrated check](reviews/purity-integrated.md) confirms all five rates and gives the phase qualification. [Variable aspects](reviews/purity-improvement.md) are under review. The seed is open. |
+| K | Local four-slice control and a large-scale estimate against freezing would imply a physical gap | [Conditional argument](reviews/pressure-route.md) and [independent audit](reviews/pressure-audit.md) including bounded approximants on the specific published run. A discrete counterexample defeats the fixed-width additive tests alone. Both Wilson inputs remain open. |
 | I | Positive threshold for an energy-density or spatial shear token on a physical Wilson trajectory | **Open, decisive.** [Internal audit](reviews/internal-infrared.md) locates an inverse-square result for compact smeared words. The stress-specific powers above follow by covariance. The zero interval, exponential rate or all-order scores remain missing. |
-| G | E, S, M and D combined with I for all groups | **Open.** A particular phase needs all identification requirements there. No unique global limit or confinement claim. |
+| G | E, S, M and a positive physical lower bound via P, K, or D combined with I for all groups | **Open.** A particular phase needs all identification requirements there. No unique global limit or confinement claim. |
 
 ## Failed shortcuts and reopening tests
 

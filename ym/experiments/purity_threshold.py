@@ -12,7 +12,7 @@ def odds(p):
 
 
 def threshold(x):
-    # dF/dlog(n) is negative exactly for -log(x) > threshold(x).
+    # The upper comparison drift is negative iff -log(x) > threshold(x) for 0<x<.04.
     return 3*(1+x)*(1+x).log() / x / (1 - 4*x*(1+x)/(1+x*x))
 
 
@@ -54,7 +54,7 @@ def certify(count=4096):
                        ("0.99", "1.2344")]:
         lo, hi, gamma = bound(p, count)
         require(gamma > arb(claimed))
-        print(p, "time lower", lo.str(10), "upper", hi.str(10),
+        print(p, "extended integral lower", lo.str(10), "extended integral upper", hi.str(10),
               "rate lower", gamma.str(10))
 
 
