@@ -1,0 +1,152 @@
+## 1. Roles of the 138 files in ym/reviews
+AUDIT              76 files   1895410 bytes
+STATEMENT-FIRST    38 files    858655 bytes
+RESEARCH           24 files    642200 bytes
+reviews whose preamble mentions a shared checkout / working tree / uncommitted or untracked input: 30
+STATEMENT-FIRST files whose name contains 'audit': []
+
+## 2. Ledger rows with a proof file: order of appearance of proof and linked reviews
+| row | proof (first seen) | review | role | review minus proof, min | cites proof equation numbers |
+|---|---|---|---|---|---|
+| S | window.md (17:49:39) | bounded-window.md | STATEMENT-FIRST | +1.7 | 5/7 |
+| M | window.md (17:49:39) | construction-frontier.md | RESEARCH | +0.0 | 0/7 |
+| R | window.md (17:49:39) | phase-selection.md | STATEMENT-FIRST | +3.4 | 0/7 |
+| D | stress.md (18:00:44) | stress-channel-independent.md | STATEMENT-FIRST | -1.6 | 0/4 |
+| D | stress.md (18:00:44) | causal-completion.md | STATEMENT-FIRST | -1.6 | 0/4 |
+| D | stress.md (18:00:44) | stress-integrated.md | AUDIT | +8.8 | 3/4 |
+| C | stress-power.md (18:13:35) | stress-power.md | STATEMENT-FIRST | -2.9 | 2/2 |
+| U | shear.md (18:16:46) | shear-channel.md | STATEMENT-FIRST | -2.3 | 2/2 |
+| N | finite-stress.md (18:13:35) | finite-stress-data.md | STATEMENT-FIRST | -4.0 | 0/0 |
+| N | finite-stress.md (18:13:35) | finite-stress-rank.md | AUDIT | +0.9 | 0/0 |
+| B | sphere.md (18:24:40) | sphere-bootstrap.md | STATEMENT-FIRST | +0.0 | 4/4 |
+| B | sphere.md (18:24:40) | stress-triangle-gauge.md | RESEARCH | +4.1 | 4/4 |
+| B | sphere.md (18:24:40) | stress-triangle-gauge-audit.md | AUDIT | +20.3 | 4/4 |
+| LP | log-period.md (19:45:37) | log-period-independent.md | STATEMENT-FIRST | +2.1 | 6/9 |
+| LP | log-period.md (19:45:37) | log-period-audit.md | AUDIT | +6.2 | 9/9 |
+| LP | log-period.md (19:45:37) | log-period-packing.md | RESEARCH | +6.2 | 5/9 |
+| LP | log-period.md (19:45:37) | log-packing-audit.md | AUDIT | +7.3 | 5/9 |
+| TF#2 | thermal-fidelity.md (20:12:00) | thermal-fidelity.md | STATEMENT-FIRST | +4.6 | 7/7 |
+| TF#2 | thermal-fidelity.md (20:12:00) | thermal-filter-audit.md | AUDIT | +15.1 | 4/7 |
+| CL | coarse-line.md (20:30:29) | odd-line.md | STATEMENT-FIRST | -6.8 | 4/9 |
+| CL | coarse-line.md (20:30:29) | coarse-information.md | AUDIT | -3.4 | 7/9 |
+| CL | coarse-line.md (20:30:29) | coarse-line-audit.md | AUDIT | +12.6 | 5/9 |
+| DF | plaquette-healing.md (20:45:16) | plaquette-healing.md | STATEMENT-FIRST | -4.3 | 0/0 |
+| DF | plaquette-healing.md (20:45:16) | coarse-flags.md | AUDIT | -4.8 | 0/0 |
+| DF | plaquette-healing.md (20:45:16) | plaquette-audit.md | AUDIT | +6.3 | 0/0 |
+| SL | signed-locality.md (20:49:52) | signed-replica.md | STATEMENT-FIRST | +0.0 | 5/18 |
+| CS | coarse-shield.md (20:57:31) | coarse-shield.md | STATEMENT-FIRST | +1.6 | 8/9 |
+| CS | coarse-shield.md (20:57:31) | coarse-shield-audit.md | AUDIT | +9.3 | 6/9 |
+| SW | sweep-propagation.md (21:49:28) | shield-sweeps.md | STATEMENT-FIRST | +1.4 | 8/9 |
+| SW | sweep-propagation.md (21:49:28) | sweep-propagation-audit.md | AUDIT | +7.3 | 8/9 |
+| PA | phase-area.md (22:14:48) | phase-area-independent.md | STATEMENT-FIRST | +6.1 | 10/11 |
+| PA | phase-area.md (22:14:48) | phase-area-audit.md | AUDIT | +10.1 | 9/11 |
+| ED | entropy-volume.md (22:33:28) | entropy-volume-independent.md | STATEMENT-FIRST | +0.0 | 10/11 |
+| ED | entropy-volume.md (22:33:28) | entropy-defect-independent.md | STATEMENT-FIRST | +0.0 | 9/11 |
+| ED | entropy-volume.md (22:33:28) | entropy-volume-audit.md | AUDIT | +6.6 | 9/11 |
+| LO | diffusion-limit.md (22:24:55) | diffusion-ergodic.md | STATEMENT-FIRST | -7.1 | 7/8 |
+| LO | diffusion-limit.md (22:24:55) | diffusion-limit-audit.md | AUDIT | +4.4 | 8/8 |
+| LD | diffusion.md (22:04:25) | diffusion-independent.md | STATEMENT-FIRST | +2.9 | 9/12 |
+| LD | diffusion.md (22:04:25) | diffusion-audit.md | AUDIT | +10.4 | 9/12 |
+| FB | block-scale.md (21:37:00) | shield-bootstrap.md | AUDIT | -19.1 | 0/0 |
+| FB | block-scale.md (21:37:00) | shield-bootstrap-audit.md | AUDIT | -8.2 | 0/0 |
+| RB | retained-band.md (21:33:05) | retained-stability.md | STATEMENT-FIRST | +0.0 | 6/11 |
+| RB | retained-band.md (21:33:05) | retained-converse.md | RESEARCH | +0.0 | 8/11 |
+| RB | retained-band.md (21:33:05) | retained-band-audit.md | AUDIT | +6.1 | 6/11 |
+| MH | retained-band.md (21:33:05) | momentum-hole.md | RESEARCH | +0.8 | 3/11 |
+| MH | retained-band.md (21:33:05) | momentum-audit.md | AUDIT | +9.2 | 4/11 |
+| SG | retained-gap.md (21:06:50) | retained-integrated.md | AUDIT | +11.1 | 10/11 |
+| SG | retained-gap.md (21:06:50) | retained-completeness.md | RESEARCH | +3.2 | 10/11 |
+| SG | retained-gap.md (21:06:50) | whole-word-audit.md | AUDIT | +13.7 | 4/11 |
+| P | purity.md (18:37:20) | purity-short-axis.md | STATEMENT-FIRST | -3.0 | 4/13 |
+| P | purity.md (18:37:20) | purity-integrated.md | AUDIT | +4.0 | 9/13 |
+| P | purity.md (18:37:20) | purity-improvement.md | AUDIT | +0.0 | 10/13 |
+| P | purity.md (18:37:20) | purity-aspect-audit.md | AUDIT | +10.6 | 11/13 |
+| EV | trial.md (19:16:34) | electric-test.md | STATEMENT-FIRST | -23.2 | 2/2 |
+| CT | covariant-tail.md (23:34:41) | covariant-tail-audit.md | AUDIT | +5.8 | 7/7 |
+| CT | covariant-tail.md (23:34:41) | covariant-tail.md | STATEMENT-FIRST | +0.0 | 7/7 |
+| CT | covariant-tail.md (23:34:41) | covariant-retained-audit.md | AUDIT | +9.2 | 4/7 |
+| CT | covariant-tail.md (23:34:41) | covariant-quotient-audit.md | AUDIT | +8.6 | 5/7 |
+| CG | covariant-green.md (23:29:54) | covariant-green-audit.md | AUDIT | +4.8 | 6/6 |
+| CG | covariant-green.md (23:29:54) | covariant-screening.md | STATEMENT-FIRST | +0.0 | 5/6 |
+| CG | covariant-green.md (23:29:54) | covariant-moment-audit.md | AUDIT | +13.4 | 4/6 |
+| WE | wilson-interior-entropy.md (23:18:19) | wilson-interior-entropy-audit.md | AUDIT | +5.0 | 9/9 |
+| WE | wilson-interior-entropy.md (23:18:19) | wilson-entropy-interior.md | STATEMENT-FIRST | +0.0 | 9/9 |
+| WE | wilson-interior-entropy.md (23:18:19) | wilson-entropy-range-audit.md | AUDIT | +8.0 | 8/9 |
+| MC | wilson-centered.md (23:21:37) | wilson-centered-quantitative-audit.md | AUDIT | +4.7 | 6/6 |
+| MC | wilson-centered.md (23:21:37) | wilson-centered-independent.md | STATEMENT-FIRST | -3.3 | 6/6 |
+| MC | wilson-centered.md (23:21:37) | wilson-centered-audit.md | AUDIT | +1.9 | 5/6 |
+| MC | wilson-centered.md (23:21:37) | wilson-score-audit.md | AUDIT | +13.1 | 6/6 |
+| WM | wilson-moments.md (23:08:03) | wilson-moments-audit.md | AUDIT | +6.6 | 7/8 |
+| WM | wilson-moments.md (23:08:03) | wilson-logfree-independent.md | STATEMENT-FIRST | +2.1 | 6/8 |
+| WM | wilson-moments.md (23:08:03) | wilson-boundary-audit.md | AUDIT | +1.1 | 7/8 |
+| WC | wilson-curvature.md (23:00:00) | wilson-curvature-audit.md | AUDIT | +3.7 | 8/8 |
+| WC | wilson-curvature.md (23:00:00) | wilson-curvature-independent.md | RESEARCH | +0.0 | 7/8 |
+| WC | wilson-curvature.md (23:00:00) | wilson-curvature-strength-audit.md | AUDIT | +8.1 | 7/8 |
+| WF | wilson-filling.md (22:57:46) | wilson-ground-independent.md | RESEARCH | +2.2 | 5/5 |
+| WF | wilson-filling.md (22:57:46) | wilson-filling-audit.md | AUDIT | +6.0 | 5/5 |
+| WF | wilson-filling.md (22:57:46) | wilson-quotient-ground-audit.md | AUDIT | +10.3 | 3/5 |
+| SB | star-band.md (22:44:27) | star-band-independent.md | STATEMENT-FIRST | +0.0 | 9/9 |
+| SB | star-band.md (22:44:27) | star-band-audit.md | AUDIT | +5.3 | 7/9 |
+| UV | maxwell-scale.md (19:04:25) | maxwell-sixth.md | RESEARCH | +9.2 | 13/13 |
+| UV | maxwell-scale.md (19:04:25) | maxwell-local.md | STATEMENT-FIRST | -11.0 | 6/13 |
+| UV | maxwell-scale.md (19:04:25) | maxwell-entropy.md | STATEMENT-FIRST | -10.5 | 8/13 |
+| UV | maxwell-scale.md (19:04:25) | maxwell-integrated.md | STATEMENT-FIRST | +0.0 | 9/13 |
+| UV | maxwell-scale.md (19:04:25) | maxwell-scale.md | RESEARCH | +2.4 | 3/13 |
+| UV | maxwell-scale.md (19:04:25) | maxwell-quarter-audit.md | AUDIT | +9.2 | 10/13 |
+| LR | trial.md (19:16:34) | mesoscopic-markov.md | STATEMENT-FIRST | -15.3 | 2/2 |
+| LR | trial.md (19:16:34) | mesoscopic-audit.md | AUDIT | -9.7 | 2/2 |
+| LR | trial.md (19:16:34) | slice-markov.md | STATEMENT-FIRST | -23.2 | 2/2 |
+| EX | extensive.md (19:19:48) | extensive-audit.md | AUDIT | +5.9 | 11/14 |
+| EX | extensive.md (19:19:48) | extensive-information.md | STATEMENT-FIRST | -3.2 | 13/14 |
+| NE | local-entropy.md (19:25:43) | nuclearity-edge.md | STATEMENT-FIRST | +6.9 | 7/7 |
+| NE | local-entropy.md (19:25:43) | local-entropy-audit.md | AUDIT | +6.9 | 6/7 |
+| NE | local-entropy.md (19:25:43) | bounded-net.md | RESEARCH | +6.9 | 6/7 |
+| NE | local-entropy.md (19:25:43) | bounded-net-audit.md | AUDIT | +27.2 | 7/7 |
+
+## 3. Order of appearance by role (review file first seen relative to the row's proof file)
+AUDIT            after proof    41
+AUDIT            before proof   5
+AUDIT            same snapshot  1
+RESEARCH         after proof    8
+RESEARCH         same snapshot  3
+STATEMENT-FIRST  after proof    10
+STATEMENT-FIRST  before proof   16
+STATEMENT-FIRST  same snapshot  10
+
+STATEMENT-FIRST reviews relative to the row's proof (minutes; negative = review file existed first):
+    -23.2  EV   electric-test.md  vs  trial.md
+    -23.2  LR   slice-markov.md  vs  trial.md
+    -15.3  LR   mesoscopic-markov.md  vs  trial.md
+    -11.0  UV   maxwell-local.md  vs  maxwell-scale.md
+    -10.5  UV   maxwell-entropy.md  vs  maxwell-scale.md
+     -7.1  LO   diffusion-ergodic.md  vs  diffusion-limit.md
+     -6.8  CL   odd-line.md  vs  coarse-line.md
+     -4.3  DF   plaquette-healing.md  vs  plaquette-healing.md
+     -4.0  N    finite-stress-data.md  vs  finite-stress.md
+     -3.3  MC   wilson-centered-independent.md  vs  wilson-centered.md
+     -3.2  EX   extensive-information.md  vs  extensive.md
+     -3.0  P    purity-short-axis.md  vs  purity.md
+     -2.9  C    stress-power.md  vs  stress-power.md
+     -2.3  U    shear-channel.md  vs  shear.md
+     -1.6  D    causal-completion.md  vs  stress.md
+     -1.6  D    stress-channel-independent.md  vs  stress.md
+     +0.0  B    sphere-bootstrap.md  vs  sphere.md
+     +0.0  CG   covariant-screening.md  vs  covariant-green.md
+     +0.0  CT   covariant-tail.md  vs  covariant-tail.md
+     +0.0  ED   entropy-defect-independent.md  vs  entropy-volume.md
+     +0.0  ED   entropy-volume-independent.md  vs  entropy-volume.md
+     +0.0  RB   retained-stability.md  vs  retained-band.md
+     +0.0  SB   star-band-independent.md  vs  star-band.md
+     +0.0  SL   signed-replica.md  vs  signed-locality.md
+     +0.0  UV   maxwell-integrated.md  vs  maxwell-scale.md
+     +0.0  WE   wilson-entropy-interior.md  vs  wilson-interior-entropy.md
+     +1.4  SW   shield-sweeps.md  vs  sweep-propagation.md
+     +1.6  CS   coarse-shield.md  vs  coarse-shield.md
+     +1.7  S    bounded-window.md  vs  window.md
+     +2.1  WM   wilson-logfree-independent.md  vs  wilson-moments.md
+     +2.1  LP   log-period-independent.md  vs  log-period.md
+     +2.9  LD   diffusion-independent.md  vs  diffusion.md
+     +3.4  R    phase-selection.md  vs  window.md
+     +4.6  TF#2 thermal-fidelity.md  vs  thermal-fidelity.md
+     +6.1  PA   phase-area-independent.md  vs  phase-area.md
+     +6.9  NE   nuclearity-edge.md  vs  local-entropy.md

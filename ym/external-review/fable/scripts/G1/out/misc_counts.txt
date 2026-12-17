@@ -1,0 +1,66 @@
+## 1. commit counts
+main..c9669cc: 53   5b4e5dd^..c9669cc: 45
+files at c9669cc: proofs 36, reviews 138, experiments 13, lean 7
+local refs: origin/research/yang-mills = c9669cc
+push/fetch refspecs: +refs/heads/*:refs/remotes/origin/* | push: (default)
+snapshot refs under refs/t3 dated 2026-12-16: 293
+
+## 2. growth of STATUS.md and ym/LEDGER.md; decisive rows
+#1 5b4e5dd 17:42 STATUS=505B LEDGER=744B rows=6 row-I-changed row-G-changed TF-rows=0
+#5 9cc059c 18:04 STATUS=1668B LEDGER=4498B rows=8 row-I-changed row-G-changed
+#8 9bd1ed1 18:20 STATUS=1668B LEDGER=5759B rows=11 row-I-changed
+#9 15857ca 18:30 STATUS=1668B LEDGER=5759B rows=11
+#11 4839410 18:42 STATUS=2478B LEDGER=7426B rows=14 row-G-changed
+#13 7ccf703 19:16 STATUS=2798B LEDGER=9484B rows=17
+#15 8596c86 19:46 STATUS=3721B LEDGER=11742B rows=21 row-G-changed
+#16 fc77c9e 19:58 STATUS=4462B LEDGER=12833B rows=23 row-G-changed
+#17 1fdabd3 20:06 STATUS=4637B LEDGER=13580B rows=24
+#18 7fab655 20:19 STATUS=5017B LEDGER=15317B rows=27 row-G-changed TF-rows=1
+#21 406ad25 20:53 STATUS=6283B LEDGER=17549B rows=30
+#25 c0c3c4a 21:37 STATUS=6611B LEDGER=20345B rows=35
+#29 292aea3 22:11 STATUS=7408B LEDGER=24961B rows=40
+#33 cf969ea 22:41 STATUS=8309B LEDGER=28024B rows=44
+#36 0598eed 23:04 STATUS=8985B LEDGER=30383B rows=47 TF-rows=2
+#37 38da17b 23:04 STATUS=9335B LEDGER=31072B rows=48
+#41 a16e1d6 23:27 STATUS=9966B LEDGER=34323B rows=53
+#44 af23990 23:40 STATUS=10675B LEDGER=35915B rows=55
+#45 c9669cc 23:45 STATUS=10808B LEDGER=36241B rows=55
+final row I:
+| I | Positive threshold for an energy-density or spatial shear token on a physical Wilson trajectory | **Open, decisive.** [Internal audit](reviews/internal-infrared.md) locates an inverse-square result for compact smeared words. The stress-specific powers above follow by covariance. The zero interval, exponential rate or all-order scores remain missing. |
+final row G:
+| G | E, S, M and a positive physical lower bound via LP, TF, MI, P, K, NE, or D combined with I for all groups | **Open.** A particular phase needs all identification requirements there. No unique global limit or confinement claim. |
+graph edges into G:
+18:  LP --> G
+21:  TF --> G
+56:  RF -. open finite-rank set .-> G
+58:  MH --> G
+59:  SG -. whole words and same open contraction .-> G
+60:  CL -. open information decay per length .-> G
+63:  MI --> G
+79:  NE -. open exponential pressure upper .-> G
+86:  L --> G
+89:  L2 --> G
+96:  U --> G
+103:  D --> G[Positive finite physical edge]
+104:  V --> G
+node TF definitions in the graph:
+19:  W -. open log-trace curvature .-> TF[Slab displacement bound]
+99:  T --> TF[Stress tail transfer at bounded energy]
+
+## 3. wording counts
+STATUS.md: bytes 10808, words 1173, links 76, 'open' 8
+'sufficiently large|fine|small': STATUS 2, LEDGER 4, proofs 71, reviews 299
+'sharp*': commit subjects 2, STATUS 3, LEDGER 5, proofs 14, reviews 116
+ledger: 'rejected|withdrawn|not worth' 0; 'conjectur' 0; 'unassessed|endorse' in STATUS/README/LEDGER 0
+ledger rows naming the external construction (November|published|external|construction|matched|pinned|history|reported|witness): 15 of 55
+reviews: mention 'prior art' 84; cite arXiv/doi 129; word 'relevance' 6; 'not worth recording' or similar 0; mention the ledger wording/update 1; 'Subsequent disposition' 1
+proofs: labelled Theorem/Proposition/Lemma block 5 of 36; link the ledger 1; header says 'independently reviewed|audited|checked' or 'analytically reviewed' 11
+Lean: theorem/lemma declarations 22, lines 600, bytes 30310; sorry/axiom/native_decide/unsafe hits 0
+experiments: 13 scripts, 129048 bytes; scripts sampling a Wilson/gauge measure (monte|metropolis|heat.bath): 0
+
+## 4. archived cosmology program (for shared habits only)
+commits up to 00e792d: 1848; by day:
+    211 2026-12-08;    724 2026-12-09;    161 2026-12-10;    120 2026-12-11;    632 2026-12-12;
+research/ files 779; reviews/ files 625; ledgers/claims.md bytes 248390
+earlier outside review: reviews/2026-12-08-independent-review.md, headings:
+7:## Verdict;17:## What was checked;28:## Assessment;42:## Advancing or fragmenting;60:## Corrections to the strongest result;82:## Connections the ledger does not draw;113:## Assumptions to drop;121:## Candidate mechanisms not examined;134:## Research direction;154:## Notes 85–98;160:## Frozen lines and reopening conditions;171:## Charter changes;182:## Limits of this review;190:## Evidence;

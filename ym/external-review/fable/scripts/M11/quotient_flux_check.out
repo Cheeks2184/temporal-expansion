@@ -1,0 +1,30 @@
+== (a) cochain ranks on periodic 4-tori ==
+  side 2, Z_2: |links|=64, |plaquettes|=96, |cubes|=64; rank d1=45, rank d2=45; dim H^2 = 6 -> |H^2| = 2^6; cocycles per class = 2^45  (side 2: opposite faces coincide mod 2 orientation; counted as a cell complex)
+  side 3, Z_2: |links|=324, |plaquettes|=486, |cubes|=324; rank d1=240, rank d2=240; dim H^2 = 6 -> |H^2| = 2^6; cocycles per class = 2^240
+  side 3, Z_3: |links|=324, |plaquettes|=486, |cubes|=324; rank d1=240, rank d2=240; dim H^2 = 6 -> |H^2| = 3^6; cocycles per class = 3^240
+
+== (b) two-dimensional SU(2) torus with a centre twist ==
+  beta=0.5: lambda_0..3 = [1.03157722e+00 1.27624597e-01 1.05804479e-02 6.59222199e-04]
+    A=  1: Z_-/Z_+ = 0.780798 (in (0,1]: True);  <F>_cover = 0.376516, l_-(F) = Z_-(F)/Z_+ = -0.084548, full-sum <F> = 0.163953
+    A=  2: Z_-/Z_+ = 0.969852 (in (0,1]: True);  <F>_cover = 0.153661, l_-(F) = Z_-(F)/Z_+ = 0.090861, full-sum <F> = 0.124132
+    A=  4: Z_-/Z_+ = 0.999532 (in (0,1]: True);  <F>_cover = 0.124177, l_-(F) = Z_-(F)/Z_+ = 0.123201, full-sum <F> = 0.123718
+    A= 16: Z_-/Z_+ = 1.000000 (in (0,1]: True);  <F>_cover = 0.123718, l_-(F) = Z_-(F)/Z_+ = 0.123718, full-sum <F> = 0.123718
+    A= 64: Z_-/Z_+ = 1.000000 (in (0,1]: True);  <F>_cover = 0.123718, l_-(F) = Z_-(F)/Z_+ = 0.123718, full-sum <F> = 0.123718
+  beta=2.0: lambda_0..3 = [1.59063685 0.68894845 0.21273996 0.05072857]
+    A=  1: Z_-/Z_+ = 0.419662 (in (0,1]: True);  <F>_cover = 0.634838, l_-(F) = Z_-(F)/Z_+ = 0.127968, full-sum <F> = 0.537315
+    A=  2: Z_-/Z_+ = 0.687342 (in (0,1]: True);  <F>_cover = 0.504596, l_-(F) = Z_-(F)/Z_+ = 0.250227, full-sum <F> = 0.447344
+    A=  4: Z_-/Z_+ = 0.932025 (in (0,1]: True);  <F>_cover = 0.446145, l_-(F) = Z_-(F)/Z_+ = 0.391166, full-sum <F> = 0.433385
+    A= 16: Z_-/Z_+ = 0.999997 (in (0,1]: True);  <F>_cover = 0.433128, l_-(F) = Z_-(F)/Z_+ = 0.433126, full-sum <F> = 0.433127
+    A= 64: Z_-/Z_+ = 1.000000 (in (0,1]: True);  <F>_cover = 0.433127, l_-(F) = Z_-(F)/Z_+ = 0.433127, full-sum <F> = 0.433127
+  beta=6.0: lambda_0..3 = [20.44731226 15.59569824 10.0501801   5.54551814]
+    A=  1: Z_-/Z_+ = 0.199979 (in (0,1]: True);  <F>_cover = 0.850860, l_-(F) = Z_-(F)/Z_+ = 0.149137, full-sum <F> = 0.833346
+    A=  2: Z_-/Z_+ = 0.313233 (in (0,1]: True);  <F>_cover = 0.804820, l_-(F) = Z_-(F)/Z_+ = 0.233639, full-sum <F> = 0.790765
+    A=  4: Z_-/Z_+ = 0.509657 (in (0,1]: True);  <F>_cover = 0.780392, l_-(F) = Z_-(F)/Z_+ = 0.381381, full-sum <F> = 0.769561
+    A= 16: Z_-/Z_+ = 0.974102 (in (0,1]: True);  <F>_cover = 0.763354, l_-(F) = Z_-(F)/Z_+ = 0.742348, full-sum <F> = 0.762727
+    A= 64: Z_-/Z_+ = 1.000000 (in (0,1]: True);  <F>_cover = 0.762726, l_-(F) = Z_-(F)/Z_+ = 0.762726, full-sum <F> = 0.762726
+  Q_8 brute force on a 2-plaquette torus: Z_+ = 1.9014071573 (character formula 1.9014071573), Z_- = 1.5408442944 (formula 1.5408442944); 0 < Z_- <= Z_+: True
+
+== (c) one plaquette: two-lift density versus faithful SO(3) weight ==
+  beta=0.5: best beta' = 0.09058, sup-norm residual of log-density = 1.068e-03 (non-zero => different actions); u^4 Taylor coefficient of log cosh: -0.0052
+  beta=2.0: best beta' = 1.02782, sup-norm residual of log-density = 9.649e-02 (non-zero => different actions); u^4 Taylor coefficient of log cosh: -1.3333
+  beta=6.0: best beta' = 4.03472, sup-norm residual of log-density = 6.546e-01 (non-zero => different actions); u^4 Taylor coefficient of log cosh: -108.0000

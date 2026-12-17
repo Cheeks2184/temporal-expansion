@@ -1,0 +1,52 @@
+== (a) low-temperature Ising plane: X_t(n) versus log 2 = 0.693147 ==
+  q=0.05 n=6: t=2: 0.693241  t=4: 0.693147  t=8: 0.693147  t=16: 0.693147  t=64: 0.693146   [log(l0/l1) = 3.364e-08]
+  q=0.05 n=8: t=2: 0.693323  t=4: 0.693147  t=8: 0.693147  t=16: 0.693147  t=64: 0.693147   [log(l0/l1) = 8.946e-11]
+  q=0.05 n=10: t=2: 0.693431  t=4: 0.693147  t=8: 0.693147  t=16: 0.693147  t=64: 0.693147   [log(l0/l1) = 2.420e-13]
+  q=0.05 n=12: t=2: 0.693563  t=4: 0.693147  t=8: 0.693147  t=16: 0.693147  t=64: 0.693147   [log(l0/l1) = 2.220e-15]
+     q=0.05 t=2: slope (X_t(12)-X_t(10))/2 = 6.620e-05  (estimate of lim X_t(n)/n = p_t/3)
+     q=0.05 t=3: slope (X_t(12)-X_t(10))/2 = 1.687e-07  (estimate of lim X_t(n)/n = p_t/3)
+     q=0.05 t=4: slope (X_t(12)-X_t(10))/2 = 4.339e-10  (estimate of lim X_t(n)/n = p_t/3)
+     q=0.05 t=6: slope (X_t(12)-X_t(10))/2 = 3.627e-13  (estimate of lim X_t(n)/n = p_t/3)
+     q=0.05 t=8: slope (X_t(12)-X_t(10))/2 = 4.796e-13  (estimate of lim X_t(n)/n = p_t/3)
+  q=0.2 n=6: t=2: 0.718468  t=4: 0.692549  t=8: 0.691811  t=16: 0.690476  t=64: 0.682506   [log(l0/l1) = 3.343e-04]
+  q=0.2 n=8: t=2: 0.741520  t=4: 0.693240  t=8: 0.693047  t=16: 0.692947  t=64: 0.692346   [log(l0/l1) = 2.504e-05]
+  q=0.2 n=10: t=2: 0.770886  t=4: 0.693381  t=8: 0.693139  t=16: 0.693131  t=64: 0.693084   [log(l0/l1) = 1.972e-06]
+  q=0.2 n=12: t=2: 0.806425  t=4: 0.693505  t=8: 0.693147  t=16: 0.693146  t=64: 0.693142   [log(l0/l1) = 1.598e-07]
+     q=0.2 t=2: slope (X_t(12)-X_t(10))/2 = 1.777e-02  (estimate of lim X_t(n)/n = p_t/3)
+     q=0.2 t=3: slope (X_t(12)-X_t(10))/2 = 1.009e-03  (estimate of lim X_t(n)/n = p_t/3)
+     q=0.2 t=4: slope (X_t(12)-X_t(10))/2 = 6.171e-05  (estimate of lim X_t(n)/n = p_t/3)
+     q=0.2 t=6: slope (X_t(12)-X_t(10))/2 = 2.985e-06  (estimate of lim X_t(n)/n = p_t/3)
+     q=0.2 t=8: slope (X_t(12)-X_t(10))/2 = 3.625e-06  (estimate of lim X_t(n)/n = p_t/3)
+  4D consequence at q=0.05, n=12, t=8: X_t(n^3) = 3 n^2 X_t^I(n) = 299.44 vs n^3 p_t ~ 2.486e-09
+
+== (b) exact torus identity sum_{u,v} H_{u,v} = 2 I ==
+  3x3 q=1/5: sum H = 4.0647880868, 2I = 4.0647880868, equal: True, all H_uv > 0: True, H/2 <= I <= 2H: True
+  3x3 q=3/7: sum H = 6.3280777916, 2I = 6.3280777916, equal: True, all H_uv > 0: True, H/2 <= I <= 2H: True
+  3x4 q=1/5: sum H = 4.0863677576, 2I = 4.0863677576, equal: True, all H_uv > 0: True, H/2 <= I <= 2H: True
+  3x4 q=3/7: sum H = 7.6145131169, 2I = 7.6145131169, equal: True, all H_uv > 0: True, H/2 <= I <= 2H: True
+  4x4 q=1/5: sum H = 4.1131762847, 2I = 4.1131762847, equal: True, all H_uv > 0: True, H/2 <= I <= 2H: True
+  4x4 q=3/7: sum H = 9.4049906175, 2I = 9.4049906175, equal: True, all H_uv > 0: True, H/2 <= I <= 2H: True
+
+== (c) section 2 exact formula ==
+  n=4 b=3: X_b(n^3) = 13.190794, 3 n log 3 = 13.183347, bulk p_t = 0 exactly
+  n=8 b=5: X_b(n^3) = 26.366695, 3 n log 3 = 26.366695, bulk p_t = 0 exactly
+  n=16 b=6: X_b(n^3) = 52.733390, 3 n log 3 = 52.733390, bulk p_t = 0 exactly
+  n=32 b=7: X_b(n^3) = 105.466780, 3 n log 3 = 105.466780, bulk p_t = 0 exactly
+
+== (d) 2D form of (3)=>(4) on the weak-coupling Ising array ==
+  q=0.9 r=2: F_r = 2.2221e-02  Y(2r) = 6.3458e-05  14 F_r^2 = 6.9126e-03  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.9 r=3: F_r = 1.7784e-03  Y(2r) = 2.7672e-07  14 F_r^2 = 4.4278e-05  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.9 r=4: F_r = 1.2689e-04  Y(2r) = 1.0941e-09  14 F_r^2 = 2.2540e-07  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.9 r=5: F_r = 8.5309e-06  Y(2r) = 4.2064e-12  14 F_r^2 = 1.0189e-09  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.8 r=2: F_r = 9.9848e-02  Y(2r) = 1.4120e-03  14 F_r^2 = 1.3957e-01  [hypothesis fails; claim OK]
+  q=0.8 r=3: F_r = 1.7664e-02  Y(2r) = 3.1780e-05  14 F_r^2 = 4.3683e-03  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.8 r=4: F_r = 2.8119e-03  Y(2r) = 6.7758e-07  14 F_r^2 = 1.1069e-04  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.8 r=5: F_r = 4.2758e-04  Y(2r) = 1.4150e-08  14 F_r^2 = 2.5596e-06  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.7 r=2: F_r = 2.5414e-01  Y(2r) = 1.1139e-02  14 F_r^2 = 9.0424e-01  [hypothesis fails; claim OK]
+  q=0.7 r=3: F_r = 7.7898e-02  Y(2r) = 7.9545e-04  14 F_r^2 = 8.4954e-02  [hypothesis fails; claim OK]
+  q=0.7 r=4: F_r = 2.1770e-02  Y(2r) = 5.5647e-05  14 F_r^2 = 6.6351e-03  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.7 r=5: F_r = 5.8989e-03  Y(2r) = 3.8524e-06  14 F_r^2 = 4.8715e-04  [hypothesis F_r<=1/16 holds; claim OK]
+  q=0.6 r=2: F_r = 5.0186e-01  Y(2r) = 6.1739e-02  14 F_r^2 = 3.5261e+00  [hypothesis fails; claim OK]
+  q=0.6 r=3: F_r = 2.5074e-01  Y(2r) = 1.2011e-02  14 F_r^2 = 8.8015e-01  [hypothesis fails; claim OK]
+  q=0.6 r=4: F_r = 1.1537e-01  Y(2r) = 2.2814e-03  14 F_r^2 = 1.8633e-01  [hypothesis fails; claim OK]
+  q=0.6 r=5: F_r = 5.1804e-02  Y(2r) = 4.2949e-04  14 F_r^2 = 3.7571e-02  [hypothesis F_r<=1/16 holds; claim OK]

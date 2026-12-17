@@ -1,0 +1,29 @@
+== (a) bounded-window control 1 ==
+  D=1: C_D ~ 4.034e+02, eps = 2.495e-03, min p(x_j) = 0.2011
+        capped orders <= 1: worst (least eigenvalue)/(largest eigenvalue) over tests = +1.000e+00
+        order 2, null direction: max over 111 node sets of c^T K c = -1.470e-07 (high-atom part max |.| = 9.7e-18, soft part max = -1.470e-07)
+  D=2: C_D ~ 3.290e+04, eps = 3.059e-05, min p(x_j) = 0.2011
+        capped orders <= 2: worst (least eigenvalue)/(largest eigenvalue) over tests = +1.167e-13
+        order 3, null direction: max over 43 node sets of c^T K c = -3.110e-11 (high-atom part max |.| = 2.1e-17, soft part max = -3.110e-11)
+  D=3: C_D ~ 1.484e+06, eps = 6.781e-07, min p(x_j) = 0.2011
+        capped orders <= 3: worst (least eigenvalue)/(largest eigenvalue) over tests = -3.199e-16
+        order 4, null direction: max over 47 node sets of c^T K c = -7.754e-14 (high-atom part max |.| = 5.4e-17, soft part max = -7.754e-14)
+  D=4: C_D ~ 5.027e+07, eps = 2.002e-08, min p(x_j) = 0.2011
+        capped orders <= 4: worst (least eigenvalue)/(largest eigenvalue) over tests = -3.923e-16
+        order 5, null direction: max over 34 node sets of c^T K c = -5.084e-16 (high-atom part max |.| = 6.2e-17, soft part max = -5.088e-16)
+
+== (b) l^2 example W(z) ==
+  W(z_k) has top nonzero coordinate exactly k for k=1..12 (so h(W(z_k)) = 1/k): True
+
+== (c) two-atom diagonal C_k(t)=(1-1/k)e^{-Mt}+(1/k)e^{-t/k}, M=1 ==
+  k=1e+01: exponent at t=k: 3.3015e-01;  at t=sqrt(log k): 0.8312
+  k=1e+03: exponent at t=k: 7.9078e-03;  at t=sqrt(log k): 0.9952
+  k=1e+06: exponent at t=k: 1.4816e-05;  at t=sqrt(log k): 1.0000
+  k=1e+12: exponent at t=k: 2.8631e-11;  at t=sqrt(log k): 1.0000
+
+== (d) inverse moments of e^{-1/E} on (0,1): int E^{-n} e^{-1/E} dE = Gamma(n-1,1) ==
+  n=2: moment = 3.6788e-01, n-th root = 0.607
+  n=5: moment = 5.8861e+00, n-th root = 1.425
+  n=10: moment = 4.0320e+04, n-th root = 2.888
+  n=20: moment = 6.4024e+15, n-th root = 6.170
+  n=40: moment = 5.2302e+44, n-th root = 13.121

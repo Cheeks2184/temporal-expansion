@@ -1,0 +1,132 @@
+## Per-commit table
+| # | commit | time | gap min | +proof | +review | +lean | +exp | mod proof | mod review | new proof B | new review B | ledger | STATUS | +lines | -lines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 5b4e5dd | 17:42:03 |  | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | A | M | 1077 | 1026 |
+| 2 | 3708fff | 18:03:00 | 20.9 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 99830 | - | - | 680 | 0 |
+| 3 | 768c7d1 | 18:03:00 | 0.0 | 1 | 2 | 0 | 0 | 0 | 0 | 19623 | 44165 | - | - | 364 | 0 |
+| 4 | f6648d8 | 18:03:04 | 0.1 | 1 | 2 | 6 | 0 | 0 | 0 | 15588 | 30836 | - | - | 580 | 0 |
+| 5 | 9cc059c | 18:04:44 | 1.7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | M | M | 42 | 9 |
+| 6 | c3a4ebe | 18:09:24 | 4.7 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 18369 | M | - | 110 | 5 |
+| 7 | effb370 | 18:19:59 | 10.6 | 1 | 2 | 0 | 1 | 0 | 1 | 9779 | 30561 | - | - | 713 | 4 |
+| 8 | 9bd1ed1 | 18:20:56 | 0.9 | 2 | 2 | 0 | 0 | 1 | 0 | 20658 | 45487 | M | - | 441 | 2 |
+| 9 | 15857ca | 18:30:01 | 9.1 | 1 | 3 | 1 | 0 | 0 | 0 | 11469 | 62880 | - | - | 685 | 0 |
+| 10 | da12ec4 | 18:37:13 | 7.2 | 1 | 1 | 0 | 1 | 0 | 0 | 15917 | 13000 | - | - | 338 | 0 |
+| 11 | 4839410 | 18:42:05 | 4.9 | 0 | 5 | 0 | 0 | 1 | 0 | 0 | 133272 | M | M | 871 | 9 |
+| 12 | aa4573b | 19:00:10 | 18.1 | 1 | 8 | 0 | 0 | 0 | 0 | 18240 | 171335 | M | M | 1329 | 4 |
+| 13 | 7ccf703 | 19:16:23 | 16.2 | 2 | 5 | 0 | 0 | 0 | 0 | 26041 | 98090 | M | M | 883 | 8 |
+| 14 | b2d500e | 19:30:51 | 14.5 | 1 | 5 | 0 | 1 | 0 | 0 | 19400 | 113412 | M | M | 1026 | 3 |
+| 15 | 8596c86 | 19:46:35 | 15.7 | 1 | 5 | 0 | 0 | 0 | 0 | 11617 | 123399 | M | M | 944 | 2 |
+| 16 | fc77c9e | 19:58:41 | 12.1 | 2 | 5 | 1 | 0 | 0 | 0 | 25594 | 90745 | M | M | 949 | 4 |
+| 17 | 1fdabd3 | 20:06:06 | 7.4 | 0 | 2 | 0 | 1 | 0 | 0 | 0 | 48077 | M | M | 778 | 3 |
+| 18 | 7fab655 | 20:19:47 | 13.7 | 1 | 7 | 0 | 1 | 0 | 0 | 11467 | 160718 | M | M | 1572 | 3 |
+| 19 | 0374a66 | 20:34:22 | 14.6 | 1 | 3 | 0 | 1 | 0 | 0 | 19913 | 80790 | M | M | 861 | 3 |
+| 20 | 90f38ca | 20:45:35 | 11.2 | 1 | 2 | 0 | 0 | 0 | 0 | 10508 | 44302 | M | M | 356 | 1 |
+| 21 | 406ad25 | 20:53:28 | 7.9 | 1 | 3 | 0 | 1 | 1 | 0 | 19543 | 69883 | M | M | 899 | 5 |
+| 22 | 60b15c4 | 21:02:37 | 9.2 | 1 | 3 | 0 | 0 | 0 | 0 | 19600 | 100061 | M | M | 700 | 2 |
+| 23 | 5fddd59 | 21:10:42 | 8.1 | 1 | 1 | 0 | 1 | 0 | 0 | 18929 | 25438 | M | M | 703 | 4 |
+| 24 | 961b04e | 21:25:36 | 14.9 | 0 | 4 | 1 | 0 | 1 | 0 | 0 | 117292 | M | M | 765 | 3 |
+| 25 | c0c3c4a | 21:37:00 | 11.4 | 1 | 2 | 0 | 0 | 0 | 0 | 3019 | 67822 | M | M | 385 | 1 |
+| 26 | b4d349c | 21:46:40 | 9.7 | 1 | 5 | 1 | 0 | 0 | 0 | 24880 | 131824 | M | M | 930 | 1 |
+| 27 | cb570b3 | 21:57:50 | 11.2 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 78582 | M | M | 378 | 0 |
+| 28 | 2eb8636 | 21:59:18 | 1.5 | 1 | 2 | 0 | 1 | 0 | 0 | 20748 | 42302 | M | M | 699 | 1 |
+| 29 | 292aea3 | 22:11:37 | 12.3 | 0 | 6 | 0 | 0 | 0 | 0 | 0 | 164037 | M | - | 1040 | 0 |
+| 30 | c0760ab | 22:15:18 | 3.7 | 1 | 3 | 0 | 0 | 0 | 0 | 28885 | 81374 | M | M | 617 | 1 |
+| 31 | 4bd00ad | 22:27:24 | 12.1 | 1 | 2 | 0 | 1 | 0 | 0 | 20720 | 56989 | M | M | 853 | 1 |
+| 32 | 0f6af6a | 22:30:57 | 3.5 | 1 | 2 | 0 | 0 | 0 | 0 | 21830 | 58145 | M | M | 494 | 1 |
+| 33 | cf969ea | 22:41:09 | 10.2 | 1 | 5 | 0 | 0 | 0 | 0 | 17026 | 116669 | M | M | 890 | 1 |
+| 34 | d253d89 | 22:42:28 | 1.3 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 79983 | M | M | 519 | 1 |
+| 35 | 455e4af | 22:50:10 | 7.7 | 1 | 2 | 0 | 1 | 0 | 0 | 15839 | 40172 | M | M | 731 | 1 |
+| 36 | 0598eed | 23:04:19 | 14.2 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 33377 | M | M | 206 | 1 |
+| 37 | 38da17b | 23:04:38 | 0.3 | 1 | 2 | 0 | 1 | 0 | 0 | 14918 | 52654 | M | M | 630 | 0 |
+| 38 | fc9e6c0 | 23:05:58 | 1.3 | 1 | 2 | 0 | 0 | 0 | 0 | 11903 | 37805 | M | M | 506 | 1 |
+| 39 | f166708 | 23:16:42 | 10.7 | 2 | 5 | 0 | 1 | 0 | 0 | 23706 | 114990 | M | M | 1364 | 2 |
+| 40 | 4c0803e | 23:23:49 | 7.1 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 98057 | M | M | 538 | 1 |
+| 41 | a16e1d6 | 23:27:56 | 4.1 | 2 | 5 | 0 | 0 | 0 | 0 | 31845 | 134735 | M | M | 1246 | 1 |
+| 42 | b50978c | 23:35:45 | 7.8 | 1 | 2 | 0 | 0 | 0 | 0 | 14619 | 43290 | M | M | 358 | 0 |
+| 43 | 544b58f | 23:37:56 | 2.2 | 0 | 2 | 0 | 0 | 1 | 0 | 0 | 79697 | M | M | 495 | 3 |
+| 44 | af23990 | 23:40:53 | 3.0 | 1 | 2 | 0 | 0 | 0 | 0 | 13411 | 62985 | M | M | 484 | 1 |
+| 45 | c9669cc | 23:45:41 | 4.8 | 0 | 3 | 0 | 0 | 2 | 0 | 0 | 91372 | M | M | 414 | 5 |
+
+commits: 45; first 2026-12-16 17:42:03-06:00; last 2026-12-16 23:45:41-06:00; span 6.06 h
+commits/hour over span: 7.43; mean gap 8.3 min
+gap min/median/max (min): 0.0 / 8.1 / 20.9
+gaps under 2 min: 8; under 5 min: 16
+
+## New files by category (bytes at first appearance)
+proof    files   36 bytes    557235
+review   files  138 bytes   3388803
+lean     files   10 bytes     31434
+exp      files   13 bytes    128997
+source   files    3 bytes     18978
+ledger   files    1 bytes       744
+state    files    0 bytes         0
+other    files    4 bytes    263751
+
+## Sizes at c9669cc
+proof    files   36 bytes    567337
+review   files  138 bytes   3396265
+lean     files   10 bytes     34153
+exp      files   13 bytes    129048
+source   files    3 bytes     31619
+ledger   files    1 bytes     36241
+other    files    0 bytes         0
+proof+review bytes: 3963602; per hour of span: 654000; per minute: 10900
+proof+review files per hour: 28.7
+
+## Hourly bins (local time)
+| hour | commits | new proofs | new reviews | new Lean | new experiments | new proof+review bytes |
+|---|---|---|---|---|---|---|
+| 17:00 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 18:00 | 10 | 7 | 22 | 7 | 2 | 571434 |
+| 19:00 | 5 | 7 | 28 | 1 | 1 | 697873 |
+| 20:00 | 5 | 4 | 17 | 0 | 4 | 465201 |
+| 21:00 | 7 | 5 | 20 | 2 | 2 | 650497 |
+| 22:00 | 7 | 5 | 23 | 0 | 2 | 701669 |
+| 23:00 | 10 | 8 | 28 | 0 | 2 | 859364 |
+
+## Commit subjects
+ 1 5b4e5dd 17:42 Preserve the cosmology program and redirect the research branch to the Yang–Mills physical gap
+ 2 3708fff 18:03 Audit the Wilson continuum witnesses, verification artifacts and actual infrared bounds
+ 3 768c7d1 18:03 Reduce uniform and single-sector gaps to separated Wilson word inequalities
+ 4 f6648d8 18:03 Use local translation generation to bound the physical edge from one stress channel
+ 5 9cc059c 18:04 Record the physical-gap dependency graph and unresolved infrared input
+ 6 c3a4ebe 18:09 Correct the stress Wick sign and audit the flat energy strip by an independent maximum principle
+ 7 effb370 18:19 Exhibit exact finite stress-data ambiguity in translation-generating theories and certify five-field witnesses
+ 8 9bd1ed1 18:20 Reduce the physical gap to the spin-two stress threshold and obtain uniform power bounds
+ 9 15857ca 18:30 Prove a conditional stress bootstrap on compact spheres and replay the dyadic spectral exclusion in Lean
+10 da12ec4 18:37 Bootstrap a one-direction entropy bound to a physical gap using fixed-separation Wilson fields
+11 4839410 18:42 Audit improved purity and conditional bridge criteria, record limits and publish research checkpoints
+12 aa4573b 19:00 Compare microscopic Wilson patches with Maxwell curvature and test vacuum trials
+13 7ccf703 19:16 Prove a growing-range obstruction for Wilson slice trial densities
+14 b2d500e 19:30 Bound Wilson slice overlap exponentially and prove sharp thin-rectangle moments
+15 8596c86 19:46 Count Wilson states at short periods and bound the physical edge through local heat pressure
+16 fc77c9e 19:58 Test the physical gap at logarithmic time and verify the thermal pair bound in Lean
+17 1fdabd3 20:06 Subtract the ultraviolet contribution to the Wilson response and test finite strip transport
+18 7fab655 20:19 Control Wilson slab displacement by thermal fidelity and isolate the finite-volume entropy cost
+19 0374a66 20:34 Test the physical spectrum using information per length on two retained Wilson strips
+20 90f38ca 20:45 Repair large plaquettes with a volume-independent radius on simply connected gauge groups
+21 406ad25 20:53 Localize signed conditional responses by pairing independently repaired defect sets
+22 60b15c4 21:02 Bound conditional information across retained Wilson shells by two-copy swaps
+23 5fddd59 21:10 Reduce the infrared estimate to one retained lattice via localized stress predictions
+24 961b04e 21:25 Transfer whole-word spectral tests at one fixed grid and replay the endpoint lemmas in Lean
+25 c0c3c4a 21:37 Isolate a finite block influence test and prove its required physical scale
+26 b4d349c 21:46 Identify the shared low-energy band, embed physical words and kernel-check the transfer estimate
+27 cb570b3 21:57 Identify the observable phase factor, energy multiplicity test and central quotient scope
+28 2eb8636 21:59 Control rare long resampling jumps under a uniform one-field smoothing estimate
+29 292aea3 22:11 Record sharp scan and shielding counterexamples and the Wilson diagonal seam obstruction
+30 c0760ab 22:15 Derive a physical gap criterion from one-link entropy via paired Wilson diffusion paths
+31 4bd00ad 22:27 Control the cost of exchanging arbitrary Wilson interiors and separate limiting components
+32 0f6af6a 22:30 Reduce the retained gap test to one limiting state and a rare-event energy cost
+33 cf969ea 22:41 Remove a subvolume entropy defect by repeated Wilson readings and price fresh noise
+34 d253d89 22:42 Audit the bare Wilson gradient obstruction and visibility through a noisy stop
+35 455e4af 22:50 Prove uniform loss of large low stochastic subspaces through Wilson blocking
+36 0598eed 23:04 Transfer thin stress spectral tails to bounded-energy portions of all local words
+37 38da17b 23:04 Bound Wilson box refilling costs and prove unrestricted classical ground states are flat
+38 fc9e6c0 23:05 Estimate lattice curvature from covariant Green functions and local action drops
+39 f166708 23:16 Control bare Wilson plaquettes at the thermal scale uniformly in exterior links
+40 4c0803e 23:23 Reduce the limiting Wilson entropy test to fixed stationary and homogeneous perturbations
+41 a16e1d6 23:27 Identify the exact boundary scale for centered Maxwell limits in a Wilson box
+42 b50978c 23:35 Prove annealed screening of the covariant Green kernel for Wilson and retained fields
+43 544b58f 23:37 Bound information from arbitrary Wilson boundaries and verify the growing entropy range
+44 af23990 23:40 Quantify the low spectrum that coexists with screened Wilson Green functions
+45 c9669cc 23:45 Transfer the two-parameter low-mode estimate through Wilson blocking and strengthen moment bounds

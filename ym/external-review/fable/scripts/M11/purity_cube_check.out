@@ -1,0 +1,12 @@
+L=2 K=100 eta=1e-02: q=K^5, 2 terms, repair integers have [1, 23] digits
+   all assertions passed for 1 <= s,t <= 6; 1 - purity(4D seed) = 7.322e-03 (bound 1-(1+2eta)^(-6L^2) = 3.783e-01)
+   gaps: R=3: log(1+2^-3)=0.11778, R=4: log(1+2^-4)=0.06062, R=5: log(1+2^-5)=0.03077   versus 1/L = 0.5000
+   equal-side purity upper bound at R=L+1: (2/3)^(3R^2) = 1.760e-05
+L=3 K=1000 eta=1e-08: q=K^7, 4 terms, repair integers have [1, 45, 131] digits
+   all assertions passed for 1 <= s,t <= 7; 1 - purity(4D seed) = 1.537e-07 (bound 1-(1+2eta)^(-6L^2) = 1.080e-06)
+   gaps: R=4: log(1+2^-4)=0.06062, R=5: log(1+2^-5)=0.03077, R=6: log(1+2^-6)=0.01550   versus 1/L = 0.3333
+   equal-side purity upper bound at R=L+1: (2/3)^(3R^2) = 3.529e-09
+L=4 K=100 eta=1e-06: q=K^9, 8 terms, repair integers have [1, 39, 152, 511] digits
+   all assertions passed for 1 <= s,t <= 8; 1 - purity(4D seed) = 2.447e-06 (bound 1-(1+2eta)^(-6L^2) = 1.920e-04)
+   gaps: R=5: log(1+2^-5)=0.03077, R=6: log(1+2^-6)=0.01550, R=7: log(1+2^-7)=0.00778   versus 1/L = 0.2500
+   equal-side purity upper bound at R=L+1: (2/3)^(3R^2) = 6.211e-14

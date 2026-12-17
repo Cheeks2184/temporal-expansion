@@ -1,0 +1,33 @@
+== (ii) T_* alone (n=1, start probability p=1 so the law is T_*): symmetric-sector gap ==
+  b=1 M=4 eta=0.50: gap(T_*) = 0.8829   (zero mode check 3.6e-17)
+  b=2 M=16 eta=0.50: gap(T_*) = 0.6974   (zero mode check 2.1e-15)
+  b=3 M=36 eta=0.50: gap(T_*) = 0.5722   (zero mode check 1.1e-14)
+  b=4 M=64 eta=0.50: gap(T_*) = 0.4832   (zero mode check 4.2e-15)
+  b=6 M=144 eta=0.50: gap(T_*) = 0.3772   (zero mode check 3.6e-14)
+  b=8 M=256 eta=0.50: gap(T_*) = 0.3247   (zero mode check 1.4e-13)
+
+== (i) run law, all gates 1, p=exp(-b^2), a=exp(-2b), eta=1/2 ==
+  n=1 b=1 M=4 p=3.68e-01: gap graded = 0.9391   gap all-or-nothing = 8.381e-01
+  n=1 b=2 M=16 p=1.83e-02: gap graded = 0.9898   gap all-or-nothing = 9.255e-01
+  n=1 b=3 M=36 p=1.23e-04: gap graded = 0.9999   gap all-or-nothing = 9.989e-01
+  n=1 b=4 M=64 p=1.13e-07: gap graded = 1.0000   gap all-or-nothing = 1.000e+00
+  n=2 b=1 M=4 p=3.68e-01: gap graded = 0.9177   gap all-or-nothing = 6.843e-01
+  n=2 b=2 M=16 p=1.83e-02: gap graded = 0.9887   gap all-or-nothing = 7.182e-01
+  n=2 b=3 M=36 p=1.23e-04: gap graded = 0.9999   gap all-or-nothing = 8.911e-01
+  n=2 b=4 M=64 p=1.13e-07: gap graded = 1.0000   gap all-or-nothing = 9.002e-01
+  same with a fixed non-small start probability p=0.2 (isolates the bottleneck from the weight):
+  n=1 b=1 M=4: gap graded = 0.9640   gap all-or-nothing = 8.866e-01
+  n=1 b=2 M=16: gap graded = 0.8938   gap all-or-nothing = 5.635e-01
+  n=1 b=3 M=36: gap graded = 0.8052   gap all-or-nothing = 2.844e-01
+  n=1 b=4 M=64: gap graded = 0.6563   gap all-or-nothing = 1.215e-01
+  n=2 b=1 M=4: gap graded = 0.9503   gap all-or-nothing = 7.607e-01
+  n=2 b=2 M=16: gap graded = 0.8823   gap all-or-nothing = 3.237e-01
+  n=2 b=3 M=36: gap graded = 0.7977   gap all-or-nothing = 9.610e-02
+  n=2 b=4 M=64: gap graded = 0.6525   gap all-or-nothing = 1.862e-02
+
+== (iii) screening: Cov^2/2 versus conditional mutual information ==
+  n=2 b=1 M=4: Cov(A,B) = 3.343e-03  Cov^2/2 = 5.586e-06  I(A:B|rest) = 9.620e-06  ratio CMI/(Cov^2/2) = 1.722e+00
+  n=2 b=2 M=16: Cov(A,B) = 1.805e-05  Cov^2/2 = 1.629e-10  I(A:B|rest) = 1.435e-08  ratio CMI/(Cov^2/2) = 8.808e+01
+  n=2 b=3 M=36: Cov(A,B) = 1.937e-07  Cov^2/2 = 1.876e-14  I(A:B|rest) = 5.582e-11  ratio CMI/(Cov^2/2) = 2.976e+03
+  n=3 b=1 M=4: Cov(A,B) = 4.524e-04  Cov^2/2 = 1.023e-07  I(A:B|rest) = 3.570e-07  ratio CMI/(Cov^2/2) = 3.489e+00
+  n=3 b=2 M=16: Cov(A,B) = 3.306e-07  Cov^2/2 = 5.466e-14  I(A:B|rest) = 9.515e-11  ratio CMI/(Cov^2/2) = 1.741e+03

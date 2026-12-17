@@ -1,0 +1,51 @@
+== MI (a),(b): information versus traces, random PSD positive transfers ==
+  min over tests of X(2q) - I(U_0;U_q)                    = -2.895e-15  (claim >= 0)
+  min of [X(2q)+X(2q')+X(2h)-2X(M)] - I(B;D) (periodic)    = -1.209e-15  (claim >= 0)
+  min of 3X(2q) - [X(2q)+X(2q')+X(2h)-2X(M)]               = -1.354e-14  (claim >= 0)
+== MI (c): product of N two-state chains, ordered residuals ==
+  lam=0.9 q=1 N=1: X(2q) = 5.9333e-01 >= (1/8) sum C^2 = 1.0125e-01: True
+  lam=0.9 q=1 N=10: X(2q) = 5.9333e+00 >= (1/8) sum C^2 = 1.0125e+00: True
+  lam=0.9 q=1 N=1000: X(2q) = 5.9333e+02 >= (1/8) sum C^2 = 1.0125e+02: True
+  lam=0.9 q=3 N=1: X(2q) = 4.2621e-01 >= (1/8) sum C^2 = 6.6430e-02: True
+  lam=0.9 q=3 N=10: X(2q) = 4.2621e+00 >= (1/8) sum C^2 = 6.6430e-01: True
+  lam=0.9 q=3 N=1000: X(2q) = 4.2621e+02 >= (1/8) sum C^2 = 6.6430e+01: True
+  lam=0.5 q=1 N=1: X(2q) = 2.2314e-01 >= (1/8) sum C^2 = 3.1250e-02: True
+  lam=0.5 q=1 N=10: X(2q) = 2.2314e+00 >= (1/8) sum C^2 = 3.1250e-01: True
+  lam=0.5 q=1 N=1000: X(2q) = 2.2314e+02 >= (1/8) sum C^2 = 3.1250e+01: True
+  lam=0.5 q=3 N=1: X(2q) = 1.5504e-02 >= (1/8) sum C^2 = 1.9531e-03: True
+  lam=0.5 q=3 N=10: X(2q) = 1.5504e-01 >= (1/8) sum C^2 = 1.9531e-02: True
+  lam=0.5 q=3 N=1000: X(2q) = 1.5504e+01 >= (1/8) sum C^2 = 1.9531e+00: True
+  lam=0.1 q=1 N=1: X(2q) = 9.9503e-03 >= (1/8) sum C^2 = 1.2500e-03: True
+  lam=0.1 q=1 N=10: X(2q) = 9.9503e-02 >= (1/8) sum C^2 = 1.2500e-02: True
+  lam=0.1 q=1 N=1000: X(2q) = 9.9503e+00 >= (1/8) sum C^2 = 1.2500e+00: True
+  lam=0.1 q=3 N=1: X(2q) = 1.0000e-06 >= (1/8) sum C^2 = 1.2500e-07: True
+  lam=0.1 q=3 N=10: X(2q) = 1.0000e-05 >= (1/8) sum C^2 = 1.2500e-06: True
+  lam=0.1 q=3 N=1000: X(2q) = 1.0000e-03 >= (1/8) sum C^2 = 1.2500e-04: True
+== MI (d): majority-kernel counterexample of section 2 ==
+  N=3: top eigenvalues 1.0000, 0.5000, next |.|<=7.9e-17; X(2) = 0.22314 (log(1+rho^2) = 0.22314); P(tie) = 0.5833 >= (N+1)/(4N) = 0.3333; E[g h] = 0.5833; C_g(1) = 0.17014 = rho E[gh]^2 = 0.17014; N*C_g^2/8 = 1.0855e-02
+  N=5: top eigenvalues 1.0000, 0.5000, next |.|<=1.3e-16; X(2) = 0.22314 (log(1+rho^2) = 0.22314); P(tie) = 0.4875 >= (N+1)/(4N) = 0.3000; E[g h] = 0.4875; C_g(1) = 0.11883 = rho E[gh]^2 = 0.11883; N*C_g^2/8 = 8.8251e-03
+  N=7: top eigenvalues 1.0000, 0.5000, next |.|<=1.3e-15; X(2) = 0.22314 (log(1+rho^2) = 0.22314); P(tie) = 0.4420 >= (N+1)/(4N) = 0.2857; E[g h] = 0.4420; C_g(1) = 0.09767 = rho E[gh]^2 = 0.09767; N*C_g^2/8 = 8.3464e-03
+  N=9: top eigenvalues 1.0000, 0.5000, next |.|<=2.7e-15; X(2) = 0.22314 (log(1+rho^2) = 0.22314); P(tie) = 0.4145 >= (N+1)/(4N) = 0.2778; E[g h] = 0.4145; C_g(1) = 0.08590 = rho E[gh]^2 = 0.08590; N*C_g^2/8 = 8.3019e-03
+  N=11: top eigenvalues 1.0000, 0.5000, next |.|<=2.8e-14; X(2) = 0.22314 (log(1+rho^2) = 0.22314); P(tie) = 0.3958 >= (N+1)/(4N) = 0.2727; E[g h] = 0.3958; C_g(1) = 0.07832 = rho E[gh]^2 = 0.07832; N*C_g^2/8 = 8.4340e-03
+  (per-cell signal tends to rho/16; N C^2/8 exceeds X(2) = 0.223 once N > ~1827)
+
+== K (e): Gaussian three-step bridge ==
+  u=0.1: bridge correlation = 0.497510 (precision form 0.497510); 1/(2cosh u) = 0.497510; arcosh(1/(2 rho)) = 0.100000
+  u=0.5: bridge correlation = 0.443409 (precision form 0.443409); 1/(2cosh u) = 0.443409; arcosh(1/(2 rho)) = 0.500000
+  u=1.0: bridge correlation = 0.324027 (precision form 0.324027); 1/(2cosh u) = 0.324027; arcosh(1/(2 rho)) = 1.000000
+  u=2.0: bridge correlation = 0.132901 (precision form 0.132901); 1/(2cosh u) = 0.132901; arcosh(1/(2 rho)) = 2.000000
+== K (f): path Green function bound ==
+  c=0.1: max(G - bound) = +1.388e-17 (claim <= 0); max row sum = 1.2500 <= 1/(1-2c) = 1.2500
+  c=0.3: max(G - bound) = +0.000e+00 (claim <= 0); max row sum = 2.5000 <= 1/(1-2c) = 2.5000
+  c=0.45: max(G - bound) = -1.553e-12 (claim <= 0); max row sum = 10.0000 <= 1/(1-2c) = 10.0000
+  c=0.49: max(G - bound) = -3.037e-05 (claim <= 0); max row sum = 49.7859 <= 1/(1-2c) = 50.0000
+== K (g): zero-defect bridge criterion on random finite chains ==
+  example n=5: sup bridge maximal correlation c = 0.1509, lambda_1/lambda_0 = 0.1482 <= e^(-alpha) = 0.1545
+  example n=2: sup bridge maximal correlation c = 0.0002, lambda_1/lambda_0 = 0.0002 <= e^(-alpha) = 0.0002
+  example n=5: sup bridge maximal correlation c = 0.0095, lambda_1/lambda_0 = 0.0094 <= e^(-alpha) = 0.0095
+  example n=5: sup bridge maximal correlation c = 0.0047, lambda_1/lambda_0 = 0.0047 <= e^(-alpha) = 0.0047
+  chains with c < 1/2: 19996; violations of lambda_1/lambda_0 <= exp(-arcosh(1/2c)): 0; largest ratio/bound = 1.0000
+  heat-kernel family: chains with c < 1/2: 15364 (c in [0,.1),[.1,.2),..,[.4,.5): [5642, 1713, 1498, 1698, 4813]); violations: 0; largest ratio/bound = 1.0000
+  two-state eps=0.9: c = 0.0525, lambda_1/lambda_0 = 0.0526, bound = 0.0526
+  two-state eps=0.5: c = 0.3000, lambda_1/lambda_0 = 0.3333, bound = 0.3333
+  two-state eps=0.2: c = 0.4615, lambda_1/lambda_0 = 0.6667, bound = 0.6667

@@ -1,0 +1,5 @@
+B=3 Lc=6 mu0=0.3: fine dim 18, retained dim (200-digit elimination) 15, complement dim 3
+B=3 Lc=7 mu0=0.3: fine dim 21, retained dim (200-digit elimination) 19, complement dim 2
+B=5 Lc=6 mu0=0.3: fine dim 30, retained dim (200-digit elimination) 24, complement dim 6
+B=5 Lc=8 mu0=0.01: fine dim 40, retained dim (200-digit elimination) 34, complement dim 6
+B=7 Lc=8 mu0=0.01: fine dim 56, retained dim (200-digit elimination) 47, complement dim 9

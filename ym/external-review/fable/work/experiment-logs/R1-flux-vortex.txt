@@ -1,0 +1,52 @@
+flux n=3 f=0.3000 (total 12-flux f*side^2=10.80 rad, in units of 2pi: 1.72) seed=1
+   constant field : E=78.78643 E(B_(n//2))=1.60789 M(0)=0.29888
+   kicked + cooled: E=78.64105 (540 sweeps) E(B_(n//2))=1.25459 M(0)=0.23942 maxM_inner=0.27992
+   annealed+cooled: E=78.64105 (350 sweeps) E(B_(n//2))=1.25458 M(0)=0.23942 maxM_inner=0.27992
+   E(B_r) annealed: 1.2546 17.1322 78.6411
+flux n=3 f=0.6000 (total 12-flux f*side^2=21.60 rad, in units of 2pi: 3.44) seed=1
+   constant field : E=308.10798 E(B_(n//2))=6.28792 M(0)=0.59104
+   kicked + cooled: E=276.24800 (500 sweeps) E(B_(n//2))=0.95955 M(0)=0.15711 maxM_inner=0.25414
+   annealed+cooled: E=282.81842 (1220 sweeps) E(B_(n//2))=1.05437 M(0)=0.10660 maxM_inner=0.28418
+   E(B_r) annealed: 1.0544 37.4845 282.8184
+flux n=3 f=1.2000 (total 12-flux f*side^2=43.20 rad, in units of 2pi: 6.88) seed=1
+   constant field : E=1124.80092 E(B_(n//2))=22.95512 M(0)=1.12928
+   kicked + cooled: E=852.92083 (1540 sweeps) E(B_(n//2))=0.38433 M(0)=0.06850 maxM_inner=0.19660
+   annealed+cooled: E=852.94206 (2000 sweeps) E(B_(n//2))=0.36808 M(0)=0.06315 maxM_inner=0.18572
+   E(B_r) annealed: 0.3681 39.4794 852.9421
+flux n=4 f=0.1500 (total 12-flux f*side^2=9.60 rad, in units of 2pi: 1.53) seed=1
+   constant field : E=58.21073 E(B_(n//2))=4.49157 M(0)=0.14986
+   kicked + cooled: E=58.21073 (540 sweeps) E(B_(n//2))=4.49157 M(0)=0.14986 maxM_inner=0.14986
+   annealed+cooled: E=69.63929 (910 sweeps) E(B_(n//2))=10.41806 M(0)=0.18967 maxM_inner=0.18967
+   E(B_r) annealed: 2.1085 10.4181 29.1644 69.6393
+flux n=4 f=0.3000 (total 12-flux f*side^2=19.20 rad, in units of 2pi: 3.06) seed=1
+   constant field : E=231.53564 E(B_(n//2))=17.86540 M(0)=0.29888
+   kicked + cooled: E=213.02176 (950 sweeps) E(B_(n//2))=4.72612 M(0)=0.04048 maxM_inner=0.23355
+   annealed+cooled: E=220.02051 (1470 sweeps) E(B_(n//2))=6.94507 M(0)=0.05573 maxM_inner=0.23684
+   E(B_r) annealed: 0.2778 6.9451 59.4253 220.0205
+flux n=4 f=0.6000 (total 12-flux f*side^2=38.40 rad, in units of 2pi: 6.11) seed=1
+   constant field : E=905.46017 E(B_(n//2))=69.86575 M(0)=0.59104
+   kicked + cooled: E=690.70703 (2000 sweeps) E(B_(n//2))=4.38197 M(0)=0.07156 maxM_inner=0.25010
+   annealed+cooled: E=695.33684 (2000 sweeps) E(B_(n//2))=4.37280 M(0)=0.09106 maxM_inner=0.27232
+   E(B_r) annealed: 0.1457 4.3728 98.0805 695.3368
+flux n=4 f=1.2000 (total 12-flux f*side^2=76.80 rad, in units of 2pi: 12.22) seed=1
+   constant field : E=3305.53740 E(B_(n//2))=255.05690 M(0)=1.12928
+   kicked + cooled: E=2067.61762 (2000 sweeps) E(B_(n//2))=2.06909 M(0)=0.03147 maxM_inner=0.20193
+   annealed+cooled: E=2077.17109 (2000 sweeps) E(B_(n//2))=2.37883 M(0)=0.01354 maxM_inner=0.23885
+   E(B_r) annealed: 0.0401 2.3788 121.4365 2077.1711
+flux n=5 f=0.6000 (total 12-flux f*side^2=60.00 rad, in units of 2pi: 9.55) seed=1
+   constant field : E=2113.43906 E(B_(n//2))=69.86575 M(0)=0.59104
+   kicked + cooled: E=1380.69885 (1200 sweeps) E(B_(n//2))=0.30454 M(0)=0.01531 maxM_inner=0.08273
+   annealed+cooled: E=1413.82118 (1200 sweeps) E(B_(n//2))=0.58306 M(0)=0.01822 maxM_inner=0.09092
+   E(B_r) annealed: 0.0206 0.5831 13.0437 224.1672 1413.8212
+vortex n=3 seed=1: thin sheet has 49 plaquettes = -1, E_thin=98.0; after cooling (110 sweeps) E=72.5344, boundary -1 plaquettes=24
+   E(B_r), r=1..n: 0.79140 9.99385 72.53443
+   M(0)=0.14847  n^2*M(0)=1.3362  max M over B_(n//2)=0.36807
+vortex n=4 seed=1: thin sheet has 81 plaquettes = -1, E_thin=162.0; after cooling (220 sweeps) E=100.4586, boundary -1 plaquettes=32
+   E(B_r), r=1..n: 0.20075 2.21591 14.27791 100.45862
+   M(0)=0.08907  n^2*M(0)=1.4251  max M over B_(n//2)=0.33753
+vortex n=5 seed=1: thin sheet has 121 plaquettes = -1, E_thin=242.0; after cooling (340 sweeps) E=128.6582, boundary -1 plaquettes=40
+   E(B_r), r=1..n: 0.07351 0.81758 3.70991 18.65548 128.65818
+   M(0)=0.05775  n^2*M(0)=1.4438  max M over B_(n//2)=0.13111
+vortex n=6 seed=1: thin sheet has 169 plaquettes = -1, E_thin=338.0; after cooling (500 sweeps) E=157.0297, boundary -1 plaquettes=48
+   E(B_r), r=1..n: 0.03321 0.37499 1.62472 5.20783 23.12082 157.02974
+   M(0)=0.04014  n^2*M(0)=1.4452  max M over B_(n//2)=0.12634

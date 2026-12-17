@@ -1,0 +1,142 @@
+## Unique (review, target, digest) pairs: 302
+FINAL: 168
+UNCOMMITTED: 52
+EXTERNAL-OR-UNKNOWN: 43
+OTHERFILE: 35
+EARLIER: 4
+
+## UNCOMMITTED
+| review (first commit #, time) | target | digest | target first committed (#, time) | target versions |
+|---|---|---|---|---|
+| bounded-net-audit.md (#16, 19:58) | ym/proofs/local-entropy.md | 6f78aa8f6142 | #15 19:46 | #15:59f3a4e9 |
+| bounded-net.md (#15, 19:46) | ym/proofs/local-entropy.md | 6f78aa8f6142 | #15 19:46 | #15:59f3a4e9 |
+| coarse-information.md (#19, 20:34) | ym/proofs/coarse-line.md | ccb981c66166 | #19 20:34 | #19:da924828 |
+| coarse-innovation.md (#22, 21:02) | ym/proofs/signed-locality.md | 80e2accaffc0 | #21 20:53 | #21:b456e739 |
+| coarse-line-audit.md (#21, 20:53) | ym/proofs/coarse-line.md | 783922a90c34 | #19 20:34 | #19:da924828 |
+| covariant-green-audit.md (#42, 23:35) | ym/proofs/covariant-green.md | 951e8e8c0b76 | #42 23:35 | #42:fa083b07, #45:e6eba030 |
+| covariant-moment-audit.md (#45, 23:45) | ym/proofs/covariant-tail.md | 8eb1f41a65be | #44 23:40 | #44:c2622122, #45:99df73ef |
+| covariant-tail-audit.md (#44, 23:40) | ym/proofs/covariant-tail.md | 8eb1f41a65be | #44 23:40 | #44:c2622122, #45:99df73ef |
+| covariant-tail-audit.md (#44, 23:40) | ym/proofs/covariant-green.md | 951e8e8c0b76 | #42 23:35 | #42:fa083b07, #45:e6eba030 |
+| diffusion-audit.md (#30, 22:15) | ym/proofs/diffusion.md | 642f9c20204e | #30 22:15 | #30:4fbaf94d |
+| diffusion-ergodic.md (#32, 22:30) | ym/proofs/diffusion.md | 642f9c20204e | #30 22:15 | #30:4fbaf94d |
+| diffusion-independent.md (#30, 22:15) | ym/proofs/diffusion.md | 61a13734be0d | #30 22:15 | #30:4fbaf94d |
+| diffusion-limit-audit.md (#32, 22:30) | ym/proofs/diffusion-limit.md | 5ff5a469148f | #32 22:30 | #32:c7e02b37 |
+| extensive-audit.md (#14, 19:30) | ym/proofs/extensive.md | 2e2a432b2627 | #14 19:30 | #14:8fd2791e |
+| local-entropy-audit.md (#15, 19:46) | ym/proofs/local-entropy.md | 6f78aa8f6142 | #15 19:46 | #15:59f3a4e9 |
+| log-packing-audit.md (#16, 19:58) | ym/proofs/log-packing.md | e1876cbc4997 | #16 19:58 | #16:ddebf187 |
+| log-packing-audit.md (#16, 19:58) | ym/proofs/log-period.md | e8ec8f2bbb10 | #16 19:58 | #16:2448aedb |
+| log-period-audit.md (#16, 19:58) | ym/proofs/log-period.md | e8ec8f2bbb10 | #16 19:58 | #16:2448aedb |
+| log-period-packing.md (#16, 19:58) | ym/proofs/log-period.md | e8ec8f2bbb10 | #16 19:58 | #16:2448aedb |
+| maxwell-quarter-audit.md (#14, 19:30) | ym/reviews/wilson-strip-moments.md | 0f5e0e7154b2 | #14 19:30 | #14:4c05ab82 |
+| momentum-audit.md (#26, 21:46) | ym/proofs/retained-band.md | 7adbb12d8c43 | #26 21:46 | #26:4aac2a51 |
+| phase-area-audit.md (#31, 22:27) | ym/proofs/phase-area.md | 6527fb974b2f | #31 22:27 | #31:4a47c691 |
+| phase-area-independent.md (#31, 22:27) | ym/proofs/phase-area.md | 6527fb974b2f | #31 22:27 | #31:4a47c691 |
+| purity-uv-audit.md (#15, 19:46) | ym/reviews/wilson-strip-audit.md | 22bfc66760a1 | #14 19:30 | #14:49a8d013 |
+| retained-band-audit.md (#26, 21:46) | ym/proofs/retained-band.md | 7adbb12d8c43 | #26 21:46 | #26:4aac2a51 |
+| retained-converse.md (#26, 21:46) | ym/proofs/retained-band.md | 22695d490c45 | #26 21:46 | #26:4aac2a51 |
+| retained-converse.md (#26, 21:46) | ym/reviews/retained-stability.md | f3a6a53f9c7d | #26 21:46 | #26:f3d5b6a0 |
+| retained-factor-audit.md (#27, 21:57) | ym/proofs/retained-band.md | 7adbb12d8c43 | #26 21:46 | #26:4aac2a51 |
+| retained-spatial.md (#29, 22:11) | ym/proofs/retained-band.md | 7adbb12d8c43 | #26 21:46 | #26:4aac2a51 |
+| retained-stability.md (#26, 21:46) | ym/proofs/retained-band.md | 7adbb12d8c43 | #26 21:46 | #26:4aac2a51 |
+| shield-bootstrap-audit.md (#25, 21:37) | ym/reviews/shield-bootstrap.md | 5c6176a09305 | #25 21:37 | #25:eacc36a1 |
+| shield-poincare-audit.md (#29, 22:11) | ym/proofs/sweep-propagation.md | e5afed285e27 | #28 21:59 | #28:e2a5188c |
+| shield-poincare.md (#29, 22:11) | ym/proofs/sweep-propagation.md | e5afed285e27 | #28 21:59 | #28:e2a5188c |
+| shield-sweeps.md (#28, 21:59) | ym/proofs/sweep-propagation.md | e5afed285e27 | #28 21:59 | #28:e2a5188c |
+| star-band-audit.md (#35, 22:50) | ym/proofs/star-band.md | 25b7cc7be945 | #35 22:50 | #35:c4b27880 |
+| sweep-propagation-audit.md (#28, 21:59) | ym/proofs/sweep-propagation.md | e5afed285e27 | #28 21:59 | #28:e2a5188c |
+| thermal-fidelity.md (#18, 20:19) | ym/proofs/thermal-fidelity.md | 8eb6844c05b0 | #18 20:19 | #18:344a2284 |
+| thermal-filter-audit.md (#19, 20:34) | ym/proofs/thermal-fidelity.md | 8eb6844c05b0 | #18 20:19 | #18:344a2284 |
+| wilson-boundary-audit.md (#39, 23:16) | ym/proofs/wilson-boundary.md | 92dad080e7c0 | #39 23:16 | #39:1701486b |
+| wilson-centered-independent.md (#41, 23:27) | ym/proofs/wilson-moments.md | 35693241ebe8 | #39 23:16 | #39:be92e553 |
+| wilson-centered-quantitative-audit.md (#41, 23:27) | ym/proofs/wilson-centered.md | b9c7fc3ed364 | #41 23:27 | #41:89539506, #43:c97cddfa |
+| wilson-centered-quantitative-audit.md (#41, 23:27) | ym/proofs/wilson-interior-entropy.md | c9d814a5d56c | #41 23:27 | #41:fbd362f2 |
+| wilson-curvature-audit.md (#38, 23:05) | ym/proofs/wilson-curvature.md | 2e8d68b3caeb | #38 23:05 | #38:38f91029 |
+| wilson-curvature-audit.md (#38, 23:05) | ym/proofs/wilson-filling.md | 9e01c864d4ac | #37 23:04 | #37:59017b98 |
+| wilson-curvature-strength-audit.md (#39, 23:16) | ym/proofs/wilson-boundary.md | 92dad080e7c0 | #39 23:16 | #39:1701486b |
+| wilson-entropy-interior.md (#41, 23:27) | ym/proofs/wilson-moments.md | 35693241ebe8 | #39 23:16 | #39:be92e553 |
+| wilson-entropy-range-audit.md (#43, 23:37) | ym/proofs/wilson-centered.md | b9c7fc3ed364 | #41 23:27 | #41:89539506, #43:c97cddfa |
+| wilson-moments-audit.md (#39, 23:16) | ym/proofs/wilson-boundary.md | 92dad080e7c0 | #39 23:16 | #39:1701486b |
+| wilson-quotient-ground-audit.md (#39, 23:16) | ym/proofs/wilson-boundary.md | 92dad080e7c0 | #39 23:16 | #39:1701486b |
+| wilson-score-audit.md (#43, 23:37) | ym/proofs/wilson-interior-entropy.md | b9c7fc3ed364 | #41 23:27 | #41:fbd362f2 |
+| wilson-score-audit.md (#43, 23:37) | ym/proofs/wilson-interior-entropy.md | c9d814a5d56c | #41 23:27 | #41:fbd362f2 |
+| wilson-strip-audit.md (#14, 19:30) | ym/reviews/wilson-strip-moments.md | 22bfc66760a1 | #14 19:30 | #14:4c05ab82 |
+
+## EARLIER
+| review (first commit #, time) | target | digest | target first committed (#, time) | target versions |
+|---|---|---|---|---|
+| plaquette-audit.md (#21, 20:53) | ym/proofs/plaquette-healing.md | 335553622b17 | #20 20:45 | #20:33555362, #21:a5d45380 |
+| retained-integrated.md (#24, 21:25) | ym/proofs/retained-gap.md | 42525ea6aa81 | #23 21:10 | #23:42525ea6, #24:dab8aaa2 |
+| shield-bootstrap-audit.md (#25, 21:37) | ym/proofs/retained-gap.md | 42525ea6aa81 | #23 21:10 | #23:42525ea6, #24:dab8aaa2 |
+| shield-bootstrap.md (#25, 21:37) | ym/proofs/retained-gap.md | 42525ea6aa81 | #23 21:10 | #23:42525ea6, #24:dab8aaa2 |
+
+## Targets whose only reviewed digests are UNCOMMITTED (no reviewer digest equals any committed text)
+ym/proofs/covariant-green.md ['UNCOMMITTED']
+ym/proofs/covariant-tail.md ['UNCOMMITTED']
+ym/proofs/extensive.md ['UNCOMMITTED']
+ym/proofs/star-band.md ['UNCOMMITTED']
+ym/proofs/thermal-fidelity.md ['UNCOMMITTED']
+ym/proofs/wilson-boundary.md ['UNCOMMITTED']
+ym/proofs/wilson-centered.md ['UNCOMMITTED']
+ym/proofs/wilson-interior-entropy.md ['UNCOMMITTED']
+
+## Proof files (ym/proofs) by strongest digest evidence
+block-scale.md               versions 1 -> no digest quoted by any review
+coarse-line.md               versions 1 -> FINAL text reviewed
+coarse-shield.md             versions 1 -> FINAL text reviewed
+covariant-green.md           versions 2 -> only UNCOMMITTED drafts reviewed
+covariant-tail.md            versions 2 -> only UNCOMMITTED drafts reviewed
+diffusion-limit.md           versions 1 -> FINAL text reviewed
+diffusion.md                 versions 1 -> FINAL text reviewed
+entropy-volume.md            versions 1 -> FINAL text reviewed
+extensive.md                 versions 1 -> only UNCOMMITTED drafts reviewed
+finite-stress.md             versions 2 -> no digest quoted by any review
+local-entropy.md             versions 1 -> FINAL text reviewed
+log-packing.md               versions 1 -> FINAL text reviewed
+log-period.md                versions 1 -> FINAL text reviewed
+maxwell-local.md             versions 1 -> FINAL text reviewed
+maxwell-scale.md             versions 1 -> FINAL text reviewed
+phase-area.md                versions 1 -> FINAL text reviewed
+plaquette-healing.md         versions 2 -> FINAL text reviewed
+purity.md                    versions 2 -> FINAL text reviewed
+retained-band.md             versions 1 -> FINAL text reviewed
+retained-gap.md              versions 2 -> FINAL text reviewed
+shear.md                     versions 1 -> no digest quoted by any review
+signed-locality.md           versions 1 -> FINAL text reviewed
+sphere.md                    versions 1 -> no digest quoted by any review
+star-band.md                 versions 1 -> only UNCOMMITTED drafts reviewed
+stress-power.md              versions 1 -> no digest quoted by any review
+stress.md                    versions 2 -> no digest quoted by any review
+sweep-propagation.md         versions 1 -> FINAL text reviewed
+thermal-fidelity.md          versions 1 -> only UNCOMMITTED drafts reviewed
+trial.md                     versions 1 -> no digest quoted by any review
+wilson-boundary.md           versions 1 -> only UNCOMMITTED drafts reviewed
+wilson-centered.md           versions 2 -> only UNCOMMITTED drafts reviewed
+wilson-curvature.md          versions 1 -> FINAL text reviewed
+wilson-filling.md            versions 1 -> FINAL text reviewed
+wilson-interior-entropy.md   versions 1 -> only UNCOMMITTED drafts reviewed
+wilson-moments.md            versions 1 -> FINAL text reviewed
+window.md                    versions 1 -> no digest quoted by any review
+
+## EXTERNAL-OR-UNKNOWN digests (count by digest)
+1b010c933d7f 14
+dce292cd9dfb 3
+a86e819be0ad 3
+4184106fab0a 2
+0ec6b80c06bb 2
+d336cdd9ca8a 2
+3558403ca14c 2
+1355af6db1ac 1
+642f9c20204e 1
+bcd7ab687b58 1
+56029be75e18 1
+494c999d0ed2 1
+8c309fcb63ef 1
+d268921dd8fd 1
+643a510a9377 1
+f89fddc50466 1
+dcde07c74a0f 1
+3e08083df465 1
+b03e80237d86 1
+9e01c864d4ac 1
+c9d814a5d56c 1
+35693241ebe8 1

@@ -1,0 +1,81 @@
+== (a) exact rational check of the cycle ==
+  colour 1: (-1, 1, -1) -> (1, 1, -1)  prob = 1/3
+  colour 2: (1, 1, -1) -> (1, -1, -1)  prob = 1/3
+  colour 3: (1, -1, -1) -> (1, -1, 1)  prob = 1/3
+  colour 1: (1, -1, 1) -> (-1, -1, 1)  prob = 1/3
+  colour 2: (-1, -1, 1) -> (-1, 1, 1)  prob = 1/3
+  colour 3: (-1, 1, 1) -> (-1, 1, -1)  prob = 1/3
+  all moves exactly 1/3: True
+  every cycle state has prob t^M/Z: True
+  Z == 1+6t+6t^2+2t^3+12t^M: True
+  min over states/colours of P(update picks label 0) = 1/3 >= 1/3: True
+  reversed scan order 3,2,1 also has a 1/3-cycle: True
+
+== (b) static factorisation with prescribed C (dual BL form) ==
+  C=2.0  r=2.500000  M=5  (need M > max(3, 2/(r-2)) = 4.0000)
+    t=0.5     BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -2.422e-02
+    t=0.3     BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -1.655e-02
+    t=0.2     BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -1.430e-02
+    t=0.1     BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -3.658e-03
+    t=0.05    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -2.199e-03
+    t=0.02    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -6.552e-04
+    t=0.01    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -2.562e-04
+    t=0.003   BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -7.791e-05
+    t=0.001   BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -1.520e-05
+  C=1.25  r=2.200000  M=11  (need M > max(3, 2/(r-2)) = 10.0000)
+    t=0.5     BL sup ~ 1.096773504455  (holds iff <=1)   max tested [D - C*sum E_i] = -8.283e-03
+    t=0.3     BL sup ~ 1.043725107673  (holds iff <=1)   max tested [D - C*sum E_i] = -3.771e-03
+    t=0.2     BL sup ~ 1.013728711326  (holds iff <=1)   max tested [D - C*sum E_i] = -3.313e-03
+    t=0.1     BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -1.685e-03
+    t=0.05    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -1.240e-03
+    t=0.02    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -2.478e-04
+    t=0.01    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -3.942e-05
+    t=0.003   BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -3.206e-05
+    t=0.001   BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -7.924e-06
+  C=1.1  r=2.090909  M=23  (need M > max(3, 2/(r-2)) = 22.0000)
+    t=0.5     BL sup ~ 1.174356107400  (holds iff <=1)   max tested [D - C*sum E_i] = +3.085e-01
+    t=0.3     BL sup ~ 1.108039351611  (holds iff <=1)   max tested [D - C*sum E_i] = +1.429e-01
+    t=0.2     BL sup ~ 1.062078838545  (holds iff <=1)   max tested [D - C*sum E_i] = +3.520e-02
+    t=0.1     BL sup ~ 1.012961749919  (holds iff <=1)   max tested [D - C*sum E_i] = -1.170e-03
+    t=0.05    BL sup ~ 1.000000093599  (holds iff <=1)   max tested [D - C*sum E_i] = -3.179e-04
+    t=0.02    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -1.330e-04
+    t=0.01    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -4.785e-05
+    t=0.003   BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -1.814e-05
+    t=0.001   BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -2.612e-06
+  C=1.05  r=2.047619  M=43  (need M > max(3, 2/(r-2)) = 42.0000)
+    t=0.5     BL sup ~ 1.221799100273  (holds iff <=1)   max tested [D - C*sum E_i] = +4.149e-01
+    t=0.3     BL sup ~ 1.152918750093  (holds iff <=1)   max tested [D - C*sum E_i] = +2.773e-01
+    t=0.2     BL sup ~ 1.100912718680  (holds iff <=1)   max tested [D - C*sum E_i] = +1.718e-01
+    t=0.1     BL sup ~ 1.034745384392  (holds iff <=1)   max tested [D - C*sum E_i] = +3.110e-02
+    t=0.05    BL sup ~ 1.005523479078  (holds iff <=1)   max tested [D - C*sum E_i] = -2.708e-04
+    t=0.02    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -9.501e-05
+    t=0.01    BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -4.909e-05
+    t=0.003   BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -9.049e-06
+    t=0.001   BL sup ~ 1.000000000000  (holds iff <=1)   max tested [D - C*sum E_i] = -2.251e-06
+  control: C=1.25, r=2.2, M=6 violates M>2/(r-2)=10.0
+    t=0.1     BL sup ~ 1.073224
+    t=0.01    BL sup ~ 2.136486
+    t=0.001   BL sup ~ 4.858596
+
+== (c) 2->4 norm of s sweeps (latent chain) ==
+  C=2.0 M=5 t=0.05: p = t^M/Z = 2.376e-07
+    s=1: P^s(start,end)=3.703704e-02 (3^-3s=3.703704e-02)  indicator ratio=2.2078  claimed lower bd=1.6776  numeric 2->4 norm>=3.8250
+    s=2: P^s(start,end)=1.372097e-03 (3^-3s=1.371742e-03)  indicator ratio=0.0818  claimed lower bd=0.0621  numeric 2->4 norm>=1.0000
+    s=3: P^s(start,end)=5.105179e-05 (3^-3s=5.080526e-05)  indicator ratio=0.0030  claimed lower bd=0.0023  numeric 2->4 norm>=1.0000
+    s=4: P^s(start,end)=2.119784e-06 (3^-3s=1.881676e-06)  indicator ratio=0.0005  claimed lower bd=0.0001  numeric 2->4 norm>=1.0000
+    s=6: P^s(start,end)=2.401791e-07 (3^-3s=2.581175e-09)  indicator ratio=0.0005  claimed lower bd=0.0000  numeric 2->4 norm>=1.0000
+    random scan, 9 single updates (=3 sweeps' worth), conflict-set indicator ratio = 0.1260
+  C=2.0 M=5 t=0.01: p = t^M/Z = 9.429e-11
+    s=1: P^s(start,end)=3.703704e-02 (3^-3s=3.703704e-02)  indicator ratio=15.6424  claimed lower bd=11.8857  numeric 2->4 norm>=27.0936
+    s=2: P^s(start,end)=1.371743e-03 (3^-3s=1.371742e-03)  indicator ratio=0.5794  claimed lower bd=0.4402  numeric 2->4 norm>=1.0035
+    s=3: P^s(start,end)=5.080538e-05 (3^-3s=5.080526e-05)  indicator ratio=0.0215  claimed lower bd=0.0163  numeric 2->4 norm>=1.0000
+    s=4: P^s(start,end)=1.881772e-06 (3^-3s=1.881676e-06)  indicator ratio=0.0008  claimed lower bd=0.0006  numeric 2->4 norm>=1.0000
+    s=6: P^s(start,end)=2.675464e-09 (3^-3s=2.581175e-09)  indicator ratio=0.0000  claimed lower bd=0.0000  numeric 2->4 norm>=1.0000
+    random scan, 9 single updates (=3 sweeps' worth), conflict-set indicator ratio = 0.8905
+  C=2.0 M=5 t=0.002: p = t^M/Z = 3.162e-14
+    s=1: P^s(start,end)=3.703704e-02 (3^-3s=3.703704e-02)  indicator ratio=115.5917  claimed lower bd=87.8307  numeric 2->4 norm>=200.2107
+    s=2: P^s(start,end)=1.371742e-03 (3^-3s=1.371742e-03)  indicator ratio=4.2812  claimed lower bd=3.2530  numeric 2->4 norm>=7.4152
+    s=3: P^s(start,end)=5.080526e-05 (3^-3s=5.080526e-05)  indicator ratio=0.1586  claimed lower bd=0.1205  numeric 2->4 norm>=1.0000
+    s=4: P^s(start,end)=1.881676e-06 (3^-3s=1.881676e-06)  indicator ratio=0.0059  claimed lower bd=0.0045  numeric 2->4 norm>=1.0000
+    s=6: P^s(start,end)=2.581206e-09 (3^-3s=2.581175e-09)  indicator ratio=0.0000  claimed lower bd=0.0000  numeric 2->4 norm>=1.0000
+    random scan, 9 single updates (=3 sweeps' worth), conflict-set indicator ratio = 6.5806

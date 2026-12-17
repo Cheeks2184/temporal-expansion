@@ -1,0 +1,24 @@
+distinct digests quoted in ym/reviews: 162
+   109  project file, committed version
+    34  project file, snapshot version
+    17  unresolved (not a project file version; possibly an external document)
+     2  external artifact pinned in sources/audit.py
+
+unresolved digests and the reviews quoting them:
+  4184106fab0aa9f9  causal-completion.md, stress-integrated.md
+  dce292cd9dfbb36e  coarse-innovation.md, coarse-source-audit.md, coarse-source.md
+  a86e819be0ad334b  lsi-claim-audit.md
+  0ec6b80c06bb  lsi-claim-audit.md, lsi-claim.md
+  56029be75e18  lsi-claim-audit.md
+  d336cdd9ca8a  lsi-claim-audit.md, lsi-claim.md
+  494c999d0ed2  lsi-claim-audit.md
+  8c309fcb63ef  lsi-claim-audit.md
+  d268921dd8fd  lsi-claim.md
+  643a510a9377  lsi-claim.md
+  a86e819be0ad  lsi-claim.md, star-band-audit.md
+  0f5e0e7154b256fa  maxwell-quarter-audit.md
+  f89fddc50466f54c  orbifold-claim.md
+  22695d490c457719  retained-converse.md
+  dcde07c74a0f  stochastic-frontier.md
+  3e08083df465  stochastic-frontier.md
+  b03e80237d868a98  wilson-curvature-independent.md

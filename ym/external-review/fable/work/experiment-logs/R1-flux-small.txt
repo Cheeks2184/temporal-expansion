@@ -1,0 +1,20 @@
+flux n=2 f=0.2500 (total 12-flux f*side^2=4.00 rad, in units of 2pi: 0.64) seed=1
+   constant field : E=12.43503 E(B_(n//2))=1.11915 M(0)=0.24935
+   kicked + cooled: E=12.43503 (40 sweeps) E(B_(n//2))=1.11915 M(0)=0.24935 maxM_inner=0.24935
+   annealed+cooled: E=12.43503 (40 sweeps) E(B_(n//2))=1.11915 M(0)=0.24935 maxM_inner=0.24935
+   E(B_r) annealed: 1.1192 12.4350
+flux n=3 f=0.1111 (total 12-flux f*side^2=4.00 rad, in units of 2pi: 0.64) seed=1
+   constant field : E=10.87552 E(B_(n//2))=0.22195 M(0)=0.11104
+   kicked + cooled: E=10.87552 (70 sweeps) E(B_(n//2))=0.22195 M(0)=0.11104 maxM_inner=0.11104
+   annealed+cooled: E=10.87552 (80 sweeps) E(B_(n//2))=0.22195 M(0)=0.11104 maxM_inner=0.11104
+   E(B_r) annealed: 0.2219 2.4661 10.8755
+flux n=4 f=0.0625 (total 12-flux f*side^2=4.00 rad, in units of 2pi: 0.64) seed=1
+   constant field : E=10.12170 E(B_(n//2))=0.78100 M(0)=0.06249
+   kicked + cooled: E=10.12170 (110 sweeps) E(B_(n//2))=0.78100 M(0)=0.06249 maxM_inner=0.06249
+   annealed+cooled: E=10.12170 (130 sweeps) E(B_(n//2))=0.78100 M(0)=0.06249 maxM_inner=0.06249
+   E(B_r) annealed: 0.0703 0.7810 3.4442 10.1217
+flux n=2 f=0.6000 (total 12-flux f*side^2=9.60 rad, in units of 2pi: 1.53) seed=1
+   constant field : E=69.86575 E(B_(n//2))=6.28792 M(0)=0.59104
+   kicked + cooled: E=69.86575 (930 sweeps) E(B_(n//2))=6.28792 M(0)=0.59104 maxM_inner=0.59104
+   annealed+cooled: E=69.86575 (1620 sweeps) E(B_(n//2))=6.28792 M(0)=0.59104 maxM_inner=0.59104
+   E(B_r) annealed: 6.2879 69.8658

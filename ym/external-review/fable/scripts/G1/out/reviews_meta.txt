@@ -1,0 +1,334 @@
+## Review provenance table
+| review | bytes | first commit # | later edits (commit #) | declared mode | model | effort | digests quoted | latest checkout cited (#) |
+|---|---|---|---|---|---|---|---|---|
+| bare-star-information.md | 24045 | 34 | - | proof-seen | Astra | - | 2 | 32 |
+| bounded-net-audit.md | 22878 | 16 | - | proof-seen | Astra | xhigh | 4 | 14 |
+| bounded-net.md | 23962 | 15 | - | unspecified | - | - | 2 | - |
+| bounded-window.md | 19693 | 3 | - | statement-first | Astra | - | 0 | 1 |
+| bulk-audit.md | 20904 | 18 | - | proof-seen | Astra | xhigh | 3 | 16 |
+| bulk-comparison.md | 18460 | 18 | - | unspecified | Astra | xhigh | 0 | 16 |
+| causal-completion.md | 12828 | 4 | - | statement-first | - | - | 1 | - |
+| coarse-flags.md | 22341 | 20 | - | unspecified | - | - | 3 | 18 |
+| coarse-information.md | 40132 | 19 | - | unspecified | - | - | 3 | - |
+| coarse-innovation.md | 49211 | 22 | - | unspecified | - | - | 7 | 21 |
+| coarse-line-audit.md | 31157 | 21 | - | proof-seen | Astra | - | 3 | 19 |
+| coarse-shield-audit.md | 25438 | 23 | - | proof-seen | - | - | 4 | 21 |
+| coarse-shield.md | 22912 | 22 | - | statement-first | - | - | 4 | 21 |
+| coarse-source-audit.md | 22537 | 24 | - | proof-seen | - | - | 6 | 22 |
+| coarse-source.md | 27938 | 22 | - | proof-seen | - | - | 5 | 19 |
+| conditional-slices.md | 21129 | 18 | - | unspecified | - | - | 1 | 16 |
+| construction-frontier.md | 22785 | 2 | - | unspecified | - | - | 0 | - |
+| covariant-green-audit.md | 18518 | 42 | - | proof-seen | Astra | - | 2 | - |
+| covariant-moment-audit.md | 33294 | 45 | - | unspecified | Astra | - | 5 | - |
+| covariant-quotient-audit.md | 30928 | 45 | - | proof-seen | Astra | - | 2 | - |
+| covariant-retained-audit.md | 27150 | 45 | - | proof-seen | Astra | - | 4 | - |
+| covariant-screening.md | 24772 | 42 | - | statement-first | - | - | 1 | 40 |
+| covariant-tail-audit.md | 21994 | 44 | - | proof-seen | Astra | - | 4 | - |
+| covariant-tail.md | 40991 | 44 | - | statement-first | Astra | - | 0 | 40 |
+| diffusion-audit.md | 24249 | 30 | - | proof-seen | - | - | 3 | 28 |
+| diffusion-ergodic.md | 30367 | 32 | - | statement-first | Astra | - | 3 | 28 |
+| diffusion-independent.md | 24956 | 30 | - | statement-first | - | - | 5 | 28 |
+| diffusion-limit-audit.md | 27778 | 32 | - | unspecified | Astra | - | 5 | 30 |
+| electric-test.md | 20569 | 12 | - | statement-first | Astra | xhigh | 1 | 11 |
+| entropy-defect-independent.md | 22971 | 33 | - | statement-first | Astra | - | 3 | 31 |
+| entropy-volume-audit.md | 22274 | 33 | - | proof-seen | Astra | - | 5 | 32 |
+| entropy-volume-independent.md | 15992 | 33 | - | statement-first | Astra | - | 0 | 32 |
+| extensive-audit.md | 20770 | 14 | - | proof-seen | Astra | xhigh | 1 | 13 |
+| extensive-information.md | 24025 | 14 | - | statement-first | Astra | - | 4 | 12 |
+| finite-stress-data.md | 14179 | 7 | - | statement-first | Astra | - | 0 | 5 |
+| finite-stress-rank.md | 16382 | 7 | - | proof-seen | Astra | - | 1 | 6 |
+| information-pressure-audit.md | 28394 | 18 | - | unspecified | - | - | 2 | 16 |
+| information-pressure.md | 27030 | 18 | - | statement-first | - | - | 0 | 14 |
+| internal-infrared.md | 22515 | 2 | - | unspecified | - | - | 3 | - |
+| lattice-frontier.md | 35068 | 2 | - | unspecified | Astra | xhigh | 0 | 1 |
+| local-entropy-audit.md | 11179 | 15 | - | unspecified | Astra | xhigh | 1 | 13 |
+| log-packing-audit.md | 10564 | 16 | - | proof-seen | Astra | xhigh | 2 | - |
+| log-period-audit.md | 22252 | 16 | - | proof-seen | - | - | 1 | - |
+| log-period-independent.md | 20566 | 16 | - | statement-first | - | - | 0 | 14 |
+| log-period-packing.md | 14485 | 16 | - | unspecified | - | - | 1 | 15 |
+| lsi-claim-audit.md | 24964 | 34 | - | proof-seen | Astra | - | 7 | 30 |
+| lsi-claim.md | 30974 | 34 | - | unspecified | Astra | - | 6 | - |
+| maxwell-entropy.md | 19025 | 12 | - | statement-first | Astra | - | 0 | - |
+| maxwell-integrated.md | 22630 | 13 | - | statement-first | Astra | - | 2 | - |
+| maxwell-local.md | 26040 | 12 | - | statement-first | Astra | - | 0 | - |
+| maxwell-quarter-audit.md | 30372 | 14 | - | proof-seen | Astra | - | 6 | 12 |
+| maxwell-scale.md | 28014 | 13 | - | unspecified | Astra | - | 1 | 11 |
+| maxwell-sixth.md | 17336 | 13 | - | unspecified | Astra | - | 3 | - |
+| mesoscopic-audit.md | 14810 | 13 | - | unspecified | Astra | - | 2 | 12 |
+| mesoscopic-markov.md | 15300 | 13 | - | statement-first | - | - | 1 | - |
+| momentum-audit.md | 16391 | 26 | - | unspecified | - | - | 3 | 24 |
+| momentum-hole.md | 14579 | 26 | - | unspecified | - | - | 1 | - |
+| nuclearity-edge.md | 25428 | 15 | - | statement-first | - | - | 0 | - |
+| odd-line.md | 16093 | 19 | - | statement-first | - | - | 0 | 17 |
+| orbifold-claim.md | 31646 | 11 | - | unspecified | Astra | xhigh | 1 | - |
+| phase-area-audit.md | 23385 | 31 | - | proof-seen | Astra | - | 5 | 30 |
+| phase-area-independent.md | 33604 | 31 | - | statement-first | Astra | - | 7 | 29 |
+| phase-selection.md | 24472 | 3 | - | statement-first | Astra | - | 2 | - |
+| plaquette-audit.md | 17451 | 21 | - | unspecified | - | - | 6 | 20 |
+| plaquette-healing.md | 21961 | 20 | - | statement-first | - | - | 0 | 19 |
+| pressure-audit.md | 21006 | 11 | - | unspecified | - | - | 3 | - |
+| pressure-route.md | 42660 | 11 | - | unspecified | - | - | 1 | 6 |
+| purity-aspect-audit.md | 21773 | 12 | - | proof-seen | Astra | xhigh | 2 | - |
+| purity-cube.md | 12283 | 12 | - | unspecified | Astra | - | 1 | - |
+| purity-improvement.md | 27591 | 11 | - | proof-seen | Astra | xhigh | 2 | - |
+| purity-integrated.md | 10369 | 11 | - | unspecified | Astra | - | 1 | 10 |
+| purity-rg.md | 21950 | 12 | - | unspecified | Astra | - | 0 | - |
+| purity-short-axis.md | 13000 | 10 | - | statement-first | Astra | - | 0 | - |
+| purity-uv-audit.md | 38306 | 15 | - | proof-seen | Astra | - | 3 | - |
+| quotient-audit.md | 23608 | 27 | - | proof-seen | Astra | - | 5 | 24 |
+| quotient-vacuum.md | 31560 | 27 | - | unspecified | Astra | - | 3 | 22 |
+| retained-band-audit.md | 25323 | 26 | - | proof-seen | Astra | - | 3 | 24 |
+| retained-completeness.md | 36625 | 24 | - | unspecified | Astra | - | 3 | 23 |
+| retained-converse.md | 44774 | 26 | - | unspecified | Astra | - | 6 | 25 |
+| retained-factor-audit.md | 23414 | 27 | - | unspecified | Astra | - | 4 | 26 |
+| retained-integrated.md | 23312 | 24 | - | proof-seen | - | - | 5 | 23 |
+| retained-spatial-audit.md | 30320 | 29 | - | unspecified | Astra | - | 3 | 26 |
+| retained-spatial.md | 36147 | 29 | - | proof-seen | Astra | - | 3 | 26 |
+| retained-stability.md | 30757 | 26 | - | statement-first | Astra | - | 4 | 24 |
+| scan-entropy-audit.md | 20764 | 29 | - | unspecified | - | - | 2 | - |
+| scan-entropy.md | 19832 | 29 | - | proof-seen | - | - | 0 | 28 |
+| shear-channel.md | 26395 | 8 | - | statement-first | - | - | 0 | 6 |
+| shear-ward.md | 24560 | 9 | - | unspecified | - | - | 0 | - |
+| shield-bootstrap-audit.md | 29335 | 25 | - | unspecified | - | - | 11 | 24 |
+| shield-bootstrap.md | 38487 | 25 | - | unspecified | - | - | 5 | 23 |
+| shield-poincare-audit.md | 27127 | 29 | - | proof-seen | - | - | 7 | 26 |
+| shield-poincare.md | 29847 | 29 | - | proof-seen | - | - | 3 | 25 |
+| shield-sweeps.md | 22728 | 28 | - | statement-first | - | - | 4 | 25 |
+| signed-replica.md | 21275 | 21 | - | statement-first | - | - | 0 | 19 |
+| slice-markov.md | 17722 | 12 | - | statement-first | Astra | - | 0 | 11 |
+| specific-fisher-audit.md | 37158 | 40 | - | unspecified | Astra | - | 5 | 35 |
+| specific-fisher-homogeneous.md | 31454 | 40 | - | unspecified | Astra | - | 3 | 38 |
+| specific-fisher.md | 29445 | 40 | - | statement-first | Astra | - | 5 | 34 |
+| spectral-alternatives.md | 19462 | 2 | - | unspecified | Astra | high | 1 | - |
+| sphere-bootstrap.md | 16060 | 9 | - | statement-first | - | - | 0 | - |
+| star-band-audit.md | 19094 | 35 | - | unspecified | Astra | - | 5 | 34 |
+| star-band-independent.md | 21078 | 35 | - | statement-first | Astra | - | 3 | 34 |
+| stochastic-frontier.md | 32169 | 30 | - | unspecified | Astra | - | 4 | 26 |
+| stress-channel-independent.md | 18008 | 4 | - | statement-first | - | - | 0 | - |
+| stress-flat-audit.md | 14930 | 36 | - | proof-seen | Astra | - | 2 | 35 |
+| stress-flat.md | 18447 | 36 | - | unspecified | Astra | - | 0 | - |
+| stress-integrated.md | 25831 | 6 | 7 | unspecified | - | - | 3 | 4 |
+| stress-power.md | 19092 | 8 | - | statement-first | Astra | - | 0 | - |
+| stress-triangle-gauge-audit.md | 31973 | 12 | - | proof-seen | - | - | 0 | 9 |
+| stress-triangle-gauge.md | 22260 | 9 | - | unspecified | - | - | 0 | - |
+| sweep-propagation-audit.md | 19574 | 28 | - | unspecified | - | - | 6 | - |
+| thermal-dynamics-audit.md | 23741 | 17 | - | unspecified | Astra | - | 4 | - |
+| thermal-dynamics.md | 24336 | 17 | - | unspecified | Astra | - | 0 | 14 |
+| thermal-fidelity.md | 20953 | 18 | - | statement-first | Astra | - | 2 | - |
+| thermal-filter-audit.md | 24565 | 19 | - | proof-seen | Astra | - | 3 | 18 |
+| thermal-transport.md | 23848 | 18 | - | unspecified | Astra | - | 4 | - |
+| thermal-wilson-audit.md | 24524 | 15 | - | unspecified | Astra | - | 3 | 14 |
+| warm-capacity-audit.md | 26266 | 33 | - | unspecified | Astra | - | 4 | 32 |
+| warm-capacity.md | 29166 | 33 | - | unspecified | Astra | - | 3 | 30 |
+| whole-word-audit.md | 34818 | 24 | - | proof-seen | Astra | - | 3 | 23 |
+| wilson-boundary-audit.md | 27286 | 39 | - | unspecified | Astra | - | 3 | 35 |
+| wilson-centered-audit.md | 23608 | 41 | - | proof-seen | Astra | - | 2 | 39 |
+| wilson-centered-independent.md | 29067 | 41 | - | statement-first | Astra | - | 4 | 38 |
+| wilson-centered-quantitative-audit.md | 22372 | 41 | - | proof-seen | Astra | xhigh | 3 | - |
+| wilson-curvature-audit.md | 15609 | 38 | - | proof-seen | - | - | 3 | - |
+| wilson-curvature-independent.md | 22196 | 38 | - | unspecified | Astra | - | 1 | 35 |
+| wilson-curvature-strength-audit.md | 27868 | 39 | - | unspecified | Astra | - | 3 | 35 |
+| wilson-entropy-interior.md | 24728 | 41 | - | statement-first | Astra | - | 2 | 39 |
+| wilson-entropy-range-audit.md | 43209 | 43 | - | unspecified | Astra | - | 4 | 39 |
+| wilson-filling-audit.md | 18236 | 37 | - | proof-seen | Astra | - | 2 | 35 |
+| wilson-ground-independent.md | 34418 | 37 | - | unspecified | Astra | - | 0 | 35 |
+| wilson-interior-entropy-audit.md | 34960 | 41 | - | unspecified | Astra | - | 7 | 39 |
+| wilson-logfree-independent.md | 21943 | 39 | - | statement-first | Astra | - | 0 | 38 |
+| wilson-moments-audit.md | 19739 | 39 | - | proof-seen | Astra | - | 4 | 38 |
+| wilson-quotient-ground-audit.md | 18154 | 39 | - | proof-seen | Astra | - | 2 | 36 |
+| wilson-score-audit.md | 36488 | 43 | - | unspecified | Astra | xhigh | 7 | 41 |
+| wilson-strip-audit.md | 20335 | 14 | - | proof-seen | Astra | - | 1 | 13 |
+| wilson-strip-moments.md | 17910 | 14 | - | unspecified | Astra | - | 2 | 12 |
+
+## Totals
+reviews: 138
+declared mode unspecified: 59
+declared mode proof-seen: 41
+declared mode statement-first: 38
+names a model in preamble: 91
+quotes at least one digest: 108
+cites a checkout commit of this branch: 95
+modified after first commit: 1
+review cites a checkout >= its own first commit (written or revised after that commit existed): 0
+review cites only checkouts strictly before its own first commit: 95
+
+## Digest matching against all committed versions
+full: equals an earlier committed text, later changed: 3
+full: equals final committed text: 120
+full: no committed version: 70
+prefix: equals an earlier committed text, later changed: 2
+prefix: equals final committed text: 82
+prefix: no committed version: 80
+
+## Digests that match no committed version (reviewed text not recoverable)
+ym/reviews/bounded-net-audit.md  1b010c933d7fa42a
+ym/reviews/bounded-net-audit.md  6f78aa8f614267ef
+ym/reviews/bounded-net.md  1b010c933d7fa42a
+ym/reviews/bounded-net.md  6f78aa8f614267ef
+ym/reviews/causal-completion.md  4184106fab0aa9f9
+ym/reviews/coarse-flags.md  1b010c933d7fa42a
+ym/reviews/coarse-flags.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/coarse-flags.md  6ca21d98b4022263fd7f2a3de5b5913b8495ee02
+ym/reviews/coarse-information.md  1b010c933d7fa42a
+ym/reviews/coarse-information.md  ccb981c66166c649
+ym/reviews/coarse-information.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/coarse-innovation.md  1b010c933d7fa42a
+ym/reviews/coarse-innovation.md  80e2accaffc0857f
+ym/reviews/coarse-innovation.md  dce292cd9dfbb36e
+ym/reviews/coarse-innovation.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/coarse-innovation.md  6ca21d98b4022263fd7f2a3de5b5913b8495ee02
+ym/reviews/coarse-line-audit.md  783922a90c349b0e
+ym/reviews/coarse-line-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/coarse-shield-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/coarse-shield.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/coarse-source-audit.md  1b010c933d7fa42a
+ym/reviews/coarse-source-audit.md  dce292cd9dfbb36e
+ym/reviews/coarse-source-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/coarse-source-audit.md  6ca21d98b4022263fd7f2a3de5b5913b8495ee02
+ym/reviews/coarse-source.md  1b010c933d7fa42a
+ym/reviews/coarse-source.md  dce292cd9dfbb36e
+ym/reviews/coarse-source.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/coarse-source.md  6ca21d98b4022263fd7f2a3de5b5913b8495ee02
+ym/reviews/conditional-slices.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/covariant-green-audit.md  951e8e8c0b7644fe
+ym/reviews/covariant-green-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/covariant-moment-audit.md  8eb1f41a65be1b31
+ym/reviews/covariant-moment-audit.md  1355af6db1aceb7b
+ym/reviews/covariant-moment-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/covariant-quotient-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/covariant-retained-audit.md  1b010c933d7fa42a
+ym/reviews/covariant-retained-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/covariant-retained-audit.md  6ca21d98b4022263fd7f2a3de5b5913b8495ee02
+ym/reviews/covariant-screening.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/covariant-tail-audit.md  8eb1f41a65be1b31
+ym/reviews/covariant-tail-audit.md  951e8e8c0b7644fe
+ym/reviews/diffusion-audit.md  642f9c20204e54dd
+ym/reviews/diffusion-ergodic.md  642f9c20204e54dd
+ym/reviews/diffusion-independent.md  642f9c20204e
+ym/reviews/diffusion-independent.md  61a13734be0d
+ym/reviews/diffusion-limit-audit.md  5ff5a469148fc198
+ym/reviews/electric-test.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/entropy-volume-audit.md  bcd7ab687b589f4c
+ym/reviews/extensive-audit.md  2e2a432b2627f454
+ym/reviews/information-pressure-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/internal-infrared.md  1b010c933d7fa42a
+ym/reviews/internal-infrared.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/internal-infrared.md  81a5d257c8e410db227a6665ed08f64fea08e997
+ym/reviews/local-entropy-audit.md  6f78aa8f614267ef
+ym/reviews/log-packing-audit.md  e1876cbc4997a6c7
+ym/reviews/log-packing-audit.md  e8ec8f2bbb102500
+ym/reviews/log-period-audit.md  e8ec8f2bbb102500
+ym/reviews/log-period-packing.md  e8ec8f2bbb102500
+ym/reviews/lsi-claim-audit.md  a86e819be0ad334b
+ym/reviews/lsi-claim-audit.md  0ec6b80c06bb
+ym/reviews/lsi-claim-audit.md  d336cdd9ca8a
+ym/reviews/lsi-claim-audit.md  494c999d0ed2
+ym/reviews/lsi-claim-audit.md  56029be75e18
+ym/reviews/lsi-claim-audit.md  8c309fcb63ef
+ym/reviews/lsi-claim.md  0ec6b80c06bb
+ym/reviews/lsi-claim.md  d268921dd8fd
+ym/reviews/lsi-claim.md  d336cdd9ca8a
+ym/reviews/lsi-claim.md  a86e819be0ad
+ym/reviews/lsi-claim.md  643a510a9377
+ym/reviews/maxwell-integrated.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/maxwell-quarter-audit.md  0f5e0e7154b256fa
+ym/reviews/momentum-audit.md  7adbb12d8c432feb
+ym/reviews/momentum-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/momentum-hole.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/orbifold-claim.md  f89fddc50466f54c
+ym/reviews/phase-area-audit.md  6527fb974b2ffe03
+ym/reviews/phase-area-independent.md  6527fb974b2f
+ym/reviews/phase-selection.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/phase-selection.md  81a5d257c8e410db227a6665ed08f64fea08e997
+ym/reviews/plaquette-audit.md  1b010c933d7fa42a
+ym/reviews/plaquette-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/plaquette-audit.md  6ca21d98b4022263fd7f2a3de5b5913b8495ee02
+ym/reviews/pressure-audit.md  1b010c933d7fa42a
+ym/reviews/pressure-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/pressure-route.md  1b010c933d7fa42a
+ym/reviews/purity-aspect-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/purity-improvement.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/purity-integrated.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/purity-uv-audit.md  22bfc66760a10ed1
+ym/reviews/quotient-audit.md  1b010c933d7fa42a
+ym/reviews/quotient-audit.md  3558403ca14c11e3
+ym/reviews/quotient-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/quotient-audit.md  6ca21d98b4022263fd7f2a3de5b5913b8495ee02
+ym/reviews/quotient-vacuum.md  3558403ca14c11e3
+ym/reviews/quotient-vacuum.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/quotient-vacuum.md  6ca21d98b4022263fd7f2a3de5b5913b8495ee02
+ym/reviews/retained-band-audit.md  1b010c933d7fa42a
+ym/reviews/retained-band-audit.md  7adbb12d8c432feb
+ym/reviews/retained-band-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/retained-completeness.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/retained-converse.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/retained-converse.md  f3a6a53f9c7dc6aa
+ym/reviews/retained-converse.md  22695d490c457719
+ym/reviews/retained-factor-audit.md  7adbb12d8c432feb
+ym/reviews/retained-factor-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/retained-integrated.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/retained-spatial.md  7adbb12d8c432feb
+ym/reviews/retained-stability.md  7adbb12d8c432feb
+ym/reviews/retained-stability.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/shield-bootstrap-audit.md  5c6176a0930559d0
+ym/reviews/shield-bootstrap-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/shield-poincare-audit.md  e5afed285e27
+ym/reviews/shield-poincare-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/shield-poincare.md  e5afed285e27
+ym/reviews/shield-sweeps.md  e5afed285e27
+ym/reviews/specific-fisher-homogeneous.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/spectral-alternatives.md  00e792df382d2dbcfa362eac658545527be824d6
+ym/reviews/star-band-audit.md  25b7cc7be945e9cb
+ym/reviews/star-band-audit.md  a86e819be0ad
+ym/reviews/stochastic-frontier.md  dcde07c74a0f
+ym/reviews/stochastic-frontier.md  3e08083df465
+ym/reviews/stress-flat-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/stress-integrated.md  4184106fab0aa9f9
+ym/reviews/stress-integrated.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/stress-integrated.md  81a5d257c8e410db227a6665ed08f64fea08e997
+ym/reviews/sweep-propagation-audit.md  e5afed285e272a66
+ym/reviews/thermal-dynamics-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/thermal-fidelity.md  8eb6844c05b0d81b
+ym/reviews/thermal-filter-audit.md  8eb6844c05b0d81b
+ym/reviews/thermal-filter-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/warm-capacity.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/whole-word-audit.md  c1bb5a5566b2bad9d593980d470439f815895317
+ym/reviews/wilson-boundary-audit.md  92dad080e7c0d4a9
+ym/reviews/wilson-centered-independent.md  35693241ebe845dc
+ym/reviews/wilson-centered-quantitative-audit.md  c9d814a5d56cf7d0
+ym/reviews/wilson-centered-quantitative-audit.md  b9c7fc3ed3646399
+ym/reviews/wilson-curvature-audit.md  9e01c864d4acef25
+ym/reviews/wilson-curvature-audit.md  2e8d68b3caeb6a5d
+ym/reviews/wilson-curvature-independent.md  b03e80237d868a98
+ym/reviews/wilson-curvature-strength-audit.md  92dad080e7c0d4a9
+ym/reviews/wilson-entropy-interior.md  35693241ebe845dc
+ym/reviews/wilson-entropy-range-audit.md  b9c7fc3ed3646399
+ym/reviews/wilson-filling-audit.md  9e01c864d4acef25
+ym/reviews/wilson-interior-entropy-audit.md  c9d814a5d56cf7d0
+ym/reviews/wilson-moments-audit.md  92dad080e7c0d4a9
+ym/reviews/wilson-moments-audit.md  35693241ebe845dc
+ym/reviews/wilson-quotient-ground-audit.md  92dad080e7c0d4a9
+ym/reviews/wilson-score-audit.md  b9c7fc3ed364
+ym/reviews/wilson-score-audit.md  c9d814a5d56c
+ym/reviews/wilson-strip-audit.md  22bfc66760a10ed1
+
+## Digests that match an earlier committed text that was later changed
+ym/reviews/covariant-tail-audit.md reviewed ym/proofs/covariant-green.md @ fa083b075c73 (commit #42); final text differs
+ym/reviews/plaquette-audit.md reviewed ym/proofs/plaquette-healing.md @ 335553622b17 (commit #20); final text differs
+ym/reviews/retained-integrated.md reviewed ym/proofs/retained-gap.md @ 42525ea6aa81 (commit #23); final text differs
+ym/reviews/shield-bootstrap-audit.md reviewed ym/proofs/retained-gap.md @ 42525ea6aa81 (commit #23); final text differs
+ym/reviews/shield-bootstrap.md reviewed ym/proofs/retained-gap.md @ 42525ea6aa81 (commit #23); final text differs
+
+## Files modified after first commit (any ym/ path), with commit numbers
+ym/experiments/purity_threshold.py ['#10A@18:37:13', '#11M@18:42:05']
+ym/formal/Audit.lean ['#4A@18:03:04', '#9M@18:30:01', '#16M@19:58:41', '#17M@20:06:06', '#24M@21:25:36', '#26M@21:46:40']
+ym/formal/MassGap.lean ['#4A@18:03:04', '#9M@18:30:01', '#16M@19:58:41', '#24M@21:25:36', '#26M@21:46:40']
+ym/proofs/covariant-green.md ['#42A@23:35:45', '#45M@23:45:41']
+ym/proofs/covariant-tail.md ['#44A@23:40:53', '#45M@23:45:41']
+ym/proofs/finite-stress.md ['#7A@18:19:59', '#8M@18:20:56']
+ym/proofs/plaquette-healing.md ['#20A@20:45:35', '#21M@20:53:28']
+ym/proofs/purity.md ['#10A@18:37:13', '#11M@18:42:05']
+ym/proofs/retained-gap.md ['#23A@21:10:42', '#24M@21:25:36']
+ym/proofs/stress.md ['#4A@18:03:04', '#6M@18:09:24']
+ym/proofs/wilson-centered.md ['#41A@23:27:56', '#43M@23:37:56']
+ym/reviews/stress-integrated.md ['#6A@18:09:24', '#7M@18:19:59']

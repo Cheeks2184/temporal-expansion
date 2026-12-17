@@ -1,0 +1,33 @@
+minim n=2 seed=1: E_haar_start=2402.0 E_min=1727.647580 cool_sweeps=380 last10_drop=1.27e-07 time=5s
+   E(B_r), r=1..n: 11.41939 1727.64758
+   M(0)=0.26026  n^2*M(0)=1.0410  max M over B_(n//2)=1.55189  E(B_(n//2))=11.41939
+minim n=2 seed=2: E_haar_start=2357.6 E_min=1676.611652 cool_sweeps=140 last10_drop=1.84e-08 time=2s
+   E(B_r), r=1..n: 9.59828 1676.61165
+   M(0)=0.13331  n^2*M(0)=0.5332  max M over B_(n//2)=1.35678  E(B_(n//2))=9.59828
+minim n=2 seed=3: E_haar_start=2412.7 E_min=1719.958172 cool_sweeps=430 last10_drop=1.29e-07 time=6s
+   E(B_r), r=1..n: 9.06539 1719.95817
+   M(0)=0.22958  n^2*M(0)=0.9183  max M over B_(n//2)=1.66858  E(B_(n//2))=9.06539
+minim n=2 seed=4: E_haar_start=2432.7 E_min=1745.022707 cool_sweeps=460 last10_drop=1.04e-07 time=5s
+   E(B_r), r=1..n: 11.19227 1745.02271
+   M(0)=0.21782  n^2*M(0)=0.8713  max M over B_(n//2)=1.56715  E(B_(n//2))=11.19227
+minim n=3 seed=1: E_haar_start=10589.5 E_min=5996.705594 cool_sweeps=3430 last10_drop=3.52e-07 time=111s
+   E(B_r), r=1..n: 0.39839 65.97972 5996.70559
+   M(0)=0.06354  n^2*M(0)=0.5719  max M over B_(n//2)=0.23105  E(B_(n//2))=0.39839
+minim n=3 seed=2: E_haar_start=10516.3 E_min=5867.439460 cool_sweeps=1730 last10_drop=5.68e-07 time=52s
+   E(B_r), r=1..n: 0.45135 65.54371 5867.43946
+   M(0)=0.06345  n^2*M(0)=0.5710  max M over B_(n//2)=0.22877  E(B_(n//2))=0.45135
+minim n=3 seed=3: E_haar_start=10494.0 E_min=5942.797910 cool_sweeps=560 last10_drop=4.01e-07 time=18s
+   E(B_r), r=1..n: 0.40323 66.90685 5942.79791
+   M(0)=0.06504  n^2*M(0)=0.5853  max M over B_(n//2)=0.24278  E(B_(n//2))=0.40323
+minim n=3 seed=4: E_haar_start=10561.4 E_min=5963.162933 cool_sweeps=1590 last10_drop=3.42e-07 time=49s
+   E(B_r), r=1..n: 0.31695 66.85465 5963.16293
+   M(0)=0.04304  n^2*M(0)=0.3873  max M over B_(n//2)=0.26416  E(B_(n//2))=0.31695
+minim n=4 seed=1: E_haar_start=30978.1 E_min=14425.251272 cool_sweeps=2250 last10_drop=1.31e-06 time=164s
+   E(B_r), r=1..n: 0.03323 2.45268 203.41989 14425.25127
+   M(0)=0.02402  n^2*M(0)=0.3843  max M over B_(n//2)=0.27604  E(B_(n//2))=2.45268
+minim n=4 seed=2: E_haar_start=31132.6 E_min=14371.193236 cool_sweeps=1530 last10_drop=1.34e-06 time=101s
+   E(B_r), r=1..n: 0.04698 2.58309 209.95423 14371.19324
+   M(0)=0.02312  n^2*M(0)=0.3699  max M over B_(n//2)=0.31180  E(B_(n//2))=2.58309
+minim n=4 seed=3: E_haar_start=31036.7 E_min=14394.052607 cool_sweeps=3000 last10_drop=2.17e-06 time=177s
+   E(B_r), r=1..n: 0.04668 2.61639 205.45161 14394.05261
+   M(0)=0.02757  n^2*M(0)=0.4411  max M over B_(n//2)=0.23440  E(B_(n//2))=2.61639

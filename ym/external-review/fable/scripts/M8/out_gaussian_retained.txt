@@ -1,0 +1,97 @@
+==============================================================================
+T1  reflection positivity of the retained (blocked + noise) law
+    B=3 Lc=6 mu0=0.3  coarse times up to 5
+  (a) Tmin=1: max|retained Gram - fine OS Gram of pull-backs| = 2.082e-17
+      eigenvalues: min = -7.399e-18, max = 1.163e-01  (PSD up to rounding: True)
+      the noise variance does not enter at all (distinct coarse sites have independent noise)
+  (b) Tmin=0 (blocks of the T=0 layer straddle the reflection plane):
+      sigma=0.00: min eigenvalue = -3.047958e-02   max = 5.782e-01   PSD: False
+      sigma=0.05: min eigenvalue = -2.987844e-02   max = 5.801e-01   PSD: False
+      sigma=0.10: min eigenvalue = -2.809731e-02   max = 5.858e-01   PSD: False
+      sigma=0.20: min eigenvalue = -2.129617e-02   max = 6.090e-01   PSD: False
+      sigma=0.50: min eigenvalue = -4.454001e-17   max = 7.831e-01   PSD: True
+      analytic threshold: PSD iff sigma^2 >= 2.008642e-01  (sigma >= 0.4482)
+      sigma=0.4392: min eigenvalue = -6.220309e-10   PSD: False
+      sigma=0.4571: min eigenvalue = -3.708450e-18   PSD: True
+      => the naive coarse-lattice site-reflection positivity FAILS for small noise;
+         it is the buffer (functions at coarse times >= 1 only) that restores positivity.
+  (c) coarse LINK reflection T -> 1-T, all layers T >= 1, any noise: min eigenvalue = -7.539e-19, max = 2.852e-01  (PSD up to rounding: True)
+==============================================================================
+T2  orthogonal complement of the retained OS space inside the fine OS space
+    (one-particle level; energies quoted per COARSE lattice step, i.e. B*omega)
+  B=3 Lc=6 mu0= 0.30: fine dim  18, retained dim  15 (float64 SVD rank  15), complement dim  3, min complement energy  3.0049, lowest fine energy  0.8967
+  B=3 Lc=7 mu0= 0.30: fine dim  21, retained dim  19 (float64 SVD rank  19), complement dim  2, min complement energy  4.7587, lowest fine energy  0.8967
+  B=5 Lc=6 mu0= 0.30: fine dim  30, retained dim  24 (float64 SVD rank  20), complement dim  6, min complement energy  3.3708, lowest fine energy  1.4944
+  B=5 Lc=8 mu0= 0.01: fine dim  40, retained dim  34 (float64 SVD rank  26), complement dim  6, min complement energy  3.0434, lowest fine energy  0.0500
+  B=7 Lc=8 mu0= 0.01: fine dim  56, retained dim  47 (float64 SVD rank  26), complement dim  9, min complement energy  3.0909, lowest fine energy  0.0700
+    (the float64 SVD rank is only reliable for B=3: the systems are Vandermonde; see rank_check_mp.py)
+    complement = block-average form-factor zeros (coarse momentum 0, fine momentum 2 pi l/B)
+    and, for even Lc, the antisymmetric combinations at coarse momentum pi (energy ~ pi per coarse step).
+    In every case the complement sits at energy of order one inverse RETAINED lattice spacing,
+    independently of the mass: the analogue of ledger RB holds, with nothing lost below ~ pi/a_k.
+==============================================================================
+T3  approximation after time translation, noisy blocking, nearly massless field
+    B=3 Lc=8 mu0=0.5 sigma=0.3; F = phi(x0=1, t0=1); predictor box = all X, coarse times [1, 2n-1]
+    n   ||T^n v||^2    err_n^2 (vector)   err_n^2 (covar.)   cov term      localisation   true dist^2    rate(err)  rate(T^n v)
+    2   7.183221e-05   1.954663e-07    1.954663e-07   -3.335e-08    2.288e-07    7.973e-09        nan        nan
+    3   3.108717e-06   4.442012e-10    4.442012e-10   -9.127e-11    5.355e-10    1.324e-11      3.043     1.5701
+    4   1.415111e-07   1.084320e-12    1.084320e-12   -2.444e-13    1.329e-12    2.199e-14      3.008     1.5448
+    5   6.656878e-09   2.727943e-15    2.727943e-15   -6.498e-16    3.378e-15    3.652e-17      2.993     1.5284
+    6   3.206651e-10   7.037058e-18    7.037058e-18   -1.727e-18    8.764e-18    6.065e-20      2.980     1.5165
+    7   1.572129e-11   1.846003e-20    1.846004e-20   -4.608e-21    2.307e-20    1.007e-22      2.972     1.5077
+    8   7.809011e-13   4.907720e-23    4.907689e-23   -1.236e-23    6.144e-23    1.673e-25      2.965     1.5012
+    9   3.916064e-14   1.318473e-25    1.317839e-25   -3.340e-26    1.652e-25    2.779e-28      2.960     1.4964
+    check: err^2 = cov term + localisation (tower law, covariance evaluation) -> True
+    check: covariance evaluation = vector evaluation up to 1e-13 rounding -> True
+    check: true dist^2 <= err^2 (w_n lies in the retained space) -> True
+    lowest complement energy per coarse step: 3.2002;  lowest fine energy per coarse step: 1.48480
+==============================================================================
+T3  approximation after time translation, noisy blocking, nearly massless field
+    B=3 Lc=8 mu0=0.01 sigma=0.3; F = phi(x0=1, t0=1); predictor box = all X, coarse times [1, 2n-1]
+    n   ||T^n v||^2    err_n^2 (vector)   err_n^2 (covar.)   cov term      localisation   true dist^2    rate(err)  rate(T^n v)
+    2   1.815325e+00   5.515526e-07    5.515526e-07   -7.034e-08    6.219e-07    3.931e-08        nan        nan
+    3   1.706536e+00   1.695800e-09    1.695801e-09   -3.275e-10    2.023e-09    1.220e-10      2.892     0.0309
+    4   1.606520e+00   5.618480e-12    5.617284e-12   -1.455e-12    7.076e-12    3.789e-13      2.855     0.0302
+    5   1.512832e+00   1.905467e-14    1.998401e-14   -1.976e-14    2.539e-14    1.176e-15      2.843     0.0300
+    6   1.424704e+00   6.644435e-17   -1.110223e-15    4.374e-14    9.372e-17    3.652e-18      2.829     0.0300
+    7   1.341730e+00   2.366140e-19   -6.661338e-16    1.776e-14    3.535e-19    1.134e-20      2.819     0.0300
+    8   1.263593e+00   8.608952e-22    8.881784e-16    1.799e-14    1.361e-21    3.521e-23      2.808     0.0300
+    9   1.190007e+00   3.195241e-24    1.110223e-15    9.548e-15    5.193e-24    1.093e-25      2.798     0.0300
+    check: err^2 = cov term + localisation (tower law, covariance evaluation) -> True
+    check: covariance evaluation = vector evaluation up to 1e-13 rounding -> True
+    check: true dist^2 <= err^2 (w_n lies in the retained space) -> True
+    lowest complement energy per coarse step: 2.8874;  lowest fine energy per coarse step: 0.03000
+==============================================================================
+T3  approximation after time translation, noisy blocking, nearly massless field
+    B=3 Lc=8 mu0=0.01 sigma=1.0; F = phi(x0=1, t0=1); predictor box = all X, coarse times [1, 2n-1]
+    n   ||T^n v||^2    err_n^2 (vector)   err_n^2 (covar.)   cov term      localisation   true dist^2    rate(err)  rate(T^n v)
+    2   1.815325e+00   5.930986e-04    5.930986e-04    7.443e-04   -1.512e-04    3.931e-08        nan        nan
+    3   1.706536e+00   4.954099e-05    4.954099e-05    8.026e-05   -3.072e-05    1.220e-10      1.241     0.0309
+    4   1.606520e+00   4.696465e-06    4.696465e-06    9.156e-06   -4.460e-06    3.789e-13      1.178     0.0302
+    5   1.512832e+00   4.803207e-07    4.803207e-07    1.082e-06   -6.019e-07    1.176e-15      1.140     0.0300
+    6   1.424704e+00   5.217596e-08    5.217597e-08    1.309e-07   -7.871e-08    3.652e-18      1.110     0.0300
+    7   1.341730e+00   5.941743e-09    5.941743e-09    1.607e-08   -1.012e-08    1.134e-20      1.086     0.0300
+    8   1.263593e+00   7.003741e-10    7.003744e-10    1.990e-09   -1.290e-09    3.521e-23      1.069     0.0300
+    9   1.190007e+00   8.452859e-11    8.452927e-11    2.480e-10   -1.635e-10    1.093e-25      1.057     0.0300
+    check: err^2 = cov term + localisation (tower law, covariance evaluation) -> True
+    check: covariance evaluation = vector evaluation up to 1e-13 rounding -> True
+    check: true dist^2 <= err^2 (w_n lies in the retained space) -> True
+    lowest complement energy per coarse step: 2.8874;  lowest fine energy per coarse step: 0.03000
+==============================================================================
+T3  approximation after time translation, noisy blocking, nearly massless field
+    B=3 Lc=8 mu0=0.01 sigma=0.05; F = phi(x0=1, t0=1); predictor box = all X, coarse times [1, 2n-1]
+    n   ||T^n v||^2    err_n^2 (vector)   err_n^2 (covar.)   cov term      localisation   true dist^2    rate(err)  rate(T^n v)
+    2   1.815325e+00   6.535641e-05    6.535641e-05   -7.029e-05    1.356e-04    3.931e-08        nan        nan
+    3   1.706536e+00   2.465002e-06    2.465002e-06   -2.758e-06    5.223e-06    1.220e-10      1.639     0.0309
+    4   1.606520e+00   9.697419e-08    9.697419e-08   -1.124e-07    2.094e-07    3.789e-13      1.618     0.0302
+    5   1.512832e+00   3.887889e-09    3.887891e-09   -4.701e-09    8.589e-09    1.176e-15      1.608     0.0300
+    6   1.424704e+00   1.579408e-10    1.579401e-10   -1.999e-10    3.579e-10    3.652e-18      1.602     0.0300
+    7   1.341730e+00   6.478059e-12    6.475265e-12   -8.622e-12    1.509e-11    1.134e-20      1.597     0.0300
+    8   1.263593e+00   2.676423e-13    2.684519e-13   -3.801e-13    6.415e-13    3.521e-23      1.593     0.0300
+    9   1.190007e+00   1.112093e-14    1.332268e-14   -5.262e-14    2.748e-14    1.093e-25      1.590     0.0300
+    check: err^2 = cov term + localisation (tower law, covariance evaluation) -> True
+    check: covariance evaluation = vector evaluation up to 1e-13 rounding -> True
+    check: true dist^2 <= err^2 (w_n lies in the retained space) -> True
+    lowest complement energy per coarse step: 2.8874;  lowest fine energy per coarse step: 0.03000
+==============================================================================
+done

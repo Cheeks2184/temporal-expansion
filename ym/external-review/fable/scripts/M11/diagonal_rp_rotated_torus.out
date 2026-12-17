@@ -1,0 +1,7 @@
+rotated torus k=2: 8 sites, 16 links, 8 plaquettes; |A| = |B| = 8 links
+  Z_2 gauge, beta=0.3: least eigenvalue of reflection kernel / largest = -1.53e-15 (PSD up to rounding: True)
+  Z_2 gauge, beta=1.0: least eigenvalue of reflection kernel / largest = -1.69e-15 (PSD up to rounding: True)
+  Z_2 gauge, beta=2.5: least eigenvalue of reflection kernel / largest = -1.73e-15 (PSD up to rounding: True)
+  Ising, beta=0.2: least/largest eigenvalue of the reflection kernel over all fixed-line data = -1.58e-16
+  Ising, beta=0.44: least/largest eigenvalue of the reflection kernel over all fixed-line data = -1.58e-16
+  Ising, beta=1.0: least/largest eigenvalue of the reflection kernel over all fixed-line data = -1.58e-16

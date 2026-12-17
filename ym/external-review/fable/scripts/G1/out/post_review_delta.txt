@@ -1,0 +1,198 @@
+## A. Audits of ym/proofs files: reviewed revision versus committed text, and turnaround bound
+| review | target proof | digest | = final text | lines + / - to final | reviewed version first seen | review first quotes digest | turnaround <= min | proof bytes | review bytes |
+|---|---|---|---|---|---|---|---|---|---|
+| bounded-net-audit.md | local-entropy.md | 6f78aa8f6142 | NO | +5 / -3 | 19:28:53 | 19:52:55 | 27.2 | 11128 | 22878 |
+| bounded-net-audit.md | local-entropy.md | 59f3a4e9dcee | yes | +0 / -0 | 19:47:43 | 19:54:10 | 8.2 | 11617 | 22878 |
+| bounded-net.md | local-entropy.md | 6f78aa8f6142 | NO | +5 / -3 | 19:28:53 | 19:32:39 | 6.9 | 11128 | 23962 |
+| bulk-audit.md | log-period.md | 2448aedb8107 | yes | +0 / -0 | 19:58:58 | 20:12:00 | 16.2 | 16555 | 20904 |
+| coarse-information.md | coarse-line.md | ccb981c66166 | NO | +20 / -1 | 20:30:29 | 20:30:29 | 3.4 | 16830 | 40132 |
+| coarse-innovation.md | signed-locality.md | 80e2accaffc0 | NO | +2 / -0 | 20:49:52 | 20:57:31 | 11.4 | 19178 | 49211 |
+| coarse-line-audit.md | coarse-line.md | 783922a90c34 | NO | +117 / -0 | 20:31:29 | 20:43:03 | 12.6 | 3051 | 31157 |
+| coarse-line-audit.md | coarse-line.md | da92482869c6 | yes | +0 / -0 | 20:37:18 | 20:43:03 | 11.2 | 19913 | 31157 |
+| coarse-shield-audit.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 21:06:50 | 14.9 | 19600 | 25438 |
+| coarse-shield-audit.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 21:06:50 | 14.9 | 19543 | 25438 |
+| coarse-shield-audit.md | plaquette-healing.md | a5d45380a685 | yes | +0 / -0 | 20:57:31 | 21:06:50 | 14.9 | 12081 | 25438 |
+| coarse-shield.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 20:59:08 | 7.2 | 19543 | 22912 |
+| coarse-shield.md | plaquette-healing.md | a5d45380a685 | yes | +0 / -0 | 20:57:31 | 20:59:08 | 7.2 | 12081 | 22912 |
+| coarse-source-audit.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 21:12:49 | 20.9 | 19543 | 22537 |
+| coarse-source.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 21:00:44 | 8.8 | 19543 | 27938 |
+| covariant-green-audit.md | covariant-green.md | 951e8e8c0b76 | NO | +2 / -2 | 23:29:54 | 23:34:41 | 7.4 | 14369 | 18518 |
+| covariant-moment-audit.md | covariant-tail.md | 8eb1f41a65be | NO | +9 / -3 | 23:34:41 | 23:43:19 | 12.2 | 13196 | 33294 |
+| covariant-tail-audit.md | covariant-tail.md | 8eb1f41a65be | NO | +9 / -3 | 23:34:41 | 23:40:32 | 9.4 | 13196 | 21994 |
+| covariant-tail-audit.md | covariant-green.md | 951e8e8c0b76 | NO | +2 / -2 | 23:29:54 | 23:40:32 | 13.3 | 14369 | 21994 |
+| covariant-tail-audit.md | wilson-moments.md | be92e55316ad | yes | +0 / -0 | 23:18:19 | 23:40:32 | 25.7 | 14881 | 21994 |
+| diffusion-audit.md | diffusion.md | 642f9c20204e | NO | +6 / -4 | 22:07:54 | 22:14:48 | 7.5 | 28453 | 24249 |
+| diffusion-audit.md | retained-band.md | 4aac2a5142b3 | yes | +0 / -0 | 21:49:28 | 22:14:48 | 29.4 | 24880 | 24249 |
+| diffusion-ergodic.md | diffusion.md | 642f9c20204e | NO | +6 / -4 | 22:07:54 | 22:17:48 | 10.5 | 28453 | 30367 |
+| diffusion-ergodic.md | retained-band.md | 4aac2a5142b3 | yes | +0 / -0 | 21:49:28 | 22:17:48 | 32.4 | 24880 | 30367 |
+| diffusion-independent.md | sweep-propagation.md | e2a5188c6869 | yes | +0 / -0 | 22:00:36 | 22:07:20 | 10.3 | 20748 | 24956 |
+| diffusion-independent.md | diffusion.md | 61a13734be0d | NO | +146 / -2 | 22:04:25 | 22:07:20 | 4.4 | 7164 | 24956 |
+| diffusion-limit-audit.md | diffusion-limit.md | 5ff5a469148f | NO | +3 / -1 | 22:24:55 | 22:29:20 | 7.5 | 21122 | 27778 |
+| diffusion-limit-audit.md | diffusion.md | 4fbaf94d3ff3 | yes | +0 / -0 | 22:17:48 | 22:29:20 | 14.5 | 28885 | 27778 |
+| diffusion-limit-audit.md | retained-band.md | 4aac2a5142b3 | yes | +0 / -0 | 21:49:28 | 22:29:20 | 44.0 | 24880 | 27778 |
+| diffusion-limit-audit.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 22:29:20 | 97.4 | 19600 | 27778 |
+| diffusion-limit-audit.md | phase-area.md | 4a47c6915697 | yes | +0 / -0 | 22:27:21 | 22:29:20 | 4.4 | 20720 | 27778 |
+| entropy-volume-audit.md | diffusion-limit.md | c7e02b374690 | yes | +0 / -0 | 22:32:00 | 22:40:06 | 9.5 | 21830 | 22274 |
+| extensive-audit.md | extensive.md | 2e2a432b2627 | NO | +5 / -3 | 19:19:48 | 19:25:43 | 8.9 | 18576 | 20770 |
+| local-entropy-audit.md | local-entropy.md | 6f78aa8f6142 | NO | +5 / -3 | 19:28:53 | 19:32:39 | 6.9 | 11128 | 11179 |
+| log-packing-audit.md | log-packing.md | e1876cbc4997 | NO | +2 / -2 | 19:49:41 | 19:52:55 | 4.5 | 8744 | 10564 |
+| log-packing-audit.md | log-period.md | e8ec8f2bbb10 | NO | +12 / -6 | 19:45:37 | 19:52:55 | 10.7 | 15872 | 10564 |
+| log-period-audit.md | log-period.md | e8ec8f2bbb10 | NO | +12 / -6 | 19:45:37 | 19:51:52 | 9.7 | 15872 | 22252 |
+| log-period-packing.md | log-period.md | e8ec8f2bbb10 | NO | +12 / -6 | 19:45:37 | 19:51:52 | 9.7 | 15872 | 14485 |
+| lsi-claim.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 22:17:48 | 85.8 | 19600 | 30974 |
+| maxwell-integrated.md | maxwell-local.md | 631a088d593a | yes | +0 / -0 | 18:56:33 | 19:04:25 | 9.4 | 18240 | 22630 |
+| maxwell-quarter-audit.md | maxwell-local.md | 631a088d593a | yes | +0 / -0 | 18:56:33 | 19:13:39 | 18.6 | 18240 | 30372 |
+| maxwell-quarter-audit.md | maxwell-scale.md | fecdae7ce066 | yes | +0 / -0 | 19:07:36 | 19:16:34 | 9.7 | 18175 | 30372 |
+| maxwell-scale.md | maxwell-local.md | 631a088d593a | yes | +0 / -0 | 18:56:33 | 19:06:50 | 11.8 | 18240 | 28014 |
+| maxwell-sixth.md | maxwell-scale.md | fecdae7ce066 | yes | +0 / -0 | 19:07:36 | 19:13:39 | 6.8 | 18175 | 17336 |
+| maxwell-sixth.md | maxwell-local.md | 631a088d593a | yes | +0 / -0 | 18:56:33 | 19:13:39 | 18.6 | 18240 | 17336 |
+| mesoscopic-audit.md | maxwell-local.md | 631a088d593a | yes | +0 / -0 | 18:56:33 | 19:06:50 | 11.8 | 18240 | 14810 |
+| mesoscopic-markov.md | maxwell-local.md | 631a088d593a | yes | +0 / -0 | 18:56:33 | 19:01:18 | 6.3 | 18240 | 15300 |
+| momentum-audit.md | retained-band.md | 7adbb12d8c43 | NO | +25 / -4 | 21:33:05 | 21:42:17 | 12.9 | 21588 | 16391 |
+| phase-area-audit.md | phase-area.md | 6527fb974b2f | NO | +22 / -4 | 22:17:48 | 22:24:55 | 10.1 | 17501 | 23385 |
+| phase-area-audit.md | plaquette-healing.md | a5d45380a685 | yes | +0 / -0 | 20:57:31 | 22:24:55 | 93.0 | 12081 | 23385 |
+| phase-area-independent.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 22:20:52 | 88.9 | 19600 | 33604 |
+| phase-area-independent.md | plaquette-healing.md | a5d45380a685 | yes | +0 / -0 | 20:57:31 | 22:20:52 | 88.9 | 12081 | 33604 |
+| phase-area-independent.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 22:20:52 | 88.9 | 19543 | 33604 |
+| phase-area-independent.md | phase-area.md | 6527fb974b2f | NO | +22 / -4 | 22:17:48 | 22:20:52 | 6.1 | 17501 | 33604 |
+| phase-area-independent.md | diffusion.md | 4fbaf94d3ff3 | yes | +0 / -0 | 22:17:48 | 22:20:52 | 6.1 | 28885 | 33604 |
+| plaquette-audit.md | plaquette-healing.md | 335553622b17 | NO | +5 / -1 | 20:45:16 | 20:51:36 | 8.6 | 10508 | 17451 |
+| purity-cube.md | purity.md | c3b53d6d1d9a | yes | +0 / -0 | 18:44:58 | 18:46:18 | 5.0 | 16433 | 12283 |
+| retained-band-audit.md | retained-band.md | 7adbb12d8c43 | NO | +25 / -4 | 21:33:05 | 21:39:10 | 9.8 | 21588 | 25323 |
+| retained-converse.md | retained-gap.md | dab8aaa2ce45 | yes | +0 / -0 | 21:25:49 | 21:33:05 | 9.2 | 23197 | 44774 |
+| retained-factor-audit.md | retained-band.md | 7adbb12d8c43 | NO | +25 / -4 | 21:33:05 | 21:49:28 | 20.1 | 21588 | 23414 |
+| retained-integrated.md | retained-gap.md | 42525ea6aa81 | NO | +16 / -0 | 21:08:21 | 21:17:53 | 11.1 | 18929 | 23312 |
+| retained-integrated.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 21:17:53 | 25.9 | 19543 | 23312 |
+| retained-integrated.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 21:17:53 | 25.9 | 19600 | 23312 |
+| retained-spatial-audit.md | retained-band.md | 4aac2a5142b3 | yes | +0 / -0 | 21:49:28 | 22:07:20 | 22.0 | 24880 | 30320 |
+| retained-spatial-audit.md | maxwell-local.md | 631a088d593a | yes | +0 / -0 | 18:56:33 | 22:07:20 | 192.3 | 18240 | 30320 |
+| retained-spatial.md | retained-band.md | 7adbb12d8c43 | NO | +25 / -4 | 21:33:05 | 21:49:28 | 20.1 | 21588 | 36147 |
+| retained-spatial.md | retained-band.md | 4aac2a5142b3 | yes | +0 / -0 | 21:49:28 | 21:49:28 | 4.1 | 24880 | 36147 |
+| retained-stability.md | retained-band.md | 7adbb12d8c43 | NO | +25 / -4 | 21:33:05 | 21:35:15 | 5.9 | 21588 | 30757 |
+| scan-entropy-audit.md | sweep-propagation.md | e2a5188c6869 | yes | +0 / -0 | 22:00:36 | 22:07:20 | 10.3 | 20748 | 20764 |
+| shield-bootstrap-audit.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 21:28:51 | 36.9 | 19600 | 29335 |
+| shield-bootstrap-audit.md | plaquette-healing.md | a5d45380a685 | yes | +0 / -0 | 20:57:31 | 21:28:51 | 36.9 | 12081 | 29335 |
+| shield-bootstrap-audit.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 21:28:51 | 36.9 | 19543 | 29335 |
+| shield-bootstrap-audit.md | coarse-line.md | da92482869c6 | yes | +0 / -0 | 20:37:18 | 21:28:51 | 57.0 | 19913 | 29335 |
+| shield-bootstrap-audit.md | retained-gap.md | 42525ea6aa81 | NO | +16 / -0 | 21:08:21 | 21:28:51 | 22.0 | 18929 | 29335 |
+| shield-bootstrap-audit.md | retained-gap.md | dab8aaa2ce45 | yes | +0 / -0 | 21:25:49 | 21:28:51 | 5.0 | 23197 | 29335 |
+| shield-bootstrap.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 21:17:53 | 25.9 | 19543 | 38487 |
+| shield-bootstrap.md | plaquette-healing.md | a5d45380a685 | yes | +0 / -0 | 20:57:31 | 21:17:53 | 25.9 | 12081 | 38487 |
+| shield-bootstrap.md | retained-gap.md | 42525ea6aa81 | NO | +16 / -0 | 21:08:21 | 21:17:53 | 11.1 | 18929 | 38487 |
+| shield-poincare-audit.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 22:04:25 | 72.5 | 19600 | 27127 |
+| shield-poincare-audit.md | retained-gap.md | dab8aaa2ce45 | yes | +0 / -0 | 21:25:49 | 22:04:25 | 40.5 | 23197 | 27127 |
+| shield-poincare-audit.md | sweep-propagation.md | e5afed285e27 | NO | +6 / -2 | 21:50:50 | 22:04:25 | 14.9 | 19532 | 27127 |
+| shield-poincare-audit.md | sweep-propagation.md | e2a5188c6869 | yes | +0 / -0 | 22:00:36 | 22:05:31 | 8.5 | 20748 | 27127 |
+| shield-poincare.md | retained-gap.md | dab8aaa2ce45 | yes | +0 / -0 | 21:25:49 | 21:52:29 | 28.6 | 23197 | 29847 |
+| shield-poincare.md | sweep-propagation.md | e5afed285e27 | NO | +6 / -2 | 21:50:50 | 21:55:43 | 6.2 | 19532 | 29847 |
+| shield-sweeps.md | retained-gap.md | dab8aaa2ce45 | yes | +0 / -0 | 21:25:49 | 21:50:50 | 26.9 | 23197 | 22728 |
+| shield-sweeps.md | sweep-propagation.md | e5afed285e27 | NO | +6 / -2 | 21:50:50 | 21:52:29 | 3.0 | 19532 | 22728 |
+| specific-fisher-audit.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 23:11:50 | 139.9 | 19600 | 37158 |
+| specific-fisher-audit.md | plaquette-healing.md | a5d45380a685 | yes | +0 / -0 | 20:57:31 | 23:11:50 | 139.9 | 12081 | 37158 |
+| specific-fisher-audit.md | signed-locality.md | b456e73989a0 | yes | +0 / -0 | 20:57:31 | 23:11:50 | 139.9 | 19543 | 37158 |
+| specific-fisher-audit.md | diffusion.md | 4fbaf94d3ff3 | yes | +0 / -0 | 22:17:48 | 23:11:50 | 57.0 | 28885 | 37158 |
+| specific-fisher.md | entropy-volume.md | ff15495479b5 | yes | +0 / -0 | 22:44:27 | 23:00:00 | 19.9 | 17026 | 29445 |
+| specific-fisher.md | phase-area.md | 4a47c6915697 | yes | +0 / -0 | 22:27:21 | 23:00:00 | 35.1 | 20720 | 29445 |
+| specific-fisher.md | diffusion-limit.md | c7e02b374690 | yes | +0 / -0 | 22:32:00 | 23:00:00 | 29.4 | 21830 | 29445 |
+| star-band-audit.md | star-band.md | 25b7cc7be945 | NO | +3 / -1 | 22:44:27 | 22:49:48 | 9.7 | 15045 | 19094 |
+| sweep-propagation-audit.md | sweep-propagation.md | e5afed285e27 | NO | +6 / -2 | 21:50:50 | 21:56:48 | 7.3 | 19532 | 19574 |
+| sweep-propagation-audit.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 21:56:48 | 64.8 | 19600 | 19574 |
+| sweep-propagation-audit.md | retained-gap.md | dab8aaa2ce45 | yes | +0 / -0 | 21:25:49 | 21:56:48 | 32.9 | 23197 | 19574 |
+| sweep-propagation-audit.md | retained-band.md | 4aac2a5142b3 | yes | +0 / -0 | 21:49:28 | 21:56:48 | 11.4 | 24880 | 19574 |
+| thermal-dynamics-audit.md | log-packing.md | ddebf1873d91 | yes | +0 / -0 | 19:58:58 | 20:02:42 | 6.9 | 9039 | 23741 |
+| thermal-dynamics-audit.md | log-period.md | 2448aedb8107 | yes | +0 / -0 | 19:58:58 | 20:02:42 | 6.9 | 16555 | 23741 |
+| thermal-fidelity.md | log-period.md | 2448aedb8107 | yes | +0 / -0 | 19:58:58 | 20:16:36 | 20.8 | 16555 | 20953 |
+| thermal-fidelity.md | thermal-fidelity.md | 8eb6844c05b0 | NO | +1 / -1 | 20:12:00 | 20:16:36 | 8.0 | 11268 | 20953 |
+| thermal-filter-audit.md | thermal-fidelity.md | 8eb6844c05b0 | NO | +1 / -1 | 20:12:00 | 20:27:08 | 18.5 | 11268 | 24565 |
+| thermal-transport.md | log-packing.md | ddebf1873d91 | yes | +0 / -0 | 19:58:58 | 20:12:00 | 16.2 | 9039 | 23848 |
+| thermal-transport.md | log-period.md | 2448aedb8107 | yes | +0 / -0 | 19:58:58 | 20:12:00 | 16.2 | 16555 | 23848 |
+| warm-capacity-audit.md | diffusion-limit.md | c7e02b374690 | yes | +0 / -0 | 22:32:00 | 22:38:07 | 7.5 | 21830 | 26266 |
+| warm-capacity-audit.md | diffusion.md | 4fbaf94d3ff3 | yes | +0 / -0 | 22:17:48 | 22:38:07 | 23.3 | 28885 | 26266 |
+| warm-capacity-audit.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 22:38:07 | 106.2 | 19600 | 26266 |
+| warm-capacity.md | diffusion.md | 4fbaf94d3ff3 | yes | +0 / -0 | 22:17:48 | 22:28:49 | 14.0 | 28885 | 29166 |
+| warm-capacity.md | coarse-shield.md | 8ce1f31de88d | yes | +0 / -0 | 20:57:31 | 22:28:49 | 96.8 | 19600 | 29166 |
+| wilson-boundary-audit.md | wilson-boundary.md | 92dad080e7c0 | NO | +3 / -1 | 23:03:44 | 23:09:11 | 6.1 | 8630 | 27286 |
+| wilson-boundary-audit.md | wilson-filling.md | 59017b98d7a6 | yes | +0 / -0 | 23:05:12 | 23:09:11 | 5.2 | 14918 | 27286 |
+| wilson-centered-audit.md | wilson-moments.md | be92e55316ad | yes | +0 / -0 | 23:18:19 | 23:23:30 | 8.7 | 14881 | 23608 |
+| wilson-centered-independent.md | wilson-moments.md | 35693241ebe8 | NO | +3 / -1 | 23:09:11 | 23:19:36 | 11.6 | 14221 | 29067 |
+| wilson-centered-independent.md | wilson-filling.md | 59017b98d7a6 | yes | +0 / -0 | 23:05:12 | 23:19:36 | 15.6 | 14918 | 29067 |
+| wilson-centered-independent.md | wilson-curvature.md | 38f910291c84 | yes | +0 / -0 | 23:06:27 | 23:19:36 | 14.4 | 11903 | 29067 |
+| wilson-centered-quantitative-audit.md | wilson-centered.md | b9c7fc3ed364 | NO | +13 / -1 | 23:21:37 | 23:26:19 | 6.4 | 14199 | 22372 |
+| wilson-centered-quantitative-audit.md | wilson-interior-entropy.md | c9d814a5d56c | NO | +4 / -2 | 23:18:19 | 23:26:19 | 11.5 | 16610 | 22372 |
+| wilson-centered-quantitative-audit.md | wilson-moments.md | be92e55316ad | yes | +0 / -0 | 23:18:19 | 23:26:19 | 11.5 | 14881 | 22372 |
+| wilson-curvature-audit.md | wilson-curvature.md | 2e8d68b3caeb | NO | +4 / -2 | 23:00:00 | 23:03:44 | 5.7 | 11609 | 15609 |
+| wilson-curvature-audit.md | wilson-filling.md | 9e01c864d4ac | NO | +3 / -1 | 22:57:46 | 23:03:44 | 7.8 | 14508 | 15609 |
+| wilson-curvature-audit.md | wilson-filling.md | 59017b98d7a6 | yes | +0 / -0 | 23:05:12 | 23:05:12 | 1.2 | 14918 | 15609 |
+| wilson-curvature-strength-audit.md | wilson-filling.md | 59017b98d7a6 | yes | +0 / -0 | 23:05:12 | 23:09:11 | 5.2 | 14918 | 27868 |
+| wilson-curvature-strength-audit.md | wilson-boundary.md | 92dad080e7c0 | NO | +3 / -1 | 23:03:44 | 23:09:11 | 6.1 | 8630 | 27868 |
+| wilson-entropy-interior.md | wilson-moments.md | 35693241ebe8 | NO | +3 / -1 | 23:09:11 | 23:18:19 | 10.3 | 14221 | 24728 |
+| wilson-entropy-interior.md | wilson-filling.md | 59017b98d7a6 | yes | +0 / -0 | 23:05:12 | 23:18:19 | 14.3 | 14918 | 24728 |
+| wilson-entropy-range-audit.md | wilson-filling.md | 59017b98d7a6 | yes | +0 / -0 | 23:05:12 | 23:26:19 | 22.3 | 14918 | 43209 |
+| wilson-entropy-range-audit.md | wilson-centered.md | b9c7fc3ed364 | NO | +13 / -1 | 23:21:37 | 23:29:54 | 10.0 | 14199 | 43209 |
+| wilson-filling-audit.md | plaquette-healing.md | a5d45380a685 | yes | +0 / -0 | 20:57:31 | 23:03:44 | 131.8 | 12081 | 18236 |
+| wilson-interior-entropy-audit.md | maxwell-scale.md | fecdae7ce066 | yes | +0 / -0 | 19:07:36 | 23:26:19 | 259.5 | 18175 | 34960 |
+| wilson-moments-audit.md | wilson-filling.md | 59017b98d7a6 | yes | +0 / -0 | 23:05:12 | 23:14:38 | 10.6 | 14918 | 19739 |
+| wilson-moments-audit.md | wilson-curvature.md | 38f910291c84 | yes | +0 / -0 | 23:06:27 | 23:14:38 | 9.4 | 11903 | 19739 |
+| wilson-moments-audit.md | wilson-boundary.md | 92dad080e7c0 | NO | +3 / -1 | 23:03:44 | 23:14:38 | 11.5 | 8630 | 19739 |
+| wilson-quotient-ground-audit.md | wilson-boundary.md | 92dad080e7c0 | NO | +3 / -1 | 23:03:44 | 23:08:03 | 4.9 | 8630 | 18154 |
+| wilson-score-audit.md | wilson-interior-entropy.md | c9d814a5d56c | NO | +4 / -2 | 23:18:19 | 23:34:41 | 19.9 | 16610 | 36488 |
+| wilson-score-audit.md | wilson-moments.md | be92e55316ad | yes | +0 / -0 | 23:18:19 | 23:34:41 | 19.9 | 14881 | 36488 |
+| wilson-score-audit.md | maxwell-local.md | 631a088d593a | yes | +0 / -0 | 18:56:33 | 23:34:41 | 279.7 | 18240 | 36488 |
+| wilson-score-audit.md | maxwell-scale.md | fecdae7ce066 | yes | +0 / -0 | 19:07:36 | 23:35:20 | 268.5 | 18175 | 36488 |
+
+## B. Per proof: was the committed text ever hashed by a reviewer, and how much changed after the last hashed revision
+| proof | snapshot versions | reviews quoting a digest | quoting the final text | largest post-review delta among non-final digests (+/-) |
+|---|---|---|---|---|
+| block-scale.md | 1 | 0 | 0 () | - |
+| coarse-line.md | 3 | 4 | 2 (coarse-line-audit.md, shield-bootstrap-audit.md) | +117/-0 (coarse-line-audit.md) |
+| coarse-shield.md | 1 | 11 | 11 (coarse-shield-audit.md, diffusion-limit-audit.md, lsi-claim.md...) | - |
+| covariant-green.md | 3 | 2 | 0 () | +2/-2 (covariant-tail-audit.md) |
+| covariant-tail.md | 3 | 2 | 0 () | +9/-3 (covariant-tail-audit.md) |
+| diffusion-limit.md | 2 | 4 | 3 (entropy-volume-audit.md, specific-fisher.md, warm-capacity-audit.md) | +3/-1 (diffusion-limit-audit.md) |
+| diffusion.md | 5 | 8 | 5 (diffusion-limit-audit.md, phase-area-independent.md, specific-fisher-audit.md...) | +146/-2 (diffusion-independent.md) |
+| entropy-volume.md | 3 | 1 | 1 (specific-fisher.md) | - |
+| extensive.md | 2 | 1 | 0 () | +5/-3 (extensive-audit.md) |
+| finite-stress.md | 2 | 0 | 0 () | - |
+| local-entropy.md | 3 | 4 | 1 (bounded-net-audit.md) | +5/-3 (local-entropy-audit.md) |
+| log-packing.md | 2 | 3 | 2 (thermal-dynamics-audit.md, thermal-transport.md) | +2/-2 (log-packing-audit.md) |
+| log-period.md | 2 | 7 | 4 (bulk-audit.md, thermal-dynamics-audit.md, thermal-fidelity.md...) | +12/-6 (log-period-packing.md) |
+| maxwell-local.md | 2 | 8 | 8 (maxwell-integrated.md, maxwell-quarter-audit.md, maxwell-scale.md...) | - |
+| maxwell-scale.md | 3 | 4 | 4 (maxwell-quarter-audit.md, maxwell-sixth.md, wilson-interior-entropy-audit.md...) | - |
+| phase-area.md | 3 | 4 | 2 (diffusion-limit-audit.md, specific-fisher.md) | +22/-4 (phase-area-independent.md) |
+| plaquette-healing.md | 2 | 9 | 8 (coarse-shield-audit.md, coarse-shield.md, phase-area-audit.md...) | +5/-1 (plaquette-audit.md) |
+| purity.md | 2 | 1 | 1 (purity-cube.md) | - |
+| retained-band.md | 2 | 11 | 6 (diffusion-audit.md, diffusion-ergodic.md, diffusion-limit-audit.md...) | +25/-4 (retained-stability.md) |
+| retained-gap.md | 3 | 9 | 6 (retained-converse.md, shield-bootstrap-audit.md, shield-poincare-audit.md...) | +16/-0 (shield-bootstrap.md) |
+| shear.md | 2 | 0 | 0 () | - |
+| signed-locality.md | 2 | 10 | 9 (coarse-shield-audit.md, coarse-shield.md, coarse-source-audit.md...) | +2/-0 (coarse-innovation.md) |
+| sphere.md | 2 | 0 | 0 () | - |
+| star-band.md | 2 | 1 | 0 () | +3/-1 (star-band-audit.md) |
+| stress-power.md | 2 | 0 | 0 () | - |
+| stress.md | 3 | 0 | 0 () | - |
+| sweep-propagation.md | 3 | 7 | 3 (diffusion-independent.md, scan-entropy-audit.md, shield-poincare-audit.md) | +6/-2 (sweep-propagation-audit.md) |
+| thermal-fidelity.md | 2 | 2 | 0 () | +1/-1 (thermal-filter-audit.md) |
+| trial.md | 1 | 0 | 0 () | - |
+| wilson-boundary.md | 2 | 4 | 0 () | +3/-1 (wilson-quotient-ground-audit.md) |
+| wilson-centered.md | 3 | 2 | 0 () | +13/-1 (wilson-entropy-range-audit.md) |
+| wilson-curvature.md | 2 | 3 | 2 (wilson-centered-independent.md, wilson-moments-audit.md) | +4/-2 (wilson-curvature-audit.md) |
+| wilson-filling.md | 2 | 8 | 7 (wilson-boundary-audit.md, wilson-centered-independent.md, wilson-curvature-audit.md...) | +3/-1 (wilson-curvature-audit.md) |
+| wilson-interior-entropy.md | 2 | 2 | 0 () | +4/-2 (wilson-score-audit.md) |
+| wilson-moments.md | 3 | 6 | 4 (covariant-tail-audit.md, wilson-centered-audit.md, wilson-centered-quantitative-audit.md...) | +3/-1 (wilson-entropy-interior.md) |
+| window.md | 2 | 0 | 0 () | - |
+
+proofs whose committed text was never hashed by any reviewer: 16 of 36
+block-scale.md, covariant-green.md, covariant-tail.md, extensive.md, finite-stress.md, shear.md, sphere.md, star-band.md, stress-power.md, stress.md, thermal-fidelity.md, trial.md, wilson-boundary.md, wilson-centered.md, wilson-interior-entropy.md, window.md
+
+## C. Turnaround bounds for reviews of a hashed ym/proofs revision (n=116; bounds under 40 min only)
+min 1.2, lower quartile 7.4, median 10.7, upper quartile 18.6, max 36.9 minutes
+ten fastest:
+  1.2 min  wilson-curvature-audit.md  (proof 14918 B, review 15609 B)
+  3.0 min  shield-sweeps.md  (proof 19532 B, review 22728 B)
+  3.4 min  coarse-information.md  (proof 16830 B, review 40132 B)
+  4.1 min  retained-spatial.md  (proof 24880 B, review 36147 B)
+  4.4 min  diffusion-independent.md  (proof 7164 B, review 24956 B)
+  4.4 min  diffusion-limit-audit.md  (proof 20720 B, review 27778 B)
+  4.5 min  log-packing-audit.md  (proof 8744 B, review 10564 B)
+  4.9 min  wilson-quotient-ground-audit.md  (proof 8630 B, review 18154 B)
+  5.0 min  shield-bootstrap-audit.md  (proof 23197 B, review 29335 B)
+  5.0 min  purity-cube.md  (proof 16433 B, review 12283 B)

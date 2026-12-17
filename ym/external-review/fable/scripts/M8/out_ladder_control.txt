@@ -1,0 +1,45 @@
+J=1.5 Jp=-0.5: transfer eigenvalues/lam0 = [1.       0.989424 0.363989 0.360139]
+   energies            = [-0.        0.010632  1.010632  1.021264]
+   exchange parity     = [ 1. -1.  1.  1.]
+   retained vectors generated: 106, rank = 3, max |<odd, retained>| = 1.42e-14
+   retained transfer gap above the invariant vector  m = 1.010632
+   energy of the complement (exchange-odd) vector    E_odd = 0.010632
+   n    <v,T^n v> (odd probe; equals E Cov(Theta F, tau_n F | retained field))   rate
+     1  3.840168e+00   
+     2  3.799555e+00   0.010632
+     4  3.719615e+00   0.010632
+     8  3.564744e+00   0.010632
+    16  3.274079e+00   0.010632
+    32  2.761918e+00   0.010632
+   => min(m, E_odd) = 0.010632;  true gap of the full transfer = 0.010632;  m / (true gap) = 95.1
+
+J=2.0 Jp=-0.25: transfer eigenvalues/lam0 = [1.       0.997279 0.60488  0.603234]
+   energies            = [-0.        0.002725  0.502725  0.50545 ]
+   exchange parity     = [ 1. -1.  1.  1.]
+   retained vectors generated: 106, rank = 3, max |<odd, retained>| = 3.55e-15
+   retained transfer gap above the invariant vector  m = 0.502725
+   energy of the complement (exchange-odd) vector    E_odd = 0.002725
+   n    <v,T^n v> (odd probe; equals E Cov(Theta F, tau_n F | retained field))   rate
+     1  3.946912e+00   
+     2  3.936171e+00   0.002725
+     4  3.914776e+00   0.002725
+     8  3.872334e+00   0.002725
+    16  3.788827e+00   0.002725
+    32  3.627176e+00   0.002725
+   => min(m, E_odd) = 0.002725;  true gap of the full transfer = 0.002725;  m / (true gap) = 184.5
+
+J=1.0 Jp=0.5: transfer eigenvalues/lam0 = [1.       0.928072 0.341418 0.316861]
+   energies            = [-0.        0.074646  1.074646  1.149293]
+   exchange parity     = [ 1.  1. -1.  1.]
+   retained vectors generated: 106, rank = 3, max |<odd, retained>| = 7.11e-15
+   retained transfer gap above the invariant vector  m = 0.074646
+   energy of the complement (exchange-odd) vector    E_odd = 1.074646
+   n    <v,T^n v> (odd probe; equals E Cov(Theta F, tau_n F | retained field))   rate
+     1  8.691461e-03   
+     2  2.967425e-03   1.074646
+     4  3.459026e-04   1.074646
+     8  4.700045e-06   1.074646
+    16  8.677572e-10   1.074646
+    32  2.960149e-17   1.074600
+   => min(m, E_odd) = 0.074646;  true gap of the full transfer = 0.074646;  m / (true gap) = 1.0
+

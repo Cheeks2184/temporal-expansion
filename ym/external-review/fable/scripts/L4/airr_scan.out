@@ -1,0 +1,129 @@
+records: 1743 | date range: 2026-02-07 to 2026-12-17
+top authors: [('Lluis Eriksson', 1712), ('Javi Lopez', 5), ('Anonymous', 4), ('Bernardo Quintero', 3), ('Carlos Ibáñez Sánchez', 3)]
+
+## BS: YM + (log-Sobolev|Langevin|spectral gap) + (metastab|center vortex|Arrhenius|collapse): 22 hits
+  2026-12-01 ARR-2026-07B3DXCRZ48VHA9G v1 | Lluis Eriksson | All-kappa SUSY-Darboux/Barta SU(2) Staple Spectral Gaps, Exact All-N Wilson Center Metastability (N >= 5), Pure-Linear-Area chi^2-SDPI, and the Universal Single
+  2026-12-03 ARR-2026-3PXESMF1939EBRXQ v1 | Lluis Eriksson | Exact Elementary-Symmetric Collapse of the SU(3) One-Link Integral, Jensen Exponential-Tilting Enclosures, and Infinite-Volume Mass Gaps for 4D D4 SU(3) Wilson 
+  2026-12-03 ARR-2026-7EYWQ171AR8T5AZH v1 | Lluis Eriksson | Universal All-SU(N) 2-Weingarten Skew-Hermitian Cancellation, Z_N N-ality 3-Block Witten-Schrodinger Spectral Gaps, and Four-Dimensional Lattice Yang-Mills Appl
+  2026-12-06 ARR-2026-6XR3EE53GH8E49RH v2 | Lluis Eriksson | Exact Closed-Loop Dual Verification of Conditional Mutual Information, Pure-State Saturation, and Quantum Markov Recovery in Finite-Lattice Z2 Gauge Theory
+  2026-12-07 ARR-2026-29YZ0PQA699GV8T9 v2 | Lluis Eriksson | Petz Recoverability Versus Wilson-Loop Diagnostics in (2+1)D Z2 Lattice Gauge Theory: Exact Closed-Loop Duality, Geometric Collars Versus MPS Flux Cuts, and Ani
+  2026-12-09 ARR-2026-1M72VBGYEF9TX8KW v2 | Lluis Eriksson | Residual Derivative Bounds, Triangular Volterra Entropy Telescoping, and Sharp Obstructions for Finite-Volume Log-Sobolev Inequalities
+  2026-12-09 ARR-2026-1NCC481Y788QP94T v1 | Lluis Eriksson | Exact High-Concentration Log-Sobolev Limits for Eigenfunction Exponential Tilts on Compact Manifolds and Classical Lie Groups, with an Nc = 4 Critical Collapse 
+  2026-12-10 ARR-2026-2T2KA66YZE8X6RTP v1 | Lluis Eriksson | Exact Conformal Spectrum, Instanton Collapse of Free Log-Sobolev, Global Free T2 Across [0,1), and Sharp Single-Plaquette LSI Obstructions for Gross-Witten-Wadi
+  2026-12-11 ARR-2026-4YCG5SA1MT9FF94A v1 | Lluis Eriksson | Linear-Exponent All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory via Multiscale Dyadic Renormalization
+  2026-12-11 ARR-2026-4MJFWXS04X9WP8TJ v1 | Lluis Eriksson | All-Coupling Log-Sobolev Inequalities for Two-Dimensional Lattice Yang-Mills Theory: Zero-Ricci Extension, Single-Exponential Heat-Kernel Bounds, and Center-Vac
+  2026-12-11 ARR-2026-4D8YXHRCYM8TXBW4 v1 | Lluis Eriksson | Schur-Averaged Fibration Log-Sobolev Inequalities for Classical Compact Lie Groups, Stiefel Manifolds, and Strong-Coupling Lattice Yang-Mills Theory
+  2026-12-11 ARR-2026-4F24313TF996VSTG v2 | Lluis Eriksson | Geodesic Convexity, Exact O'Neill--Bakry--Emery Orbit-Space Geometry, and Structural Limits of Curvature Methods for Lattice Yang--Mills Theory
+  2026-12-12 ARR-2026-7EAAAW7WP28SQBKR v1 | Lluis Eriksson | Exact Arrhenius Depth, Permanent Center-Vortex Metastability, and Monotonicity Transition for SU(4) and General SU(N) (N >= 4) Bhanot-Creutz Lattice Yang-Mills 
+  2026-12-12 ARR-2026-5X2JNZ6J7F9XW9SB v1 | Lluis Eriksson | Spinodal Universality Dichotomy and Sharp 8-Dimensional Spectral-Gap vs. Log-Sobolev Separation for Higher-Rank SU(N) Bhanot-Creutz Lattice Yang-Mills Plaquette
+  2026-12-12 ARR-2026-7XTNTC9DJ19SZAFB v1 | Lluis Eriksson | Four-Phase Dynamical Phase Diagram and Spinodal Spectral-Gap vs. Log-Sobolev Separation for the Bhanot-Creutz SU(2) Lattice Yang-Mills Plaquette Measure
+  2026-12-12 ARR-2026-5JYXPHMCR18PXBSA v1 | Lluis Eriksson | Higgs Screening Versus Center-Symmetry Freezing in 2D Lattice Yang-Mills-Higgs Theory: Exact Unitary-Gauge Equivalence, Fradkin-Shenker O(1/kappa) Spectral-Gap 
+  2026-12-12 ARR-2026-0S1R9TEN1580VT82 v2 | Lluis Eriksson | Finite-Graph DLR Gibbs Specifications, Dobrushin Interdependence Contraction, Conditional Zegarlinski Sweeping, and Sharp Free-vs.-Fixed Boundary Separation Obs
+  2026-12-13 ARR-2026-1AWYFXM9XJ9PR91K v1 | Lluis Eriksson | Killing-Cartan Classification of Character Sub-Gaussianity, Polyakov-Loop Deconfinement, Multicritical Sp(n) Exponents, and the Painleve II SO(N) Scaling Law
+  2026-12-13 ARR-2026-5KKFCKWG2S8CA9SB v1 | Lluis Eriksson | Exact Discrete Atiyah-Bott Morse Theory, the Universal pi_1(G) Minuscule-Coweight Dichotomy, and Unconditional Exponential Topological Freezing on the Simply-Co
+  2026-12-13 ARR-2026-1EK8XY3VEJ9J78K0 v1 | Lluis Eriksson | Volume-Uniform Exponential Mixing Collapse, Non-Abelian Bianchi Dimensional Jump, and Weak-Coupling Large-N Decay for Multi-Plaquette d-Dimensional SU(N) Wilson
+  2026-12-15 ARR-2026-3TG8KQ8WTF9M4SP7 v2 | Lluis Eriksson | Entropy Tensorization, Herbst Sub-Gaussian Concentration, and Sharp Compact-Rotor and Double-Well Obstructions to Uniform Log-Sobolev Inequalities
+  2026-12-16 ARR-2026-62METTRRHF9Q081B v2 | Lluis Eriksson | Integrated Cross-Scale Derivative Bounds, Polchinski Bakry-Emery Flow, and Sharp Windowed Obstructions to Multiscale Log-Sobolev Assembly
+
+## CS: YM/Wilson + (Markov random field|conditional mutual information|quasilocal|non-Gibbs): 6 hits
+  2026-12-06 ARR-2026-6XR3EE53GH8E49RH v2 | Lluis Eriksson | Exact Closed-Loop Dual Verification of Conditional Mutual Information, Pure-State Saturation, and Quantum Markov Recovery in Finite-Lattice Z2 Gauge Theory
+  2026-12-07 ARR-2026-29YZ0PQA699GV8T9 v2 | Lluis Eriksson | Petz Recoverability Versus Wilson-Loop Diagnostics in (2+1)D Z2 Lattice Gauge Theory: Exact Closed-Loop Duality, Geometric Collars Versus MPS Flux Cuts, and Ani
+  2026-12-09 ARR-2026-4G5E4HG7NM8YGB7S v2 | Lluis Eriksson | Typed Contract Calculus for Recoverability-Rate-Power Pipelines: Soundness, Complete Failure-Mode Taxonomy, Convention-Drift Geometry, and Exact Finite-Dimensio
+  2026-12-09 ARR-2026-7R7V1N2Y1K877A8T v2 | Lluis Eriksson | Algebraic Entropy, Center-Choice Dependence, and Conditional Mutual Information in Finite-Dimensional Lattice Gauge Subalgebras: Exact Sector Factorizations, Sc
+  2026-12-10 ARR-2026-3QBZE3EYPV8Y6RPX v2 | Lluis Eriksson | Split-Regularized Recoverability in Type III AQFT: Double-Split Tripartite Geometry, Split-Choice Non-Invariance, Accardi-Cecchini versus Takesaki Separation, a
+  2026-12-10 ARR-2026-1T29MY5N4J9ZHVQ5 v2 | Lluis Eriksson | Exact Gauss-Law Duality, Pure-State CMI Complement Symmetry, Regularized Petz Trace-Defect Bounds, and F_2-Homological Markovianity in a Z_2 Lattice Gauge Groun
+
+## EX/LR: wavefunctional / time slice / affinity / fidelity / trial state: 7 hits
+  2026-11-29 ARR-2026-4SN36TJWY991FTG7 v1 | Lluis Eriksson | Exact All-Coupling Fradkin-Shenker Yang-Mills-Higgs Free-Energy Enclosures, Constructive Higgs-Phase Mass Gap, and beta-Independent Fundamental String Breaking 
+  2026-11-29 ARR-2026-2REP33AHMC8FMVFC v1 | Lluis Eriksson | Constructive Z_2-Center Confinement vs. All-Coupling Adjoint Screening and Two-Parameter Variational Free-Energy Enclosures in d-Dimensional SU(2) Fundamental-A
+  2026-11-30 ARR-2026-66KQKQ08698FSAPJ v1 | Lluis Eriksson | Exact Non-Perturbative Bounds for Transfer-Matrix Correlators, Effective-Mass Monotonicity, and Signal-to-Noise Ceilings in SU(N) Lattice Gauge Theory and QCD
+  2026-12-09 ARR-2026-4G5E4HG7NM8YGB7S v2 | Lluis Eriksson | Typed Contract Calculus for Recoverability-Rate-Power Pipelines: Soundness, Complete Failure-Mode Taxonomy, Convention-Drift Geometry, and Exact Finite-Dimensio
+  2026-12-10 ARR-2026-1T29MY5N4J9ZHVQ5 v2 | Lluis Eriksson | Exact Gauss-Law Duality, Pure-State CMI Complement Symmetry, Regularized Petz Trace-Defect Bounds, and F_2-Homological Markovianity in a Z_2 Lattice Gauge Groun
+  2026-12-15 ARR-2026-0JYMFSK3WE9D19RX v1 | Lluis Eriksson | Quantitative Reeh-Schlieder Theory in General von Neumann Algebras: Commutant-Resolvent Duality, Gauge-Center Obstructions, Transfer-Matrix Mass-Gap Barriers, a
+  2026-12-16 ARR-2026-0G3K2JDS6F93CTZJ v2 | Lluis Eriksson | Euclidean-to-Hamiltonian Measure Separation, Transfer-Operator Spectral-Gap Extraction Obstructions, and Exact Finite-Lattice Kogut-Susskind vs. Wilson Transfer
+
+## SB: blocking / maximal correlation / data processing / invisible: 13 hits
+  2026-11-12 ARR-2026-0MKJW2Y51J8AQ96A v2 | Lluis Eriksson | Sharp Logarithmic Loss for Endpoint Observations in a Discrete Coexact Model
+  2026-12-01 ARR-2026-7Z1G6EZ8JV97CT2S v1 | Lluis Eriksson | Mirror-Anchored Reflection-Positive Block-Spin Averaging, the All-b 4D SU(2) Wilson-Bessel vs. Heat-Kernel RG Sign Dichotomy, All-SU(N) Character Curvature Expo
+  2026-12-02 ARR-2026-72QT3JERPK84DVKA v1 | Lluis Eriksson | Exact Schur-Complement Zero-IMS Overlapping-Patch Spectral Bounds and Zero-Slack Converse, the All-SU(N) Polar-Averaging Parallelogram Law, and the Exact 4D D4 
+  2026-12-02 ARR-2026-3XTR1Z7XKA9TBVZG v1 | Lluis Eriksson | Exact SU(2) Polar-Blocking Octahedron Bounds, Skew-Symmetric Path-Commutator Spectrum cot(pi/(2m)), Gauge-Free Cosine-Window IMS Kernels, and Exact Two-Hop Star
+  2026-12-08 ARR-2026-7F4W67VFQW9MS81Q v1 | Lluis Eriksson | Exact b = 2 Balaban Block-Spin Fluctuation-Field Mass Gap, O(a^2)-Perfect Renormalization-Group Blocking, Scale-Matched Wrap-Free L = 8 SU(3) Isotropy, and Vari
+  2026-12-11 ARR-2026-6RKVSY9K529RTVRV v2 | Lluis Eriksson | Multiscale Martingale Variance Telescoping, Exact Three-Regime Poincare Propagation, Hierarchical Block-Spin Gauge Benchmarks, and Sharp Metastability Obstructi
+  2026-12-12 ARR-2026-1FKXRMCZSH9NHSY7 v2 | Lluis Eriksson | Finite-Dimensional Projective Anomaly Obstructions, Discrete Gradient-Flow Polyak-Lojasiewicz Geometry with Gauge-Orbit Flat Modes, and Quantum-Information Spec
+  2026-12-12 ARR-2026-7YF9V9MV4A87E8ZH v1 | Lluis Eriksson | Exponential Slowing Down Without Topology: Exact Harmonic-Potential Fisher-Harmonic-Mean Lower Bounds, All-Rank U(N) Open-Box Barriers, and Thermodynamic-Limit 
+  2026-12-12 ARR-2026-15XPZCFB4T847870 v2 | Lluis Eriksson | Non-Product Doob Exposure-Filtration Influence, Marton-Samson Coupling Matrices, Sharp Exposure-Order Asymmetry, and Conditional Polymer-Remainder Bounds
+  2026-12-15 ARR-2026-24V0MX92M79B68F3 v1 | Lluis Eriksson | Arbitrary k-Step Iterated Balaban Axial Block-Spin Renormalization, Uniform Haar Normalization, and Nonzero Nonlocal Couplings in 4D Lattice Gauge Theory
+  2026-12-15 ARR-2026-70T922KQ6294MT24 v2 | Lluis Eriksson | Coarse-Marginal Calculus for Blocked Observables in Finite Lattice Renormalization: Exact Pushforward Characterization of RG-Cauchy Summability, Sharp Truncatio
+  2026-12-16 ARR-2026-4P13YY8RKA84FRBQ v2 | Lluis Eriksson | Multiscale Correlator Telescoping, Kotecky-Preiss Polymer Clustering, Coupling-Control Trichotomy, and Conditional Spectral-Gap Interfaces for 4D Lattice Yang-M
+  2026-12-16 ARR-2026-7FRNZM9HPF8R1R27 v1 | Lluis Eriksson | Polymer Reblocking Phase Transitions, Reflection-Positivity Obstructions, Perturbed Spectral Ceilings, and Quantitative OS-to-Wightman Continuation
+
+## PA: Renyi / relative entropy / surface order: 2 hits
+  2026-11-29 ARR-2026-7YZ5JKPDJ895XVC1 v1 | Lluis Eriksson | Exact All-Coupling Non-Perturbative Bounds for Luscher's Lattice Yang-Mills Gradient Flow (Wilson Flow) on SU(N)^{|E|}
+  2026-12-09 ARR-2026-7R7V1N2Y1K877A8T v2 | Lluis Eriksson | Algebraic Entropy, Center-Choice Dependence, and Conditional Mutual Information in Finite-Dimensional Lattice Gauge Subalgebras: Exact Sector Factorizations, Sc
+
+## BS(i): chessboard / tilt / exponential moment: 33 hits
+  2026-11-29 ARR-2026-1VFBD4HXS29CAVMM v1 | Lluis Eriksson | Exact All-Coupling Non-Perturbative Bounds for Exceptional G_2 Lattice Yang-Mills Theory: Weyl-Bessel Triple-Product Identities, Octonion-Gluelump Fundamental S
+  2026-11-29 ARR-2026-1SPTCN1PYX9T9RWK v1 | Lluis Eriksson | Exact All-Coupling Anisotropic Lattice Yang-Mills Theory (beta_s != beta_t): Strict Two-Sided Spatial/Temporal String-Tension Hierarchy, Hamiltonian Kogut-Sussk
+  2026-11-29 ARR-2026-7Q0QKC6WC58YMAN6 v1 | Lluis Eriksson | Exact Four-Plaquette Tube Floor, Reflection-Positive Variational Upper Bounds, and Certified Two-Sided Enclosures for the Glueball Mass Gap, String Tension, and
+  2026-11-29 ARR-2026-5VB0J0CEGG8RE990 v1 | Lluis Eriksson | Exact Effective Polyakov-Loop Reduction, Dobrushin Screening Mass Gaps, and Dual-Reflection Peierls Deconfinement Phase Transitions in d-Dimensional SU(N) Latti
+  2026-12-02 ARR-2026-4W6R86Q70Y8NZT8C v1 | Lluis Eriksson | Disjoint 16-Link Star-Block (B_16) Heat-Bath Stein Contraction, Exact Low-Rank Witten-Laplacian Gaps, and Anisotropic Infinite-Volume Mass Gap Beyond the Single
+  2026-12-02 ARR-2026-6MD4VY7H669NKAS6 v1 | Lluis Eriksson | Zero-Box Constructive Infinite-Volume Mass Gap and Gibbs Uniqueness Beyond the Douglas-Kazakov Coupling gamma_DK = 1/pi^2 Simultaneously for SU(2) through SU(10
+  2026-12-02 ARR-2026-0WQZ77CV718SSBZX v1 | Lluis Eriksson | Exact Z_2-Symmetrized Parity-Tilt Compression and Wigner-Semicircle Neyman-Pearson Envelopes, All-Dimension S^d Kantorovich-Rubinstein-to-Poincare Dipole Ratios
+  2026-12-02 ARR-2026-5PVXGS7FV0812978 v1 | Lluis Eriksson | All-Distance Parisi-Petronzio-Rapuano Multihit Exactness on 4D D_4, Even-N Z_2-Parity Wilson Bessel Identities with the SU(2) Pseudoreality Dichotomy, and Sharp
+  2026-12-03 ARR-2026-1P88SB34HC8V492J v2 | Lluis Eriksson | Projective C*-Algebraic Continuum Architecture, Finite-beta Thermal-Trace OS Gap Bounds, Diagonal Window Scaling, and d=2 vs. d>=3 Gaussian Dichotomy for Lattic
+  2026-12-03 ARR-2026-3PXESMF1939EBRXQ v1 | Lluis Eriksson | Exact Elementary-Symmetric Collapse of the SU(3) One-Link Integral, Jensen Exponential-Tilting Enclosures, and Infinite-Volume Mass Gaps for 4D D4 SU(3) Wilson 
+  2026-12-03 ARR-2026-2G1QJ02B7Y9APRSY v1 | Lluis Eriksson | Pure Non-Poincare Direct W_1 Optimal Transport on SU(3) via Exact Irrep-IBP: Beating the Haar Poincare Constant and Certifying Zero-Spectral-Gap Mass Gaps on Fo
+  2026-12-03 ARR-2026-3RM02XEQ7S92E8BA v1 | Lluis Eriksson | Uniform All-N (forall N >= 11) Infinite-Family Zero-Seed Mass Gap Theorem for Four-Dimensional D_4 SU(N) Heat-Kernel Yang-Mills via Vertex-Star W_v16 Cancellati
+  2026-12-03 ARR-2026-6YX4SVNST39FWRP4 v1 | Lluis Eriksson | Physical SU(3) Multi-Block (B_2, B_4, B_16) Heat-Bath Stein Certification on Four-Dimensional D_4: Exact L=2 Character Hypercontractivity, Integrated-Stein Oper
+  2026-12-03 ARR-2026-7TB0ANQH209CGVV1 v1 | Lluis Eriksson | Non-Poincare Two-Stage (alpha, phi) Direct W_1 Optimal Transport Coupling on S^3, Exact Haar Kantorovich Ceiling 9*pi/128, and Partner-Disjoint Multi-Star Vecto
+  2026-12-04 ARR-2026-3WT6N7GW4Q9RQ8CC v1 | Lluis Eriksson | Universal Wilson Laplacian L^2 Theorem, Audited SU(4) Determinant Moments, and Zero-Seed W_{v16} Mass Gaps for Four-Dimensional D_4 SU(4)--SU(6) Lattice Yang-Mi
+  2026-12-04 ARR-2026-324VWVK95S817V8D v1 | Lluis Eriksson | Second-Order Cumulant-Taylor Branch-and-Bound, Co-Rotating Gauge-B Pullback, and Zero-Seed W_v16 Mass Gaps up to beta = 143/250 for Four-Dimensional D_4 SU(3) W
+  2026-12-04 ARR-2026-3XH6E98J2W9HGR3M v1 | Lluis Eriksson | Shattering the 2D Douglas-Kazakov Barrier on Four-Dimensional D_4 SU(13) Heat-Kernel Lattice Yang-Mills Theory and Reaching 99.38% of Douglas-Kazakov on SU(14)
+  2026-12-05 ARR-2026-65SSZVF5X69H3VM3 v1 | Lluis Eriksson | Exact All-SU(N) Balaban Large-Field Wilson-Action Coercivity, Sharp Single-Plaquette Peierls Floors, and Certified Four-Dimensional D4 vs. Z^4 Connected-Contour
+  2026-12-07 ARR-2026-3BQ8ENXN868SKV43 v2 | Lluis Eriksson | The Row Sums Were the Method, Not the Theorem: A Self-Contained Machine-Checked Chain from a Positive Weight to a Volume-Uniform Transfer-Operator Gap
+  2026-12-08 ARR-2026-3CCKMJ43D99DATBP v1 | Lluis Eriksson | Exact Adjoint-Curvature Rigidity, Physical-Space Reflection-Positivity Dichotomy, and Non-Perturbative Bulk Transition Brackets for 4D SU(N) Bhanot-Creutz Latti
+
+## SW: systematic scan / approximate tensorization / entropy factorization: 3 hits
+  2026-11-25 ARR-2026-05022X80229X1V76 v1 | Lluis Eriksson | Tropical Spanning Criteria, Exact F2-Polynomial No-Strings Certificates, and Machine-Checked Energy-Barrier Bounds for 3D Translation-Invariant Stabilizer Codes
+  2026-12-11 ARR-2026-6TNWJANDFS91097E v2 | Lluis Eriksson | Efron-Stein Influence Bounds, Approximate Tensorization Obstructions, and Conditional (B6) Polymer-Remainder Closure for Finite-Volume Multiscale Lattice Gauge 
+  2026-12-17 ARR-2026-7APPCT8GM198ERNP v2 | Lluis Eriksson | Dobrushin Uniqueness, Strong Spatial Mixing, Overlapping Block-Dynamics Spectral-Gap and Entropy-Factorization Induction, and Sharp Obstructions to Complete Ana
+
+## ED: defective log-Sobolev / Rothaus: 15 hits
+  2026-11-29 ARR-2026-6E33SQQ0KZ8PM90K v1 | Lluis Eriksson | Iterated Buzano Numerical-Radius Hierarchies, Adjugate-Weyl Fredholm and Carleman Determinant Perturbation, and DAG-Truncated Schur Resolvent-Semigroup Geometry
+  2026-11-30 ARR-2026-42CJ15WZAG9W3TFS v1 | Lluis Eriksson | Complete Resolution of Deniskin-Benzi Open Problem 1: Exact Algebraic-Beta Zero-Set Characterization, Sharp Jordan-Block and Girth Boundaries, and Minimal Weigh
+  2026-12-01 ARR-2026-3QZGNWXZWB9J8SFE v1 | Lluis Eriksson | Cut-Locus-Immune BBCG O(1/beta) Poincare Inequality, Exact Antipodal Schwinger-Dyson Log-Sobolev Phase Separation vs. Uniform Theta(1) CGWW Ceiling, and Exact A
+  2026-12-08 ARR-2026-7709A2RGAP84Y9YZ v2 | Lluis Eriksson | Ricci Curvature, Sharp Sectional Bounds, Covariant Faddeev-Popov Geometry, and Finite-Dimensional Log-Sobolev Inequalities on the Orbit Space of SU(N_c) Lattice
+  2026-12-09 ARR-2026-6JH1PBJ008938A7P v1 | Lluis Eriksson | Unitary Finite Free Information Theory on the Circle: Universal Score Transport, Exact Logarithmic Log-Sobolev & Isoperimetric Inequalities, Sharp Haar Symmetry
+  2026-12-09 ARR-2026-3KR3HH5HFS904BYJ v1 | Lluis Eriksson | Complete Killing-Cartan Rigidity of Log-Sobolev Spectral-Gap Equality on Compact Simple Lie Groups, Exact Asymptotics of Projective Spaces, and Two-Sided Free L
+  2026-12-09 ARR-2026-43JF6KPFX29KJBGJ v1 | Lluis Eriksson | Complete Resolution of Popescu's Free Circular T(1/2), LSI(1/2), and HWI(1/2) Conjectures, Exact Determinant Disintegration for U(N), and Spectral-Gap Separatio
+  2026-12-09 ARR-2026-0PJHG1P2B09S2SXM v2 | Lluis Eriksson | Exact Finite-Volume Gribov-Zwanziger Lattice Measures: Link-Difference Faddeev-Popov Geometry, Deterministic Horizon Bounds, Brascamp-Lieb Propagator Inequaliti
+  2026-12-09 ARR-2026-1KD8YWD6KE8SKTHQ v2 | Lluis Eriksson | Large-Field Suppression and Conditioning Obstructions in Finite-Volume Wilson Lattice Gauge Theories: Exact su(N_c) Chart Geometry, Reflection-Positivity Tail B
+  2026-12-11 ARR-2026-1ZR46F0VRX8WMTBK v1 | Lluis Eriksson | Improved Bakry-Emery Gamma_2 and Log-Sobolev Bounds on RP^{d-1}, Universal Strict Separation Lambda_M < alpha_M, and Expanded Fisher-Information Monotonicity fo
+
+## LD: log-Sobolev + mass gap: 6 hits
+  2026-11-29 ARR-2026-4SN36TJWY991FTG7 v1 | Lluis Eriksson | Exact All-Coupling Fradkin-Shenker Yang-Mills-Higgs Free-Energy Enclosures, Constructive Higgs-Phase Mass Gap, and beta-Independent Fundamental String Breaking 
+  2026-12-02 ARR-2026-7AMMR2RJT19NSB7N v1 | Lluis Eriksson | Uniform All-Rank (SU(N) for Every N >= 2) Infinite-Volume Mass Gap, Log-Sobolev Inequality, and Gibbs Uniqueness for Four-Dimensional Hypercubic (Z^4) and D4 Wi
+  2026-12-08 ARR-2026-7709A2RGAP84Y9YZ v2 | Lluis Eriksson | Ricci Curvature, Sharp Sectional Bounds, Covariant Faddeev-Popov Geometry, and Finite-Dimensional Log-Sobolev Inequalities on the Orbit Space of SU(N_c) Lattice
+  2026-12-09 ARR-2026-2PP2F51Q8488RAMM v1 | Lluis Eriksson | Universal Sharp 4d Non-Abelian Wilson Hessian Bound, Von Mises-Fisher Functional Inequalities, and Improved Strong-Coupling Log-Sobolev and Mass-Gap Thresholds 
+  2026-12-11 ARR-2026-2MF2AYPVBX9V5T7Y v2 | Lluis Eriksson | From Uniform Log-Sobolev Inequalities to Transfer-Matrix Mass Gaps: Rothaus Linearization, Overlapping-Window Contraction, Perron-Frobenius Doob Repair of Latti
+  2026-12-12 ARR-2026-0S1R9TEN1580VT82 v2 | Lluis Eriksson | Finite-Graph DLR Gibbs Specifications, Dobrushin Interdependence Contraction, Conditional Zegarlinski Sweeping, and Sharp Free-vs.-Fixed Boundary Separation Obs
+
+## phrase: maximal correlation: 0 hits
+
+## phrase: Markov random field: 0 hits
+
+## phrase: wavefunctional: 0 hits
+
+## phrase: non-Gibbsian: 1 hits
+  2026-12-07 ARR-2026-12AJNT0NVD9WP9RK v1 | Lluis Eriksson | Exact Quantum Thermomajorization and Athermality Geometry: Supporting-Tangent Catalytic Amplification Ceilings, All-d ETO Depletion Laws, Harmonic-Geometric-Ari
+
+## phrase: Hellinger|Bhattacharyya|affinity + gauge: 1 hits
+  2026-12-15 ARR-2026-0JYMFSK3WE9D19RX v1 | Lluis Eriksson | Quantitative Reeh-Schlieder Theory in General von Neumann Algebras: Commutant-Resolvent Duality, Gauge-Center Obstructions, Transfer-Matrix Mass-Gap Barriers, a
+
+## phrase: invisible to / conditional expectation given the block|coarse|retained: 2 hits
+  2026-11-12 ARR-2026-0MKJW2Y51J8AQ96A v2 | Lluis Eriksson | Sharp Logarithmic Loss for Endpoint Observations in a Discrete Coexact Model
+  2026-12-11 ARR-2026-76X9Y2Y0068SMSW0 v1 | Lluis Eriksson | Complete r-Partite Joint Eigenvalue Regions, Critical Clique Transitions (r = 7 and r = 11 <-> 12), and Two-Stage Non-Partite Breakout for K_{r+1}-Free Weighted
+
+## phrase: defect ... volume|sublinear: 2 hits
+  2026-11-19 ARR-2026-56MSF5D1YA8QDAXM v1 | Lluis Eriksson | Rank defects and spectral stability of Boolean Doob chains
+  2026-12-15 ARR-2026-4QEE10FPWA86Q904 v1 | Lluis Eriksson | Non-Abelian 3-Cell Bianchi Defect Bounds, Volume- and Rank-Uniform Combes-Thomas Decay for the 4D Gauge-Covariant Block Propagator, UV-Shell Asymptotic Freedom,

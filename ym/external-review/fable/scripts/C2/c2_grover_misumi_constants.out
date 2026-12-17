@@ -1,0 +1,41 @@
+Target 2. Grover's constants at d = 3 (four Euclidean directions)
+   a = 2^(d+1)-1 = 15 ; exponent 2^(d+1) = 16 ; powers [8, 4, 2, 1] sum to 15
+   threshold 1/(2a^2) = 1/450  -> Q >= 449/450
+   recursion coefficient a^2 = 225
+   a^2u^2/(2(1-au)^2) <= a^2u^2 at u = 1/(2a^2): True  (2(1-au)^2 = 841/450 >= 1)
+   j   u_j exact                      (1/a^2) 2^(-2^j)                 equal
+   0   1/450                          1/450                          True
+   1   1/900                          1/900                          True
+   2   1/3600                         1/3600                         True
+   3   1/57600                        1/57600                        True
+   4   1/14745600                     1/14745600                     True
+   a u/(1-a u) < a^2 u at u = u_0: True  => weight ratio <= 2^(-2^j) => gap > log2/beta_0
+
+   Telescoping identity Q = S_1^8 S_2^4 S_3^2 S_4 for an arbitrary positive array
+   exact equality with random rational Z: True
+   (so, when every one-axis ratio is a purity <= 1, Q <= S_4 = the project's one-axis P)
+
+   Two-level toy trace Z = 1 + x^V (V = product of the four sides), x^(8 n^4) = t
+   t        one-axis P=(1+t^2)/(1+t)^2   Grover Q=(1+t^2)/(1+t^(1/8))^16   P>=.943  Q>=449/450
+   0.03     0.943444245                  3.477215e-04                    True     False
+   0.0302   0.943089310                  3.459179e-04                    True     False
+   0.001    0.998003994                  3.589964e-03                    True     False
+   1e-12    1.000000000                  6.076664e-01                    True     False
+   1e-25    1.000000000                  9.880778e-01                    True     False
+   1e-28    1.000000000                  9.949539e-01                    True     False
+   1e-30    1.000000000                  9.971590e-01                    True     False
+   -> on this toy the one-axis test at .943 passes from t ~ 0.03, while the total-ratio
+      test at 449/450 needs t^(1/8) <~ 1.4e-4, i.e. t <~ 1.4e-31: the same framework,
+      a much weaker seed. (Toy illustration only; no lattice data.)
+
+Target 4. Misumi: omega_0 = 2 arcsinh(sin(pi/(2N)))
+   N        N*omega_0        (pi - N*omega_0) * N^2     pi^3/12 = 2.583856
+   2        2.633915794      2.030707
+   4        2.991277606      2.405041
+   8        3.101976299      2.535447
+   16       3.131547755      2.571494
+   64       3.140962019      2.583078
+   256      3.141553228      2.583808
+   1024     3.141590189      2.583853
+   -> N*omega_0 = pi - pi^3/(12 N^2) + ...: the free gap is pi/L in physical units,
+      a Kaluza-Klein scale that vanishes as L = aN -> infinity.

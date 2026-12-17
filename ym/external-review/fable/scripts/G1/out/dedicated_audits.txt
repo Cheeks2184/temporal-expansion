@@ -1,0 +1,41 @@
+| proof | dedicated proof-seen audit | versions of the proof (tree + final) | revision the audit read | = committed text | lines changed afterwards (+/-) | basis |
+|---|---|---|---|---|---|---|
+| window.md | none | 2 | - | - | - | row cites statement-first or research reviews only |
+| stress.md | stress-integrated.md | 3 | version 3 of 3 (c3a4ebe) | yes | - | commit id |
+| stress-power.md | none | 2 | - | - | - | row cites statement-first or research reviews only |
+| finite-stress.md | none | 2 | - | - | - | row cites statement-first or research reviews only |
+| shear.md | none | 2 | - | - | - | row cites statement-first or research reviews only |
+| sphere.md | none | 2 | - | - | - | row cites statement-first or research reviews only |
+| purity.md | purity-integrated.md | 2 | version 1 of 2 (da12ec4) | NO | +1 / -1 | commit id |
+| maxwell-local.md | maxwell-integrated.md | 2 | version 2 of 2 (18:56:33) | yes | - | digest |
+| maxwell-scale.md | maxwell-sixth.md | 3 | version 3 of 3 (19:07:36) | yes | - | digest |
+| trial.md | none | 1 | - | - | - | row cites statement-first or research reviews only |
+| extensive.md | extensive-audit.md | 2 | version 1 of 2 (19:19:48) | NO | +5 / -3 | digest |
+| local-entropy.md | local-entropy-audit.md | 3 | version 2 of 3 (19:28:53) | NO | +5 / -3 | digest |
+| log-period.md | log-period-audit.md | 2 | version 1 of 2 (19:45:37) | NO | +12 / -6 | digest |
+| log-packing.md | log-packing-audit.md | 2 | version 1 of 2 (19:49:41) | NO | +2 / -2 | digest |
+| thermal-fidelity.md | thermal-fidelity.md | 2 | version 1 of 2 (20:12:00) | NO | +1 / -1 | digest |
+| coarse-line.md | coarse-line-audit.md | 3 | version 3 of 3 (20:37:18) | yes | - | digest |
+| plaquette-healing.md | plaquette-audit.md | 2 | version 1 of 2 (20:45:16) | NO | +5 / -1 | digest |
+| signed-locality.md | none | 2 | - | - | - | row cites statement-first or research reviews only |
+| coarse-shield.md | coarse-shield-audit.md | 1 | version 1 of 1 (20:57:31) | yes | - | digest |
+| retained-gap.md | retained-integrated.md | 3 | version 2 of 3 (21:08:21) | NO | +16 / -0 | digest |
+| retained-band.md | retained-band-audit.md | 2 | version 1 of 2 (21:33:05) | NO | +25 / -4 | digest |
+| block-scale.md | none | 1 | - | - | - | row cites statement-first or research reviews only |
+| sweep-propagation.md | sweep-propagation-audit.md | 3 | version 2 of 3 (21:50:50) | NO | +6 / -2 | digest |
+| diffusion.md | diffusion-audit.md | 5 | version 4 of 5 (22:07:54) | NO | +6 / -4 | digest |
+| phase-area.md | phase-area-audit.md | 3 | version 3 of 3 (22:27:21) | yes | - | digest |
+| diffusion-limit.md | diffusion-limit-audit.md | 2 | version 1 of 2 (22:24:55) | NO | +3 / -1 | digest |
+| entropy-volume.md | entropy-volume-audit.md | 3 | version 2 of 3 (22:34:30) | NO | +6 / -2 | digest |
+| star-band.md | star-band-audit.md | 2 | version 1 of 2 (22:44:27) | NO | +3 / -1 | digest |
+| wilson-filling.md | wilson-filling-audit.md | 2 | version 1 of 2 (22:57:46) | NO | +3 / -1 | digest |
+| wilson-curvature.md | wilson-curvature-audit.md | 2 | version 1 of 2 (23:00:00) | NO | +4 / -2 | digest |
+| wilson-boundary.md | wilson-boundary-audit.md | 2 | version 1 of 2 (23:03:44) | NO | +3 / -1 | digest |
+| wilson-moments.md | wilson-moments-audit.md | 3 | version 2 of 3 (23:09:11) | NO | +3 / -1 | digest |
+| wilson-interior-entropy.md | wilson-interior-entropy-audit.md | 2 | version 1 of 2 (23:18:19) | NO | +4 / -2 | digest |
+| wilson-centered.md | wilson-centered-quantitative-audit.md | 3 | version 1 of 3 (23:21:37) | NO | +13 / -1 | digest |
+| covariant-green.md | covariant-green-audit.md | 3 | version 1 of 3 (23:29:54) | NO | +2 / -2 | digest |
+| covariant-tail.md | covariant-tail-audit.md | 3 | version 1 of 3 (23:34:41) | NO | +9 / -3 | digest |
+
+proofs 36; with a dedicated proof-seen audit 28; audit read the committed text 6; audit read an earlier revision 22
+changed lines (+ and -) between audited revision and committed text: min 2, median 6, max 29

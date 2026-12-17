@@ -1,0 +1,75 @@
+A. One-step change of g implied by (10.57), exact one-loop solution
+   beta0 = 0.069658 (N=3), b = 2, beta0*log b = 0.048283
+   g        (g'-g)/g^3 for mu'=mu/b    (g'-g)/g^3 for mu'=mu*b
+   0.5      +0.049176                  -0.047426
+   0.2      +0.048424                  -0.048144
+   0.1      +0.048318                  -0.048249
+   0.05     +0.048292                  -0.048275
+   0.01     +0.048284                  -0.048283
+   -> descending momentum (coarsening): increment is +beta0 log b g^3 > 0;
+      ascending momentum (refining):    increment is -beta0 log b g^3 < 0.
+
+B. Recursion g_{k+1} = g_k - B g_k^3 (the sign of (10.55)), B = beta0 log b
+   k          g_k           2B k g_k^2    S_k=sum_{j<k} g_j^2   S_k - log(k)/(2B)
+   100        2.191940e-01  0.463966      6.4891              -41.1998
+   1000       9.629512e-02  0.895441      23.5150              -48.0183
+   10000      3.199112e-02  0.988296      46.3357              -49.0421
+   100000     1.017010e-02  0.998800      70.0704              -49.1518
+   1000000    3.217802e-03  0.999878      93.9037              -49.1630
+   10000000   1.017614e-03  0.999988      117.7470              -49.1641
+   -> 2B k g_k^2 -> 1 (this is (10.63)); S_k grows like log(k)/(2B): the sum
+      of g_k^2 DIVERGES (harmonic), contrary to the sentence after (10.55).
+
+C. Project's exact comparison sequence g_k = (C + 2Bk)^(-1/2)
+   k        g_k          (g_k-g_{k+1})/g_k^3   [(g_k-g_{k+1}) - B g_k^3]/g_k^5   -(3/2)B^2
+   0        3.015113e-01  0.04796787            -0.003472                        -0.003497
+   10       2.890890e-01  0.04799317            -0.003474                        -0.003497
+   100      2.200238e-01  0.04811483            -0.003483                        -0.003497
+   1000     9.641855e-02  0.04825098            -0.003494                        -0.003497
+   100000   1.017041e-02  0.04828310            -0.003497                        -0.003497
+   B = 0.048283.  Decrement = B g^3 + O(g^5), yet sum_{k<1e6} g_k^2 = 94.076
+   and (1/2B) log((C+2B*1e6)/C) = 94.030: unbounded.
+
+D. Rescue attempt: two trajectories of the SAME scalar recursion
+   k          |g_k-g'_k|     k^1.5 |g_k-g'_k|   sum|g-g'|    sum (g^2+g'^2)
+   100        2.190221e-02   21.902209           3.289684     11.387
+   1000       2.101448e-03   66.453612           8.960892     43.718
+   10000      7.930920e-05   79.309205           12.148288     88.954
+   100000     2.556438e-06   80.841667           13.245137     136.377
+   1000000    8.099953e-08   80.999530           13.595142     184.039
+   -> |g_k - g'_k| ~ const * k^(-3/2) IS summable, but the majorant the paper
+      actually states, C(g_j^2 + g'_j^2), is NOT. The written inference fails;
+      the coupling part of the conclusion might be recoverable by a sharper
+      (C^1 / Lipschitz-in-initial-data) argument that the paper does not give.
+
+E. K recursion with additive source: K_{k+1} = theta K_k + c1 g_k^2
+   k          K_k           K_k/g_k^2 (limit c1/(1-theta)=2.0)   sum K_j
+   100        9.699958e-02  2.018890                            12.784
+   1000       1.857882e-02  2.003594                            46.993
+   10000      2.047268e-03  2.000395                            92.667
+   100000     2.068659e-04  2.000040                            140.140
+   1000000    2.070854e-05  2.000004                            187.807
+   -> K_k tracks g_k^2 ~ 1/k: polynomial, not exponential, decay, and not
+      summable. (10.3)/(10.34) therefore do not give 'K_k -> 0 exponentially'.
+
+F. Absorbing c3 (g|K| + |K|^2) into (beta0/2) g^3 on {|g|<=eps, |K|<=delta}
+   delta      g          c3(g*delta+delta^2)   (beta0/2) g^3     ratio
+   0.01       0.1        1.100e-03             3.483e-05         3.158e+01
+   0.01       0.01       2.000e-04             3.483e-08         5.742e+03
+   0.01       0.001      1.100e-04             3.483e-11         3.158e+06
+   0.0001     0.1        1.001e-05             3.483e-05         2.874e-01
+   0.0001     0.01       1.010e-06             3.483e-08         2.900e+01
+   0.0001     0.001      1.100e-07             3.483e-11         3.158e+03
+   1e-08      0.1        1.000e-09             3.483e-05         2.871e-05
+   1e-08      0.01       1.000e-10             3.483e-08         2.871e-03
+   1e-08      0.001      1.000e-11             3.483e-11         2.871e-01
+   -> for every fixed delta > 0 the ratio -> infinity as g -> 0: domination
+      needs a cone |K| <= A g^2 with c3 A < beta0/2, not a product polydisc.
+
+G. Correctly signed coarsening recursion g_{k+1} = g_k + B g_k^3
+   g_0 = 0.05  eps* = 0.3  : leaves |g| <= eps* after 4030 steps (one-loop estimate 4027)
+   g_0 = 0.1   eps* = 0.3  : leaves |g| <= eps* after 923 steps (one-loop estimate 920)
+   g_0 = 0.2   eps* = 0.3  : leaves |g| <= eps* after 145 steps (one-loop estimate 144)
+   -> under blocking the coupling grows and the trajectory EXITS any fixed
+      weak-coupling polydisc after about (g_0^-2 - eps^-2)/(2 beta0 log b) steps.
+      'Enters and persists' is the behaviour of the reversed (refining) direction.

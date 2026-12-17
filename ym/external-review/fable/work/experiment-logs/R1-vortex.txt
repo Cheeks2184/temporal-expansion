@@ -1,0 +1,9 @@
+vortex n=3 seed=1: thin sheet has 49 plaquettes = -1, E_thin=98.0; after cooling (110 sweeps) E=72.5344, boundary -1 plaquettes=24
+   E(B_r), r=1..n: 0.79140 9.99385 72.53443
+   M(0)=0.14847  n^2*M(0)=1.3362  max M over B_(n//2)=0.36807
+vortex n=4 seed=1: thin sheet has 81 plaquettes = -1, E_thin=162.0; after cooling (220 sweeps) E=100.4586, boundary -1 plaquettes=32
+   E(B_r), r=1..n: 0.20075 2.21591 14.27791 100.45862
+   M(0)=0.08907  n^2*M(0)=1.4251  max M over B_(n//2)=0.33753
+vortex n=5 seed=1: thin sheet has 121 plaquettes = -1, E_thin=242.0; after cooling (340 sweeps) E=128.6582, boundary -1 plaquettes=40
+   E(B_r), r=1..n: 0.07351 0.81758 3.70991 18.65548 128.65818
+   M(0)=0.05775  n^2*M(0)=1.4438  max M over B_(n//2)=0.13111

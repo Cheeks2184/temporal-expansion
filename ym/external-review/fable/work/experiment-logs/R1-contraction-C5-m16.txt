@@ -1,0 +1,2 @@
+C5 m=16: 500 random loops (max length 60, 500 with swept squares): failures=0; max swept/(length*diameter*dim) = 0.150
+CONTRACTION ARGUMENT CONFIRMED ON ALL SAMPLES

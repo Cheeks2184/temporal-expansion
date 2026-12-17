@@ -1,0 +1,174 @@
+## 1. Ledger sentences marking unreviewed or proposed material
+ 1. [B] The new switching extensions await review.
+ 2. [TF] Its new positive-data criteria await review.
+ 3. [CL] Its displacement extensions await review.
+ 4. [P] The audit’s additional sharpness claim awaits review.
+ 5. [BS] Its §§3–5 are separate proposals.
+ 6. [WE] Its §§4–6 are proposals.
+ 7. [MC] Its §§5–6 await review.
+ 8. [ST] The further density and conditional Haar assertions in the audit await review.
+ 9. [EX] md) has an additive remainder and awaits separate audit.
+10. [WD] The added moving-period argument there awaits review.
+11. [failed-routes] The further polynomial log-ratio test in the audit awaits review.
+12. [failed-routes] md) concerns abstract ordinary traces and awaits independent audit.
+ledger items marked awaiting review / separate / proposal: 12
+
+## 2. Reviews that declare new material needing further review
+reviews declaring new material for further review: 85 of 138
+
+| review | bytes | is itself an audit of something | named in the preamble of (later reviews) | first self-declaration |
+|---|---|---|---|---|
+| bare-star-information.md | 24045 | no | star-band-audit.md, star-band-independent.md | My additional arguments in §§3–5 need separate review. |
+| bounded-net-audit.md | 22878 | yes | NONE | These additional deductions need independent review. |
+| bounded-net.md | 23962 | no | bounded-net-audit.md | The deductions below need independent review. |
+| bulk-audit.md | 20904 | yes | NONE | Two further Wilson arguments below require independent review. |
+| bulk-comparison.md | 18460 | no | bulk-audit.md | These are analytic arguments for independent review, without formal replay. |
+| coarse-flags.md | 22341 | no | coarse-shield.md, plaquette-audit.md, shield-bootstrap-audit.md | This is a source-level analytic argument for review. |
+| coarse-information.md | 40132 | no | coarse-innovation.md, coarse-line-audit.md, coarse-source.md, covariant-tail.md, lsi-claim.md, quotient-vacuum.md | This is an analytic argument pending separate review. |
+| coarse-innovation.md | 49211 | no | whole-word-audit.md | **Candidate analytic argument, awaiting adversarial review. |
+| coarse-line-audit.md | 31157 | yes | NONE | Sections 2–5 are new arguments for separate review. |
+| conditional-slices.md | 21129 | no | odd-line.md | The derivations and controls below are analytic, pending independent review. |
+| covariant-moment-audit.md | 33294 | yes | NONE | Sections 3–6 below give reviewer arguments for separate scrutiny. |
+| covariant-quotient-audit.md | 30928 | yes | NONE | The last two sections give further arguments for independent review, including a quadratic repair cost and an ordinary relative entropy surface bound for cubes. |
+| covariant-screening.md | 24772 | no | covariant-moment-audit.md | This is an original analytic argument for review. |
+| covariant-tail-audit.md | 21994 | yes | NONE | It requires independent review. |
+| covariant-tail.md | 40991 | no | covariant-quotient-audit.md, covariant-retained-audit.md | These are original analytic arguments for review. |
+| diffusion-ergodic.md | 30367 | no | NONE | Section 7 gives a separate, stronger conclusion for review using the full repair and signed-history inputs. |
+| diffusion-limit-audit.md | 27778 | yes | NONE | Sections 5–6 below give further arguments for separate review. |
+| entropy-defect-independent.md | 22971 | no | NONE | This is an analytic argument for review, with no new Lean replay or Wilson estimate. |
+| entropy-volume-audit.md | 22274 | yes | NONE | Sections 5–6 are additional analytic deductions for separate review. |
+| extensive-information.md | 24025 | no | extensive-audit.md | This is an analytic derivation for adversarial review. |
+| information-pressure-audit.md | 28394 | yes | NONE | Sections 3 and 5 give further arguments for independent scrutiny. |
+| information-pressure.md | 27030 | no | information-pressure-audit.md | These are analytic arguments for separate scrutiny. |
+| internal-infrared.md | 22515 | no | NONE | Equations (1)–(4), the exterior extension at horizon 3 and the lower bound on the projective diameter are mathematical deductions here, pending independent review and any Lean formalization. |
+| lattice-frontier.md | 35068 | no | purity-improvement.md, stochastic-frontier.md | **Proposed reduction, independent derivation, pending review. |
+| log-period-audit.md | 22252 | yes | conditional-slices.md, thermal-fidelity.md, thermal-filter-audit.md | Two possible improvements derived during review are separate, unreviewed arguments at the end. |
+| lsi-claim-audit.md | 24964 | yes | bare-star-information.md, star-band-audit.md, star-band-independent.md | I give these additional arguments in §5 for separate review. |
+| lsi-claim.md | 30974 | no | bare-star-information.md, lsi-claim-audit.md, star-band-audit.md, star-band-independent.md | The arguments in §§3–5 are analytic checks and proposals for independent challenge. |
+| maxwell-integrated.md | 22630 | yes | maxwell-sixth.md | I give a separate proposed strengthening below that needs another reviewer. |
+| maxwell-quarter-audit.md | 30372 | yes | NONE | It needs independent review. |
+| maxwell-scale.md | 28014 | no | maxwell-quarter-audit.md, wilson-strip-moments.md | A larger range follows from a further argument in §§4–6, offered for independent scrutiny. |
+| mesoscopic-audit.md | 14810 | yes | extensive-information.md | I have not audited the derivation of that input here. |
+| mesoscopic-markov.md | 15300 | no | extensive-information.md, mesoscopic-audit.md | This is an analytic argument for review, with no independent certification of that input or claim of priority. |
+| momentum-audit.md | 16391 | yes | NONE | These extensions are arguments of this review for separate scrutiny. |
+| nuclearity-edge.md | 25428 | no | NONE | The two arguments below are original analytic work for review. |
+| orbifold-claim.md | 31646 | no | NONE | The proposed boundary estimate in §3 is an independent argument for a specified model and awaits separate review. |
+| phase-area-audit.md | 23385 | yes | NONE | Sections 5–6 record further implications for review. |
+| phase-area-independent.md | 33604 | no | NONE | Sections 4–5 are further conditional arguments for review. |
+| pressure-route.md | 42660 | no | pressure-audit.md | ** The estimates and counterexample below are original calculations for review. |
+| purity-cube.md | 12283 | no | NONE | Original counterexample for review. |
+| purity-improvement.md | 27591 | no | purity-aspect-audit.md | The inequalities developed below are proposed analytic results with a small rational check, pending independent review. |
+| purity-rg.md | 21950 | no | purity-uv-audit.md, thermal-dynamics.md | The new derivations below require review. |
+| purity-uv-audit.md | 38306 | yes | thermal-wilson-audit.md | The new estimates below need independent review. |
+| retained-completeness.md | 36625 | no | retained-converse.md, whole-word-audit.md | This is an analytic deduction for separate review, without kernel replay. |
+| retained-converse.md | 44774 | no | retained-factor-audit.md | **Conditional analytic arguments for separate review. |
+| retained-factor-audit.md | 23414 | yes | diffusion-ergodic.md, entropy-defect-independent.md | Section 5 gives a further conditional test for independent review. |
+| retained-integrated.md | 23312 | yes | NONE | Section 5 below gives an additional scalar test for separate review. |
+| retained-spatial-audit.md | 30320 | yes | NONE | **Original conditional argument for review. |
+| scan-entropy-audit.md | 20764 | yes | NONE | **Extension for independent review. |
+| scan-entropy.md | 19832 | no | scan-entropy-audit.md | These are analytic arguments for further review. |
+| shear-ward.md | 24560 | no | NONE | The compact time split, the summable spatial estimate and the one-scale implication above are independent arguments for scrutiny. |
+| shield-bootstrap-audit.md | 29335 | yes | shield-sweeps.md | It is a new analytic observation for further review. |
+| shield-bootstrap.md | 38487 | no | diffusion-independent.md, shield-bootstrap-audit.md, shield-poincare-audit.md, shield-sweeps.md, sweep-propagation-audit.md | **Candidate analytic argument for adversarial review. |
+| shield-poincare.md | 29847 | no | shield-poincare-audit.md | Independent research note for adversarial review, 16 December 2026 (Chicago). |
+| shield-sweeps.md | 22728 | no | sweep-propagation-audit.md | This is an analytic argument for further review, without new kernel replay. |
+| signed-replica.md | 21275 | no | NONE | They require separate scrutiny before use as a project theorem. |
+| specific-fisher-audit.md | 37158 | yes | specific-fisher-homogeneous.md | Sections 3–7 below are **new arguments for separate adversarial review**. |
+| specific-fisher.md | 29445 | no | specific-fisher-audit.md, specific-fisher-homogeneous.md | The diagonal and pressure arguments are proposed deductions for independent review. |
+| star-band-independent.md | 21078 | no | NONE | The extensions here need separate review. |
+| stochastic-frontier.md | 32169 | no | NONE | I give two additional arguments for review. |
+| stress-flat.md | 18447 | no | stress-flat-audit.md | This is an original conditional argument for review, without a priority or formal-verification claim. |
+| stress-power.md | 19092 | no | NONE | This last refinement is a separate argument for review. |
+| stress-triangle-gauge-audit.md | 31973 | yes | NONE | These extensions are independent paper arguments and exact finite calculations for further review. |
+| stress-triangle-gauge.md | 22260 | no | stress-triangle-gauge-audit.md | All new arguments here are paper calculations or the finite combinatorial replay shown above, pending independent review. |
+| sweep-propagation-audit.md | 19574 | yes | NONE | The last two are additional arguments for review. |
+| thermal-dynamics-audit.md | 23741 | yes | thermal-transport.md | That new argument needs separate review. |
+| thermal-dynamics.md | 24336 | no | thermal-dynamics-audit.md, thermal-transport.md | The arguments here are analytic proposals for independent review. |
+| thermal-fidelity.md | 20953 | no | thermal-filter-audit.md | The sharpenings below are my own analytic proposals for separate review. |
+| thermal-filter-audit.md | 24565 | yes | NONE | Section 4 gives three further upper bounds for (8) for separate review. |
+| thermal-transport.md | 23848 | no | NONE | ** These extensions need independent review. |
+| thermal-wilson-audit.md | 24524 | yes | information-pressure-audit.md, thermal-fidelity.md, thermal-filter-audit.md | Below I give a quantitative joint-limit check and a further first-correction calculation for separate review. |
+| warm-capacity-audit.md | 26266 | yes | NONE | **A different sufficient test, proposed here for review. |
+| warm-capacity.md | 29166 | no | warm-capacity-audit.md | Original analytic arguments below are for review. |
+| wilson-boundary-audit.md | 27286 | yes | wilson-moments-audit.md | That extension needs independent review. |
+| wilson-centered-independent.md | 29067 | no | wilson-centered-audit.md | This is an original analytic argument for review. |
+| wilson-centered-quantitative-audit.md | 22372 | yes | wilson-score-audit.md | **New argument for independent review. |
+| wilson-curvature-independent.md | 22196 | no | wilson-curvature-strength-audit.md | This is an analytic argument for separate adversarial review. |
+| wilson-curvature-strength-audit.md | 27868 | yes | wilson-moments-audit.md | That extension needs independent review. |
+| wilson-entropy-interior.md | 24728 | no | wilson-entropy-range-audit.md | This is an original analytic argument for review. |
+| wilson-entropy-range-audit.md | 43209 | yes | NONE | Sections 4–6 below are additional analytic arguments for separate scrutiny. |
+| wilson-ground-independent.md | 34418 | no | wilson-quotient-ground-audit.md | ** The argument below is an original analytic derivation for independent audit. |
+| wilson-interior-entropy-audit.md | 34960 | yes | wilson-score-audit.md | Sections 5–6 below are additional proposals for independent scrutiny, including a direct score estimate on a prescribed growing patch and a lower bound from a forced flux. |
+| wilson-logfree-independent.md | 21943 | no | wilson-moments-audit.md | This is a proposed analytic proof for adversarial review, with no formal certification or priority claim. |
+| wilson-score-audit.md | 36488 | yes | NONE | Sections 5–6 propose additional information bounds for independent review, including a bound per unit length of a contiguous bare strip. |
+| wilson-strip-audit.md | 20335 | yes | thermal-dynamics.md | Those extensions need independent review. |
+| wilson-strip-moments.md | 17910 | no | thermal-dynamics.md, wilson-strip-audit.md | The arguments below are analytic proposals for separate review. |
+
+## 3. Frontier: reviews with self-declared new material that no other review names in its preamble: 34
+bounded-net-audit.md, bulk-audit.md, coarse-line-audit.md, covariant-moment-audit.md, covariant-quotient-audit.md, covariant-tail-audit.md, diffusion-ergodic.md, diffusion-limit-audit.md, entropy-defect-independent.md, entropy-volume-audit.md, information-pressure-audit.md, internal-infrared.md, maxwell-quarter-audit.md, momentum-audit.md, nuclearity-edge.md, orbifold-claim.md, phase-area-audit.md, phase-area-independent.md, purity-cube.md, retained-integrated.md, retained-spatial-audit.md, scan-entropy-audit.md, shear-ward.md, signed-replica.md, star-band-independent.md, stochastic-frontier.md, stress-power.md, stress-triangle-gauge-audit.md, sweep-propagation-audit.md, thermal-filter-audit.md, thermal-transport.md, warm-capacity-audit.md, wilson-entropy-range-audit.md, wilson-score-audit.md
+of which audits (the audit itself introduced the new material): 21
+bytes in frontier review files: 887056
+
+## 4. Reviews never named in the preamble of any other review (no second look at the review itself)
+68 of 138
+reviews linked from the ledger: 135 ; linked from STATUS.md: 39 ; linked from nowhere in ledger/STATUS/proofs/other reviews: 0
+orphans: []
+
+## 5. Primary claims that live only in review files
+duplicate ledger IDs: {'TF': 2}
+E   proofs 0 reviews 0 lean 0 experiments 0
+CQ  proofs 0 reviews 2 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+S   proofs 1 reviews 1 lean 0 experiments 0
+M   proofs 1 reviews 1 lean 0 experiments 0
+R   proofs 1 reviews 1 lean 0 experiments 0
+TF  proofs 0 reviews 2 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+D   proofs 1 reviews 3 lean 0 experiments 0
+F   proofs 0 reviews 0 lean 2 experiments 0
+C   proofs 1 reviews 1 lean 0 experiments 0
+U   proofs 1 reviews 1 lean 0 experiments 0
+N   proofs 1 reviews 2 lean 0 experiments 0
+B   proofs 1 reviews 3 lean 1 experiments 0
+LP  proofs 2 reviews 4 lean 0 experiments 0
+TF  proofs 1 reviews 2 lean 0 experiments 1
+CL  proofs 1 reviews 3 lean 0 experiments 1
+DF  proofs 1 reviews 3 lean 0 experiments 0
+SL  proofs 1 reviews 1 lean 0 experiments 1
+CS  proofs 1 reviews 2 lean 0 experiments 1
+SW  proofs 1 reviews 2 lean 0 experiments 1
+PA  proofs 1 reviews 2 lean 0 experiments 1
+SF  proofs 0 reviews 3 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+ED  proofs 1 reviews 3 lean 0 experiments 0
+LO  proofs 1 reviews 2 lean 0 experiments 0
+LD  proofs 1 reviews 2 lean 0 experiments 0
+FB  proofs 1 reviews 2 lean 0 experiments 0
+MS  proofs 0 reviews 3 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+RB  proofs 1 reviews 3 lean 1 experiments 0
+RF  proofs 0 reviews 2 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+MH  proofs 1 reviews 2 lean 0 experiments 0
+SG  proofs 1 reviews 3 lean 0 experiments 0
+SE  proofs 0 reviews 0 lean 1 experiments 0
+MI  proofs 0 reviews 3 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+TT  proofs 0 reviews 0 lean 2 experiments 0
+P   proofs 1 reviews 4 lean 0 experiments 1
+EV  proofs 1 reviews 1 lean 0 experiments 0
+BS  proofs 0 reviews 3 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+CT  proofs 1 reviews 4 lean 0 experiments 0
+CG  proofs 1 reviews 3 lean 0 experiments 0
+WE  proofs 1 reviews 3 lean 0 experiments 0
+MC  proofs 1 reviews 4 lean 0 experiments 0
+WM  proofs 2 reviews 3 lean 0 experiments 0
+WC  proofs 1 reviews 3 lean 0 experiments 0
+WF  proofs 1 reviews 3 lean 0 experiments 1
+SB  proofs 1 reviews 2 lean 0 experiments 1
+UV  proofs 2 reviews 6 lean 0 experiments 0
+ST  proofs 0 reviews 2 lean 0 experiments 1   <-- no file in ym/proofs: primary statement is in a review
+LR  proofs 1 reviews 3 lean 0 experiments 0
+EX  proofs 1 reviews 2 lean 0 experiments 0
+FS  proofs 0 reviews 2 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+HT  proofs 0 reviews 2 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+WD  proofs 0 reviews 3 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+NE  proofs 1 reviews 4 lean 0 experiments 0
+K   proofs 0 reviews 2 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+I   proofs 0 reviews 1 lean 0 experiments 0   <-- no file in ym/proofs: primary statement is in a review
+G   proofs 0 reviews 0 lean 0 experiments 0
+ledger rows: 55 ; rows whose primary statement is only in ym/reviews: 12 ['CQ', 'TF', 'SF', 'MS', 'RF', 'MI', 'BS', 'ST', 'FS', 'HT', 'WD', 'K']

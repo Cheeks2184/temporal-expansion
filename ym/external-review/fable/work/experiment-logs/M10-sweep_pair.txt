@@ -1,0 +1,4 @@
+PASS: recoupled full-field marginals match all 16 exterior pairs
+PASS: same-exterior component swap preserves each record density
+PASS: finite identity (9), both sides = 1/18
+PASS: 1[long off and provisional X3!=Y3] changes after recoupling: 5/108 -> 0

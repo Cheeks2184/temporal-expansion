@@ -1,0 +1,53 @@
+== Part 1: information per reading, exact enumeration ==
+   chain coupling beta=0.8, readings p(-)=0.2, p(+)=0.8, m=12 readings
+   (a) ergodic chain, zero field
+       one-reading information  h(E p) - E h(p) = 0.192745
+        s    I(sigma;Y)/m     H(Y_m|Y_<m)-E h(p)   [-> one-reading value]
+         1    0.160190         0.156333
+         2    0.180189         0.178931
+         4    0.190465         0.190254
+         8    0.192660         0.192652
+        16    0.192745         0.192745
+        32    0.192745         0.192745
+   (b) 50/50 mixture of chains with fields +0.6 and -0.6 (non-trivial tail)
+       one-reading information  h(E p) - E h(p)         = 0.192745
+       tail-conditional value   E h(E[p|tail]) - E h(p) = 0.018851
+        s    I(sigma;Y)/m     H(Y_m|Y_<m)-E h(p)   [-> tail-conditional value]
+         1    0.072877         0.028955
+         2    0.073321         0.028578
+         4    0.073404         0.028458
+         8    0.073410         0.028448
+        16    0.073410         0.028448
+        32    0.073410         0.028448
+       the remaining gap at m=12 is the phase not yet identified by 11 noisy
+       readings; at fixed spacing s=8 the conditional value decreases with m:
+        m    H(Y_m|Y_<m)-E h(p)
+         2    0.138248
+         4    0.086216
+         8    0.043378
+        12    0.028448
+        16    0.022740
+        20    0.020461
+
+== Part 2: mixture of two product laws on the circle ==
+   a=1.0: E cos = +-0.446390, Var cos = 0.354346, E sin^2 = 0.446390
+   Holley-Stroock bound on each component's constant: exp(2a) = 7.3891
+   defect of the mixture on any window: at most log 2 = 0.693147
+   Poincare ratio of f = sum_{i<=m} cos(theta_i) under the mixture:
+        m     Var_nu(f)/E_nu(f)    (exact: [m Var cos + m^2 (E cos)^2]/(m E sin^2))
+           1         1.2402
+           4         2.5794
+          16         7.9360
+          64        29.3628
+         256       115.0696
+        1024       457.8971
+   two adjacent windows A, B of m sites each (Gaussian quadrature in the
+   sufficient statistics S_A, S_B; CLT approximation for m >= 8):
+        m    I(V_A;V_B) forward    D(nu_A x nu_B || nu) reverse    reverse/m
+          8        0.602157                  1.9553                0.2444
+         16        0.685046                  5.0663                0.3166
+         32        0.693077                 11.6576                0.3643
+         64        0.693147                 25.1651                0.3932
+        128        0.693147                 52.6295                0.4112
+        256        0.693147                108.2024                0.4227
+   predicted reverse/m for large m: a * E cos = 0.4464
