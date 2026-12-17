@@ -1,10 +1,39 @@
 # Proof obligations and evidence
 
-| ID | Statement | State |
+Current frontier and external pins are in the [source assessment](sources/frontier.md). A checked conditional implication never supplies its hypothesis. Each arrow below refers to the same group, trajectory, refinement, field normalization and phase, except when a mixed measure is explicitly specified.
+
+```mermaid
+flowchart LR
+  W[Wilson law and tuning] --> X[Reported continuum hierarchy]
+  X --> S[Ordered point words and cyclic sectors]
+  X --> T[Local translation generator]
+  X --> Y[Field and UV identification audit]
+  X --> A[Actual infrared bounds]
+  A -. missing upgrade .-> I[Positive stress threshold]
+  I --> D[Stress channel exclusion]
+  T --> D
+  S --> D
+  S --> V[Nonzero positive spectrum]
+  D --> G[Positive finite physical edge]
+  V --> G
+  Y --> J[Full Jaffe-Witten target]
+  G --> J
+```
+
+| ID | Claim and dependencies | Classification and outstanding objections |
 | --- | --- | --- |
-| E | Nontrivial pure Yang–Mills theory for each G with the required local fields and ultraviolet behavior | External construction under audit |
-| S | One physical Hilbert space, vacuum, positive translation spectrum and a dense set of probes in each phase used | Check against actual source theorems |
-| R | Deduce the physical gap from a quantitative estimate on the available probes | Open |
-| I | Prove that estimate along admissible Wilson trajectories for the same theory | Open |
-| M | Nonzero excited spectral weight and a physical length convention independent of the gap | Open |
-| G | Combine E, S, R, I and M for every compact simple group | Open |
+| E | Nontrivial pure Yang–Mills theory for every compact simple group, including UV and local operator correspondence | External proofs and assessments, [partial replay](sources/replay.md). Full independent equivalence of perturbative reference and physics required by the official problem remains open. |
+| S | Ordered Euclidean point words give a total family with the physical heat pairing in each reconstructed phase | [Conditional analytic proof](proofs/window.md) from W0–W2, coverage, adjoints, distributional ordered waves, cyclicity. [Independent check](reviews/bounded-window.md). |
+| M | The excited spectrum is nonempty with finite lower edge | Common unit, trace limit in selected phase, faithfulness in every phase, unique vacuum. [Argument](proofs/window.md) and [independent check](reviews/construction-frontier.md). Units fixed by reference length before limits. No numerical scale or positive lower bound inferred. |
+| R | Bounded-time word scores characterize a common gap. Positive sums and train moments select at least one gapped sector | [Conditional analytic reduction](proofs/window.md), [independent selection proof](reviews/phase-selection.md). Countable probes suffice. A selected phase could differ from the designated phase. |
+| D | A spectral hole of width m in local energy density forces a full physical hole of width m/2 | [Conditional analytic argument](proofs/stress.md) with label coverage, translation covariance and Ward action on all cyclic fields, external analytic completion. [Independent proof](reviews/stress-channel-independent.md) and [related completion](reviews/causal-completion.md). Integrated proof under challenge. |
+| F | Admissible complex hyperboloids miss the smaller strip under the flat spectral boundary | [Lean, proved-formal geometry](formal/MassGap/CausalStrip.lean), kernel replay and [axioms](formal/Audit.lean). No Lean claim about distribution theory, analytic completion or Yang–Mills existence. |
+| I | Positive threshold for the same energy-density token on a physical Wilson trajectory | **Open, decisive.** [Internal audit](reviews/internal-infrared.md) locates an inverse-square result for compact smeared words. The zero interval, exponential rate or all-order scores remain missing. |
+| G | E, S, M and D combined with I for all groups | **Open.** A particular phase needs all identification requirements there. No unique global limit or confinement claim. |
+
+## Failed shortcuts and reopening tests
+
+* A good exponential fit, any fixed bound on the size of the time matrices, positivity alone or a power law can miss an arbitrarily weak soft tail. Reopen with a uniform analytic radius or a full support argument. See [controls](reviews/bounded-window.md).
+* Arbitrary isolated probes or rates tending to zero as the probe changes can miss an entire sector. [Examples](reviews/spectral-alternatives.md). The energy density is special only because of local charge implementation. The *trace* alone does not have that implementation.
+* The naive global one-step projective contraction has a vanishing physical rate. Investigate a local or blocked form instead. [Quantitative obstruction](reviews/internal-infrared.md).
+* Strong-coupling clustering, stochastic gaps and finite-volume positivity require new uniform estimates and an observable transfer along the tuned isotropic trajectory. [Lattice alternatives and their unresolved assumptions](reviews/lattice-frontier.md). These proposals and additional statements in independent reviews are leads until separately checked.
