@@ -8,3 +8,8 @@ import MassGap
 #print axioms MassGap.double_bound
 #print axioms MassGap.dyadic_hole
 #print axioms MassGap.nonlinear_hole
+
+#print axioms MassGap.gram_coordinate
+#print axioms MassGap.thermal_entry
+#print axioms MassGap.thermal_pair_bound
+#print axioms MassGap.packed_trace
