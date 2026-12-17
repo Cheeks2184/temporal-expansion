@@ -10,7 +10,7 @@
 
 **Bare Wilson estimate.** The [moment theorem](ym/proofs/wilson-moments.md) and [audit](ym/reviews/wilson-moments-audit.md) bound the central plaquette chord in p-norm by C(n⁻² + √(p/β)) with arbitrary boundary links on a radius-n box. The bound uses simple connectivity. [Quotient fields](ym/reviews/wilson-quotient-ground-audit.md) can pin a nonflat plaquette.
 
-**Classical comparison.** For simply connected groups [refilling a box](ym/proofs/wilson-filling.md) shows that every unrestricted Wilson ground configuration on the full lattice is flat. The [audit](ym/reviews/wilson-filling-audit.md) checks the cost and iteration. The [interior estimate](ym/proofs/wilson-curvature.md) bounds residual curvature by the action saved at each dyadic scale, weighted by inverse radius squared after taking square roots.
+**Sharp boundary scale.** The [box comparison](ym/proofs/wilson-filling.md), [interior regularity](ym/proofs/wilson-curvature.md) and [entropy estimate](ym/proofs/wilson-interior-entropy.md) lead to a [centered Maxwell limit at a prescribed patch](ym/proofs/wilson-centered.md). It holds uniformly in the tangential boundary exactly for n/β^(1/4) → ∞. The [fixed-ratio obstruction](ym/reviews/wilson-centered-independent.md#6-sharpness-at-every-finite-positive-ratio) survives [review](ym/reviews/wilson-centered-audit.md). This leaves physical-distance mixing open.
 
 **Parent obstruction.** In defining SU(n), n ≥ 10, [many directions below the stochastic cutoff D_N^(−2.0005)](ym/proofs/star-band.md) become invisible even to the entire retained field, uniformly in period. [Audit](ym/reviews/star-band-audit.md). Their number grows faster than any fixed power of D_N. Uncontrolled modes remain, and the bound concerns Langevin time.
 
