@@ -154,7 +154,10 @@ omits Liu's comment.
   papers, where a precedent for DF, WC or CG is most likely, were seen as
   abstracts only.
 - Łopuszański (Commun. Math. Phys. 38 (1974) 317), the closest-titled paper to
-  D, was not opened.
+  D, was not opened. A search-engine excerpt of its first page, seen by the
+  lead, indicates that it assumes a mass gap and asks which tensor fields can
+  serve as an energy-momentum tensor, which is the converse direction to D. The
+  full text still needs to be read before any submission.
 - The non-refereed 2026 manuscripts were read for their statements, not
   audited, and unindexed repositories were not searched.
 - No specialist was consulted. Folklore that lives in seminars and referee
