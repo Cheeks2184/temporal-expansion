@@ -8,6 +8,8 @@
 
 **Alternative.** Poincaré and a linear energy cost for concentrating on chains of large plaquettes would suffice. The [capacity analysis](ym/reviews/warm-capacity.md) and [audit](ym/reviews/warm-capacity-audit.md) bound the fresh-noise contribution. The inherited contribution and Poincaré remain open. The [finite-torus diffusion](ym/proofs/diffusion.md) and [discrete sweep](ym/proofs/sweep-propagation.md) routes use different hypotheses.
 
+**Classical comparison.** For simply connected groups [refilling a box](ym/proofs/wilson-filling.md) shows that every unrestricted Wilson ground configuration on the full lattice is flat. The [audit](ym/reviews/wilson-filling-audit.md) checks the cost and iteration. The action a local replacement can save controls the residual interior curvature.
+
 **Parent obstruction.** In defining SU(n), n ≥ 10, [many directions below the stochastic cutoff D_N^(−2.0005)](ym/proofs/star-band.md) become invisible even to the entire retained field, uniformly in period. [Audit](ym/reviews/star-band-audit.md). Their number grows faster than any fixed power of D_N. Uncontrolled modes remain, and the bound concerns Langevin time.
 
 **Changing phase.** At fixed depth, two retained samples can exchange an arbitrary interior at a [likelihood cost proportional to its boundary](ym/proofs/phase-area.md) in a positive exponential moment. [Independent review](ym/reviews/phase-area-audit.md). It follows that Gaussian concentration with constants growing sublinearly in cube radius on even one supported time component forces a trivial exterior tail and a single observable character of this matched refinement. Concentration remains open.
