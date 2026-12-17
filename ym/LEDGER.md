@@ -8,6 +8,7 @@ flowchart LR
   X --> S[Ordered point words and cyclic sectors]
   X --> T[Local translation generator]
   X --> Y[Field and UV identification audit]
+  Y --> CQ[Cover identification for connected quotients]
   X --> A[Actual infrared bounds]
   W -. open seed .-> P[One short-axis purity at fixed physical size]
   W -. open log-period trace .-> LP[Three-direction packing]
@@ -33,6 +34,8 @@ flowchart LR
   MS --> RB[Exact retention below a fixed energy]
   SL --> RB
   S --> RB
+  RB --> RF[Character factor and time multiplicity]
+  RF -. open finite-rank set .-> G
   RB -. open joint spectral exclusion .-> MH[Boosts and spectral addition]
   MH --> G
   SG -. whole words and same open contraction .-> G
@@ -77,6 +80,7 @@ flowchart LR
 | ID | Claim and dependencies | Classification and outstanding objections |
 | --- | --- | --- |
 | E | Nontrivial pure Yang–Mills theory for every compact simple group, including UV and local operator correspondence | External proofs and assessments, [partial replay](sources/replay.md). Full independent equivalence of perturbative reference and physics required by the official problem remains open. |
+| CQ | Under the local flat-space specification, a complete identified cover vacuum transfers to its connected central quotients with the same spectrum. For the specified zero-angle regulator the full flux sum preserves observable phase support | [Local correspondence and flux proof](reviews/quotient-vacuum.md), [independent audit](reviews/quotient-audit.md). Conditional on the same assignments and, for the full sum, the cover's bounded approximations, clustering and refinement. Relative partition weights matter. Independent faithful quotient runs and nontrivial disconnected actions remain separate. |
 | S | Ordered Euclidean point words give a total family with the physical heat pairing in each reconstructed phase | [Conditional analytic proof](proofs/window.md) from W0–W2, coverage, adjoints, distributional ordered waves, cyclicity. [Independent check](reviews/bounded-window.md). |
 | M | The excited spectrum is nonempty with finite lower edge | Common unit, trace limit in selected phase, faithfulness in every phase, unique vacuum. [Argument](proofs/window.md) and [independent check](reviews/construction-frontier.md). Units fixed by reference length before limits. No numerical scale or positive lower bound inferred. |
 | R | Bounded-time word scores characterize a common gap. Positive sums and train moments select at least one gapped sector | [Conditional analytic reduction](proofs/window.md), [independent selection proof](reviews/phase-selection.md). Countable probes suffice. A selected phase could differ from the designated phase. |
@@ -95,6 +99,7 @@ flowchart LR
 | FB | A replicated exceptional-set price for a robust finite block influence, at a single physical scale, would imply ordinary exponential mixing | [Two-copy positive representation and test (8)](reviews/shield-bootstrap.md) and [independent audit](reviews/shield-bootstrap-audit.md). Use the [pathwise coupling correction and necessary scale](proofs/block-scale.md). A microscopic tile test with fixed geometry cannot succeed cofinally. The actual physical-scale price is **open**. |
 | MS | Pushing two bounded stress readings from any higher fixed level to a sufficiently fine fixed stop, with an exponent at the stop independent of the higher level | [Source derivation](reviews/coarse-source.md) and [alternative normalized argument](reviews/coarse-innovation.md). [Source audit](reviews/coarse-source-audit.md) passes for this fixed-stop use. Allow the marker radius to shrink. No uniform bound on literal fine stress is assumed. |
 | RB | For simply connected simple groups, the mixed physical word space embeds isometrically into the limit of the retained spaces. Its entire low band fits in one fixed retained grid | [Theorem and conditions](proofs/retained-band.md), [independent stabilization](reviews/retained-stability.md), [norm embedding](reviews/retained-converse.md) and [integrated audit](reviews/retained-band-audit.md). [Lean](formal/MassGap/Band.lean) covers the complement norm implication. No assertion of physical exhaustion of the larger space. |
+| RF | The physical phase variable is a measurable factor of the retained invariant information. Finite absolutely continuous energy multiplicity a.e. on a common set B of positive measure in (0,gₖ) implies a physical edge at least ess sup B divided by ℓ₀ in every covered phase | [Proof and moment criterion](reviews/retained-converse.md#4-which-phases-are-in-the-image), [adversarial checks](reviews/retained-factor-audit.md). Uses simultaneous word fits for the factor and Lorentz orbits for multiplicity. Fiber identities hold almost everywhere. Support inclusion covers exceptional characters. No such set B is known. |
 | MH | A missing future timelike point of mass M gives a strict physical edge above M/2 in the same units | [Spectral addition for unbounded fields](reviews/momentum-hole.md) and [audit](reviews/momentum-audit.md). The [one-point retained test](proofs/retained-band.md#6-checks-and-a-test-at-a-timelike-point) is sufficient, conditional on RB. No such missing point is known for the matched theory. |
 | SG | One-step contraction on all local time differences in a single fixed-depth law for simply connected groups would force an all-phase physical gap | [Proof](proofs/retained-gap.md) and [independent audit](reviews/retained-integrated.md). [Whole-word extension](reviews/retained-completeness.md) and [separate audit](reviews/whole-word-audit.md) remove the stress factor of two using the all-order history. Required common contraction in the reflected norm is **open**. |
 | SE | Nonnegative log-convex sequences with a common late rate, even at sparse lags with probe-dependent losses, transfer a spectral hole to the endpoint limit | [Proved-formal scalar and measure lemmas](formal/MassGap/Retained.lean), [replay and independent correspondence check](sources/replay.md#one-retained-grid). Same approximant required at both endpoints and its own late lags. Dynamics and reconstruction external. |
