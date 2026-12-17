@@ -8,6 +8,8 @@
 
 **Alternative.** Poincaré and a linear energy cost for concentrating on chains of large plaquettes would suffice. The [capacity analysis](ym/reviews/warm-capacity.md) and [audit](ym/reviews/warm-capacity-audit.md) bound the fresh-noise contribution. The inherited contribution and Poincaré remain open. The [finite-torus diffusion](ym/proofs/diffusion.md) and [discrete sweep](ym/proofs/sweep-propagation.md) routes use different hypotheses.
 
+**Covariant screening.** The [massless vertex Green kernel](ym/proofs/covariant-green.md) decays exponentially in mean norm on both bare and retained links. [Audit](ym/reviews/covariant-green-audit.md). The guarantee has length $O(\sqrt X)$ lattice sites at inverse coupling $X$. This controls gauge directions in the adjoint representation. The physical question concerns gauge-invariant states.
+
 **Bare Wilson estimate.** The [moment theorem](ym/proofs/wilson-moments.md) and [audit](ym/reviews/wilson-moments-audit.md) bound the central plaquette chord in p-norm by C(n⁻² + √(p/β)) with arbitrary boundary links on a radius-n box. The bound uses simple connectivity. [Quotient fields](ym/reviews/wilson-quotient-ground-audit.md) can pin a nonflat plaquette.
 
 **Sharp boundary scale.** The [box comparison](ym/proofs/wilson-filling.md), [interior regularity](ym/proofs/wilson-curvature.md) and [entropy estimate](ym/proofs/wilson-interior-entropy.md) lead to a [centered Maxwell limit at a prescribed patch](ym/proofs/wilson-centered.md). It holds uniformly in the tangential boundary exactly for n/β^(1/4) → ∞. The [fixed-ratio obstruction](ym/reviews/wilson-centered-independent.md#6-sharpness-at-every-finite-positive-ratio) survives [review](ym/reviews/wilson-centered-audit.md). This leaves physical-distance mixing open.
