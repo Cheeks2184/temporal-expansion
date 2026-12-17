@@ -8,7 +8,7 @@
 
 **Alternative.** Poincaré and a linear energy cost for concentrating on chains of large plaquettes would suffice. The [capacity analysis](ym/reviews/warm-capacity.md) and [audit](ym/reviews/warm-capacity-audit.md) bound the fresh-noise contribution. The inherited contribution and Poincaré remain open. The [finite-torus diffusion](ym/proofs/diffusion.md) and [discrete sweep](ym/proofs/sweep-propagation.md) routes use different hypotheses.
 
-**Classical comparison.** For simply connected groups [refilling a box](ym/proofs/wilson-filling.md) shows that every unrestricted Wilson ground configuration on the full lattice is flat. The [audit](ym/reviews/wilson-filling-audit.md) checks the cost and iteration. The action a local replacement can save controls the residual interior curvature.
+**Classical comparison.** For simply connected groups [refilling a box](ym/proofs/wilson-filling.md) shows that every unrestricted Wilson ground configuration on the full lattice is flat. The [audit](ym/reviews/wilson-filling-audit.md) checks the cost and iteration. The [interior estimate](ym/proofs/wilson-curvature.md) bounds residual curvature by the action saved at each dyadic scale, weighted by inverse radius squared after taking square roots.
 
 **Parent obstruction.** In defining SU(n), n ≥ 10, [many directions below the stochastic cutoff D_N^(−2.0005)](ym/proofs/star-band.md) become invisible even to the entire retained field, uniformly in period. [Audit](ym/reviews/star-band-audit.md). Their number grows faster than any fixed power of D_N. Uncontrolled modes remain, and the bound concerns Langevin time.
 
