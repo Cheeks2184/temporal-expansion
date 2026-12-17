@@ -10,10 +10,10 @@ flowchart LR
   X --> Y[Field and UV identification audit]
   X --> A[Actual infrared bounds]
   W -. open seed .-> P[One short-axis purity at fixed physical size]
-  W --> M[Microscopic Wilson comparison]
-  M --> R[Trial range obstruction]
-  W -. open total electric error .-> E[Variance test]
-  E --> P
+  W --> UV[Microscopic Wilson comparison]
+  UV --> LR[Trial range obstruction]
+  W -. open total electric error .-> EV[Variance test]
+  EV --> P
   P --> TR[Transfer gap and vanishing excited trace]
   TR --> L[Four separated slabs]
   S --> L
@@ -51,9 +51,9 @@ flowchart LR
 | N | Exact equality on prescribed finite stress tests and simultaneous passing of every fixed matrix-size cap do not ensure a gap in the general axioms | [Proof, five-field Arb certificate and commands](proofs/finite-stress.md), [nonlinear matching](reviews/finite-stress-data.md), [rank and matrix review](reviews/finite-stress-rank.md). Free-field controls only. |
 | B | A normalized third moment on a compact sphere at every doubling scale plus one small value suffices | [Conditional Ward bootstrap](proofs/sphere.md), [independent check](reviews/sphere-bootstrap.md). [Lean](formal/MassGap/Dyadic.lean) proves the abstract iteration and Laplace exclusion only. [The gauge tests](reviews/stress-triangle-gauge.md) passed [independent audit](reviews/stress-triangle-gauge-audit.md), including failure of unrestricted plaquette positivity. The new switching extensions await review. |
 | P | At the actual coupling a one-direction purity of .943 at bounded physical length would imply a common physical gap | [Analytic implication](proofs/purity.md) and [independent integer proof](reviews/purity-short-axis.md). [Arb replay](experiments/purity_threshold.py) checks constants. [Integrated check](reviews/purity-integrated.md) confirms all five rates and gives the phase qualification. [Variable aspects](reviews/purity-improvement.md) passed [nine independent checks](reviews/purity-aspect-audit.md). The audit’s additional sharpness claim awaits review. The seed is open. |
-| E | A gauge-invariant trial with variance constant times crossed electric error at most .028 implies P | [Independent derivation](reviews/electric-test.md), conditional analytic. The full transfer trace and both slice endpoints matter. The Wilson error is open. |
-| M | Local Wilson tree logs approach projected Gaussian curvature in total variation | [Analytic proof](proofs/maxwell-local.md), [independent fixed scale](reviews/maxwell-local.md) and [entropy argument](reviews/maxwell-entropy.md). The enlarged box exponent is under integrated review. This probes vanishing physical distances. |
-| R | Single-slice trials with fixed Markov radius lose all affinity in the microscopic limit | [Conditional derivation](reviews/slice-markov.md) assuming M for each fixed layout. Investigate growing ranges by testing long-wavelength conditional precisions. |
+| EV | A trial with variance constant times total crossed electric error at most .028 implies P | [Conditional derivation](proofs/trial.md) and [independent review](reviews/electric-test.md). The energy test needs the full trace and both endpoints. The tuned error remains open. |
+| UV | Local Wilson tree logs approach Gaussian Maxwell curvature in TV at lattice side k with k⁴ = o(M), log β ≤ M ≤ β^(1/6) and all periods ≥ M | [Proof](proofs/maxwell-scale.md) and [sixth-power audit](reviews/maxwell-sixth.md) on top of the [original estimate](proofs/maxwell-local.md), [fixed scale](reviews/maxwell-local.md), [entropy argument](reviews/maxwell-entropy.md) and [integrated audit](reviews/maxwell-integrated.md). The [quarter-power proposal](reviews/maxwell-scale.md) is under separate review. All are microscopic. |
+| LR | Short-range positive density trials and their small finite mixtures lose all affinity to a full Wilson slice | [Analytic consequence](proofs/trial.md) of UV, the [planar-curl proof](reviews/mesoscopic-markov.md) and its [independent audit](reviews/mesoscopic-audit.md). The [fixed-range version](reviews/slice-markov.md) treats other support conditions. The single-patch information estimate does not sum over space without further work. |
 | K | Local four-slice control and a large-scale estimate against freezing would imply a physical gap | [Conditional argument](reviews/pressure-route.md) and [independent audit](reviews/pressure-audit.md) including bounded approximants on the specific published run. A discrete counterexample defeats the fixed-width additive tests alone. Both Wilson inputs remain open. |
 | I | Positive threshold for an energy-density or spatial shear token on a physical Wilson trajectory | **Open, decisive.** [Internal audit](reviews/internal-infrared.md) locates an inverse-square result for compact smeared words. The stress-specific powers above follow by covariance. The zero interval, exponential rate or all-order scores remain missing. |
 | G | E, S, M and a positive physical lower bound via P, K, or D combined with I for all groups | **Open.** A particular phase needs all identification requirements there. No unique global limit or confinement claim. |
