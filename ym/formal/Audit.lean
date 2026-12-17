@@ -85,3 +85,6 @@ example (m : ℝ) : (Measure.dirac m) (Iio m) = 0 := by
     rw [integral_dirac]
 
 end RetainedWitness
+
+#print axioms MassGap.orbit_convex
+#print axioms MassGap.retained_complement
