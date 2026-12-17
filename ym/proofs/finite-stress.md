@@ -67,3 +67,5 @@ This is a computer-assisted enclosure relying on Arb and the stated Wick calcula
 ## Literature and boundary
 
 For related equal-weight quadrature see [Kane](https://arxiv.org/abs/1112.4900). Model-free [Euclidean spectral inversion](https://arxiv.org/abs/2408.11766) studies positivity under finite data. The constraint here is that both measures come from local translation-generating stress tensors, with the same leading ultraviolet count. No claim of priority is made. A genuinely dynamical control on the infrared spectral distribution could still convert a finite test into a certificate within a restricted class.
+
+**Numerical cross-check.** A read-only Luna replay of the script at effb370 obtained defect below \(1.06\times10^{-37}\) and step below \(3.20\times10^{-56}\). Changing the first center by \(10^{-10},10^{-20}\) or \(10^{-40}\) failed the residual test. A separate high-precision computation from differentiated propagators agreed with the profile and its derivative within \(3.6\times10^{-80}\) in 32 comparisons. These checks supplement the ball enclosure.

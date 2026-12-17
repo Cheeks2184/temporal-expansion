@@ -9,7 +9,11 @@ flowchart LR
   X --> T[Local translation generator]
   X --> Y[Field and UV identification audit]
   X --> A[Actual infrared bounds]
-  A -. missing upgrade .-> I[Positive stress threshold]
+  A --> C[Conserved tensor spectral powers]
+  C -. missing dynamics .-> I[Positive stress or shear threshold]
+  T --> U[Spatial moment of a local derivative]
+  I --> U
+  U --> G
   I --> D[Stress channel exclusion]
   T --> D
   S --> D
@@ -28,7 +32,10 @@ flowchart LR
 | R | Bounded-time word scores characterize a common gap. Positive sums and train moments select at least one gapped sector | [Conditional analytic reduction](proofs/window.md), [independent selection proof](reviews/phase-selection.md). Countable probes suffice. A selected phase could differ from the designated phase. |
 | D | A spectral hole of width m in local energy density forces a full physical hole of width m/2 | [Conditional analytic argument](proofs/stress.md) with label coverage, translation covariance and Ward action on all cyclic fields, external analytic completion. [Independent proof](reviews/stress-channel-independent.md) and [related completion](reviews/causal-completion.md). [Integrated review](reviews/stress-integrated.md) supplies a direct proof. Wick sign and domain wording corrected. |
 | F | Admissible complex hyperboloids miss the smaller strip under the flat spectral boundary | [Lean, proved-formal geometry](formal/MassGap/CausalStrip.lean), kernel replay and [axioms](formal/Audit.lean). No Lean claim about distribution theory, analytic completion or Yang–Mills existence. |
-| I | Positive threshold for the same energy-density token on a physical Wilson trajectory | **Open, decisive.** [Internal audit](reviews/internal-infrared.md) locates an inverse-square result for compact smeared words. The zero interval, exponential rate or all-order scores remain missing. |
+| C | Centered energy density decays at least as the sixth power, with a positive null contribution possible | [Conditional derivation](proofs/stress-power.md) and [independent boost calculation](reviews/stress-power.md). General spectral kinematics. The bound is insufficient. |
+| U | Zero-spatial-momentum shear edge lies between the physical edge and twice it. A positive Taylor radius of the subtracted-time transform suffices | [Conditional derivation](proofs/shear.md) and [independent local divergence](reviews/shear-channel.md). The spatial integral must follow the two Wilson limits, absent additional estimates. |
+| N | Exact equality on prescribed finite stress tests and simultaneous passing of every fixed matrix-size cap do not ensure a gap in the general axioms | [Proof, five-field Arb certificate and commands](proofs/finite-stress.md), [nonlinear matching](reviews/finite-stress-data.md), [rank and matrix review](reviews/finite-stress-rank.md). Free-field controls only. |
+| I | Positive threshold for an energy-density or spatial shear token on a physical Wilson trajectory | **Open, decisive.** [Internal audit](reviews/internal-infrared.md) locates an inverse-square result for compact smeared words. The stress-specific powers above follow by covariance. The zero interval, exponential rate or all-order scores remain missing. |
 | G | E, S, M and D combined with I for all groups | **Open.** A particular phase needs all identification requirements there. No unique global limit or confinement claim. |
 
 ## Failed shortcuts and reopening tests
