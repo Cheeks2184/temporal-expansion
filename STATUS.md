@@ -8,7 +8,7 @@
 
 **Alternative.** Poincaré and a linear energy cost for concentrating on chains of large plaquettes would suffice. The [capacity analysis](ym/reviews/warm-capacity.md) and [audit](ym/reviews/warm-capacity-audit.md) bound the fresh-noise contribution. The inherited contribution and Poincaré remain open. The [finite-torus diffusion](ym/proofs/diffusion.md) and [discrete sweep](ym/proofs/sweep-propagation.md) routes use different hypotheses.
 
-**Covariant screening.** The [massless vertex Green kernel](ym/proofs/covariant-green.md) decays exponentially in mean norm on both bare and retained links. [Audit](ym/reviews/covariant-green-audit.md). The guarantee has length $O(\sqrt X)$ lattice sites at inverse coupling $X$. This controls gauge directions in the adjoint representation. The physical question concerns gauge-invariant states.
+**Covariant screening.** The [massless vertex Green kernel](ym/proofs/covariant-green.md) decays exponentially in mean norm on both bare and retained links. [Audit](ym/reviews/covariant-green-audit.md). The guarantee has length $O(\sqrt X)$ lattice sites at inverse coupling $X$. Yet [rare low modes](ym/proofs/covariant-tail.md) force the spectral bottom to zero almost surely at fixed $X$ ([audit](ym/reviews/covariant-tail-audit.md)). The physical question concerns gauge-invariant states.
 
 **Bare Wilson estimate.** The [moment theorem](ym/proofs/wilson-moments.md) and [audit](ym/reviews/wilson-moments-audit.md) bound the central plaquette chord in p-norm by C(n⁻² + √(p/β)) with arbitrary boundary links on a radius-n box. The bound uses simple connectivity. [Quotient fields](ym/reviews/wilson-quotient-ground-audit.md) can pin a nonflat plaquette.
 
