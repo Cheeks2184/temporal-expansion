@@ -86,6 +86,8 @@ flowchart LR
   U --> G
   I --> D[Stress channel exclusion]
   T --> D
+  T --> TF[Stress tail transfer at bounded energy]
+  S --> TF
   S --> D
   S --> V[Nonzero positive spectrum]
   D --> G[Positive finite physical edge]
@@ -101,6 +103,7 @@ flowchart LR
 | S | Ordered Euclidean point words give a total family with the physical heat pairing in each reconstructed phase | [Conditional analytic proof](proofs/window.md) from W0–W2, coverage, adjoints, distributional ordered waves, cyclicity. [Independent check](reviews/bounded-window.md). |
 | M | The excited spectrum is nonempty with finite lower edge | Common unit, trace limit in selected phase, faithfulness in every phase, unique vacuum. [Argument](proofs/window.md) and [independent check](reviews/construction-frontier.md). Units fixed by reference length before limits. No numerical scale or positive lower bound inferred. |
 | R | Bounded-time word scores characterize a common gap. Positive sums and train moments select at least one gapped sector | [Conditional analytic reduction](proofs/window.md), [independent selection proof](reviews/phase-selection.md). Countable probes suffice. A selected phase could differ from the designated phase. |
+| TF | A nonzero massless projection forces at least polynomial weight at small positive masses in the spin-two stress measure | [Conditional quantitative charge theorem](reviews/stress-flat.md), [audit and precise source ranges](reviews/stress-flat-audit.md). Use the full spatial Ward law on the original field domain. Growing word families require polynomial total seminorm cost. Flatness transfers to each fixed word but a gapless continuum with no massless projection remains possible under this test. |
 | D | A spectral hole of width m in local energy density forces a full physical hole of width m/2 | [Conditional analytic argument](proofs/stress.md) with label coverage, translation covariance and Ward action on all cyclic fields, external analytic completion. [Independent proof](reviews/stress-channel-independent.md) and [related completion](reviews/causal-completion.md). [Integrated review](reviews/stress-integrated.md) supplies a direct proof. Wick sign and domain wording corrected. |
 | F | Admissible complex hyperboloids miss the smaller strip under the flat spectral boundary | [Lean, proved-formal geometry](formal/MassGap/CausalStrip.lean), kernel replay and [axioms](formal/Audit.lean). No Lean claim about distribution theory, analytic completion or Yang–Mills existence. |
 | C | Centered energy density decays at least as the sixth power, with a positive null contribution possible | [Conditional derivation](proofs/stress-power.md) and [independent boost calculation](reviews/stress-power.md). General spectral kinematics. The bound is insufficient. |
