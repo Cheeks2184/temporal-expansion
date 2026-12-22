@@ -13,6 +13,8 @@ The [December follow-up](https://arxiv.org/abs/2612.30552v1) treats both scalar 
 
 ## Reproduce the proofs
 
+Start with [Article.lean](formal/FSComment/Article.lean) for direct statements of both objections and the main conditional repairs. In particular, `printed_series` takes the explicit numerator in (10.63), and `bare_limits` uses the local step and initial data without assuming that the trajectories remain in a small neighborhood.
+
 Use Git, [Elan](https://github.com/leanprover/elan), Python 3.9 or later and a working Lean build environment. Start in the directory containing this README. The first run needs access to the pinned toolchain and package sources unless they are already installed. No other project directory, external proof or unpublished review is needed.
 
 ```sh
@@ -36,7 +38,7 @@ lake env lean -j1 Audit.lean
 lake env leanchecker --fresh -v FSComment
 ```
 
-The project pins Lean 4.32.0 and Mathlib `81a5d257c8e410db227a6665ed08f64fea08e997`. The local modules contain no admitted proofs or new axioms. The guard rejects local axiom declarations and any transitive axiom outside `propext`, `Classical.choice` and `Quot.sound`. The guard covers definitions and generated declarations too. The 216 explicit theorems indexed in 27 modules are a subset of the 307 named theorem declarations in this build, which include generated equations. The complete guard count is 522 local declarations. The paper has 13 lettered results. A fresh replay uses Lean's own kernel. It is a separate execution from elaboration, with no claim of a second kernel implementation.
+The project pins Lean 4.32.0 and Mathlib `81a5d257c8e410db227a6665ed08f64fea08e997`. The local modules contain no admitted proofs or new axioms. The guard rejects local axiom declarations and any transitive axiom outside `propext`, `Classical.choice` and `Quot.sound`. The guard covers definitions and generated declarations too. The 221 explicit theorems indexed in 28 modules are a subset of the 312 named theorem declarations in this build, which include generated equations. The complete guard count is 527 local declarations. The paper has 13 lettered results. A fresh replay uses Lean's own kernel. It is a separate execution from elaboration, with no claim of a second kernel implementation.
 
 ## Reproduce the paper
 
@@ -49,6 +51,12 @@ The project pins Lean 4.32.0 and Mathlib `81a5d257c8e410db227a6665ed08f64fea08e9
 
 The build fixes the source date to 22 December 2026 UTC. It fails on TeX warnings or box diagnostics. Exact bytes can depend on the engine, fonts and resource bundle. A different TeX installation may give a different layout without changing the proofs.
 
+## Standalone supplement
+
+The repository includes `output/scale-direction-and-summability.zip`. Extract it, enter its single top-level folder and run the commands above. On systems with GNU coreutils, `sha256sum -c SHA256SUMS` checks every extracted input. The archive contains the paper, the proof sources, their pinned dependency manifest, the concordance and the build scripts. It omits downloaded packages, compiled Lean files and the full repository's internal review reports. References to those reports use repository paths in the archive.
+
+Run `python3 bundle.py` to recreate the ZIP or `python3 bundle.py --check` to compare it with the tracked archive in the full repository.
+
 ## Review record
 
 The paper and formalization were developed with AI assistance. Separate research agents challenged the mathematics and the correspondence to the paper. These reviews are internal adversarial checks. They do not constitute external scholarly peer review. The draft is unsigned. Authorship, release under a particular license and journal submission are left to the project owner.
@@ -57,5 +65,7 @@ The paper and formalization were developed with AI assistance. Separate research
 - **Series, repairs and limiting procedures.** [Summability challenge](../../reviews/fs-sums-defense.md), [comparison](../../reviews/fs-sums-formal-audit.md), [mixed terms](../../reviews/fs-mixed-audit.md), [signed tails](../../reviews/fs-cancellation-audit.md), [entry](../../reviews/fs-entry-audit.md) and [physical time](../../reviews/fs-transfer-audit.md).
 - **Changing bare data.** [Independent reciprocal derivation](../../reviews/fs-reciprocal-independent.md) and [audit of the five added modules](../../reviews/fs-extensions-audit.md).
 - **First manuscript.** [Referee report](../../reviews/fs-manuscript-referee.md) and [formal review](../../reviews/fs-manuscript-formal-review.md). Revisions specify the weak tail, replace the ambiguous statement about cancellation, address Hypothesis 1 and §9, and distinguish common scalar data from common full data.
+
+- **Integrated manuscript.** The [final referee](../../reviews/fs-final-audit.md) checked all 13 results at `fc2c261`. Both wording suggestions are incorporated. The additional direct statements in `Article.lean` assemble the reviewed implications under the same hypotheses.
 
 The reports are historical checks of the revisions they name. Exploratory observations in them are not part of the theorem inventory. The article, formal project and cross-reference determine the claims.

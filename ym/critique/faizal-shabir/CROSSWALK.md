@@ -12,6 +12,7 @@ The coefficient is positive for every natural N ≥ 2. Decrement includes eventu
 
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
+| [Article](formal/FSComment/Article.lean#L17) | S1 from (D) and (W), including the signs on both grids, a positive floor, and the obstruction for arbitrary samples. | `scale_direction` |
 | [Basic](formal/FSComment/Basic.lean#L28) | Coefficient, nonnegative comparison, summable cubes and vanishing coupling under (D). | `beta_pos`, `summable_le_tail`, `summable_cost`, `Decrement.cubes`, `Decrement.zero` |
 | [Scales](formal/FSComment/Scales.lean#L14) | Both logarithmic denominators, secant signs, and escape of a cell from any fixed compact subinterval. | `grids`, `down_zero`, `cells_escape`, `Decrement.secants` |
 | [Scales](formal/FSComment/Scales.lean#L77) | The weak threshold, derivative, strict order and positive lower bound. These give failure of the ratio limit for arbitrary samples and then descending cells. | `cut_pos`, `fifth_small`, `WeakLaw.negative`, `WeakLaw.direction`, `WeakLaw.floor`, `no_ratio`, `down_no_ratio` |
@@ -48,6 +49,7 @@ Leading uses a limit of products. The equivalence to a 1+o(1) numerator is prove
 
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
+| [Article](formal/FSComment/Article.lean#L30) | Directly from the numerator form of (10.63) for N ≥ 2, with no assumed positivity of early terms. Both divergences and nonsummability are conclusions. | `printed_series` |
 | [Harmonic](formal/FSComment/Harmonic.lean#L11) | Passage between the printed equivalent, eventual positivity, decay and the scaled squares. Uniqueness for a common index, the raw-index condition and the rescaled-time reading. | `leading_iff`, `Leading.pos`, `Leading.zero`, `Leading.scaled`, `leading_of_scaled`, `Leading.unique`, `raw_index`, `time_unit` |
 | [Harmonic](formal/FSComment/Harmonic.lean#L83) | Harmonic lower bound, nonsummability, divergence of every tail and of every strictly positive multiple of the two-square majorant (5). | `Leading.harmonic_lower`, `Leading.not_summable`, `Leading.all_tails`, `Leading.majorant` |
 | [Checks](formal/FSComment/Checks.lean#L14) | Exclusion of a common raw index at every integer block factor at least two. | `integer_steps` |
@@ -102,6 +104,7 @@ Mixed grants vanishing of the two coordinates on one orbit, positivity of the sc
 
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
+| [Article](formal/FSComment/Article.lean#L48) | Both alternatives in R3 give the scalar sum, norm sum and vanishing tails directly. No sum is assumed finite. | `comparison_repair` |
 | [Mixed](formal/FSComment/Mixed.lean#L30) | Vector-to-norm passage, geometric contraction, summability, the square-root iteration, the invariant region and the split (14). | `auxiliary_norm`, `Mixed.geometric`, `Geometric.summable`, `Geometric.sqrt`, `Mixed.small_error`, `Mixed.dichotomy` |
 | [Mixed](formal/FSComment/Mixed.lean#L130) | Exclusion of a positive leading equivalent on the summable branch and the separate contradiction with the quarter law. | `Leading.not_l1`, `Mixed.not_quarter` |
 | [Mixed](formal/FSComment/Mixed.lean#L149) | Comparison when one scalar is summable, repair under the two-square bound or separate leading equivalents, then (15) in common normed spaces. | `matched_l1`, `mixed_repair`, `regular_mixed_repair`, `kernel_repair` |
@@ -124,6 +127,8 @@ Bare consists of the local hypothesis of R4 and its initial inequalities. Tracke
 
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
+| [Article](formal/FSComment/Article.lean#L63) | Finite and infinite estimates (18) and (19) with one choice of constants from the bare data, including the endpoint term. | `bare_comparison` |
+| [Article](formal/FSComment/Article.lean#L90) | Both limiting statements directly from the local step and entry bounds for eventually positive shrinking rows. The response conclusion uses the Lipschitz inequality from the start of each sufficiently late row. | `bare_limits` |
 | [Reciprocal](formal/FSComment/Reciprocal.lean#L19) | The exact residual identity in the proof of the one-step reciprocal bound. The potential capital controls its sum by a telescoping drop. | `invError_bound`, `Safe.weak`, `Safe.ratio`, `Safe.capital_pos`, `Safe.inv_step` |
 | [Reciprocal](formal/FSComment/Reciprocal.lean#L116) | Initial reciprocal mismatch and potential, transfer to Tracked, then the same threshold and constants for every small bare value. The displayed expression for the constant is budget. | `Safe.initial`, `Safe.tracked`, `uniform_entry` |
 | [Matched](formal/FSComment/Matched.lean#L16) | The absolute reciprocal identity, perturbation cost, finite prefix with its terminal term, exclusion of a positive reciprocal floor, and the full two-sided estimate (18). | `inv_separation`, `inv_pair_error`, `Tracked.prefix`, `no_positive_floor`, `Tracked.comparison` |

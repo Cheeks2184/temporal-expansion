@@ -242,7 +242,7 @@ Even deriving the decrement requires care. Replace the map by
 This real analytic map satisfies the additive bound and the scalar error estimate of (10.34)--(10.35) with $a=B$ there, since the error has magnitude $a\abs{x}\abs{k}$. Yet it fixes $(z,z^2)$ for every $z>0$, violating (10.42) arbitrarily close to the origin. Thus shrinking a product neighborhood cannot by itself ensure the claimed domination of the mixed term.
 
 \paragraph{What if Hypothesis 1 is granted?}
-On p.~108, after (10.4), the source asserts exponential activity decay and a bounded inverse-square correction as consequences, citing Theorem~10.4. Grant the two conclusions on both positive tails, with a common slope. They \emph{would} suffice for the numerical comparison. Indeed, suppose
+On p.~108, after (10.4), the source asserts exponential activity decay and a bounded inverse-square correction as consequences, citing Theorem~10.4. Grant both conclusions on two positive tails with a common slope. They suffice for the numerical comparison. Take $a=B$ per step in Hypothesis~1, or $a=B\log b$ in the convention of (10.65). Suppose
 \[
  \abs{h(x_n)-2an}\le C,\qquad \abs{h(y_n)-2an}\le D
 \]
@@ -492,7 +492,7 @@ One sufficient estimate for comparing powers of two contractions on a common spa
 \end{equation}
 by induction, splitting $A^{J+1}-B^{J+1}=A^J(A-B)+(A^J-B^J)B$. Thus $\norm{A_n-B_n}=o(\tau_n)$ with $J_n\tau_n$ bounded and $\tau_n>0$ gives convergence of the difference of powers to zero. This conclusion is about powers only. One must still compare states and observables on identified spaces. We make no identification of a polymer norm with the operator norm in \eqref{eq:power}.
 
-There is a possible separate defense. Theorem~9.3 of \cite{FS}, (9.28), already asserts a fixed-time comparison with a vanishing upper bound for admissible pairs of scheme parameters. Invoking that estimate would require its justification and applicability to the two trajectories. It is stronger than the one-step comparison (9.32). Theorem~9.4 uses matched limiting data. We do not audit these independent arguments in \S9 or the rest of the construction.
+There is a possible separate defense. In Theorem~9.3 of \cite{FS}, (9.28) bounds fixed-time correlations directly, while (9.32) compares one-step kernels. The upper bound in (9.28) vanishes for admissible pairs of scheme parameters. Invoking it would require justifying the estimate and its applicability to the two trajectories. Theorem~9.4 uses matched limiting data. We do not audit these independent arguments in \S9 or the rest of the construction.
 
 \section{Scope of the conclusions}\label{sec:scope}
 
@@ -518,17 +518,17 @@ Each lettered result and its associated estimates have proofs in the accompanyin
 \toprule
  & Subject & Selected Lean declarations\\
 \midrule
-\rowid{S1} & Fixed grid and cells & \code{down_no_ratio}, \code{step_failure}\\
+\rowid{S1} & Fixed grid and cells & \code{scale_direction}, \code{down_no_ratio}, \code{step_failure}\\
 \rowid{S2} & Both scalar steps & \code{WeakInterval.both_signs}, \code{Fifth.log_steps}\\
 \rowid{S3} & Moving windows & \code{finite_length}, \code{window_cell}, \code{window_compacts}\\
-\rowid{H1} & Square series & \code{Leading.all_tails}, \code{Leading.majorant}\\
+\rowid{H1} & Square series & \code{printed_series}, \code{Leading.majorant}\\
 \rowid{H2} & Comparison failure & \code{scalar_counter}, \code{activity_counter}\\
 \rowid{H3} & Inverse square & \code{unbounded_correction}, \code{quarter_vs_leading}\\
 \rowid{R1} & Power threshold & \code{above_four}, \code{at_four_counter}\\
 \rowid{R2} & Signed criterion & \code{signed_limit}, \code{signed_iff}\\
-\rowid{R3} & Coupled recursion & \code{Mixed.dichotomy}, \code{mixed_repair}, \code{kernel_repair}\\
+\rowid{R3} & Coupled recursion & \code{Mixed.dichotomy}, \code{comparison_repair}\\
 \rowid{R4} & Initial data & \code{from_bare}, \code{bare_witness}\\
-\rowid{R5} & Matching & \code{uniform_entry}, \code{Tracked.comparison}, \code{response_limit}\\
+\rowid{R5} & Matching & \code{uniform_entry}, \code{bare_comparison}, \code{bare_limits}\\
 \rowid{T1} & Nonuniformity & \code{family_block}, \code{no_uniform_tail}\\
 \rowid{T2} & Physical time & \code{two_rates}, \code{finite_telescope}, \code{fixed_time_repair}\\
 \bottomrule

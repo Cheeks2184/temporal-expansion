@@ -1,4 +1,5 @@
 import FSComment.Additive
+import FSComment.Article
 import FSComment.Cancellation
 import FSComment.Checks
 import FSComment.Mesh
