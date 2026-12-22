@@ -1,32 +1,61 @@
-# Scale direction and summability in Faizal–Shabir §10
+# Scale direction and summability in a proposed Yang–Mills construction
 
-This is a focused mathematical comment on the main paper in [arXiv:2606.19362v1](https://arxiv.org/abs/2606.19362v1). It tests implications of specific estimates. It reaches no conclusion about existence or the physical mass gap.
+[Read the paper](output/pdf/scale-direction-and-summability.pdf) · [Standalone LaTeX](paper.tex) · [Lean project](formal/FSComment.lean) · [Theorem cross-reference](CROSSWALK.md) · [Sources and attribution](SOURCES.md)
 
-**Attribution.** [Dylan Z. Liu, §5](https://doi.org/10.5281/zenodo.23850671) identified the harmonic divergence and its use following (10.59). See also §6 on the finite telescope. The [December paper by Shabir, Gunara and Faizal](https://arxiv.org/abs/2612.30552v1) distinguishes the two scale directions explicitly in Appendix I and states a logarithmic square sum under a stronger recursion. We claim no priority for those observations.
+The paper examines the main article in [Faizal and Shabir, arXiv:2606.19362v1](https://arxiv.org/abs/2606.19362v1). Its mathematical results concern implications of explicitly stated estimates. The validity of the field-theory construction and the existence of a Yang–Mills mass gap are outside those implications.
 
-## Formal core
+- **S1–S3.** On the descending momentum grid, (10.55) has the wrong direction for the fixed weak flow in (10.57). An increasing grid repairs the scalar sign. Reversing the evolution of other coordinates needs justification.
+- **H1–H3.** As [Dylan Z. Liu, §5](https://doi.org/10.5281/zenodo.23850671) already observed, (10.63) forces divergence of the square sum on every tail. The bounds following (10.59) permit both convergence and divergence of the response sum. The two analytic source maps test this even at identical starting data.
+- **R1–R5.** A shared cubic drift can make the difference summable. For the stronger local coupled estimates and small entries, the full scalar difference sum tends to zero precisely when the reciprocal bare couplings approach one another. The corresponding condition is sufficient for uniformly Lipschitz responses. Its application to the two proposed physical trajectories is unproved.
+- **T1–T2.** The order of limits and the comparison at fixed physical time require separate control. A two-state example retains different correlations even when the entire one-step error sum tends to zero.
 
-The [Lean project](formal/lakefile.toml) pins Lean 4.32.0 and Mathlib `81a5d257c8e410db227a6665ed08f64fea08e997`. With Git and Elan installed, from this directory run
+The [December follow-up](https://arxiv.org/abs/2612.30552v1) treats both scalar directions and logarithmic accumulation in Appendix I. The source record explains the overlap. No priority claim or conclusion about the later construction is intended.
+
+## Reproduce the proofs
+
+Use Git, [Elan](https://github.com/leanprover/elan), Python 3.9 or later and a working Lean build environment. Start in the directory containing this README. The first run needs access to the pinned toolchain and package sources unless they are already installed. No other project directory, external proof or unpublished review is needed.
+
+```sh
+python3 verify.py --cache
+```
+
+This runs the [concordance checks](verify.py), fetches the compiled cache for the imported Mathlib modules, builds the project, checks package revisions against [the manifest](formal/lake-manifest.json), runs the [axiom guard](formal/Audit.lean), and replays the complete imported environment into an empty Lean environment. Omit `--cache` after provisioning. The script defaults to one Lean thread and one Rayon thread. Two shorter checks are available.
+
+```sh
+python3 verify.py --index-only   # labels and source links, no proof check
+python3 verify.py --local        # project-module replay with imports already loaded
+```
+
+To run the mathematical checks directly, after provisioning use
 
 ```sh
 cd formal
 export LEAN_NUM_THREADS=1
-lake exe cache get
 lake build
 lake env lean -j1 Audit.lean
-lake env leanchecker --verbose FSComment
+lake env leanchecker --fresh -v FSComment
 ```
 
-The project is independent of the wider research repository. The first command after setting the thread count fetches pinned packages and optional compiled dependencies. It can be omitted when these are cached. The audit checks every local declaration against the standard axiom whitelist. The last command replays the project modules with their imports in Lean's kernel.
+The project pins Lean 4.32.0 and Mathlib `81a5d257c8e410db227a6665ed08f64fea08e997`. The local modules contain no admitted proofs or new axioms. The guard rejects local axiom declarations and any transitive axiom outside `propext`, `Classical.choice` and `Quot.sound`. The guard covers definitions and generated declarations too. The 216 explicit theorems indexed in 27 modules are a subset of the 307 named theorem declarations in this build, which include generated equations. The complete guard count is 522 local declarations. The paper has 13 lettered results. A fresh replay uses Lean's own kernel. It is a separate execution from elaboration, with no claim of a second kernel implementation.
 
-The initial core covers the sign obstruction for a single positive running coupling, the exact numerator formulation of (10.63), divergence on all tails, and an explicit increasing-scale example. See [the scale challenge](../../reviews/fs-scale-defense.md) and [the trajectory challenge](../../reviews/fs-sums-defense.md) for preliminary adversarial work. Those exploratory reports contain additional proposals outside the verified core.
+## Reproduce the paper
 
-[Step](formal/FSComment/Step.lean) gives both cubic signs with explicit remainder bounds. [Intervals](formal/FSComment/Intervals.lean) bounds the length of a finite descending run with uniform endpoint matching. [Windows](formal/FSComment/Windows.lean) shows why a moving family with only a ratio test is a different question.
+[The source](paper.tex) includes its bibliography. Use Tectonic 0.17.0 with its default bundle, Bash and standard Unix utilities. The first run may download TeX resources. Set `TECTONIC` to the executable path if it is outside the shell search path.
 
-[Comparison](formal/FSComment/Comparison.lean) tests the majorants after (10.59) separately. [Dynamics](formal/FSComment/Dynamics.lean) and [Correction](formal/FSComment/Correction.lean) address the inverse-square coefficient and accumulated errors. [Repair](formal/FSComment/Repair.lean) and [Threshold](formal/FSComment/Threshold.lean) prove a sufficient weighted comparison and a sharp exponent for independent scalar errors. The [sign correspondence audit](../../reviews/fs-sign-formal-audit.md) records the scope of the finite-window result at the reviewed revision.
+```sh
+./build-paper.sh --check   # rebuild in a temporary directory and compare bytes
+./build-paper.sh           # regenerate the tracked PDF
+```
 
-[Cells](formal/FSComment/Cells.lean) includes the full half-open cells in the moving example. [Mixed](formal/FSComment/Mixed.lean) gives a dichotomy with a multiplicatively contracting auxiliary term and a sufficient comparison for two fixed trajectories. [Branches](formal/FSComment/Branches.lean) tests the split on two solutions of one polynomial map. The [comparison audit](../../reviews/fs-sums-formal-audit.md) and [mixed recursion audit](../../reviews/fs-mixed-audit.md) explain why vanishing tails for each fixed pair would still leave uniformity in a cutoff unresolved.
+The build fixes the source date to 22 December 2026 UTC. It fails on TeX warnings or box diagnostics. Exact bytes can depend on the engine, fonts and resource bundle. A different TeX installation may give a different layout without changing the proofs.
 
-[Conventions](formal/FSComment/Conventions.lean) checks the logarithmic step error and nonzero witnesses. [Uniform](formal/FSComment/Uniform.lean) separates fixed-pair estimates from uniform estimates over initial data. [Transfer](formal/FSComment/Transfer.lean) gives an explicit two-state comparison in the Euclidean operator norm and a sufficient power estimate for a common physical time. The two-state system tests numerical implications only.
+## Review record
 
-[Entry](formal/FSComment/Entry.lean) proves convergence under local estimates, cubic bare matching and an initial quadratic activity bound, without assuming the orbit stays in range. [Cancellation](formal/FSComment/Cancellation.lean) characterizes scalar comparison by ordered signed error tails. [Checks](formal/FSComment/Checks.lean) supplies nonvacuity tests. [Mesh](formal/FSComment/Mesh.lean) permits zero activities for any contraction factor in the numerical test of (10.58). See the [transfer audit](../../reviews/fs-transfer-audit.md) for a comparison with §9.
+The paper and formalization were developed with AI assistance. Separate research agents challenged the mathematics and the correspondence to the paper. These reviews are internal adversarial checks. They do not constitute external scholarly peer review. The draft is unsigned. Authorship, release under a particular license and journal submission are left to the project owner.
+
+- **Scale convention.** [Independent challenge](../../reviews/fs-scale-defense.md) and [formal correspondence](../../reviews/fs-sign-formal-audit.md).
+- **Series, repairs and limiting procedures.** [Summability challenge](../../reviews/fs-sums-defense.md), [comparison](../../reviews/fs-sums-formal-audit.md), [mixed terms](../../reviews/fs-mixed-audit.md), [signed tails](../../reviews/fs-cancellation-audit.md), [entry](../../reviews/fs-entry-audit.md) and [physical time](../../reviews/fs-transfer-audit.md).
+- **Changing bare data.** [Independent reciprocal derivation](../../reviews/fs-reciprocal-independent.md) and [audit of the five added modules](../../reviews/fs-extensions-audit.md).
+- **First manuscript.** [Referee report](../../reviews/fs-manuscript-referee.md) and [formal review](../../reviews/fs-manuscript-formal-review.md). Revisions specify the weak tail, replace the ambiguous statement about cancellation, address Hypothesis 1 and §9, and distinguish common scalar data from common full data.
+
+The reports are historical checks of the revisions they name. Exploratory observations in them are not part of the theorem inventory. The article, formal project and cross-reference determine the claims.

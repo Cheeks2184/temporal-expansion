@@ -2,7 +2,7 @@
 
 **Open.** [Official target and construction audit](ym/sources/frontier.md) · [Proof dependencies](ym/LEDGER.md) · [Replay limits and commands](ym/sources/replay.md). Significant checkpoints go to `origin/research/yang-mills`. The [prior program](README.md#prior-project) remains archived.
 
-**Active scope, 22 December 2026.** Broader research is suspended. The current project is a [formal comment on Faizal–Shabir §10](ym/critique/faizal-shabir/README.md). The descending-scale obstruction and harmonic divergence have passed Lean replay. [Scale review](ym/reviews/fs-scale-defense.md) · [Summability review](ym/reviews/fs-sums-defense.md). The next check is which stronger recursions actually suffice for comparison.
+**Active scope, 22 December 2026.** Broader research is suspended. [The comment on Faizal–Shabir §10](ym/critique/faizal-shabir/output/pdf/scale-direction-and-summability.pdf) tests the descending grid, the harmonic obstruction, and conditional repairs of the kernel comparison. The 13 results have [a Lean cross-reference](ym/critique/faizal-shabir/CROSSWALK.md) and passed a [fresh kernel replay](ym/critique/faizal-shabir/README.md#reproduce-the-proofs). The paper leaves physical identification and the Yang–Mills gap undecided. [Source and priority record](ym/critique/faizal-shabir/SOURCES.md).
 
 ## Suspended research state
 
