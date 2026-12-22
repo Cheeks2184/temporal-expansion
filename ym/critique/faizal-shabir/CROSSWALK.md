@@ -63,6 +63,7 @@ Leading uses a limit of products. The equivalence to a 1+o(1) numerator is prove
 | [Article](formal/FSComment/Article.lean#L30) | Directly from the numerator form of (10.63) for N ≥ 2, with no assumed positivity of early terms. Both divergences and nonsummability are conclusions. | `printed_series` |
 | [Harmonic](formal/FSComment/Harmonic.lean#L11) | Passage between the printed equivalent, eventual positivity, decay and the scaled squares. Uniqueness for a common index, the raw-index condition and the rescaled-time reading. | `leading_iff`, `Leading.pos`, `Leading.zero`, `Leading.scaled`, `leading_of_scaled`, `Leading.unique`, `raw_index`, `time_unit` |
 | [Harmonic](formal/FSComment/Harmonic.lean#L83) | Harmonic lower bound, nonsummability, divergence of every tail and of every strictly positive multiple of the two-square majorant (5). | `Leading.harmonic_lower`, `Leading.not_summable`, `Leading.all_tails`, `Leading.majorant` |
+| [LogCost](formal/FSComment/LogCost.lean#L14) | Logarithmic step bounds, lower and upper slope comparison, invariance under each fixed shift, and the exact normalized square-sum limit for every starting index. | `log_increment`, `log_drift_lower`, `log_drift`, `shifted_rate`, `log_cost`, `Leading.log_cost` |
 | [Checks](formal/FSComment/Checks.lean#L14) | Exclusion of a common raw index at every integer block factor at least two. | `integer_steps` |
 | [Conventions](formal/FSComment/Conventions.lean#L61) | A faster decreasing trajectory with summable squares. Compare regular_witness in S2 for the other behavior. | `fast_squares` |
 
@@ -74,6 +75,7 @@ ComparisonData includes the two leading equivalents, the decrement on both paths
 | --- | --- | --- |
 | [Comparison](formal/FSComment/Comparison.lean#L12) | Convergence to zero for a contraction with vanishing forcing, the readout bound, and the shifted trajectory used in the table. | `forced_zero`, `readout_lip`, `Leading.shifted`, `Decrement.relax`, `Decrement.shifted`, `left_control` |
 | [Comparison](formal/FSComment/Comparison.lean#L98) | All rows of the table following (7). The first two examples diverge on every tail. The third has identical data. | `response_tails`, `scalar_counter`, `activity_counter`, `zero_difference` |
+| [Envelope](formal/FSComment/Envelope.lean#L19) | Closed geometric sum, upper comparison from each fixed start, decay to zero, pointwise rate and logarithmic cost of the equality recurrence. The two-square input gives a strictly positive coefficient and divergence of this majorant. | `envelope_formula`, `envelope_bound`, `envelope_rate`, `combined_input`, `activity_cost` |
 
 ## H3 · Inverse-square errors and the Hypothesis 1 defense
 

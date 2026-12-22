@@ -206,8 +206,15 @@ If $\lead{\lambda}(x)$ holds then $n x_n^2\to1/(2\lambda)$, and for every $k\ge0
  \sum_{j=k}^{k+m-1}A(x_j^2+y_j^2)\longrightarrow+\infty
  \quad(m\to\infty).
 \end{equation}
+The first sum divided by $\log m$ tends to $1/(2\lambda)$.
 \begin{proof}
-Square the defining limit. Eventually $1/n\le4\lambda x_n^2$, so comparison with the harmonic series proves both assertions.
+Square the defining limit. Eventually $1/n\le4\lambda x_n^2$, so comparison with the harmonic series proves both divergences.
+
+More generally, if $n r_n\to d$ then $S_m=\sum_{j=0}^{m-1}r_{j+k}$ satisfies $S_m/\log m\to d$ for every fixed $k$. Indeed $r_n\to0$, so $m(S_{m+1}-S_m)=(m+k)r_{m+k}-kr_{m+k}\to d$. Also
+\[
+ 1-\frac1{m+1}\le m\bigl(\log(m+1)-\log m\bigr)\le1\qquad(m\ge1)
+\]
+by $\log z\le z-1$ applied to both ratios. For $v<d$, $S_m-v\log m$ is eventually increasing. Its initial lower bound divided by $\log m$ tends to zero. This gives the eventual lower comparison with every number less than $v$. Apply the same argument to $-S_m$ for the upper comparison. Take $r_n=x_n^2$.
 \end{proof}
 
 This contradicts the explicit square-sum convergence assertion between (10.55) and (10.56) if the trajectory has (10.63). The word \emph{product} there is followed by a sum symbol, and it is sums that (10.59) uses. The decrement by itself allows both outcomes. The samples \eqref{eq:sample} have $\lead{a}$ and divergent square sum, whereas $x_n=4^{-(n+1)}$ satisfies \eqref{eq:D} with $c=1$ and has summable squares.
@@ -240,6 +247,23 @@ In the first row $y_n/x_n\to1$, $y_n\le2x_n$ eventually and $y_n-y_{n+1}\ge x_n-
 \end{proof}
 
 These examples test numerical implications using a Lipschitz response. They do not model the two proposed gauge theories. A divergent majorant does not imply that the kernels differ. Even the conclusion $\norm{K_n}\to0$ suggested by (10.56) can survive. If $p_n\ge0$ and $p_{n+1}\le q p_n+r_n$ on a tail with $r_n\to0$, then eventually $r_n\le(1-q)\varepsilon/2$. Iteration from there gives $p_{k+j}\le q^j p_k+\varepsilon/2$, proving the limit.
+
+\paragraph{Cost of iterating the comparison.}
+For $\lead{\lambda}(x),\lead{\nu}(y)$, $C>0$, $0\le q<1$, take $r_n=C(x_n^2+y_n^2)$. At any fixed start $k$, the iterated upper bound in \eqref{eq:compare} starting from $u\ge0$ is
+\[
+ P_0=u,\qquad P_{m+1}=qP_m+r_{m+k},\qquad
+ P_m=q^m u+\sum_{j=0}^{m-1}q^j r_{m-1-j+k}.
+\]
+It bounds $p_{m+k}$ if $p_k\le u$ and the comparison holds from $k$, by induction. This is the same geometric convolution as in (10.56) with the two-square forcing after (10.59). Put $d=C(1/(2\lambda)+1/(2\nu))$. Then
+\[
+ P_m\to0,\qquad mP_m\to\frac{d}{1-q},\qquad
+ \frac1{\log m}\sum_{j=0}^{m-1}P_j\to\frac{d}{1-q}>0 .
+\]
+Indeed $n r_n\to d$, giving $P_m\to0$ as above. For $w_m=mP_m$,
+\[
+ w_{m+1}-qw_m=qP_m+(m+1)r_{m+k}\to d .
+\]
+The same contraction argument on $\abs{w_m-d/(1-q)}$ gives the second limit. The last follows from the general comparison in \key{H1}. Thus this upper bound has a divergent sum even though it tends to zero. No lower estimate on the actual activity difference follows.
 
 \result{H3}{Leading order versus an accumulated error}
 For a positive tail $x_n\to0$ set
@@ -545,7 +569,7 @@ The descending samples with the asserted fixed running-coupling interpretation f
 Summing a pointwise norm bound over a finite range is valid. The majorants used just after (10.59) do not give the asserted summability, by \key{H2}. The $O(1)$ remainder in (10.73) does not follow even in the Euler case. A finite telescope such as (10.81) leaves the initial discrepancy and the accumulated error. As \key{T2} shows, it does not by itself prove the equality in (10.77). Hence these arguments do not justify transferring a gap or area law between the proposed families. None of the tests shows that the two families, if constructed, must be different.
 
 \paragraph{What can be retained.}
-The ascending ultraviolet convention permits a negative cubic and a logarithmic finite difference. A $C^1$ interpolation satisfying the fifth-order bound exists precisely under the step condition of \key{S4}. The additive activity estimate can give convergence to zero. A genuine common cubic with sufficiently accurate remainders gives a summable scalar difference. The joint hypotheses in \key{R3}--\key{R5} recover the numerical kernel-sum conclusion and, with reciprocal matching, a vanishing total error. Establishing those hypotheses along both gauge-theory trajectories and identifying their physical-time limits are separate tasks. The counterexamples test named implications only. They are not counterexamples to a construction with further analytic structure.
+The ascending ultraviolet convention permits a negative cubic and a logarithmic finite difference. The step condition of \key{S4} is necessary and sufficient for a positive $C^1$ interpolant tending to zero that matches all late nodes and satisfies the fifth-order differential bound. The additive activity estimate can give convergence to zero. A genuine common cubic with sufficiently accurate remainders gives a summable scalar difference. The joint hypotheses in \key{R3}--\key{R5} recover the numerical kernel-sum conclusion. For shrinking bare inputs, reciprocal matching also suffices under \key{R5} for the full sum of one-step response differences to tend to zero. Establishing those hypotheses along both gauge-theory trajectories and identifying their physical-time limits are separate tasks. The counterexamples test named implications only. They are not counterexamples to a construction with further analytic structure.
 
 \paragraph{Subsequent work.}
 The December paper \cite[p.~64 and App.~I]{SGF} treats the earlier programme's critical continuum conclusions as inputs requiring justification. Its Definition I.14 and Theorem I.17, (I.55) and (I.65)--(I.68), use a specified fifth-order coefficient with seventh-order remainder, and give a logarithmic term in the inverse square and a logarithmically growing square sum. Hypotheses I.25--I.26, (I.119)--(I.124), distinguish a positive cubic in the step from cutoff to physical scale from the negative cubic of the scalar ultraviolet map. They include the logarithm of the block factor and distinguish the scalar inverse from an inverse of the full map. Lemma I.29 compares backward solutions with a common terminal coupling under additional envelope and derivative estimates. Corollary I.34 uses separately assigned Hamiltonians to distinguish coordinate control from a uniform heat bound. In \key{T2} the one-step matrices themselves satisfy the comparison and refinement tests. We evaluate neither the discharge of those hypotheses nor the conclusions of that separate paper.
@@ -564,8 +588,8 @@ Each lettered result and its associated estimates have proofs in the accompanyin
 \rowid{S2} & Both scalar steps & \code{WeakInterval.both_signs}, \code{Fifth.log_steps}\\
 \rowid{S3} & Moving windows & \code{finite_length}, \code{window_cell}, \code{window_compacts}\\
 \rowid{S4} & Differentiable repair & \code{smooth_iff}, \code{alternating_obstruction}\\
-\rowid{H1} & Square series & \code{printed_series}, \code{Leading.majorant}\\
-\rowid{H2} & Comparison failure & \code{scalar_counter}, \code{activity_counter}\\
+\rowid{H1} & Square series & \code{printed_series}, \code{Leading.log_cost}\\
+\rowid{H2} & Comparison failure & \code{activity_counter}, \code{activity_cost}\\
 \rowid{H3} & Inverse square & \code{unbounded_correction}, \code{quarter_vs_leading}\\
 \rowid{R1} & Power threshold & \code{above_four}, \code{at_four_counter}\\
 \rowid{R2} & Signed criterion & \code{signed_limit}, \code{signed_iff}\\

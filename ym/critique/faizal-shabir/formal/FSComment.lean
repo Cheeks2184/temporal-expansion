@@ -3,6 +3,7 @@ import FSComment.Alternation
 import FSComment.Article
 import FSComment.Cancellation
 import FSComment.Checks
+import FSComment.Envelope
 import FSComment.Mesh
 import FSComment.Rows
 import FSComment.Uniform
