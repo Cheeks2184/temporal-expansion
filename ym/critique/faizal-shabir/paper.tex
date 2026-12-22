@@ -249,7 +249,7 @@ In the first row $y_n/x_n\to1$, $y_n\le2x_n$ eventually and $y_n-y_{n+1}\ge x_n-
 These examples test numerical implications using a Lipschitz response. They do not model the two proposed gauge theories. A divergent majorant does not imply that the kernels differ. Even the conclusion $\norm{K_n}\to0$ suggested by (10.56) can survive. If $p_n\ge0$ and $p_{n+1}\le q p_n+r_n$ on a tail with $r_n\to0$, then eventually $r_n\le(1-q)\varepsilon/2$. Iteration from there gives $p_{k+j}\le q^j p_k+\varepsilon/2$, proving the limit.
 
 \paragraph{Cost of iterating the comparison.}
-For $\lead{\lambda}(x),\lead{\nu}(y)$, $C>0$, $0\le q<1$, take $r_n=C(x_n^2+y_n^2)$. At any fixed start $k$, the iterated upper bound in \eqref{eq:compare} starting from $u\ge0$ is
+Liu \cite[\S5]{Liu} notes the $O(1/n)$ bound from a geometric contraction with an additive square source. We compute the coefficient for the iterated two-trajectory bound. For $\lead{\lambda}(x),\lead{\nu}(y)$, $C>0$, $0\le q<1$, take $r_n=C(x_n^2+y_n^2)$. At any fixed start $k$, the iterated upper bound in \eqref{eq:compare} starting from $u\ge0$ is
 \[
  P_0=u,\qquad P_{m+1}=qP_m+r_{m+k},\qquad
  P_m=q^m u+\sum_{j=0}^{m-1}q^j r_{m-1-j+k}.
@@ -263,7 +263,7 @@ Indeed $n r_n\to d$, giving $P_m\to0$ as above. For $w_m=mP_m$,
 \[
  w_{m+1}-qw_m=qP_m+(m+1)r_{m+k}\to d .
 \]
-The same contraction argument on $\abs{w_m-d/(1-q)}$ gives the second limit. The last follows from the general comparison in \key{H1}. Thus this upper bound has a divergent sum even though it tends to zero. No lower estimate on the actual activity difference follows.
+The same contraction argument on $\abs{w_m-d/(1-q)}$ gives the second limit. The last follows from the general comparison in \key{H1}. Thus this upper bound has a divergent sum even though it tends to zero. Coincident data in \key{H2} preclude inferring a strictly positive lower bound on the actual activity difference.
 
 \result{H3}{Leading order versus an accumulated error}
 For a positive tail $x_n\to0$ set
@@ -610,6 +610,10 @@ lake env leanchecker --fresh FSComment
 \end{verbatim}
 The audit permits only \code{propext}, \code{Classical.choice} and \code{Quot.sound} as axioms in the transitive dependencies of local declarations. The last command replays the imported environment in Lean's kernel. These checks do not certify the field theory.
 
+\paragraph{Preparation and review.}
+An internal project review by Fable drew attention to the change of grid in Theorem~10.7 and to Liu's prior comment. AI systems were used for source analysis, proof development, formalization and drafting. Separate AI reviewers attempted to refute the arguments and checked their correspondence with the Lean statements. These reviews were internal to the project.
+
+\clearpage
 \begin{thebibliography}{9}
 \raggedright
 \setlength{\itemsep}{4pt}
@@ -649,7 +653,8 @@ L.~Jiang, X.~Li, A.~Milzarek and J.~Qiu,
 \bibitem{Resman}
 M.~Resman,
 \emph{$\varepsilon$-Neighborhoods of Orbits and Formal Classification of Parabolic Diffeomorphisms},
-\arx{1207.2954v3} (2015), Proposition~3.
+Discrete Contin. Dyn. Syst. \textbf{33} (2013), 3767--3790,
+\doi{10.3934/dcds.2013.33.3767}. We refer to Proposition~3 in the appendix of \arx{1207.2954v3} (2015).
 
 \bibitem{BBS}
 R.~Bauerschmidt, D.~C.~Brydges and G.~Slade,
