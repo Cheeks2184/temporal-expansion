@@ -1,0 +1,25 @@
+# Independent manuscript referee
+
+**Disposition.** Accept the mathematical arguments S1–T2 under their stated numerical hypotheses. Revise the source qualifications and verification references before release. No conclusion follows here about the truth of the proposed identification, existence or a physical gap.
+
+I read all 502 lines of [the manuscript](../critique/faizal-shabir/paper.tex) at `0ab5606ad8779ec72bedc52aea87b9c046cd0b26`. Line numbers below refer to that revision. I compared it with the main article of [Faizal–Shabir v1](https://arxiv.org/abs/2606.19362v1), including §§9–11, and checked the relevant supplementary alternatives.
+
+## Corrections and defenses
+
+1. **Lines 57, 91–117, 172.** Cite p. 109 between (10.6) and (10.7), where the source explicitly calls the decreasing scale a reference *momentum*. See also the paragraph before (10.40). This strengthens the case for treating the reciprocal-length reading as a change of convention. The raw cubic in (10.34), (10.40) lacks the log factor present in (10.62), (10.65). Keep the positive time-rescaling defense. Specify interior points in (W) and a positive tail tending to zero with an eventual bound at line 109 to match §S1 and `Fifth.log_steps`.
+
+2. **Lines 199, 223, 296, 308, 335, 425.** Address Hypothesis 1, p. 108. After (10.4) it already asserts exponential activity decay and a bounded inverse-square correction as consequences and cites Theorem 10.4 as proof. Granted on both trajectories with common slope, bounded inverse-square offsets give $|x-y|=|h(x)-h(y)|x^2y^2/(x+y)=O(n^{-3/2})$. H3 tests the inference from (10.65)–(10.66), without assuming that conclusion or (10.68). H2 tests only (10.58)–(10.59) and the two subsequent bounds. It cannot refute summability under the stronger joint assumptions. At line 296 simply say R2 uses the signed residuals, since sufficiently strong magnitude bounds already suffice by R1. The source describes generation of a quadratic activity source after (10.47). An additive upper bound allows a sharper bound. It does not prove one. Specify that the polynomial example tests the orbit estimates alone. The whole-polydisc assertion (10.42) requires the coupling output to vanish for every input with zero coupling, a restriction that example lacks.
+
+3. **Lines 358–380.** T1 allows different starting couplings. It tests neither matching to one common bare value with uniform cubic precision nor a fixed physical boundary condition. The block estimate refutes uniform tails over the stated family. Keep the fixed-pair conclusion and name the extra matching question explicitly.
+
+4. **Lines 58, 380–417, 425.** Identify the polymer norm of (10.58) at first mention. T2 tests numerical bounds in the Euclidean operator norm for the displayed two-point function. Acknowledge Theorem 9.3, (9.28), which already claims a fixed-time tail estimate for admissible projector and blocking pairs. Its applicability to the two trajectories would be a separate defense. Distinguish it from the single-step (9.32) and the matched limiting data in Theorem 9.4. The move from (9.34) to (9.35) deserves scrutiny of the terminal difference. No general audit of §9 or Theorem 11.2 is needed for this scoped comment.
+
+## Independent checks and limits
+
+The weak minimum argument survives excursions outside the weak region. The two endpoint costs are each at most $6A$. The moving example compares at rescaled positions, with inverse-square discrepancy $4aj$. In H3 the Euler correction has positive harmonic lower bound even with zero residual. In R1 the reserve is $4((n+1)d_n-1)\ge1$ eventually. In R2 adding the ordered tail gives forcing $+d_nE_n$, with no absolute summability of the original residuals assumed. R3’s invariant region and R4’s weighted descent close, including $C=0$. T2 has exact refinement, summable errors even in the printed order, and a constant positive physical-time discrepancy. None of these checks requires exchanging limits.
+
+Credit at lines 64 and 431 is supported by [Liu §§5–6](https://doi.org/10.5281/zenodo.23850671) and [Shabir–Gunara–Faizal v1](https://arxiv.org/abs/2612.30552v1), p. 64 and (I.55), (I.65)–(I.68), (I.118)–(I.124). Also cite Liu §3 for common entry. No priority search beyond the supplied sources.
+
+**Release check, lines 435–465.** `CROSSWALK.md` is absent from the pin. Supply it or remove the reference. I followed imports from `FSComment.lean` and found all 27 table names in 23 local modules including the root. Static inspection only. I ran neither Lean nor LaTeX. Kernel replay, the axiom audit and correspondence for any added mathematical claims remain with the main agent.
+
+Reproduce with `git show 0ab5606ad8779ec72bedc52aea87b9c046cd0b26:ym/critique/faizal-shabir/paper.tex | sha256sum` (expected `6098f740f2b767c85b2c81185d5c4227db0f5e9fc247721439affa8f95724671`). In the supplied `fs-critique` cache inspect `fs.tex` lines 3700–3767, 3872–3896, 4081–4142, 4171–4175 and 4213–4385, `liu.txt` §§3, 5–6 and `later.txt` lines 3260–3278, 12698–12778 and 13133–13187.
