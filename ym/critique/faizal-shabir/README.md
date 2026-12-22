@@ -4,7 +4,7 @@
 
 The paper examines the main article in [Faizal and Shabir, arXiv:2606.19362v1](https://arxiv.org/abs/2606.19362v1). Its mathematical results concern implications of explicitly stated estimates. The validity of the field-theory construction and the existence of a Yang–Mills mass gap are outside those implications.
 
-- **S1–S3.** On the descending momentum grid, (10.55) has the wrong direction for the fixed weak flow in (10.57). An increasing grid repairs the scalar sign. Reversing the evolution of other coordinates needs justification.
+- **S1–S4.** On the descending momentum grid, (10.55) has the wrong direction for the fixed weak flow in (10.57). An increasing grid repairs the scalar sign. A continuously differentiable interpolation with the stated residual exists exactly under the fifth-order step condition. The leading asymptotic alone does not imply that condition. Reversing the evolution of other coordinates needs justification.
 - **H1–H3.** As [Dylan Z. Liu, §5](https://doi.org/10.5281/zenodo.23850671) already observed, (10.63) forces divergence of the square sum on every tail. The bounds following (10.59) permit both convergence and divergence of the response sum. The two analytic source maps test this even at identical starting data.
 - **R1–R5.** A shared cubic drift can make the difference summable. For the stronger local coupled estimates and small entries, the full scalar difference sum tends to zero precisely when the reciprocal bare couplings approach one another. The corresponding condition is sufficient for uniformly Lipschitz responses. Its application to the two proposed physical trajectories is unproved.
 - **T1–T2.** The order of limits and the comparison at fixed physical time require separate control. A two-state example retains different correlations even when the entire one-step error sum tends to zero.
@@ -38,7 +38,7 @@ lake env lean -j1 Audit.lean
 lake env leanchecker --fresh -v FSComment
 ```
 
-The project pins Lean 4.32.0 and Mathlib `81a5d257c8e410db227a6665ed08f64fea08e997`. The local modules contain no admitted proofs or new axioms. The guard rejects local axiom declarations and any transitive axiom outside `propext`, `Classical.choice` and `Quot.sound`. The guard covers definitions and generated declarations too. The 221 explicit theorems indexed in 28 modules are a subset of the 312 named theorem declarations in this build, which include generated equations. The complete guard count is 527 local declarations. The paper has 13 lettered results. A fresh replay uses Lean's own kernel. It is a separate execution from elaboration, with no claim of a second kernel implementation.
+The project pins Lean 4.32.0 and Mathlib `81a5d257c8e410db227a6665ed08f64fea08e997`. The local modules contain no admitted proofs or new axioms. The guard rejects local axiom declarations and any transitive axiom outside `propext`, `Classical.choice` and `Quot.sound`. The guard covers definitions and generated declarations too. The 242 explicit theorems indexed in 32 modules are a subset of the 344 named theorem declarations in this build, which include generated equations. The complete guard count is 594 local declarations. The paper has 14 lettered results. A fresh replay uses Lean's own kernel. It is a separate execution from elaboration, with no claim of a second kernel implementation.
 
 ## Reproduce the paper
 
@@ -53,7 +53,7 @@ The build fixes the source date to 22 December 2026 UTC. It fails on TeX warning
 
 ## Standalone supplement
 
-The repository includes `output/scale-direction-and-summability.zip`. Extract it, enter its single top-level folder and run the commands above. On systems with GNU coreutils, `sha256sum -c SHA256SUMS` checks every extracted input. The archive contains the paper, the proof sources, their pinned dependency manifest, the concordance and the build scripts. It omits downloaded packages, compiled Lean files and the full repository's internal review reports. References to those reports use repository paths in the archive.
+The repository includes `output/scale-direction-and-summability.zip`. Extract it, enter its single top-level folder and run the commands above. On systems with GNU coreutils, `sha256sum -c SHA256SUMS` checks every extracted input. The archive contains the paper, the proof sources, their pinned dependency manifest, the concordance and the build scripts. It omits downloaded packages, compiled Lean files and the full repository's internal review reports. In the archive those references appear as repository-relative paths in plain text.
 
 Run `python3 bundle.py` to recreate the ZIP or `python3 bundle.py --check` to compare it with the tracked archive in the full repository.
 
@@ -65,7 +65,7 @@ The paper and formalization were developed with AI assistance. Separate research
 - **Series, repairs and limiting procedures.** [Summability challenge](../../reviews/fs-sums-defense.md), [comparison](../../reviews/fs-sums-formal-audit.md), [mixed terms](../../reviews/fs-mixed-audit.md), [signed tails](../../reviews/fs-cancellation-audit.md), [entry](../../reviews/fs-entry-audit.md) and [physical time](../../reviews/fs-transfer-audit.md).
 - **Changing bare data.** [Independent reciprocal derivation](../../reviews/fs-reciprocal-independent.md) and [audit of the five added modules](../../reviews/fs-extensions-audit.md).
 - **First manuscript.** [Referee report](../../reviews/fs-manuscript-referee.md) and [formal review](../../reviews/fs-manuscript-formal-review.md). Revisions specify the weak tail, replace the ambiguous statement about cancellation, address Hypothesis 1 and §9, and distinguish common scalar data from common full data.
-
 - **Integrated manuscript.** The [final referee](../../reviews/fs-final-audit.md) checked all 13 results at `fc2c261`. Both wording suggestions are incorporated. The additional direct statements in `Article.lean` assemble the reviewed implications under the same hypotheses.
+- **Differentiable interpolation.** An [independent derivation](../../reviews/fs-interpolation-defense.md) gives another construction. Its results about optimal constants and sparse errors are outside the article.
 
 The reports are historical checks of the revisions they name. Exploratory observations in them are not part of the theorem inventory. The article, formal project and cross-reference determine the claims.

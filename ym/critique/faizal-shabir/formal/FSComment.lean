@@ -1,4 +1,5 @@
 import FSComment.Additive
+import FSComment.Alternation
 import FSComment.Article
 import FSComment.Cancellation
 import FSComment.Checks

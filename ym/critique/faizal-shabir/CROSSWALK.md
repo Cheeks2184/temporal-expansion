@@ -43,6 +43,17 @@ The endpoint hypotheses in (3) are imposed only at 0 and m. The finite bound is 
 | [Windows](formal/FSComment/Windows.lean#L11) | Exact profile drift, decrement, height and node formulas, the entire weak interval and the ratio bound at its nodes. | `profile_inverse`, `profile_decrease`, `height_bound`, `node_formula`, `window_interval`, `window_ratio`, `window_error_zero` |
 | [Cells](formal/FSComment/Cells.lean#L30) | Coverage of half-open cells, uniform estimate (4) on each cell and the moving compact-set limit. | `cell_cover`, `window_cell`, `window_compacts` |
 
+## S4 · When the ascending law admits a differentiable interpolation
+
+`Fifth` includes both a positive tail tending to zero and a uniform fifth-order step bound. `SmoothTail` requires a single function with exact late node values, a limit of zero and, at every point sufficiently far out, positivity, a classical derivative, continuity of that derivative and a common residual bound. In Lean both the function and its derivative are total functions on the real line, with no conditions off the tail. The equivalence allows the two constants to differ. The interpolation is for one sequence. There is no common beta function assumed for different trajectories.
+
+| Source | What the proof establishes | Lean theorems |
+| --- | --- | --- |
+| [Hermite](formal/FSComment/Hermite.lean#L22) | Endpoint values and slopes, derivative and estimates for one cubic, including the constants in S4. | `arc_ends`, `arc_deriv`, `basis_bounds`, `arc_control` |
+| [Glue](formal/FSComment/Glue.lean#L20) | Exact gluing at integer times, differentiability and continuity of the derivative through every late join, convergence to zero and uniform control on whole cells. | `spline_node`, `spline_cell`, `cell_deriv`, `spline_smooth`, `Fifth.spline_control` |
+| [Interpolation](formal/FSComment/Interpolation.lean#L27) | Return to the momentum variable, construction with explicit constant, converse by S2 on every late cell and the equivalence for all real sequences. | `log_nodes`, `Fifth.interpolate`, `SmoothTail.step`, `smooth_iff` |
+| [Alternation](formal/FSComment/Alternation.lean#L21) | The two exact profiles, decrement, bounded offset, leading limit, ratio and alternating increments. No finite speed limit, no such interpolant and no estimate (10.75) even on the ascending grid. | `alternating_value`, `alternating_inverse`, `alternating_leading`, `alternating_decrement`, `alternating_data`, `alternating_gains`, `alternating_no_speed`, `alternating_obstruction` |
+
 ## H1 · Divergence and the time unit
 
 Leading uses a limit of products. The equivalence to a 1+o(1) numerator is proved on a tail. The divergence test uses real partial sums of m terms starting at each k and convergence to positive infinity. This avoids the convention that a nonsummable real sequence has Lean total sum zero.
