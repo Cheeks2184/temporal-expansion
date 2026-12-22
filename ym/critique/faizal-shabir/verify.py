@@ -74,6 +74,8 @@ def index():
     for tag, fields in re.findall(r"^\\rowid\{(\w+)\}(.+)$", tex, re.M):
         names = re.findall(r"\\code\{([^}]+)\}", fields)
         require(names and all(covered.get(n) == tag for n in names), f"Bad paper table row {tag}")
+    require((len(tags), len(files), len(src)) == (14, 36, 283),
+            "Unexpected source census. Reconcile the index and release documentation.")
     print(f"Index passed for {len(tags)} results, {len(files)} modules and {len(src)} theorems.",
           flush=True)
     return set(src), sorted(dependencies), {f"FSComment.{f.stem}" for f in files} | {"FSComment"}
@@ -127,7 +129,14 @@ def replay(cache, local):
     audit = run("lake", "env", "lean", "-j1", "Audit.lean")
     found = set(re.findall(r"^THEOREM FSComment\.(\S+) ", audit, re.M))
     require(names <= found, f"No axiom audit for {sorted(names - found)}")
-    require(audit.splitlines()[-1].startswith("Checked "), audit)
+    require(audit.splitlines()[-1] == "Checked 683 declarations, including 395 named theorems."
+            and len(found) == 394 and audit.count("THEOREM FSComment.residual.eq_1 ") == 2, "Unexpected compiled census")
+    # Lean creates separate unsafe execution helpers even for structural recursion.
+    # Their safe logical definitions are replayed. Reject any further exclusions.
+    skipped = set(re.findall(r"^SKIPPED (\S+)$", audit, re.M))
+    require(skipped == {f"FSComment.{n}._unsafe_rec" for n in ("active", "euler", "envelope")},
+            f"Unexpected exclusions from kernel replay: {skipped}")
+    print("Compiler helpers excluded from kernel replay:", *sorted(skipped))
     print(audit.splitlines()[-1])
     audited = set(re.findall(r"^MODULE (\S+)$", audit, re.M))
     require(audited == modules, f"Unexpected audited modules {modules ^ audited}")

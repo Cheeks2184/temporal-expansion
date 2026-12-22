@@ -20,6 +20,8 @@ run_cmd do
         count := count + 1
         if ci matches .axiomInfo _ then
           throwError "unexpected local axiom {ci.name}"
+        if ci.isUnsafe || ci.isPartial then
+          IO.println s!"SKIPPED {ci.name}"
         let axs ← collectAxioms ci.name
         for ax in axs do
           unless allowed.contains ax do

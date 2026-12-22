@@ -78,9 +78,10 @@ ComparisonData includes the two leading equivalents, the decrement on both paths
 
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
+| [Details](formal/FSComment/Details.lean#L332) | The ratio in the first row of the H2 example tends to one. | `shifted_ratio` |
 | [Details](formal/FSComment/Details.lean#L128) | Zero readout at each index. A one-sided marginal comparison permits zero even with positive inverse-index forcing. | `coincident_readout`, `upper_only` |
 | [Comparison](formal/FSComment/Comparison.lean#L12) | Convergence to zero for a contraction with vanishing forcing, the readout bound, and the shifted trajectory used in the table. | `forced_zero`, `readout_lip`, `Leading.shifted`, `Decrement.relax`, `Decrement.shifted`, `left_control` |
-| [Comparison](formal/FSComment/Comparison.lean#L98) | All rows of the table following (5). The first two examples diverge on every tail. The third has identical data. | `response_tails`, `scalar_counter`, `activity_counter`, `zero_difference` |
+| [Comparison](formal/FSComment/Comparison.lean#L98) | All rows of the table for (4)–(5). The first two examples diverge on every tail. The third has identical data. | `response_tails`, `scalar_counter`, `activity_counter`, `zero_difference` |
 | [Envelope](formal/FSComment/Envelope.lean#L19) | Closed geometric sum, upper comparison from each fixed start, decay to zero, pointwise rate and logarithmic cost of the equality recurrence. The two-square input gives a strictly positive coefficient and divergence of this majorant. | `envelope_formula`, `envelope_bound`, `envelope_rate`, `combined_input`, `activity_cost` |
 
 ## H3 · Inverse-square errors and the Hypothesis 1 defense
@@ -89,6 +90,7 @@ Fifth and Quarter encode distinct tail bounds. The Euler example tests the infer
 
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
+| [Details](formal/FSComment/Details.lean#L281) | Summability of the full right side of (4) given relative control, a cube envelope and summable activity norms. | `relative_majorant` |
 | [Details](formal/FSComment/Details.lean#L256) | Necessary cancellation given the expansion quoted from SGF. Relative inverse-square control with a summable cube envelope suffices. | `log_cancellation`, `relative_offset` |
 | [Dynamics](formal/FSComment/Dynamics.lean#L14) | Averaged increments, the speed and gain formulas, their limiting values and the leading equivalent. | `average_increments`, `gain_leading`, `Fifth.speed_limit`, `gain_formula`, `speed_to_gain`, `Fifth.gain_limit`, `Fifth.leading` |
 | [Dynamics](formal/FSComment/Dynamics.lean#L85) | The factor four in (6) and two conflicts, with vanishing activities, using either the gain limit or the leading equivalent. | `Quarter.gain_limit`, `quarter_conflict`, `quarter_vs_leading` |
@@ -105,7 +107,7 @@ The weighted test uses the common leading equivalents. The separate power test s
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
 | [Details](formal/FSComment/Details.lean#L178) | Weighted telescoping inequality with the explicit factor four. | `reserve` |
-| [Repair](formal/FSComment/Repair.lean#L23) | Cross limit, damping limits in (18), reserve inequality (19) and the weighted implication (7). | `Leading.cross`, `discount_limits`, `discounted_step`, `weighted_differences` |
+| [Repair](formal/FSComment/Repair.lean#L23) | Cross limit, damping limits in (18), the proof of (19) and the weighted implication (7). | `Leading.cross`, `discount_limits`, `discounted_step`, `weighted_differences` |
 | [Repair](formal/FSComment/Repair.lean#L73) | Separate residuals, the power budget and its specialization at fifth order. | `individual_errors`, `power_budget`, `power_repair`, `fifth_repair` |
 | [Threshold](formal/FSComment/Threshold.lean#L18) | The power bound above three gives a leading equivalent. Exponents above four suffice for a summable difference. The shifted pair realizes nonsummability at four. | `PowerLaw.speed_limit`, `PowerLaw.leading`, `above_four`, `Fifth.at_four`, `shift_step`, `Fifth.shift_four`, `at_four_counter` |
 | [Checks](formal/FSComment/Checks.lean#L47) | Two distinct Euler trajectories witness the power hypotheses for every real exponent. | `power_witness` |
@@ -156,8 +158,8 @@ Bare consists of the local hypothesis of R4 and its initial inequalities. Tracke
 | [Article](formal/FSComment/Article.lean#L90) | Both limiting statements directly from the local step and entry bounds for eventually positive shrinking rows. The response conclusion uses the Lipschitz inequality from the start of each sufficiently late row. | `bare_limits` |
 | [Reciprocal](formal/FSComment/Reciprocal.lean#L19) | The exact residual identity in the proof of the one-step reciprocal bound. The potential capital controls its sum by a telescoping drop. | `invError_bound`, `Safe.weak`, `Safe.ratio`, `Safe.capital_pos`, `Safe.inv_step` |
 | [Reciprocal](formal/FSComment/Reciprocal.lean#L116) | Initial reciprocal mismatch and potential, transfer to Tracked, then the same threshold and constants for every small bare value. The displayed expression for the constant is budget. | `Safe.initial`, `Safe.tracked`, `uniform_entry` |
-| [Matched](formal/FSComment/Matched.lean#L16) | The absolute reciprocal identity, perturbation cost, finite prefix with its terminal term, exclusion of a positive reciprocal floor, and the full two-sided estimate (13). | `inv_separation`, `inv_pair_error`, `Tracked.prefix`, `no_positive_floor`, `Tracked.comparison` |
-| [Matched](formal/FSComment/Matched.lean#L107) | The full scalar sum tends to zero exactly under reciprocal matching. Bound (14) and its vanishing limit require the norm comparison from index zero in each sufficiently late row. | `total_criterion`, `Tracked.responses`, `response_limit` |
+| [Matched](formal/FSComment/Matched.lean#L16) | The absolute reciprocal identity, perturbation cost, finite prefix with its terminal term, exclusion of a positive reciprocal floor, and the full two-sided estimate (13). | `inv_product`, `inv_separation`, `inv_pair_error`, `Tracked.prefix`, `no_positive_floor`, `Tracked.comparison` |
+| [Matched](formal/FSComment/Matched.lean#L111) | The full scalar sum tends to zero exactly under reciprocal matching. Bound (14) and its vanishing limit require the norm comparison from index zero in each sufficiently late row. | `total_criterion`, `Tracked.responses`, `response_limit` |
 
 ## T1 · Families with nonuniform tails
 
@@ -165,6 +167,7 @@ The starting values vary between rows and between the two entries of a row. The 
 
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
+| [Details](formal/FSComment/Details.lean#L341) | Exact translate, initial reciprocal distance and its uniform lower bound. | `family_shift` |
 | [Details](formal/FSComment/Details.lean#L144) | Both concrete families satisfy the exact update and the two bounds at every index. | `family_bounds` |
 | [Uniform](formal/FSComment/Uniform.lean#L20) | The common update, decrease and fifth-order estimates, fixed-pair sum, pointwise bound, block (15) and failure of uniform tails. | `common_exact`, `family_steps`, `family_sum`, `family_lower`, `family_block`, `no_uniform_tail` |
 
@@ -174,10 +177,11 @@ Two uses the Euclidean operator norm on real 2 by 2 matrices. pairValue is the v
 
 | Source | What the proof establishes | Lean theorems |
 | --- | --- | --- |
+| [Details](formal/FSComment/Details.lean#L295) | The increments alone miss a nonzero terminal difference. Distinct initial activities and the direct application of R5 to the two rows. | `terminal_difference`, `row_comparison` |
 | [Transfer](formal/FSComment/Transfer.lean#L27) | Positive definiteness, vacuum, semigroup, powers, contraction, exact distance and correlation, the nonzero insertion and the Lipschitz constant. | `transfer_pos`, `transfer_vacuum`, `transfer_zero`, `transfer_add`, `transfer_power`, `transfer_contraction`, `transfer_distance`, `transfer_pair`, `positive_insertion`, `transfer_lip` |
 | [Transfer](formal/FSComment/Transfer.lean#L95) | Mesh facts, unit-time powers, refinement, the change of basis and the stochastic rows. | `mesh_half`, `mesh_pos`, `mesh_sum`, `unit_time`, `exact_refinement`, `rotated_form`, `stochastic_rows` |
 | [Transfer](formal/FSComment/Transfer.lean#L147) | An auxiliary regular choice of the common scalar, the numerical comparison and summability with vanishing tails. These also underpin the shifted rows below. | `transfer_mixed`, `transfer_comparison`, `transfer_sum` |
 | [Transfer](formal/FSComment/Transfer.lean#L180) | Interlacing in the printed order with summable defect, different time-one correlations and both finite telescope inequalities for every nonnegative error budget. | `interlace`, `two_rates`, `finite_telescope` |
 | [Rows](formal/FSComment/Rows.lean#L19) | Equal shrinking bare scalars, different quadratic activities, common response, convergence of the entire error sum and persistent correlation difference in the same rows. | `row_small`, `row_entry`, `row_lip`, `row_discrepancy` |
-| [Mesh](formal/FSComment/Mesh.lean#L21) | Both decrement bounds and the alternative test with zero activities and any prescribed contraction factor. It imposes a bound along the selected pair. | `mesh_cubic`, `zero_activity`, `zero_activity_test` |
+| [Mesh](formal/FSComment/Mesh.lean#L19) | Both decrement bounds and the alternative test with zero activities and any prescribed contraction factor. It imposes a bound along the selected pair. | `mesh_ratio`, `mesh_cubic`, `zero_activity`, `zero_activity_test` |
 | [Transfer](formal/FSComment/Transfer.lean#L225) | The noncommutative power bound (21) and the sufficient little-oh mesh condition with a bounded physical time. | `power_cost`, `fixed_time_repair` |

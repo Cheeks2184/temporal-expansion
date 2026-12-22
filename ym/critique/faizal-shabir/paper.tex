@@ -152,7 +152,7 @@ For a positive tail $x_n\to0$ set
 \]
 If $\abs{r_n(x)}\le C x_n^5$ eventually, then $G_n(x)\to2a$ and $\lead{a}(x)$ holds. It need not follow that $\sum\abs{G_n(x)-2a}<\infty$ or even that $h(x_n)-2an$ is bounded.
 
-For $x_{n+1}=x_n-a x_n^3$ the logarithmic correction is classical \cite{deBruijn,Stevic,Resman}. For sufficiently small starts \cite[Theorem I.17]{SGF} and its public Lean proof \cite{Archive} give coefficient $3a/2$ with bounded remainder in the Euler case. Our direct test gives explicit two-sided step bounds for $a x_0^2\le1/2$ (Appendix~\ref{app:sum}).
+For $x_{n+1}=x_n-a x_n^3$ the logarithmic correction is classical \cite{deBruijn,Stevic,Resman}. For sufficiently small starts \cite[Lemma I.16, Theorem I.17]{SGF} and its public Lean proof \cite{Archive} give coefficient $3a/2$ with bounded remainder in the Euler case. Our direct test gives explicit two-sided step bounds for $a x_0^2\le1/2$ (Appendix~\ref{app:sum}).
 
 Thus the numerical recursion (10.65)--(10.66) need not give the bounded correction claimed in (10.72)--(10.73), even with zero activities and zero scalar remainder. Here we have not assumed the additional inverse-square assertions in Hypothesis~1 or (10.68). A separate normalization issue arises in (10.68). With the displayed factor $1/4$ and the same $a$, it reads
 \begin{equation}\label{eq:quarter}
@@ -188,7 +188,7 @@ In particular, for positive tails $x_n,y_n\to0$ one may replace \emph{both} lead
 \]
 eventually, for any real $p>4$ and finite nonnegative constants. The corresponding assertion for $p=4$ is false.
 
-The proof is a weighted telescoping argument of Robbins--Siegmund type. The power case is a Chung comparison \cite{Chung54,Chung}. Szekeres \cite[Thm.~1c]{Szekeres} already gives a scaled difference limit for a common map under a derivative expansion. Compare also \cite[\S2.2.1]{Polyak}. The common-terminal estimate in \cite[Lemma I.29]{SGF} uses inverse squares and additional derivative and envelope control.
+The proof is a weighted telescoping argument of Robbins--Siegmund type. The power case is a Chung comparison \cite{Chung54,Chung}. Szekeres \cite[Thm.~1c]{Szekeres} already gives a scaled difference limit for a common map under a derivative expansion. Compare also \cite[\S2.2.1]{Polyak}. For different sector inputs at common terminal coupling, \cite[Lemma I.29]{SGF} bounds a cubic-weighted supremum by controlling the derivative in inverse-square coordinates.
 
 \result{R2}{Exact criterion allowing signed cancellation}
 Under just the common leading equivalents of \key{R1}, the ordered tails
@@ -237,7 +237,7 @@ Fix $a>0$, $q\in[0,1)$, $C,D,F\ge0$ and a radius $\rho>0$. For sequences $x,k$ r
 \end{equation}
 for a bare value $z>0$. For all sufficiently small $z$, depending only on these fixed parameters, every input stays in the box, with $k_n\le x_n$. Both coordinates tend to zero, $k_n/x_n^4$ contracts geometrically on a tail, the first bound of \eqref{eq:dichotomy} holds eventually and $\lead{a}(x)$ follows.
 
-A decreasing quantity $x_n+A k_n$ keeps the orbit in the box. See Appendix~\ref{app:repair} for the invariant region and both branches.
+For the distinct boundary problem with an additive source see \cite[Hypothesis I.28 and Theorem I.33]{SGF}. A decreasing quantity $x_n+A k_n$ keeps the orbit in the box. See Appendix~\ref{app:repair} for the invariant region and both branches.
 
 \result{R5}{The comparison for changing bare values}
 Use the fixed parameters of \key{R4}. There are $\delta>0$ and $B_*,J\ge0$ depending only on these parameters with the following property. Take two infinite trajectories $(x,k)$ and $(y,l)$ as in \key{R4} with respective bare values $0<z,w\le\delta$. They need not obey the same update map. Put
@@ -275,7 +275,7 @@ Both use the same positive update $w^2(1+z^2)=z^2$ from $z$ to $w$. From step ze
 \end{equation}
 
 \begin{proof}
-Use \eqref{eq:sample} and \key{R1}. Suppressing $m,n$, we have $0<y\le x$, $mx\le1$ and $(x-y)(x+y)=m x^2 y^2$. Hence $m y^3/2\le x-y\le x^2$. Throughout the block $n\le2m^2$ so $y\ge1/(2m)$. There are $m^2$ terms, each at least $1/(16m^2)$.
+Use \eqref{eq:sample} and \key{R1}. Suppressing $m,n$, we have $0<y\le x$, $mx\le1$ and $(x-y)(x+y)=m x^2 y^2$. Hence $m y^3/2\le x-y\le x^2$. Throughout the block $n\le2m^2$ so $y\ge1/(2m)$. There are $m^2$ terms, each at least $1/(16m^2)$. Here $y_n^{(m)}=x_{n+m}^{(m)}$. The initial reciprocal distance is $\sqrt{m^2+m}-m\ge1/3$, so these starts do not meet the vanishing criterion in \key{R5}.
 \end{proof}
 
 \result{T2}{One-step sums and a fixed physical time}
@@ -307,7 +307,7 @@ Exact refinement is $P_{m,n+1}^2=P_{m,n}$. Even in the order printed in (10.78),
 
 The suggestion after (10.81) that the initial difference \textquotedblleft{}can be absorbed\textquotedblright{} by \textquotedblleft{}adjusting the starting scale\textquotedblright{} needs a further estimate. The example has the same positive discrepancy at every starting scale. Finite Lipschitz distance supplies no such smallness. Theorem~10.8 refines by $L$ while (10.78) takes a power $b$ of the coarser step. Even for $L=b=2$ the exact power relation here runs in reverse.
 
-An operator error $o(\tau_n)$ suffices for agreement of contraction powers at bounded times, a consistency estimate related to \cite{Lax}. States and observables require separate comparison. Theorem 9.3 offers a possible independent route. The upper bound in (9.28) tends to zero as $k\to\infty$ for admissible pairs, and (9.32) carries a factor $a_\ell$ absent from (10.58). Applicability to these two families needs justification.
+An operator error $o(\tau_n)$ suffices for agreement of contraction powers at bounded times, a consistency estimate related to \cite{Lax}. States and observables require separate comparison. For admissible pairs the bound (9.28) in Theorem~9.3 tends to zero as $k\to\infty$, and (9.32) carries a factor $a_\ell$ absent from (10.58). But subtracting (9.34) leaves a terminal difference absent from (9.35), as noted in RAKL\_math \#172 \cite{RAKL}. In \key{T2} both correlations have zero scale increments while their difference stays positive. This tests the subtraction alone. The terminal limit and applicability to these families both need justification.
 
 \paragraph{Scope.}
 The December paper \cite[Prop.~H.31, Cor.~H.32]{SGF} already prices a blocking error in physical units. Its Corollary I.34 and the archive's \code{YM.UVShift.running_countermodel} separate coordinate control from uniform decay. Here we test equality between two families at fixed time. The June estimates examined above do not establish this equality. The orientation assumed in \key{R3}--\key{R5} lacks justification for the physical blocking step. The existence of either continuum limit and the Yang--Mills gap remain outside these tests.
@@ -370,7 +370,7 @@ All $m$ decrements hold with $c=a/2$ since $1+2ap\ge4a$. Yet
  \left|\frac{x_j}{f_B(t)}-1\right|\le\frac{2}{m+1}
  \quad (u_{j+1}\le t<u_j,\ j<m).
 \end{equation}
-The ratio bound also holds at the nodes, including $j=m$. There $(x_j/f_B(u_j))^2=(1+2a(p-j))/(1+2a(p+j))$. The deficit of the ratio is at most the deficit of its square, bounded by $2j/p$. On a cell, monotonicity bounds the deficit using $x_{j+1}$ at the lower endpoint. After writing $t=b^p s$, the cells eventually cover each compact subset of $0<s<1$ with the same error bound. Thus a family of moving ultraviolet windows can give excellent ratios even with opposite steps. It does not meet a common endpoint matching bound for unbounded $m$.
+The ratio bound also holds at the nodes, including $j=m$. There $(x_j/f_B(u_j))^2=(1+2a(p-j))/(1+2a(p+j))$. The deficit of the ratio is at most the deficit of its square, bounded by $2j/p$. On a cell, monotonicity bounds the deficit using $x_{j+1}$ at the lower endpoint. After writing $t=b^p s$, the cells eventually cover each compact subset of $0<s<1$ with the same error bound. Thus a family of moving ultraviolet windows can give excellent ratios even with opposite steps. For any fixed $A$ the final endpoint conditions in \key{S3} fail jointly for all sufficiently large $m$.
 
 \begin{proof}[Proof of \key{S4}]
 Sampling the second condition gives the first with $K=L\ell+9a^2/2$ by \key{S2}, since both smallness requirements hold on all late cells.
@@ -435,7 +435,7 @@ Indeed $n r_n\to d$, giving $P_m\to0$ as above. For $w_m=mP_m$,
 \[
  w_{m+1}-qw_m=qP_m+(m+1)r_{m+k}\to d .
 \]
-The same contraction argument on $\abs{w_m-d/(1-q)}$ gives the second limit. The last follows from the general comparison in \key{H1}. Thus this upper bound has a divergent sum even though it tends to zero. Coincident data in \key{H2} preclude inferring a strictly positive lower bound on the actual activity difference.
+The same contraction argument on $\abs{w_m-d/(1-q)}$ gives the second limit. The last follows by the same Stolz--Ces\`aro argument as in \key{H1}, applied to $mP_m\to d/(1-q)$. Thus this upper bound has a divergent sum even though it tends to zero. Coincident data in \key{H2} preclude inferring a strictly positive lower bound on the actual activity difference.
 
 \begin{proof}[Proof of \key{H3}]
 The speed $v_n=(x_n-x_{n+1})/x_n^3$ tends to $a$. Put $t_n=x_{n+1}/x_n=1-v_nx_n^2$. Then $t_n\to1$ and
@@ -665,13 +665,13 @@ Ann. Henri Poincar\'e \textbf{16} (2015), 1033--1065,
 \bibitem{Dashi} chboishabba, \href{https://github.com/chboishabba/dashi_agda/commit/8f650fd63041fd4d7eb4e25fb291412076d1f9df}{DASHI, Agda counterexample to uncoupled remainder control}, Git commit 8f650fd (5 August 2026).
 \bibitem{RAKL} SzeChunYiu, RAKL\_math, issues
 \href{https://github.com/SzeChunYiu/RAKL_math/issues/166}{166} and
-\href{https://github.com/SzeChunYiu/RAKL_math/issues/189}{189} (11 August 2026).
+\href{https://github.com/SzeChunYiu/RAKL_math/issues/189}{189}, and \href{https://github.com/SzeChunYiu/RAKL_math/pull/172}{PR 172} (11 August 2026).
 \bibitem{QS} stevemoraco, qs, pull requests
 \href{https://github.com/stevemoraco/qs/pull/792}{792} (physical time),
 \href{https://github.com/stevemoraco/qs/pull/834}{834} (telescope) and
 \href{https://github.com/stevemoraco/qs/pull/868}{868} (invariant cone), 17--18 August 2026.
 \bibitem{Notes} ernestyalumni/mathphysics,
-\href{https://github.com/ernestyalumni/mathphysics/blob/master/docs/plans/yang-mills-mass-gap/notes/YM-W04-faizal-shabir.md}{YM-W04} (17 November 2026), and FujoJTOP/yang-mills-mass-gap,
+\href{https://github.com/ernestyalumni/mathphysics/blob/287161933a4c03b6d39265ce3250ab550d306ca6/docs/plans/yang-mills-mass-gap/notes/YM-W04-faizal-shabir.md}{YM-W04} (17 November 2026), and FujoJTOP/yang-mills-mass-gap,
 \href{https://github.com/FujoJTOP/yang-mills-mass-gap/blob/484e1b8b5b5d37ba0f89474091d4c169fe9fafbe/research/unconditional/CHATGPT-METHOD-RGENTRY.md}{RGENTRY}, \S\S5.5--5.6 (23--24 November 2026). Working notes, Git dates.
 \bibitem{Archive} Shabir, Gunara and Faizal, \href{https://github.com/aslone186/yang-mills-mass-gap-lean/releases/tag/v1.0.0}{Lean archive v1.0.0} (2026), Lean 4.36.0. See \code{YM.Marginal.quantitative_decay} in \code{MarginalDecay.lean}. Source inspected without replay.
 \bibitem{Gupta} R.~Gupta, \emph{Introduction to Lattice QCD}, \arx{hep-lat/9807028}, (14.1)--(14.3).

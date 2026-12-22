@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Build only the submitted LaTeX file, with bibliography and links included.
+# Build only the distributed LaTeX file, with bibliography and links included.
 set -euo pipefail
 cd "$(dirname "$0")"
 out=output/pdf/scale-direction-and-summability.pdf

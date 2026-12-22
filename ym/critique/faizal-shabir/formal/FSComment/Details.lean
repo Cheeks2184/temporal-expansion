@@ -277,4 +277,84 @@ theorem signed_absolute {x y : ℕ → ℝ} {a : ℝ} (ha : 0 < a)
   simp_rw [← signed_step ha hx hy]
   exact summable_abs_iff.mpr (ht.sub ((summable_nat_add_iff 1).mpr ht))
 
+
+theorem relative_majorant {x y w : ℕ → ℝ} {C L : ℝ} {E : Type*} [NormedAddCommGroup E]
+    {U V : ℕ → E} (hs : Summable (fun n => w n^3))
+    (h : ∀ᶠ n in atTop, 0 < x n ∧ 0 < y n ∧ x n ≤ w n ∧ y n ≤ w n ∧
+      |invSq (x n)-invSq (y n)| ≤ C)
+    (hu : Summable (fun n => ‖U n‖)) (hv : Summable (fun n => ‖V n‖)) :
+    Summable (fun n => L*(|x n-y n| + ‖U n-V n‖)) := by
+  have hd : Summable (fun n => ‖U n-V n‖) :=
+    summable_le_tail (hu.add hv) (.of_forall fun n => ⟨norm_nonneg _, norm_sub_le _ _⟩)
+  exact ((relative_offset hs h).add hd).mul_left L
+
+open scoped Matrix.Norms.L2Operator
+
+/-- Here both individual increments are identically zero. Keeping the
+terminal difference is essential even when every partial cost is zero. -/
+theorem terminal_difference (k : ℕ) :
+    let S := fun (u : ℝ) (n : ℕ) => pairValue (transfer (u*mesh n)^(2^n))
+    let Δ := fun u n => S u n - S u (n+1)
+    (∀ u n, Δ u n = 0) ∧
+      (∀ K, S 1 K-S 2 K = Real.exp (-1)-Real.exp (-2)) ∧
+      (∀ K, (∑ i ∈ Finset.range K, |Δ 1 (i+k)-Δ 2 (i+k)|) = 0) ∧
+      0 < |S 1 k - S 2 k| := by
+  intro S Δ
+  have he (u : ℝ) (n : ℕ) : S u n = Real.exp (-u) := by
+    dsimp [S]
+    rw [unit_time,transfer_pair]
+  have hd (u : ℝ) (n : ℕ) : Δ u n = 0 := by simp only [Δ,he,sub_self]
+  refine ⟨hd,fun K => by rw [he,he],fun K => by simp [hd],?_⟩
+  rw [he,he]
+  exact abs_pos.mpr (sub_pos.mpr (two_rates k).2.2.2.2.2).ne'
+
+/-- Apply the changing-start theorem itself to the two rows. The limit
+also has a direct computation in row_discrepancy. -/
+theorem row_comparison (a ρ : ℝ) (ha : 0 < a) (hρ : 0 < ρ) :
+    (∀ i, rowK i 1 0 = rowStart i ^ 2 ∧ rowK i 2 0 = 2*rowStart i ^ 2 ∧
+      rowK i 1 0 < rowK i 2 0) ∧
+    Tendsto (fun i => ∑' n, ‖transfer (rowK i 1 n) - transfer (rowK i 2 n)‖) atTop (𝓝 0) := by
+  constructor
+  · intro i
+    simp only [rowK, zero_add, one_mul, (row_small.1 i).2]
+    exact ⟨trivial,trivial,by linarith [mesh_pos i]⟩
+  have h := bare_limits (E := ℝ) (G := Two) (a := a) (q := 1/2) (C := 0) (ρ := ρ) (D := 2) (F := 0)
+    (z := rowStart) (w := rowStart)
+    (x := fun i => euler a (rowStart i)) (y := fun i => euler a (rowStart i))
+    (K := fun i n => ‖rowK i 1 n‖) (H := fun i n => ‖rowK i 2 n‖)
+    ha (by norm_num) (by norm_num) le_rfl hρ (by norm_num) le_rfl row_small.2 row_small.2
+    (.of_forall fun i => ⟨(row_small.1 i).1, row_entry a ρ i zero_le_one (by norm_num)⟩)
+    (.of_forall fun i => ⟨(row_small.1 i).1, row_entry a ρ i (by norm_num) le_rfl⟩)
+  exact (h.2.2 (fun i n => rowK i 1 n) (fun i n => rowK i 2 n)
+    (fun i n => transfer (rowK i 1 n)) (fun i n => transfer (rowK i 2 n)) 1 rfl rfl zero_le_one
+    (.of_forall fun i n => row_lip i _ _ zero_le_one (by norm_num) n) (by simp)).2
+
+theorem shifted_ratio {a : ℝ} {x : ℕ → ℝ} (h : Leading a x) (ha : 0 < a) :
+    Tendsto (fun n => shifted x n / x n) atTop (𝓝 1) := by
+  have ht := (h.zero ha).const_add 1
+  rw [add_zero] at ht
+  apply ht.congr'
+  filter_upwards [h.pos] with n hn
+  simp only [shifted]
+  field_simp
+
+theorem family_shift {m : ℕ} (hm : 2 ≤ m) :
+    (∀ n, familyY m n = familyX m (n+m)) ∧
+    |1/familyX m 0-1/familyY m 0| = Real.sqrt ((m:ℝ)^2+m)-m ∧
+    1/3 ≤ |1/familyX m 0-1/familyY m 0| := by
+  have h : (2:ℝ) ≤ m := by exact_mod_cast hm
+  have hm' := Nat.cast_nonneg (α := ℝ) m
+  have hl : (m:ℝ)+1/3 ≤ Real.sqrt ((m:ℝ)^2+m) := by
+    nlinarith [Real.sq_sqrt (show 0 ≤ (m:ℝ)^2+m by positivity),Real.sqrt_nonneg ((m:ℝ)^2+m)]
+  constructor
+  · intro n
+    simp only [familyY, familyX, sample, Nat.cast_add]
+    ring_nf
+  · have he : |1/familyX m 0-1/familyY m 0| = Real.sqrt ((m:ℝ)^2+m)-m := by
+      simp only [familyX, familyY, sample, Nat.cast_zero, mul_zero, add_zero,
+        one_div, inv_inv, Real.sqrt_sq hm']
+      rw [abs_of_nonpos (by linarith)]
+      ring
+    exact ⟨he,by rw [he]; linarith⟩
+
 end FSComment

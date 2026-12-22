@@ -16,6 +16,17 @@ def commonX (a : ℝ) := sample a (8*a)
 
 variable {a q : ℝ}
 
+theorem mesh_ratio (ha : 0 < a) (n : ℕ) :
+    (4/5:ℝ)*commonX a n ≤ commonX a (n+1) := by
+  have hD : 0 < 8*a := by positivity
+  have h0 : 0 < commonX a n := sample_pos ha hD _
+  have h1 : 0 < commonX a (n+1) := sample_pos ha hD _
+  have hs : ((4/5:ℝ)*commonX a n)^2 ≤ commonX a (n+1)^2 := by
+    rw [mul_pow, commonX,sample_sq ha hD,sample_sq ha hD,Nat.cast_add_one]
+    field_simp
+    linarith [mul_nonneg ha.le (Nat.cast_nonneg (α := ℝ) n)]
+  nlinarith
+
 /-- The mesh decays faster than the cubic difference in two consecutive
 samples. The explicit lower bound suffices for the Lipschitz test. -/
 theorem mesh_cubic (ha : 0 < a) (n : ℕ) :
@@ -26,12 +37,7 @@ theorem mesh_cubic (ha : 0 < a) (n : ℕ) :
     have hD : 0 < 8*a := by positivity
     have h0 : 0 < commonX a n := sample_pos ha hD _
     have h1 : 0 < commonX a (n+1) := sample_pos ha hD _
-    have he : (4/5:ℝ)*commonX a n ≤ commonX a (n+1) := by
-      have hs : ((4/5:ℝ)*commonX a n)^2 ≤ commonX a (n+1)^2 := by
-        rw [mul_pow, commonX,sample_sq ha hD,sample_sq ha hD,Nat.cast_add_one]
-        field_simp
-        linarith [mul_nonneg ha.le (Nat.cast_nonneg (α := ℝ) n)]
-      nlinarith
+    have he := mesh_ratio ha n
     rw [mesh_half]
     linarith only [ih,pow_pos h0 3,pow_le_pow_left₀ (by positivity) he 3]
 

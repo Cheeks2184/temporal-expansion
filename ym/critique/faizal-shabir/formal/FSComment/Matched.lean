@@ -13,11 +13,9 @@ namespace FSComment
 
 variable {a B J z w : ℝ} {x y K H : ℕ → ℝ}
 
-theorem inv_separation {u v : ℝ} (ha : 0 < a) (hu : 0 < u) (hv : 0 < v)
-    (hs : a*u^2 ≤ 1) (ht : a*v^2 ≤ 1) :
+theorem inv_product {u v : ℝ} (hu : 0 < u) (hv : 0 < v) (hp : a*u*v ≤ 1) :
     |1/u - 1/v + a*(u-v)| + a*|u-v| = |1/u - 1/v| := by
-  have hl : 0 ≤ 1-a*u*v := by
-    linarith only [hs,ht,mul_nonneg ha.le (sq_nonneg (u-v))]
+  have hl := sub_nonneg.mpr hp
   have he : 1/u - 1/v + a*(u-v) = (1-a*u*v)*(1/u-1/v) := by
     field_simp
     ring
@@ -26,6 +24,12 @@ theorem inv_separation {u v : ℝ} (ha : 0 < a) (hu : 0 < u) (hv : 0 < v)
       abs_sub_comm]
   rw [he,abs_mul,abs_of_nonneg hl,hx]
   ring
+
+theorem inv_separation {u v : ℝ} (ha : 0 < a) (hu : 0 < u) (hv : 0 < v)
+    (hs : a*u^2 ≤ 1) (ht : a*v^2 ≤ 1) :
+    |1/u - 1/v + a*(u-v)| + a*|u-v| = |1/u - 1/v| := by
+  apply inv_product hu hv
+  linarith only [hs,ht,mul_nonneg ha.le (sq_nonneg (u-v))]
 
 theorem inv_pair_error (u v r t : ℝ) :
     abs (|1/r - 1/t| - |1/u-1/v+a*(u-v)|) ≤ |invError a u r| + |invError a v t| := by

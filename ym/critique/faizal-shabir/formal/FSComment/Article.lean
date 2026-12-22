@@ -43,7 +43,7 @@ theorem printed_series {N : ℕ} (hN : 2 ≤ N) {x e : ℕ → ℝ}
 variable {a q C r D ρ F : ℝ}
 variable {E G : Type*} [NormedAddCommGroup E] [NormedAddCommGroup G]
 
-/-- R3. Both alternative hypotheses are sufficient for (15). In particular
+/-- R3. Both alternative hypotheses are sufficient for (11). In particular
 the scalar difference is proved summable, not included among the inputs. -/
 theorem comparison_repair {x y : ℕ → ℝ} {U V : ℕ → E} {S T : ℕ → G} {L : ℝ}
     (hx : Mixed a q C x (fun n => ‖U n‖)) (hy : Mixed a r D y (fun n => ‖V n‖))

@@ -25,6 +25,11 @@ run_cmd do
           | .ctorInfo _ => "ctor" | .recInfo _ => "rec"
         kinds := kinds.insert k (kinds.getD k 0 + 1)
         stack := stack.push ci.name
+        -- A generated equation can occur in two modules under one name.
+        -- Seed dependencies of each physical entry before name deduplication.
+        for n in ci.type.getUsedConstants do stack := stack.push n
+        if let some body := ci.value? then
+          for n in body.getUsedConstants do stack := stack.push n
   while !stack.isEmpty do
     let c := stack.back!
     stack := stack.pop
