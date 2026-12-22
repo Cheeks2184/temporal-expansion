@@ -1,4 +1,5 @@
-import FSComment.Conventions
-import FSComment.Threshold
-import FSComment.Transfer
+import FSComment.Cancellation
+import FSComment.Checks
+import FSComment.Entry
+import FSComment.Mesh
 import FSComment.Uniform
