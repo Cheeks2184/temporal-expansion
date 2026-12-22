@@ -15,6 +15,7 @@ run_cmd do
   let mut statements := 0
   for mod in env.header.moduleNames, data in env.header.moduleData do
     if (`FSComment).isPrefixOf mod then
+      IO.println s!"MODULE {mod}"
       for ci in data.constants do
         count := count + 1
         if ci matches .axiomInfo _ then

@@ -49,7 +49,7 @@ theorem zero_activity_test (ha : 0 < a) :
     let x := commonX a
     let L := 2/(a*x 0^3)
     0 < L ∧ ∀ n : ℕ,
-      |x n-x (n+1)| ≤ a*x n^3 ∧
+      a/2*x n^3 ≤ x n-x (n+1) ∧ |x n-x (n+1)| ≤ a*x n^3 ∧
       ‖transfer (1*mesh n)-transfer (2*mesh n)‖ ≤ L*|x n-x (n+1)| := by
   intro x L
   have hD : 0 < 8*a := by positivity
@@ -63,7 +63,7 @@ theorem zero_activity_test (ha : 0 < a) :
     hn (hx (n+1)) (by field_simp; linarith)
   rw [he, ← mul_div_assoc, div_le_iff₀ (by positivity)] at hc
   rw [abs_of_nonneg (by linarith [show 0 < a/2*x n^3 by positivity] : 0 ≤ x n-x (n+1))]
-  refine ⟨by linarith, (two_rates n).2.2.1.trans ?_⟩
+  refine ⟨by linarith, by linarith, (two_rates n).2.2.1.trans ?_⟩
   unfold L
   rw [div_mul_eq_mul_div,le_div_iff₀ (by positivity)]
   have hb : mesh n * x 0 ^ 3 ≤ x n ^ 3 := mesh_cubic ha n

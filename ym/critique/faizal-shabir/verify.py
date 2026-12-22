@@ -2,6 +2,7 @@
 """Check paper links, source coverage, compiled declarations, axioms and kernel replay."""
 
 import argparse
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -49,6 +50,11 @@ def index():
     require(tags and len(tags) == len(set(tags)) and tags == table == headings,
             "Mismatched or missing result labels in paper, TeX table or cross-reference")
     require(set(re.findall(r"\\key\{(\w+)\}", tex)) <= set(tags), "Dangling TeX key")
+    # Verify cross-references and bibliography keys independently of the TeX cache.
+    refs = set(re.findall(r"\\bibitem\{([^}]+)\}", tex))
+    cited = {k.strip() for group in re.findall(r"\\cite(?:\[[^]]*\])?\{([^}]+)\}", tex)
+             for k in group.split(",")}
+    require(refs == cited, f"Unresolved or unused bibliography keys {refs ^ cited}")
     covered = {}
     tag = None
     for line in cw.splitlines():
@@ -82,26 +88,55 @@ def run(*cmd, quiet=False):
     return p.stdout
 
 
+MANIFEST_SHA = "1601ad575e9ed4fe084a67e9d968f3176a3332e0746c9991207d87a566da08a6"
+
+
+def check_packages(provisioned):
+    path = FORMAL / "lake-manifest.json"
+    require(hashlib.sha256(path.read_bytes()).hexdigest() == MANIFEST_SHA,
+            "Pinned dependency manifest changed")
+    manifest = json.loads(read(path))
+    packages = {pkg["name"]: pkg["rev"] for pkg in manifest["packages"]}
+    require(packages.get("mathlib") == MATHLIB, "Unexpected Mathlib revision")
+    for package, pin in packages.items():
+        tree = FORMAL / manifest["packagesDir"] / package
+        if not provisioned and not tree.exists():
+            continue
+        require((tree / ".git").exists(), f"Missing checkout for {package}")
+        git = ("git", "-C", str(tree))
+        head = run(*git, "rev-parse", "HEAD", quiet=True).strip()
+        require(head == pin, f"Unexpected {package} revision {head}")
+        dirty = run(*git, "status", "--porcelain=v1", "--untracked-files=all",
+                    "--ignore-submodules=none", quiet=True)
+        require(not dirty, f"Modified dependency {package}: {dirty[:500]}")
+    if provisioned:
+        print(f"Verified pins and clean Git trees for {len(packages)} packages.", flush=True)
+
+
 def replay(cache, local):
     names, imports, modules = index()
     require(read(FORMAL / "lean-toolchain").strip() == TOOLCHAIN, "Unexpected Lean toolchain")
-    manifest = json.loads(read(FORMAL / "lake-manifest.json"))
-    packages = {pkg["name"]: pkg["rev"] for pkg in manifest["packages"]}
-    require(packages.get("mathlib") == MATHLIB, "Unexpected Mathlib revision")
+    check_packages(False)
+    require("version 4.32.0," in run("lean", "--version"), "Unexpected Lean executable")
     if cache:
         print(run("lake", "exe", "cache", "get", *imports)[-600:])
     build = run("lake", "build")
     require(not re.search(r"warning:|declaration uses .sorry.", build, re.I), build)
     print(build.splitlines()[-1] if build else "Build passed.")
-    for package, pin in packages.items():
-        path = FORMAL / manifest["packagesDir"] / package
-        head = run("git", "-C", str(path), "rev-parse", "HEAD", quiet=True).strip()
-        require(head == pin, f"Unexpected {package} revision {head}")
+    check_packages(True)
     audit = run("lake", "env", "lean", "-j1", "Audit.lean")
     found = set(re.findall(r"^THEOREM FSComment\.(\S+) ", audit, re.M))
     require(names <= found, f"No axiom audit for {sorted(names - found)}")
     require(audit.splitlines()[-1].startswith("Checked "), audit)
     print(audit.splitlines()[-1])
+    audited = set(re.findall(r"^MODULE (\S+)$", audit, re.M))
+    require(audited == modules, f"Unexpected audited modules {modules ^ audited}")
+    walk = run("lake", "env", "lean", "-j1", "IndependentAxiomWalk.lean")
+    print(walk.strip(), flush=True)
+    census = re.search(r"local constants: (\d+)", walk)
+    require(census and audit.splitlines()[-1].startswith(f"Checked {census[1]} declarations"),
+            "Axiom audits disagree on declaration count")
+    require("axioms reached by term walk:" in walk, "Term audit did not finish")
     if local:
         output = run("lake", "env", "leanchecker", "-v", "FSComment")
         checked = set(re.findall(r"^replaying (\S+)", output, re.M))

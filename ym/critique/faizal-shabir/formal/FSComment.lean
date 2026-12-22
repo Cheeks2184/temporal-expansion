@@ -1,9 +1,2 @@
-import FSComment.Additive
-import FSComment.Alternation
-import FSComment.Article
-import FSComment.Cancellation
-import FSComment.Checks
-import FSComment.Envelope
-import FSComment.Mesh
-import FSComment.Rows
-import FSComment.Uniform
+import FSComment.Details
+import FSComment.Active

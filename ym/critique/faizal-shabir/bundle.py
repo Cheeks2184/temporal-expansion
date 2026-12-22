@@ -17,10 +17,11 @@ def files():
     # Explicit inputs keep build products and private notes out of the supplement.
     names = ["README.md", "SOURCES.md", "CROSSWALK.md", "verify.py", "bundle.py",
              "paper.tex", "build-paper.sh", f"output/pdf/{BASENAME}.pdf",
-             "formal/Audit.lean", "formal/FSComment.lean", "formal/lakefile.toml",
+             "formal/IndependentAxiomWalk.lean", "formal/Audit.lean", "formal/FSComment.lean", "formal/lakefile.toml",
              "formal/lake-manifest.json", "formal/lean-toolchain"]
     names.extend(p.relative_to(ROOT).as_posix()
                  for p in (ROOT / "formal/FSComment").glob("*.lean"))
+    names.extend(p.relative_to(ROOT).as_posix() for p in (ROOT / "literature").glob("*.md"))
     for name in sorted(names):
         data = (ROOT / name).read_bytes()
         if name in {"README.md", "SOURCES.md"}:

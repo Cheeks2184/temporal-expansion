@@ -69,7 +69,7 @@ theorem bare_comparison (ha : 0 < a) (hq : 0 ≤ q) (hq' : q < 1) (hC : 0 ≤ C)
           |1/z-1/w|) ≤ B*(z+w)) ∧
       Summable (fun n => |x n-y n|) ∧
       abs (a*(∑' n, |x n-y n|) - |1/z-1/w|) ≤ B*(z+w) ∧
-      ∀ (U V : ℕ → E) (S T : ℕ → G) (L : ℝ), K = (fun n => ‖U n‖) →
+      ∀ {E G : Type*} [NormedAddCommGroup E] [NormedAddCommGroup G] (U V : ℕ → E) (S T : ℕ → G) (L : ℝ), K = (fun n => ‖U n‖) →
         H = (fun n => ‖V n‖) → 0 ≤ L →
         (∀ n, ‖S n-T n‖ ≤ L*(|x n-y n| + ‖U n-V n‖)) →
         Summable (fun n => ‖S n-T n‖) ∧
@@ -81,7 +81,7 @@ theorem bare_comparison (ha : 0 < a) (hq : 0 ≤ q) (hq' : q < 1) (hC : 0 ≤ C)
   have ty := h w hw hw' y H hy
   obtain ⟨hs,hc,_⟩ := tx.comparison ty ha
   refine ⟨tx.prefix ty ha, hs, hc, ?_⟩
-  intro U V S T L hK hH hL hl
+  intro E G _ _ U V S T L hK hH hL hl
   subst K H
   exact tx.responses ty ha hL hl
 
