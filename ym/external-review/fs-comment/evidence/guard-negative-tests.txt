@@ -1,0 +1,41 @@
+Negative tests of the distributed axiom guard (formal/Audit.lean).
+Each variant added one scratch module FSComment/Neg.lean to a copy of the extracted ZIP,
+imported it from FSComment.lean, rebuilt, and ran 'lake env lean -j1 Audit.lean'.
+The scratch copy was restored afterwards; 'sha256sum -c SHA256SUMS' then reported no failures.
+A correct guard must reject all four. It did.
+
+variant sorry      : a private theorem proved by 'sorry' in namespace Elsewhere
+variant axiom      : 'axiom Elsewhere.bad : False'
+variant native     : a theorem in namespace Elsewhere closed by 'native_decide'
+variant uses_axiom : an added axiom Outside.bad used by an added theorem FSComment.looks_fine
+
+== variant: sorry ==
+build:
+  ⚠ [2550/2552] Built FSComment.Neg (808ms)
+  warning: FSComment/Neg.lean:3:16: declaration uses `sorry`
+  Build completed successfully (2552 jobs).
+audit (non-THEOREM lines):
+  Audit.lean:11:0: error: _private.FSComment.Neg.0.Elsewhere.hidden depends on sorryAx
+  audit accepted (printed 'Checked ...'): 0
+
+== variant: axiom ==
+build:
+  Build completed successfully (2552 jobs).
+audit (non-THEOREM lines):
+  Audit.lean:11:0: error: unexpected local axiom Elsewhere.bad
+  audit accepted (printed 'Checked ...'): 0
+
+== variant: native ==
+build:
+  Build completed successfully (2552 jobs).
+audit (non-THEOREM lines):
+  Audit.lean:11:0: error: unexpected local axiom Elsewhere.nd._native.native_decide.ax_1_1
+  audit accepted (printed 'Checked ...'): 0
+
+== variant: uses_axiom ==
+build:
+  Build completed successfully (2552 jobs).
+audit (non-THEOREM lines):
+  Audit.lean:11:0: error: FSComment.looks_fine depends on Outside.bad
+  audit accepted (printed 'Checked ...'): 0
+

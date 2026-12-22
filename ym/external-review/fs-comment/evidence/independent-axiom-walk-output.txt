@@ -1,0 +1,7 @@
+local constants: 619; kinds: [(inductive, 9), (ctor, 9), (def, 96), (theorem, 496), (rec, 9)]
+constants reached transitively: 37229
+axioms reached by term walk: [Quot.sound, Classical.choice, propext]
+
+real	0m3.943s
+user	0m2.903s
+sys	0m0.979s

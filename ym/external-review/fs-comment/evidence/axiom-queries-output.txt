@@ -1,0 +1,77 @@
+'FSComment.scale_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.down_no_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.step_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.WeakInterval.both_signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.Fifth.log_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.finite_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.window_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.window_compacts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.smooth_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.alternating_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.printed_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.Leading.log_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.activity_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.activity_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.unbounded_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.quarter_vs_leading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.above_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.at_four_counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.signed_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.signed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.Mixed.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.comparison_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.from_bare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.bare_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.uniform_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.bare_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.bare_limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.family_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.no_uniform_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.two_rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.finite_telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FSComment.fixed_time_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+@smooth_iff : ∀ {B M b : ℝ} {x : ℕ → ℝ},
+  0 < B → 0 < M → 1 < b → ((∃ C, Fifth (B * Real.log b) C x) ↔ ∃ L f d, SmoothTail B M b L x f d)
+@finite_length : ∀ {B C c M b A : ℝ} {x : ℕ → ℝ} {f : ℝ → ℝ} {m : ℕ},
+  0 < M →
+    1 < b →
+      0 ≤ A →
+        WeakInterval B C (down M b m) M f →
+          (∀ j ≤ m, 0 < x j) →
+            (∀ j < m, x (j + 1) ≤ x j - c * x j ^ 3) →
+              |x 0 - f M| ≤ A * f M ^ 3 →
+                A * f M ^ 2 ≤ 1 / 2 →
+                  |x m - f (down M b m)| ≤ A * f (down M b m) ^ 3 →
+                    A * f (down M b m) ^ 2 ≤ 1 / 2 → (2 * c + B * Real.log b) * ↑m ≤ 12 * A
+@Mixed.dichotomy : ∀ {a q C : ℝ} {x K : ℕ → ℝ}, Mixed a q C x K → Fifth a (3 * C) x ∨ Summable x
+two_rates : ∀ (n : ℕ),
+  (∀ (m : ℝ), m = 1 ∨ m = 2 → ‖meshError m n‖ ≤ 4 * mesh n) ∧
+    (Summable fun k => 4 * mesh k) ∧
+      ‖transfer (1 * mesh n) - transfer (2 * mesh n)‖ ≤ mesh n ∧
+        pairValue (transfer (1 * mesh n) ^ 2 ^ n) = Real.exp (-1) ∧
+          pairValue (transfer (2 * mesh n) ^ 2 ^ n) = Real.exp (-2) ∧ Real.exp (-2) < Real.exp (-1)
+@fixed_time_repair : ∀ {E : Type u_1} [inst : NormedRing E] [NormOneClass E] {A B : ℕ → E} {J : ℕ → ℕ} {h : ℕ → ℝ}
+  {T : ℝ},
+  (∀ᶠ (n : ℕ) in Filter.atTop, ‖A n‖ ≤ 1 ∧ ‖B n‖ ≤ 1 ∧ 0 < h n ∧ ↑(J n) * h n ≤ T) →
+    Filter.Tendsto (fun n => ‖A n - B n‖ / h n) Filter.atTop (nhds 0) →
+      Filter.Tendsto (fun n => ‖A n ^ J n - B n ^ J n‖) Filter.atTop (nhds 0)
+no_uniform_tail : ¬∀ (ε : ℝ),
+    0 < ε → ∃ k, ∀ (m : ℕ), 2 ≤ m → ∀ (r : ℕ), k ≤ r → ∑' (j : ℕ), |familyX m (j + r) - familyY m (j + r)| < ε
+@unbounded_correction : ∀ {a z : ℝ},
+  0 < a →
+    0 < z →
+      a * z ^ 2 ≤ 1 / 2 →
+        have x := euler a z;
+        Leading a x ∧
+          (∀ (n : ℕ), a ^ 2 * x n ^ 2 ≤ gain x n - 2 * a ∧ gain x n - 2 * a ≤ 12 * a ^ 2 * x n ^ 2) ∧
+            (¬Summable fun n => |gain x n - 2 * a|) ∧
+              Filter.Tendsto (fun m => invSq (x m) - invSq z - 2 * a * ↑m) Filter.atTop Filter.atTop
+@signed_iff : ∀ {a : ℝ} {x y : ℕ → ℝ},
+  0 < a → Leading a x → Leading a y → ((Summable fun n => |x n - y n|) ↔ Summable fun n => |signedTail a x y n|)
+@above_four : ∀ {a C D p : ℝ} {x y : ℕ → ℝ}, PowerLaw a p C x → PowerLaw a p D y → 4 < p → Summable fun n => |x n - y n|
+@at_four_counter : ∀ {a D : ℝ},
+  0 < a →
+    0 < D →
+      have x := sample a D;
+      PowerLaw a 4 (2 * a ^ 2) x ∧
+        PowerLaw a 4 (9 * a + 3 * (2 * a ^ 2)) (shifted x) ∧ ¬Summable fun n => |x n - shifted x n|
