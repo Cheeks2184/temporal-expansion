@@ -2,6 +2,8 @@
 
 Current frontier and external pins are in the [source assessment](sources/frontier.md). A checked conditional implication never supplies its hypothesis. Each arrow below refers to the same group, trajectory, refinement, field normalization and phase, except when a mixed measure is explicitly specified.
 
+**Scoped critique.** [Faizal–Shabir, arXiv v1](critique/faizal-shabir/README.md) is a separate proof audit. [Liu §5](https://doi.org/10.5281/zenodo.23850671) gives the prior objection to the square sum. A failure of the displayed estimates supplies no spectral conclusion for Yang–Mills.
+
 ```mermaid
 flowchart LR
   W[Wilson law and tuning] --> X[Reported continuum hierarchy]

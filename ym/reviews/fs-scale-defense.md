@@ -1,0 +1,138 @@
+# Which way does the coupling run in Faizal–Shabir §10?
+
+**Independent challenge, 22 December 2026.** Scope limited to [arXiv:2606.19362v1](https://arxiv.org/abs/2606.19362v1), §§10.1–10.2 of the main paper (FS). I read those sections and worked through the possible scale conventions before opening either project review. The arguments below are elementary checks of the printed implications. They assume no construction, no nonperturbative validity of a beta function and no existence of an admissible Yang–Mills trajectory.
+
+**Recommended claim for a critical paper.** At the decreasing momenta of p. 120, a positive sequence obeying (10.55) indefinitely cannot be asymptotic in value to one positive running coupling satisfying (10.57) at those momenta. With only finite trajectories, a uniform cubic matching error cannot reconcile the two on arbitrarily long weak-coupling intervals. The increasing momenta in Theorem 10.7 permit the negative cubic step but require a different identification of scales. FS give no argument in these sections converting the stated coarse-graining estimates into that identification. Independently, even in the increasing convention, the leading inverse-square increments in (10.68) and (10.72) disagree by a factor of two in the same normalization.
+
+**Important later source.** [Shabir, Gunara and Faizal, arXiv:2612.30552v1](https://arxiv.org/abs/2612.30552v1), 18 December 2026, explicitly separate the two directions and put the opposite signs in the appropriate recursions. See §5 below before making any historical claim. I found no explicit reply to the particular June equations. Neither priority nor a conclusion about what the authors now believe follows from this search.
+
+## 1. What the text fixes
+
+Use positive dimensionless couplings, pure four-dimensional \(SU(N)\), \(N\ge2\), \(\beta=11N/(48\pi^2)>0\), \(b>1\) fixed, \(\ell=\log b\), \(B=\beta\ell\). Write \(t=\log(\mu/\mu_{\rm ref})\) for one fixed physical momentum unit. All page numbers in the table are printed, two less than the PDF page index starting at one. Lines refer to the v1 source archive's main.tex.
+
+| FS location | Evidence for the strongest reading |
+|---|---|
+| [pp. 108–109](https://arxiv.org/pdf/2606.19362v1#page=110), lines 3867–3896 | Fixed block factor, \(k\) steps, reference **momentum** proportional to \(b^{-k}\) in the background-field prescription. |
+| [pp. 114–117](https://arxiv.org/pdf/2606.19362v1#page=116), lines 4081–4142 | Theorem 10.4, (10.34)–(10.42). The action contains \(1/(4g_k^2)\), the next action integrates fluctuations, and after (10.38) the reblocking is explicitly \(a_{k+1}=ba_k\). The projection before (10.40) again uses decreasing momentum. Lemma 10.5 starts from a bare Wilson coupling at spacing \(a\) and reaches \(ab^{k_0}\). Resetting the origin there changes the prefactor. |
+| [pp. 118–121](https://arxiv.org/pdf/2606.19362v1#page=120), lines 4152–4168, 4201–4243 | (10.44)–(10.45) compare entry data to bare data. The trajectory from §10.1 is continued into (10.55). Before (10.57), \(\mu_k=\mu_0 b^{-k}\) and the step function is \(g_k\) on \([\mu_{k+1},\mu_k)\). After (10.57) come a ratio assertion and a same-physical-scale conversion \(g_k=g_{\overline{\rm MS}}(\mu_k)+O(g_{\overline{\rm MS}}^3)\). |
+| [pp. 123–125](https://arxiv.org/pdf/2606.19362v1#page=125), lines 4265–4348 | Theorem 10.7 takes \(\mu_k=\mu_0 b^k\) and \(g_k\) on \([\mu_k,\mu_{k+1})\). Yet (10.65) still contracts the irrelevant variable, the background momenta are \(\ll b^{-k}\), and (10.68) is described as matching after coarse-graining. |
+| [p. 126](https://arxiv.org/pdf/2606.19362v1#page=128), lines 4352–4366 | Theorem 10.8 starts a comparison of two families on lattices \(a_k=a_0 L^{-k}\) at fixed physical renormalization scale. This gives real textual support for a separate refinement index. |
+
+The inverse coefficient in the action, the specified momentum and the matching to a gauge coupling rule out silently treating \(g_k\) as an inverse coupling or \(\mu\) as a length. Using the length \(r=1/\mu\) gives \(d/d\log r=-d/d\log\mu\) by the chain rule. Expressing lengths in new units after blocking does not change the physical ratio \(1/b\) for the same two meshes. In the descending half-open convention the step value at \(\mu_k\) for \(k\ge1\) is actually \(g_{k-1}\). Use a cell interior or the explicit matching formula. This harmless shift has no bearing on the direction.
+
+## 2. The sign test with its quantifiers
+
+Write the continuum comparator as \(u(t)>0\), locally absolutely continuous on the comparison interval. Read (10.57) as
+\[
+ |u'+\beta u^3|\le C u^5
+\]
+almost everywhere whenever \(0<u\le\delta\), with \(C\delta^2\le\beta/2\). This is a conditional reading of a small-coupling estimate. It requires no control after the coupling leaves that interval. For \(H=u^{-2}\) it gives
+\[
+ |H'-2\beta|\le 2C u^2,\qquad \beta\le H'\le 3\beta .
+\]
+Hence across a fixed log step \(s=\pm\ell\) remaining weak, \(H(t+s)=H(t)+2\beta s+O(u(t)^2)\). Indeed the change in \(H\) is bounded by \(3\beta\ell\), so \(u^2=O(u(t)^2)\) throughout for a sufficiently small starting value. Taylor expansion of the inverse square root yields
+\[
+ u(t+s)=u(t)-\beta s\,u(t)^3+O(u(t)^5).
+\]
+The cubic term is positive for the decreasing momentum in (10.57). **This computation acts on \(u\)**. A ratio tending to one does not by itself transfer a cubic increment to the sequence.
+
+**One fixed trajectory.** Set \(h_k=g_k^{-2}\). For \(g_{k+1}>0\), (10.55) with \(c=\beta'_0>0\) gives
+\[
+ h_{k+1}\ge h_k(1-cg_k^2)^{-2}\ge h_k+2c
+\]
+since \(0\le cg_k^2<1\) and \((1-x)^{-2}\ge1+2x\). Thus \(g_k\to0\). Suppose \(g_k/u(t_0-k\ell)\to1\) for one solution on that tail. Then the sampled \(u\)'s tend to zero. For all sufficiently late adjacent samples the entire interval is weak. Otherwise, in increasing \(t\), a path starting below \(\delta/2\) would first reach \(\delta\) while \(u'<0\) a.e. up to that crossing. Now \(H(t_0-k\ell)\) decreases by at least \(\beta\ell\) at every step, impossible for positive \(H\). This also works for one sample anywhere in each successive cell by integrating over their combined length, which diverges. Even a subsequence escaping to \(t=-\infty\) with \(u\to0\) is impossible by the same crossing argument. No extrapolation of the perturbative law through a strong-coupling regime is used. A zero solution supplies no positive ratio.
+
+**Finite runs, possibly different cutoffs and solutions.** Consider \(m\) consecutive decreasing-momentum steps in one weak interval. Let \(H_j=H(t_0-j\ell)\). Subtracting the inequalities gives
+\[
+ (h_m-H_m)-(h_0-H_0)\ \ge\ (2c+\beta\ell)m. \tag{1}
+\]
+If both endpoints obey \(|g_j-u_j|\le A u_j^3\), \(A u_j^2\le1/2\), then \(|h_j-H_j|\le16A\) by the derivative of \(x^{-2}\) between \(u_j/2\) and \(3u_j/2\). Thus \(m\le32A/(2c+\beta\ell)\). Only endpoint matching is needed. Even nonincrease of \(g\) suffices with \(c=0\). The contradiction requires common weak-regime control and matching constants as the interval length grows. The uniformity assertion of Lemma 10.6 concerning particular RG bounds does not by itself specify every such comparison. If the comparator exists only in a fixed-scale continuum limit, the hypotheses must first be justified there.
+
+**How strong is matching?** A single conversion \(f(x)=x+d x^3+o(x^3)\) with fixed \(d\) preserves the leading cubic change, by substituting the expansion for \(u(t+s)\) into \(f\) and subtracting \(f(u(t))\). An \(O(x^5)\) conversion remainder preserves the displayed error order as well. At two endpoints a bare \(O(x^3)\) bound allows different cubic corrections. For instance \(g_0=u_0\), \(g_1=u_1-2B u_1^3\) gives a decrement \(B u_0^3+O(u_0^5)\) even when \(u_1=u_0+B u_0^3+O(u_0^5)\). This is why (1) is safer than delegating the one-step sign to big-O matching. Also \(g=u+O(u^3)\) is a small-\(u\) statement. Small \(g\) alone need not put \(u\) on that branch.
+
+## 3. Counterarguments and repairs
+
+### What is tending to one?
+
+* **One step function and one comparator.** There is no free \(k\) in their ratio at fixed \(\mu\). Every compact subset of \((0,\mu_0]\) meets only finitely many descending cells, with \(\mu_0\) itself requiring an endpoint convention. Truncating the step function after \(k\) cells eventually leaves its values on such a compact unchanged. Uniform convergence of that ratio to one would require exact equality there. A constant cell cannot equal a strictly running weak solution on an interval. Restricting the \(k\)-th cell to a fixed compact eventually tests nothing. If the intended comparison instead evaluates both flows at \(\mu b^{-k}\) uniformly in starting \(\mu\) on compacts, any one fixed starting point already gives the obstruction in §2.
+* **Ratios of step factors.** Even the opposite changes \(x\mapsto x\pm Bx^3\) give factors \(1\pm Bx^2\) with ratio tending to one. Ratios of signed *increments* have opposite signs. Magnitudes alone lose direction. A fresh continuum solution started at \(g_k\) each time can match the value one cell later in relative error \(O(g_k^2)\) for a cubic discrete step of either sign. These comparisons say little about one continuous flow over many scales.
+* **Moving ultraviolet windows.** Fix \(H_n\to\infty\), take \(m_n\to\infty\) with \(m_n=o(H_n)\), and use \(0\le j\le m_n\). Put
+  \[
+  g_{n,j}=(H_n+2Bj)^{-1/2},\qquad
+  u(t_n-j\ell)=(H_n-2Bj)^{-1/2},\quad
+  u(t)=(2\beta t)^{-1/2},\quad t_n=H_n/(2\beta).
+  \]
+  This is even a single exact continuum solution. The ratio is \(\sqrt{(H_n-2Bj)/(H_n+2Bj)}=1+O(m_n/H_n)\) uniformly. The discrete step is \(g-Bg^3+O(g^5)\), so (10.55) holds for \(0<c<B\) eventually. The difference of inverse squares at the far endpoint is \(4Bm_n\), excluding uniform cubic matching there. This is a scalar example, with no assertion of Wilson realizability.
+* **Moving cutoffs at fixed physical momenta.** A family of descending-cell interpolants from (10.55) is nondecreasing as a function of momentum wherever the decrement holds. Its pointwise limit inherits that order by taking limits at two momenta. Thus even a *value* ratio tending to one on a fixed interval with a common positive, strictly decreasing weak comparator fails. Two fixed ordered scales suffice if both are covered and the intervening decrements hold. A single anchor does not test the order.
+
+### What is being indexed?
+
+Write the cutoff as \(a^{(n)}\) and the blocking depth as \(j\). At fixed \(n\) one blocks one bare action, obtaining mesh \(a^{(n)}b^j\) and momentum proportional to \(1/(a^{(n)}b^j)\). Fixing the bare input within a run does not claim that one fixed bare coupling describes every cutoff. At finite volume even the number of blockings may be bounded. No infinite-volume assumption is required for (1).
+
+1. Taking \(a^{(n)}=a_* b^{-n}\) makes the momentum proportional to \(b^{n-j}\). Increasing \(n\) at fixed \(j\) compares different regularizations. Decreasing \(j\) at fixed \(n\) reverses the ordered pair in (10.55). Indeed \(x_{n,r}=g_{n,n-r}\) obeys \(x_{n,r+1}\ge x_{n,r}+c x_{n,r+1}^3\) on those steps, the opposite of a UV decrement. Equivalently the local inverse of \(x\mapsto x-Bx^3+O(x^5)\), if it exists near identity, is \(y\mapsto y+By^3+O(y^5)\) by substitution. Neither reindexing alone gives a decreasing UV coupling for the same decreasing coarse sequence.
+2. Along a diagonal \(n=n(j)\) with \(n(j)-j\to\infty\), the physical scale can run toward the ultraviolet. The row estimate compares \((n,j)\) with \((n,j+1)\), leaving the change from \(n(j)\) to \(n(j+1)\) uncontrolled. For example, set \(t_{n,j}=(n-j)\ell\), \(g_{n,j}^{-2}=D+Bn+2Bj\), \(u(t)^{-2}=D+2\beta t\), \(D\) large. Every row has the decrement from the previous scalar example and \(g_{n,0}\to0\). Yet along \(n=4j\) both inverse squares equal \(D+6Bj\) exactly. Such diagonal matching does not identify running within a row.
+3. For a diagonal ending at fixed physical scale after \(m_n\to\infty\) controlled steps, the inequality in §2 instead gives \(g_{\rm end}\le(2c m_n)^{-1/2}\to0\). If (10.45) holds uniformly and the bare coupling tends to zero, even \(g_{\rm entry}\to0\), and nonincrease alone forces \(g_{\rm end}\to0\). These are conditional obstructions to matching a **nonzero** fixed reference value. Neither asserts a trivial continuum theory.
+4. A charitable two-family reading calls (10.65) a scalar UV recursion with a different index, and keeps the coarse evolution for the irrelevant variables. Such a construction can use terminal data for the coupling and initial data for the irrelevant sector, with a compatible comparison across meshes. It must specify which variable and which endpoint of each step are used. A contraction estimate in one direction gives no such estimate in the reverse direction. For the map \(K\mapsto qK\), \(0<q<1\), the inverse multiplies by \(1/q\), while the special solution \(K=0\) contracts vacuously both ways. No general impossibility of a special tuned family follows. The two AF and IR families *compared* in Theorem 10.8 do not themselves define the missing change of indices within the AF calculation.
+
+For an independent example of the distinction between paired measurements at one bare coupling and the limit at fixed renormalized coupling, see [Dalla Brida and Ramos, EPJC 79 (2019) 720, (2.12)–(2.13), (3.11)–(3.13)](https://doi.org/10.1140/epjc/s10052-019-7228-z). Their finite-volume scheme supplies no theorem about the FS map.
+
+### What survives in the increasing convention?
+
+Grant a positive tail with the precision of (10.75), \(g_{k+1}=g_k-Bg_k^3+O(g_k^5)\), \(g_k\to0\). Taylor expansion gives \(h_{k+1}-h_k=2B+O(g_k^2)\). The increment is eventually at least \(B\), so \(g_k^2=O(1/k)\). Summation now gives \(h_k=2Bk+O(\log k)\). This proves the leading law (10.74), including the factor \(\log b\). For a count of whole steps (10.63) misses this factor unless \(\ell=1\). FS explicitly suggest changing the time unit after (10.74). Writing the new variable as \(s=k\ell\) makes the leading law \(g\sim(2\beta s)^{-1/2}\), consistent with the UV convention. This rescaling cannot reverse the direction.
+
+On increasing cells, the step values then have ratio tending to one with \(u(t)=(C_0+2\beta t)^{-1/2}\) on its UV tail, even uniformly for \(t=k\ell+O(1)\). In fact both inverse squares are \(2Bk+O(\log k)\) there. The converse fails even with bounded inverse-square errors. Take \(h_k=C_0+2Bk+\eta(-1)^k\), \(0<\eta<B\), \(C_0>\eta\). The increments \(2B-2\eta(-1)^k\) stay positive. The ratio law holds, but expanding \(g_k=h_k^{-1/2}\) gives alternating cubic coefficients \(B-\eta(-1)^k\), in violation of (10.75). A one-sided bound like (10.55) cannot specify the coefficient either, since replacing \(B\) by any \(B'>c\) in the exact inverse-square linear model also satisfies it eventually.
+
+The step function in Theorem 10.7 has zero classical derivative inside each cell. Equation (10.64) or (10.76) there would require \(\beta\le Cg_k^2\) for every late cell, impossible. As a distribution in \(t\), its derivative has atoms of mass \(g_k-g_{k-1}\) at jumps, by integration by parts on each cell. It cannot equal the printed function plus a pointwise \(O(g^5)\) density. A repair is to read (10.75) as an increment divided by the log step, or interpolate **linearly in \(t\)**. On each such cell the slope is \(-\beta g_k^3+O(g_k^5)\) and the interpolant \(v=g_k+O(g_k^3)\), so \(v'=-\beta v^3+O(v^5)\) a.e. This validates a precise weakened statement. The comparison to a separate solution in (10.57) does not require differentiating a step function.
+
+## 4. Further checks independent of the direction dispute
+
+**A normalization conflict on the asserted tail.** Use (10.67)–(10.68), (10.70) and (10.72) on the same trajectory as asserted in Theorem 10.7. The theorem gives \(g_k,\|K_k\|\to0\). Equation (10.68) gives
+\[
+ \Delta h_k=4B+O(g_k^2)+O(\|K_k\|)\ \longrightarrow\ 4B.
+\]
+Thus \(h_k/k\to4B\) by summing and taking arithmetic means. Equation (10.70) gives exponential decay of \(\|K_k\|\) since the multiplier is eventually below any fixed number strictly between \(b^{-\omega}\) and one. Consequently both the printed errors after (10.72) and the somewhat larger ones obtained by dividing the (10.66) bound by \(g_k^3\) tend to zero. In detail, \(g_k^{-1}=O(\sqrt k)\) and
+\[
+ |R_g|/g_k^3\le C(g_k^2+\|K_k\|/g_k^2+\|K_k\|^2/g_k^3)=o(1).
+\]
+Then (10.65) itself gives \(g_{k+1}/g_k=1-Bg_k^2+o(g_k^2)\), hence \(\Delta h_k\to2B\), as in (10.72). This conflicts with \(4B\) for every \(b>1\). Equivalently, (10.68) alone with the asserted decay implies a different leading coefficient from (10.74). No summability of the errors is needed. It would suffice algebraically to replace \(B\) by \(B/2\) in the displayed increment of \(1/(4g^2)\) to agree with the **UV** cubic step. The sign must also change for coarsening. This checks literal scalar equations, without judging a determinant calculation or ruling out a transcription error.
+
+A separate unit issue already occurs in §10.1. On the common positive \(g\), \(K=0\) part of the stated neighborhoods, (10.20) and (10.34)–(10.35) for one map would imply \(|\beta\ell-\beta|g^3\le Cg^5\). This fails as \(g\downarrow0\) unless \(\ell=1\). Treating a coefficient as *per step* in one formula and *per unit log momentum* in another is a plausible editorial repair if made explicit everywhere. It does not remove the factor two between (10.68) and (10.72), both of which already include \(\log b\).
+
+**What the quoted bounds alone yield.** At fixed \(\|K\|=\delta>0\), \(c_3(g\delta+\delta^2)/g^3\to\infty\). Thus shrinking a product neighborhood does not establish (10.42) from (10.41). Even for \(\|K\|\le A g^2\), the mixed majorant contains \(c_3 A g^3\), requiring a coefficient bound or cancellation. The analytic scalar choice \(R_g=\lambda gK\), \(\lambda>0\), \(K'=qK\), \(0<q<1\), satisfies the remainder and irrelevant bounds for suitable constants and produces \(g'>g\) for fixed small positive \(K\) and sufficiently small \(g\). This tests an inference, without claiming it models the gauge projection. A decrement with *some* smaller \(c>0\) does follow from (10.53) by making the fifth-order term at most half its cubic coefficient. Granting (10.42) separately would also suffice for (10.55) on positive trajectories.
+
+The exponential bound from (10.70) by itself does not control \(\|K_k\|/g_k^p\) until the coupling has a lower bound. As a scalar check set \(q=b^{-\omega}\), \(K'=qK\), \(g'=g-Bg^3-(1-q^2)K^2+BK^6\). The added terms are \(O(K^2)\), so (10.65)–(10.66) hold. Along \(g=K^2>0\) the update is exactly \(g'=q^2g\), preserving the curve and satisfying (10.55) for sufficiently small data. There is no inverse-square linear asymptotic. This example does **not** satisfy (10.68) or the all-input version of (10.42).
+
+There is a plausible repair of that particular lower-bound step. Grant a single analytic map \(F(g,K)=g'\) near zero, the full (10.42), the UV version of (10.65) at \(K=0\), and exponential \(K\) decay. Then \(F(0,K)=0\). Bounded mixed derivative in a smaller neighborhood gives \(|F(g,K)-F(g,0)|\le C |g|\|K\|\) by integrating first in \(g\), then in \(K\). Along a positive tail tending to zero this gives \(g_{k+1}/g_k\to1\). If \(\|K_k\|=O(\theta^k)\), choose \(\theta^{1/4}<r<1\). Eventually \(g_{k+1}\ge r g_k\), so \(\|K_k\|=o(g_k^4)\). The UV step with \(O(g_k^5)\) error follows. This conditional repair uses stronger inputs than the simple majorants and leaves the normalization and momentum issues intact.
+
+**Summability and the limits of that criticism.** Liu §5 already identifies the main failures here. Either (10.63) or (10.74) makes \(\sum g_k^2\) diverge by harmonic comparison. The upper bound after (10.55) alone decides neither convergence nor divergence, as the exponential and inverse-square examples demonstrate. Nevertheless the geometric convolution in (10.56) tends to zero for bounded \(g_k\to0\). Split it into a fixed number of recent terms tending to zero and a uniformly small geometric tail. The additive inequality permits \(K_{k+1}=\theta K_k+c_1g_k^2\) with \(K_0=0\), \(c_1>0\), for which \(K_{k+1}\ge c_1g_k^2\). It does not imply the multiplicative bound (10.70), which forces \(K'=0\) at \(K=0\). Nor does an upper bound prove the actual source is nonzero.
+
+To test (10.73), take precisely \(g'=g-Bg^3,\ K=0\) for small positive \(g_0\). Then \(\Delta h=2B+3B^2/h+O(h^{-2})\) by Taylor expansion. The §3 estimate \(h_k=2Bk+O(\log k)\) makes \(1/h_k-1/(2Bk)=O(\log k/k^2)\) for large \(k\). Summation gives \(h_k=2Bk+(3B/2)\log k+O(1)\). Thus an \(O(g^5)\) step error bound permits a logarithmic correction even if the actual fifth-order coefficient is zero. A divergent majorant after (10.59) does **not** prove divergent kernel differences. In fact any two sequences with \(h_k=2Bk+O(\log k)\) for common \(B\) have \(|g_k-\tilde g_k|=O(\log k/k^{3/2})\) by the derivative of \(h^{-1/2}\). With exponential decay of both activities and the common Lipschitz bound (10.58), (10.59) then has a summable right side. These additional assumptions require a common comparison regime, and summability alone does not identify continuum families. In (10.81) a constant positive discrepancy and zero errors obey the inequality at every step.
+
+## 5. Prior work, later treatment and disposition
+
+**Public chronology, checked 22 December 2026.**
+
+* [Rogério Figurelli, *The Identity of the Gap*, Zenodo 22759416](https://doi.org/10.5281/zenodo.22759416), metadata date 15 September 2026, §V, pp. 9–14, is an earlier critical audit of FS v1. The scale mismatches I located concern physical transfer time and decay estimates. I found no analysis there of the sign in (10.55)–(10.57). Cite it as related criticism if describing the history.
+* [Dylan Z. Liu, *Comment on “Reflection-Positive Construction …”*, Zenodo 23850671](https://doi.org/10.5281/zenodo.23850671), metadata date 1 October, record created 1 November 2026. Credit §5, p. 4, for the square sum, the additive versus multiplicative activity estimates, the majorant after (10.59) and the unjustified summability in (10.72)–(10.73). See also §§3 and 6 on the common regime and finite telescoping. Liu uses a refining \(a_k=a_0 b^{-k}\) in §5. I found no explicit analysis there of the reversed momenta or the factor two. Do not import a nonzero limiting discrepancy from an upper recurrence alone. For \(q_k,r_k\ge0\), \(D_k=0\) already satisfies \(D_{k+1}\le q_kD_k+r_k\). I did not locate the companion manuscript cited as Liu [16].
+* [A. Shabir, B. E. Gunara and M. Faizal, *Spectral Convergence and Continuum Gap Persistence in Yang-Mills Theory*](https://arxiv.org/pdf/2612.30552v1), submitted 18 December 2026. At [printed p. 64](https://arxiv.org/pdf/2612.30552v1#page=65) the authors explicitly decline to rely on the earlier programme's continuum conclusions as established inputs. Reference [19] is FS. [Appendix I, p. 230, Definition I.10 and preceding paragraph](https://arxiv.org/pdf/2612.30552v1#page=231) distinguish a scalar UV step from a finite coarse trajectory and allow inversion of a scalar coordinate. [Theorem I.17, (I.65)–(I.68)](https://arxiv.org/pdf/2612.30552v1#page=234) includes the logarithmic inverse-square correction and divergent square sum for a controlled scalar recursion. [Hypotheses I.25–I.26, pp. 239–240](https://arxiv.org/pdf/2612.30552v1#page=240) use \(a_{k,N}=L^{k-N}a_{\rm phys}\), a **positive** cubic in (I.119), \(\beta_0=b_0(G)\log L\) in (I.123), and the scalar inverse with the opposite sign. The irrelevant data are prescribed at the cutoff and the marginal target at the physical endpoint. [Theorem I.33](https://arxiv.org/pdf/2612.30552v1#page=248) is conditional. The [end of Appendix I](https://arxiv.org/pdf/2612.30552v1#page=254) lists outstanding estimates. This is a concrete later reformulation of the scale problem by both original authors with a coauthor. I found no express erratum, response to Liu, or direct resolution of the June formulas under their original hypotheses. No audit of the later construction is offered here.
+
+The [arXiv history](https://arxiv.org/abs/2606.19362) showed v1 only, 9 June 2026. The [Wiley public record](https://onlinelibrary.wiley.com/doi/10.1002/prop.70097) confirms *Fortschritte der Physik* 74 (4), e70097. I did not compare the journal full text. Cite equation numbers against arXiv v1. Searches included the title, authors, DOI, arXiv number, relevant equation numbers, comment, reply, correction and Liu's companion title. The [Crossref update query](https://api.crossref.org/works?filter=updates:10.1002/prop.70097) returned zero, [INSPIRE](https://inspirehep.net/api/literature?q=refersto%3Arecid%3A3165984) found the December work and [OpenAlex](https://api.openalex.org/works?filter=cites:W7154993133) listed ten citing records including the two critical notes. I screened citing texts selectively and checked the relevant passages above. Some database searches timed out. These are limited negative findings, with no claim of completeness or novelty.
+
+**Disposition of the internal reviews.** I agree with the direction objection in the [project review](lattice-frontier.md), §4, and Fable C2, target 1, subject to the comparison hypotheses in §§2–3. Distinguish the continuum samples from the discrete data. The explicit fifth-order coefficient \(3B^2/2\) in the descending step is valid for the *exact* cubic differential equation by expanding \((u^{-2}-2B)^{-1/2}\). An \(O(u^5)\) term in (10.57) leaves that coefficient undetermined. Fable's scalar equality examples illustrate possibilities for the activities and differences. The inequalities by themselves do not force those examples. The two extra public sources above update the earlier search. Avoid claiming that a sign error alone disproves a Yang–Mills gap, that all admissible blockings have a specific beta function, or that an intended convention or typo has been ruled out.
+
+### Source pins
+
+SHA-256 of the files inspected, with the FS source member independently compared to the supplied TeX. The arXiv and Zenodo records used here list CC BY 4.0 for these preprints and notes. Journal rights are separate.
+
+| Object | SHA-256 |
+|---|---|
+| [FS v1 PDF](https://arxiv.org/pdf/2606.19362v1) | 0648f30f67719a6c83976f1da53131fc6f9a9ddc9ba1c406345f5ed959b32939 |
+| [FS v1 source archive](https://arxiv.org/src/2606.19362v1) | 9e1d40ae4e65880e6b90af41de4f718993cd9f741a1fff8b9cca28e0c379f620 |
+| FS main.tex, same bytes as local fs.tex | 18a5ec718f76caf4cd9e65a415fabe96e73c76f3a67e759574d69a0e858378d7 |
+| FS local fs.txt, numbering cross-check | f4090dd6cb240230183c983e62425cf1702a5e725bdc5621049f77a7faa022fc |
+| Figurelli 22759416 PDF | dd72439e741c14ed6ff2a45d12115ce49f3ccf7cd887858a46b5a1e82d05b857 |
+| Liu 23850671 comment.pdf | 34956fa1d00ccc2accd455f661a1346614da66aa6f9af4d099c07e4a70f1a950 |
+| [Shabir–Gunara–Faizal v1 source archive](https://arxiv.org/src/2612.30552v1) | ae52756c38115a231f797fd760c33e691c12ad1b611e2edc1c7c7b0cc6eb3559 |
+| Later main.tex, lines 219, 2237, 10662–10667, 10886–10964, 11260–11310, 11771–11813, 12144, 28242–28243 | 9ee70c6dfeab4298f0fb87a132e71d6fd85f9a85ddb9a706452503595a630563 |
+
+The project review was read at commit c9669cc763c3d613305dfeec9759d7e3b05e153e, blob 30627fdf10784fddda139a8f259d3f4939618ab7. Fable's ym/external-review/fable/work/C2-challenges-lattice.md was read via git show on t3/yang-mills-independent-review at 668ea7e1c09ce18f262157fb3806f9e1a8762ff8, blob 5860aebcd6fde60d6d971c8d03446a934eb195d3.
