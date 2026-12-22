@@ -1,3 +1,3 @@
-import FSComment.Correction
-import FSComment.Step
+import FSComment.Branches
+import FSComment.Cells
 import FSComment.Threshold
