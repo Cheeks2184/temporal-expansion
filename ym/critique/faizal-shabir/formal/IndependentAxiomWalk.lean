@@ -27,8 +27,11 @@ run_cmd do
         stack := stack.push ci.name
         -- A generated equation can occur in two modules under one name.
         -- Seed dependencies of each physical entry before name deduplication.
+        let some loaded := env.checked.get.find? ci.name | throwError "missing local {ci.name}"
+        unless ci.type == loaded.type && ci.value? true == loaded.value? true do
+          throwError "different local bodies at {ci.name}"
         for n in ci.type.getUsedConstants do stack := stack.push n
-        if let some body := ci.value? then
+        if let some body := ci.value? (allowOpaque := true) then
           for n in body.getUsedConstants do stack := stack.push n
   while !stack.isEmpty do
     let c := stack.back!

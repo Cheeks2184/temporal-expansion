@@ -53,7 +53,7 @@ Section 10 of Faizal and Shabir compares two continuum limits. Earlier public cr
 Theorem 10.8 of Faizal and Shabir \cite{FS} identifies Schwinger functions along an asymptotically free trajectory with those transported from strong coupling. We examine three questions. Do the couplings run in the stated direction? Are differences of one-step kernels summable? What follows about fixed-time correlations? We cite the main article of the June arXiv file by its equation numbers. Its four companion Parts give further calculations. Lettered links lead to a proof concordance.
 
 \paragraph{Prior criticism.}
-Public working notes flag the two momentum grids, harmonic order and finite telescope (RAKL\_math \#166, 11 August 2026), mixed feedback (DASHI, commit dated 5 August, and RAKL\_math \#189, 11 August), and accumulation at fixed time (qs \#792, 17 August) \cite{Dashi,RAKL,QS}. These include Agda source and reports of Lean checks. The November notes YM-W04 and RGENTRY discuss the sign, logarithmic drift and possible summability of differences \cite{Notes}. Liu \cite[\S\S3, 5--6]{Liu} questions common entry, derives the square-series obstruction, contrasts additive and multiplicative activity bounds and explains the gap in (10.81). Figurelli \cite[\S V]{Figurelli} discusses physical time in gap transport. We give precise tests of the June implications. The conditional December construction \cite{SGF} uses different hypotheses.
+Public working notes flag the two momentum grids, harmonic order and finite telescope (RAKL\_math \#166, 11 August 2026), mixed feedback (DASHI, commit dated 5 August, and RAKL\_math \#189, 11 August), and accumulation at fixed time (qs \#792, 17 August) \cite{Dashi,RAKL,QS}. These include Agda source and reports of Lean checks. YM-W04 gives the one-loop sign. RGENTRY also discusses logarithmic drift and potentially summable differences \cite{Notes}. Liu \cite[\S\S3, 5--6]{Liu} questions common entry, derives the square-series obstruction, contrasts additive and multiplicative activity bounds and explains the gap in (10.81). Figurelli \cite[\S V]{Figurelli} discusses physical time in gap transport. We give precise tests of the June implications. The conditional December construction \cite{SGF} uses different hypotheses.
 
 \paragraph{Direction.}
 Write $x_n=g_n$, $B=11N/(48\pi^2)>0$ for $SU(N)$, $N\ge2$, $\ell=\log b$, $b>1$, $a=B\ell$, $h(x)=x^{-2}$. Here $a$ is a step coefficient. At one loop lowering momentum by $b$ changes $h$ by $-2B\ell$ \cite[\S14.1]{Gupta}. Compare step scaling in length variables \cite{LSWW}. The coupling should grow. The spacing grows by $b$ after (10.38), Lemma 10.5 uses an infrared scale proportional to $b^{-k_0}$, and the irrelevant activities are to contract under blocking. Yet (10.55) gives a decreasing coupling on the descending momentum grid before (10.57). Theorem 10.7 uses an ascending grid but its own proof invokes momenta $\ll b^{-k}$ and blocking (printed p.~124). No single direction reconciles all three features. Reversing a scalar step does not reverse the activity estimate. Compare the separate scalar inverse in \cite[Hypotheses I.25--I.26]{SGF}.
@@ -161,7 +161,7 @@ Thus the numerical recursion (10.65)--(10.66) need not give the bounded correcti
 \end{equation}
 For $x_n,k_n\to0$ this forces $G_n\to4a$, inconsistent with $2a$. Even $\lead{a}(x)$ alone with $k_n\to0$ excludes \eqref{eq:quarter}, since averaging the $4a$ increments gives $\lead{2a}(x)$. The sequence $s_n(2a,D)$ with $k_n=0$ realizes \eqref{eq:quarter} exactly. This objection concerns the numerical normalization across equations. It requires no evaluation of a functional determinant.
 
-For the mixed-term objection \cite{Dashi,RAKL}, consider
+For the mixed-term objection \cite{Dashi,RAKL,QS}, consider
 \[
  \Psi(x,k)=\bigl(x-a x^3+a x k,x^2\bigr).
 \]
@@ -370,7 +370,7 @@ All $m$ decrements hold with $c=a/2$ since $1+2ap\ge4a$. Yet
  \left|\frac{x_j}{f_B(t)}-1\right|\le\frac{2}{m+1}
  \quad (u_{j+1}\le t<u_j,\ j<m).
 \end{equation}
-The ratio bound also holds at the nodes, including $j=m$. There $(x_j/f_B(u_j))^2=(1+2a(p-j))/(1+2a(p+j))$. The deficit of the ratio is at most the deficit of its square, bounded by $2j/p$. On a cell, monotonicity bounds the deficit using $x_{j+1}$ at the lower endpoint. After writing $t=b^p s$, the cells eventually cover each compact subset of $0<s<1$ with the same error bound. Thus a family of moving ultraviolet windows can give excellent ratios even with opposite steps. For any fixed $A$ the final endpoint conditions in \key{S3} fail jointly for all sufficiently large $m$.
+The ratio bound also holds at the nodes, including $j=m$. There $(x_j/f_B(u_j))^2=(1+2a(p-j))/(1+2a(p+j))$. The deficit of the ratio is at most the deficit of its square, bounded by $2j/p$. On a cell, monotonicity bounds the deficit using $x_{j+1}$ at the lower endpoint. After writing $t=b^p s$, the cells eventually cover each compact subset of $0<s<1$ with the same error bound. Thus a family of moving ultraviolet windows can give excellent ratios even with opposite steps. For any fixed $A$ the two final endpoint conditions in \key{S3} cannot both hold for sufficiently large $m$.
 
 \begin{proof}[Proof of \key{S4}]
 Sampling the second condition gives the first with $K=L\ell+9a^2/2$ by \key{S2}, since both smallness requirements hold on all late cells.
@@ -573,11 +573,11 @@ Alternatively, for \emph{any} $q\in[0,1)$ use zero activities and the two coupli
 \]
 Indeed $x_{n+1}\ge(4/5)x_n$ implies $x_n^3\ge\tau_n x_0^3$ by induction. This last test is only a bound along the chosen pair. Separately, positivity and vacuum annihilation alone do not eliminate an insertion between observables in (10.79). With $Q=\operatorname{diag}(0,1)$, $Q\ge0$ and $Q\Omega=0$, yet $\langle\Omega,X Q X\Omega\rangle=1$.
 
-One sufficient estimate for comparing powers of two contractions on a common space is
+For background on strong approximation with a prescribed generator see Chernoff \cite{Chernoff}. For two contractions on a common space we use
 \begin{equation}\label{eq:power}
  \norm{A^J-B^J}\le J\norm{A-B},
 \end{equation}
-by induction, splitting $A^{J+1}-B^{J+1}=A^J(A-B)+(A^J-B^J)B$. Thus $\norm{A_n-B_n}=o(\tau_n)$ with $J_n\tau_n$ bounded and $\tau_n>0$ gives convergence of the difference of powers to zero. This conclusion is about powers only. One must still compare states and observables on identified spaces. We make no identification of a polymer norm with the operator norm in \eqref{eq:power}.
+which follows by induction, splitting $A^{J+1}-B^{J+1}=A^J(A-B)+(A^J-B^J)B$. Thus $\norm{A_n-B_n}=o(\tau_n)$ with $J_n\tau_n$ bounded and $\tau_n>0$ gives convergence of the difference of powers to zero. This conclusion is about powers only. One must still compare states and observables on identified spaces. We make no identification of a polymer norm with the operator norm in \eqref{eq:power}.
 
 \clearpage
 \section{Formal verification}
@@ -688,5 +688,6 @@ Ann. Henri Poincar\'e \textbf{16} (2015), 1033--1065,
 \bibitem{Book} R.~Bauerschmidt, D.~C.~Brydges and G.~Slade, \emph{Introduction to a Renormalisation Group Method}, LNM 2242 (2019), \arx{1907.05474v2}, \S6.1 and App.~B.6.
 \bibitem{Constructive} K.~Gaw\k{e}dzki and A.~Kupiainen, Comm. Math. Phys. \textbf{99} (1985), 197--252, \S12, and \textbf{102} (1985), 1--30, \S7. J.~Feldman, J.~Magnen, V.~Rivasseau and R.~S\'{e}n\'{e}or, ibid. \textbf{103} (1986), 67--103, \S V. T.~Hara and H.~Tasaki, Prog. Theor. Phys. Suppl. \textbf{92} (1987), 26--45, (4.17).
 \bibitem{Lax} P.~D. Lax and R.~D. Richtmyer, \emph{Survey of the stability of linear finite difference equations}, Comm. Pure Appl. Math. \textbf{9} (1956), 267--293, Part I, \S\S5--8, \doi{10.1002/cpa.3160090206}.
+\bibitem{Chernoff} P.~R. Chernoff, \emph{Note on product formulas for operator semigroups}, J. Funct. Anal. \textbf{2} (1968), 238--242, \doi{10.1016/0022-1236(68)90020-7}.
 \end{thebibliography}
 \end{document}
