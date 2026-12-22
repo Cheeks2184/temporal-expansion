@@ -2,7 +2,9 @@
 
 **Open.** [Official target and construction audit](ym/sources/frontier.md) · [Proof dependencies](ym/LEDGER.md) · [Replay limits and commands](ym/sources/replay.md). Significant checkpoints go to `origin/research/yang-mills`. The [prior program](README.md#prior-project) remains archived.
 
-**Active scope, 22 December 2026.** Broader research is suspended. [The comment on Faizal–Shabir §10](ym/critique/faizal-shabir/output/pdf/scale-direction-and-summability.pdf) tests the descending grid, the harmonic obstruction, and conditional repairs of the kernel comparison. The 14 results have [a Lean cross-reference](ym/critique/faizal-shabir/CROSSWALK.md) and passed a [fresh kernel replay](ym/reviews/fs-verification.md). The paper leaves physical identification and the Yang–Mills gap undecided. [Source and priority record](ym/critique/faizal-shabir/SOURCES.md) · [Standalone supplement](ym/critique/faizal-shabir/output/scale-direction-and-summability.zip) · [Adversarial reviews](ym/critique/faizal-shabir/README.md#review-record).
+**Active scope, 22 December 2026.** Broader research is suspended. The revised [unsigned Comment](ym/critique/faizal-shabir/output/pdf/scale-direction-and-summability.pdf) separates scalar summability, changing bare data and fixed-time correlations. The recursion combines decreasing coupling with activity contraction in opposing physical directions. Applying the comparison to Yang–Mills would require a consistent evolution, matched scales and control of terminal data. The mass gap remains undecided.
+
+The [revision report](ym/reviews/fs-revision-report.md) records the limits of the earlier acceptance, the response to the external audit and verification of the [standalone ZIP](ym/critique/faizal-shabir/output/scale-direction-and-summability.zip). The [proof inventory](ym/critique/faizal-shabir/CROSSWALK.md) covers 14 results and 283 explicit theorems. The [source register](ym/critique/faizal-shabir/SOURCES.md) credits earlier public criticism and overlapping formal work. Expert human review and authorship approval remain outstanding.
 
 ## Suspended research state
 
