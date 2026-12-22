@@ -1,0 +1,31 @@
+# Independent source check: Faizal–Shabir June v1
+
+**Scope and provenance.** Compared `/tmp/fsjune.tex` and the original `/tmp/fs-citation-check/faizal-shabir-2606.19362v1.pdf` with `ym/critique/faizal-shabir/paper.tex` at commit `d08b019` (the checkout HEAD at start of review). The review file is the only output written. PDF page numbers below are physical PDF pages, followed by the printed page number where useful. Relevant TeX source locations are in `/tmp/fsjune.tex`.
+
+## Findings
+
+1. **(10.68) versus (10.65), (10.72): the Comment's factor-of-two objection is correct.** Source TeX lines 4306–4310 (PDF p.126, printed p.124) gives
+   `1/(4 g_{k+1}^2) = 1/(4 g_k^2) + beta_0 log b + O(g_k^2) + O(||K_k||)`.
+   With the paper's `h_k=g_k^{-2}` and `a=beta_0 log b`, this says `h_{k+1}-h_k=4a+O(g_k^2+||K_k||)`. But the RG recurrence at TeX 4287–4297 gives the leading increment `2a` (also (10.72), TeX 4323–4331, PDF p.127 / printed p.125). The factor `1/4` cannot be reconciled with the same beta coefficient and coupling normalization. Comment lines 157–162 state this correctly; the counterexample there is numerical and does not depend on evaluating the determinant.
+
+2. **(10.72)–(10.73): the summability inference is unsupported and contradicted by the zero-activity Euler case.** TeX 4327–4335 (PDF p.127 / printed p.125) has `epsilon_k=O(g_k^2)+O(||K_k||/g_k)+O(||K_k||^2/g_k^2)`, then claims summability from exponential decay of `K_k` and only `g_k<=epsilon_*`. That does not control the `O(g_k^2)` series. Set `K_k=0`, `R_g=0` in (10.65)–(10.66), so `g_{k+1}=g_k-a g_k^3` for a sufficiently small positive start. Then `h_{k+1}-h_k=2a+3a^2 g_k^2+O(g_k^4)`, with `g_k^2~(2ak)^{-1}`; the accumulated correction grows as `(3a/2)log k`, rather than converging to a finite limit. This is the example described by Comment lines 149 and 153–162. It refutes the asserted bounded correction, not the leading equivalent.
+
+   Adjacent coordinate issue: PDF p.127 / printed p.125 (TeX 4340–4345) calls a finite difference the logarithmic derivative of a piecewise-constant interpolation. The classical derivative is zero on each cell and undefined at jumps. The Comment's Section S4 gives a defensible finite-difference replacement and already flags this distinction.
+
+3. **(10.78) and scale direction: the stated relation runs opposite to exact semigroup refinement under the indices in Theorem 10.8.** TeX 4361–4365 (PDF p.128 / printed p.126) states `T_{k+1}=V_k (T_k)^b V_k-D_k+E_k`, while the same paragraph sets `a_k=a_0 L^{-k}` and `T_k=e^{-a_k H_k}`. For a common fixed generator and exact refinement, `T_k=(T_{k+1})^L`; the finer step is at `k+1`, so the displayed power on the right has the reverse orientation. The main interlacing discussion treats `k+1` as the coarse scale (TeX 2064–2068), and the scale description at TeX 2473 maps fine spacing `a` to coarse spacing `a'=b a`; these conventions oppose Theorem 10.8's `a_k=a_0 L^{-k}` indexing. The Comment lines 305 and 308 correctly construct the reverse exact relation `P_{m,n+1}^2=P_{m,n}` and flag the scale mismatch. Its defect choice `E=P_{m,n+1}-P_{m,n}^2`, with `V=I,D=0,b=L=2`, does satisfy the *displayed approximate numerical* relation; `||E||<=2m 2^{-n}` and the common bound `4·2^{-n}` is summable. This demonstrates that the displayed numeric estimates alone do not force fixed-time equality. It is not a counterexample shown to arise from the paper's full admissible Yang–Mills regulator/blocking class; the Comment properly leaves applicability to that class open (line 310).
+
+   Suggested wording: retain “the numerical interlacing and finite telescoping estimates alone do not imply equality,” and explicitly say the two-state example does not verify the full admissibility/Lipschitz premises. If `b` and `L` are intended to agree, say so; the example only needs the valid choice `b=L=2`.
+
+4. **(9.34)–(9.35): the subtraction omits a terminal term.** In the Section 9.3 telescoping proof, TeX 3744–3756 (PDF p.104 / printed p.102), (9.34) includes `S_K^(alpha,beta)` plus the finite increment sum. Direct subtraction requires
+   `limsup_K |S_K^(alpha,beta)-S_K^(alpha',beta')| + sum_{ell>=k}|Delta_ell^(alpha,beta)-Delta_ell^(alpha',beta')|`.
+   The printed (9.35) retains only the increment sum. Equation (9.28) (TeX 3701–3706) would make the terminal term vanish for admissible pairs, but (9.28) is the theorem conclusion being proved from (9.35); invoking it here without an independent proof is circular. The gap is repaired by proving the terminal difference tends to zero independently or retaining it in the estimate. Comment line 310 is accurate, and its qualification that both terminal convergence and applicability need justification is appropriate.
+
+   Cross-reference risk: the PDF reuses labels (9.34) and (9.35) later for unrelated definitions/action terms (PDF p.425 / printed p.423). The Comment should identify these as “the Section 9.3 telescoping (9.34)–(9.35)” or cite Theorem 9.3/page 102 to avoid ambiguity.
+
+5. **Admissibility/Lipschitz comparison is transcribed correctly.** Section 9.3 (TeX 3733–3742, PDF p.104 / printed p.102) includes `a_ell[d(alpha,alpha')+d(beta,beta')]` in (9.32) and (9.33); the Section 10 comparison (10.58) omits the scale factor `a_k` (PDF p.123 / printed p.121). The Comment's statement at line 310 is accurate. This does not itself prove that the different admissible scheme metrics or variables in Sections 9 and 10 coincide; such an identification would need to be stated.
+
+## Disposition
+
+The existing Comment's principal objections on these requested equations match the source. The main refinements are to label the Section 9.3 equation numbers explicitly because they are duplicated later, and to keep the two-state (10.78) example scoped to the printed numerical inequalities rather than all full admissibility assumptions. No mathematical disagreement found with the Comment's stated caveats.
+
+**Checks run:** `pdftotext -layout` extraction of the supplied original PDF, page-specific extracts for 104 and 126–129, and `rg`/`nl` inspection of the provided TeX and `git show d08b019:ym/critique/faizal-shabir/paper.tex`. All requested source comparisons completed; no production or workspace files changed by this review.

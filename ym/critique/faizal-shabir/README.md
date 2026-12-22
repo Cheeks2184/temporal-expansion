@@ -11,6 +11,12 @@ This unsigned mathematical Comment and its supplement examine the main article i
 
 The [December follow-up](https://arxiv.org/abs/2612.30552v1) treats both scalar directions and logarithmic accumulation in Appendix I. Its public [Lean archive](literature/december.md) includes the controlled logarithmic expansion. [Earlier repository discussions](SOURCES.md#public-discussions-before-this-comment) already raised the direction, harmonic estimate, mixed terms and accumulation in time. The [constructive](literature/constructive.md) and [signed-tail](literature/trench.md) studies identify prior mathematical tools and remaining uncertainties. No priority claim or conclusion about the later construction is intended.
 
+## Reading the comparison
+
+The main article occupies pp. 1–10. R5 and T1 share p. 8. The pair in T1 misses the reciprocal matching condition. The shifted rows on p. 9 satisfy it, with equal bare couplings and distinct initial activities. The sum across all meshes vanishes in the limit while the time-one discrepancy persists. Page 10 tests both telescopes in the cited argument. Appendices A–D give the proofs and additional examples. Appendix E describes the separate ZIP.
+
+In the PDF, select a result number for its Lean references or the title beside it for the mathematical argument. The [equation index](CROSSWALK.md#equation-index) follows the numbered displays. The theorem `uniform_costs` in [Article.lean](formal/FSComment/Article.lean#L122) gives the geometric ratio bound and the sum of cubes used to pass from R4 to R5. In [Rows.lean](formal/FSComment/Rows.lean) the two additional proofs quantify the row budget and retain the endpoint in the subtraction.
+
 ## Reproduce the proofs
 
 Start with [Article.lean](formal/FSComment/Article.lean) for direct statements of both objections and the main conditional repairs. In particular, `printed_series` takes the explicit numerator in (10.63), `leading_series` in [Details.lean](formal/FSComment/Details.lean) gives H1 including its log rate, and `bare_limits` uses the local step and initial data without assuming that the trajectories remain in a small neighborhood.
@@ -46,12 +52,12 @@ Lean is pinned to 4.32.0 and Mathlib to `81a5d257c8e410db227a6665ed08f64fea08e99
 | Count | Meaning |
 | ---: | --- |
 | 36 + 1 | Proof modules and the root import file. The audit compares the loaded project module set to the source files. |
-| 283 | Explicit column-zero `theorem` lines. The concordance lists each exactly once, links each row to its first theorem and checks all selected names in the paper against the corresponding result. |
-| 395 | Compiled theorem entries under `FSComment` whose names Lean does not mark internal, including generated equations. There are 394 distinct names because `residual.eq_1` occurs in both Branches and Entry. |
-| 550 | All theorem entries, including compiler-generated internal declarations. |
-| 683 | All local entries, including 106 definitions and nine each of inductive types, constructors and recursors. |
+| 286 | Explicit column-zero `theorem` lines. The concordance lists each exactly once, links each row to its first theorem and checks all selected names in the paper against the corresponding result. |
+| 398 | Compiled theorem entries under `FSComment` whose names Lean does not mark internal, including generated equations. There are 397 distinct names because `residual.eq_1` occurs in both Branches and Entry. |
+| 553 | All theorem entries, including compiler-generated internal declarations. |
+| 686 | All local entries, including 106 definitions and nine each of inductive types, constructors and recursors. |
 
-In the earlier version the corresponding explicit and named-entry counts were 253 and 359. Neither count measures independent mathematical results.
+The first distribution had 253 explicit theorems and 359 named entries. The revision at `d08b019` had 283 and 395 respectively. Neither count measures independent mathematical results.
 
 The [guard](formal/Audit.lean) checks all local entries and rejects local axioms. Lean's `collectAxioms` uses imported metadata. The [independent walk](formal/IndependentAxiomWalk.lean), adapted from Claude Fable 5.2's review, instead traverses constant references in types and bodies, including dependencies in imported libraries. It seeds the dependencies of each physical entry, including theorem bodies, before deduplicating names. It compares local types and bodies with the loaded entries and rejects missing constants. Fresh replay separately operates on the loaded map by name. Each audit allows only `propext`, `Classical.choice` and `Quot.sound`. This excludes admitted proofs. The two audits share Lean and its loaded environment.
 
@@ -78,6 +84,7 @@ Run `python3 bundle.py` to recreate the ZIP or `python3 bundle.py --check` to co
 
 The project owner designed and supervised the research framework and directed the investigation. AI agents performed the mathematics, formalization, substantive drafting, literature comparison and adversarial review. The owner has no advanced mathematical training and cannot independently certify the reasoning. These reviews are internal adversarial checks. They do not constitute external scholarly peer review. The draft is unsigned. Authorship, release under a particular license and journal submission are left to the project owner.
 
+- **Editorial revision.** [Editorial decisions and source checks](../../reviews/fs-editorial-revision.md) and [final reproduction](../../reviews/fs-publication-readiness.md) cover this distribution.
 - **Revision after external audit.** The original acceptances below did not adequately check priority, classical precedents or the December archive. See [disposition and release evidence](../../reviews/fs-revision-report.md), [repository provenance](../../reviews/fs-provenance-revision.md), [new mathematical review](../../reviews/fs-revision-math.md), [formal correspondence](../../reviews/fs-revision-formal.md) and [source review](../../reviews/fs-revision-sources.md).
 - **Scale convention.** [Independent challenge](../../reviews/fs-scale-defense.md) and [formal correspondence](../../reviews/fs-sign-formal-audit.md).
 - **Series, repairs and limiting procedures.** [Summability challenge](../../reviews/fs-sums-defense.md), [comparison](../../reviews/fs-sums-formal-audit.md), [mixed terms](../../reviews/fs-mixed-audit.md), [signed tails](../../reviews/fs-cancellation-audit.md), [entry](../../reviews/fs-entry-audit.md) and [physical time](../../reviews/fs-transfer-audit.md).

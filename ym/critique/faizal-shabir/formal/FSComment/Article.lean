@@ -43,7 +43,7 @@ theorem printed_series {N : ℕ} (hN : 2 ≤ N) {x e : ℕ → ℝ}
 variable {a q C r D ρ F : ℝ}
 variable {E G : Type*} [NormedAddCommGroup E] [NormedAddCommGroup G]
 
-/-- R3. Both alternative hypotheses are sufficient for (11). In particular
+/-- R3. Both alternative hypotheses are sufficient for the response conclusion (12). In particular
 the scalar difference is proved summable, not included among the inputs. -/
 theorem comparison_repair {x y : ℕ → ℝ} {U V : ℕ → E} {S T : ℕ → G} {L : ℝ}
     (hx : Mixed a q C x (fun n => ‖U n‖)) (hy : Mixed a r D y (fun n => ‖V n‖))
@@ -115,5 +115,67 @@ theorem bare_limits {z w : ℕ → ℝ} {x y K H : ℕ → ℕ → ℝ}
   · intro U V S T L hK hH hL hl hp
     subst K H
     exact response_limit ha hL hz hw hp tx ty hl
+
+/-- R4. The two terms that pay for the reciprocal error in R5.
+Both estimates hold from step zero with the constants chosen before the
+bare coupling. No convergence, small orbit or asymptotic law is assumed. -/
+theorem uniform_costs (ha : 0 < a) (hq : 0 ≤ q) (hq' : q < 1) (hC : 0 ≤ C)
+    (hρ : 0 < ρ) (hD : 0 ≤ D) (hF : 0 ≤ F) :
+    ∃ t s A : ℝ, 0 < t ∧ t < s ∧ s < 1 ∧ t < s^4 ∧ 0 ≤ A ∧
+      ∀ᶠ z in 𝓝[>] (0 : ℝ), ∀ x K, Bare a q C ρ D F z x K →
+        (∀ n, 0 < x n ∧ 0 ≤ K n ∧ K (n+1) ≤ t*K n ∧ s*x n ≤ x (n+1) ∧
+          K n / x n ≤ (t/s)^n * (2*D*z)) ∧
+        Summable (fun n => x n ^ 3) ∧ (∑' n, x n ^ 3) ≤ (2+A)*z/(a/2) := by
+  obtain ⟨t,s,A,R,ht,hr,h⟩ := safe_exists ha hq hq' hC hρ
+  obtain ⟨δ,hδ,init⟩ := small_bare_entry h.hA h.hR hD hF
+  have hs := h.hs
+  refine ⟨t,s,A,ht,(div_lt_one hs).mp h.ratio,h.hs1,h.h4,h.hA,?_⟩
+  have hz0 : Tendsto (fun z : ℝ => z) (𝓝[>] 0) (𝓝 0) :=
+    tendsto_nhdsWithin_of_tendsto_nhds tendsto_id
+  have hf : Tendsto (fun z : ℝ => F*z^2) (𝓝[>] 0) (𝓝 0) := by
+    simpa using (hz0.pow 2).const_mul F
+  have hd : Tendsto (fun z : ℝ => D*z) (𝓝[>] 0) (𝓝 0) := by
+    simpa using hz0.const_mul D
+  filter_upwards [self_mem_nhdsWithin, hz0.eventually_le_const hδ,
+    hf.eventually_le_const (by norm_num : (0:ℝ) < 1/2), hd.eventually_le_const zero_lt_one] with z hz he hfz hdz
+  change 0 < z at hz
+  intro x K hb
+  obtain ⟨hp,hx,hi⟩ := init z (x 0) (K 0) hz he hb.lower hb.upper hb.scalar
+  have hl : LocalStep a q C R x K := fun n h₁ h₂ h₃ h₄ =>
+    hb.step n h₁ (h₂.trans hr) h₃ (h₄.trans hr)
+  have ho := h.orbit hl hp hb.lower hx hi
+  have step (n : ℕ) := h.step hl (ho n).1 (ho n).2.1 (ho n).2.2.1 (ho n).2.2.2
+  have hnear := mul_le_mul_of_nonneg_right hfz hz.le
+  obtain ⟨lo,up⟩ := abs_le.mp hb.scalar
+  have hlo : z/2 ≤ x 0 := by linarith only [lo,hnear]
+  have hup : x 0 ≤ 2*z := by linarith only [up,hnear,hz]
+  constructor
+  · intro n
+    refine ⟨(ho n).1,(ho n).2.1,(step n).2.2.1,(step n).1,?_⟩
+    induction n with
+    | zero =>
+      rw [pow_zero,one_mul,div_le_iff₀ hp]
+      linarith only [hb.upper,mul_le_mul_of_nonneg_left hlo (show 0 ≤ 2*D*z by positivity)]
+    | succ n ih =>
+      rw [pow_succ',mul_assoc]
+      apply le_trans _ (mul_le_mul_of_nonneg_left ih (by positivity : 0 ≤ t/s))
+      rw [div_mul_div_comm]
+      exact div_le_div₀ (mul_nonneg ht.le (ho n).2.1) (step n).2.2.1
+        (mul_pos hs (ho n).1) (step n).1
+  · have hA := h.hA
+    have hn (i : ℕ) := pow_nonneg (ho i).1.le 3
+    have bound (m : ℕ) : (∑ i ∈ Finset.range m, x i ^ 3) ≤ (2+A)*z/(a/2) := by
+      let V := fun i => x i + A*K i
+      rw [le_div_iff₀ (half_pos ha),Finset.sum_mul]
+      have drop (i : ℕ) : x i ^ 3 * (a/2) ≤ V i - V (i+1) := by
+        unfold V
+        linarith only [(step i).2.2.2.2]
+      apply (Finset.sum_le_sum (s := Finset.range m) (fun i _ => drop i)).trans
+      rw [Finset.sum_range_sub' V]
+      have hk : K 0 ≤ z := by linarith only [hb.upper,mul_le_mul_of_nonneg_right hdz hz.le]
+      unfold V
+      linarith only [hup,mul_le_mul_of_nonneg_left hk hA,(ho m).1,
+        mul_nonneg hA (ho m).2.1]
+    exact ⟨summable_of_sum_range_le hn bound, Real.tsum_le_of_sum_range_le hn bound⟩
 
 end FSComment

@@ -50,6 +50,14 @@ def index():
     require(tags and len(tags) == len(set(tags)) and tags == table == headings,
             "Mismatched or missing result labels in paper, TeX table or cross-reference")
     require(set(re.findall(r"\\key\{(\w+)\}", tex)) <= set(tags), "Dangling TeX key")
+    # Moving a display changes the numbering even if the theorem labels stay fixed.
+    proofs = re.findall(r"\\prooflink\{(\w+)\}", tex)
+    require(sorted(proofs) == sorted(tags), "Missing or duplicate mathematical proof target")
+    equations = re.findall(r"\\label\{eq:(\w+)\}", tex)
+    inventory = re.findall(r"^\| \((\d+)\) \| `eq:(\w+)` \|", cw, re.M)
+    require(equations[:2] == ["D", "W"] and len(equations) == len(set(equations))
+            and inventory == [(str(i), key) for i, key in enumerate(equations[2:], 1)],
+            "Equation inventory disagrees with the order of the TeX labels")
     # Verify cross-references and bibliography keys independently of the TeX cache.
     refs = set(re.findall(r"\\bibitem\{([^}]+)\}", tex))
     cited = {k.strip() for group in re.findall(r"\\cite(?:\[[^]]*\])?\{([^}]+)\}", tex)
@@ -74,7 +82,7 @@ def index():
     for tag, fields in re.findall(r"^\\rowid\{(\w+)\}(.+)$", tex, re.M):
         names = re.findall(r"\\code\{([^}]+)\}", fields)
         require(names and all(covered.get(n) == tag for n in names), f"Bad paper table row {tag}")
-    require((len(tags), len(files), len(src)) == (14, 36, 283),
+    require((len(tags), len(files), len(src)) == (14, 36, 286),
             "Unexpected source census. Reconcile the index and release documentation.")
     print(f"Index passed for {len(tags)} results, {len(files)} modules and {len(src)} theorems.",
           flush=True)
@@ -129,8 +137,8 @@ def replay(cache, local):
     audit = run("lake", "env", "lean", "-j1", "Audit.lean")
     found = set(re.findall(r"^THEOREM FSComment\.(\S+) ", audit, re.M))
     require(names <= found, f"No axiom audit for {sorted(names - found)}")
-    require(audit.splitlines()[-1] == "Checked 683 declarations, including 395 named theorems."
-            and len(found) == 394 and audit.count("THEOREM FSComment.residual.eq_1 ") == 2, "Unexpected compiled census")
+    require(audit.splitlines()[-1] == "Checked 686 declarations, including 398 named theorems."
+            and len(found) == 397 and audit.count("THEOREM FSComment.residual.eq_1 ") == 2, "Unexpected compiled census")
     # Lean creates separate unsafe execution helpers even for structural recursion.
     # Their safe logical definitions are replayed. Reject any further exclusions.
     skipped = set(re.findall(r"^SKIPPED (\S+)$", audit, re.M))

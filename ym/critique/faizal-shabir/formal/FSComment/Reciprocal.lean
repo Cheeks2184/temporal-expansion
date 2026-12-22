@@ -184,7 +184,7 @@ theorem uniform_entry (ha : 0 < a) (hq : 0 ≤ q) (hq' : q < 1) (hC : 0 ≤ C)
     (hρ : 0 < ρ) (hD : 0 ≤ D) (hF : 0 ≤ F) :
     ∃ δ B J : ℝ, 0 < δ ∧ 0 ≤ B ∧ 0 ≤ J ∧
       ∀ z : ℝ, 0 < z → z ≤ δ → ∀ x K, Bare a q C ρ D F z x K → Tracked a B J z x K := by
-  obtain ⟨t,s,A,R,hr,h⟩ := safe_exists ha hq hq' hC hρ
+  obtain ⟨t,s,A,R,_,hr,h⟩ := safe_exists ha hq hq' hC hρ
   obtain ⟨δ,hδ,init⟩ := small_bare_entry h.hA h.hR hD hF
   have hlim := tendsto_id.mono_left (nhdsWithin_le_nhds (s := Set.Ioi (0:ℝ)) (a := 0))
   have h₁ : Tendsto (fun r : ℝ => F*r^2) (𝓝[>] 0) (𝓝 0) := by

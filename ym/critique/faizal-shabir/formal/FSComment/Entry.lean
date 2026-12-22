@@ -34,7 +34,7 @@ structure Safe (a q C t s A R : ℝ) : Prop where
 
 theorem safe_exists (ha : 0 < a) (hq : 0 ≤ q) (hq' : q < 1) (hC : 0 ≤ C)
     {radius : ℝ} (hRad : 0 < radius) :
-    ∃ t s A R, R ≤ radius ∧ Safe a q C t s A R := by
+    ∃ t s A R, 0 < t ∧ R ≤ radius ∧ Safe a q C t s A R := by
   let t := (1+q)/2
   let s := (7+t)/8
   let A := 2*C/(1-t)
@@ -63,7 +63,7 @@ theorem safe_exists (ha : 0 < a) (hq : 0 ≤ q) (hq' : q < 1) (hC : 0 ≤ C)
       h₃.eventually_le_const (sub_pos.mpr hs')] with r hr h1 h2 h3 h4
     exact ⟨hr,h1,h2,h3,h4⟩
   obtain ⟨r,hr0,hr,h1,h2,h3,h4⟩ := ((hind.eventually_le_const hRad).and H).exists
-  exact ⟨t,s,A,r,hr0,ha,hq,hC,ht,ht',hs,hs',hs4,hA,
+  exact ⟨t,s,A,r,lt_of_le_of_lt hq hqt,hr0,ha,hq,hC,ht,ht',hs,hs',hs4,hA,
     le_of_eq (div_mul_cancel₀ (2*C) (sub_pos.mpr ht').ne').symm,hr,h1,h2,h3,h4⟩
 
 /-- Local scalar and norm inequalities with no assertion outside the box. -/
@@ -205,7 +205,7 @@ theorem from_bare {B D radius : ℝ} (ha : 0 < a) (hq : 0 ≤ q) (hq' : q < 1)
         (∀ n, 0 < u n ∧ u n ≤ radius ∧ 0 ≤ k n ∧ k n ≤ u n) ∧
         Mixed a q C u k ∧ Geometric (fun n => k n / u n ^ 4) ∧
           Fifth a (3*C) u ∧ Leading a u := by
-  obtain ⟨t,s,A,R,hr,h⟩ := safe_exists ha hq hq' hC hR
+  obtain ⟨t,s,A,R,_,hr,h⟩ := safe_exists ha hq hq' hC hR
   obtain ⟨δ,hδ,init⟩ := small_bare_entry h.hA h.hR hD hB
   refine ⟨δ,hδ,?_⟩
   intro g u k hg hg' hk hk' hu hl

@@ -22,7 +22,8 @@
 \newcommand{\code}[1]{{\small\ttfamily\detokenize{#1}}}
 \newcommand{\key}[1]{\hyperlink{res.#1}{\textup{\textsf{\bfseries #1}}}}
 \newcommand{\result}[2]{\par\addvspace{9pt}\noindent\hypertarget{res.#1}{}%
-  \hyperlink{lean.#1}{\textsf{\bfseries #1}}\quad\textbf{#2.}\enspace\ignorespaces}
+\hyperlink{lean.#1}{\textsf{\bfseries #1}}\quad\hyperlink{proof.#1}{\textbf{#2.}}\enspace\ignorespaces}
+\newcommand{\prooflink}[1]{\hypertarget{proof.#1}{}}
 \newcommand{\rowid}[1]{\hypertarget{lean.#1}{}\key{#1}}
 \newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
@@ -41,24 +42,34 @@ proposed Yang--Mills construction\par}
 \vspace{7pt}
 {\large A mathematical comment on \S10 of Faizal and Shabir\par}
 \vspace{4pt}
-{\small\arx{2606.19362v1}\quad$\cdot$\quad 22 December 2026\par}
+{\small Article discussed: \arx{2606.19362v1}\qquad Comment dated 22 December 2026}
 \end{center}
 
 \begin{abstract}
+Do the estimates in \S10 of Faizal and Shabir identify the Schwinger functions of the proposed ultraviolet and infrared constructions? The cubic decrement has the weak-coupling sign for increasing momentum. On a descending grid we bound the length of a weak interval matched to cubic accuracy at both endpoints. For positive samples tending to zero on an ascending grid, a fifth-order step bound is equivalent to existence of a positive $C^1$ interpolant tending to zero with fifth-order error in the beta equation.
 
-Section 10 of Faizal and Shabir compares two continuum limits. Earlier public critiques identified a scale reversal, a harmonic majorant and an insufficient telescoping argument. We bound the length of a matched interval and characterize differentiable interpolation on the opposite grid. For the stronger recursion printed there we estimate the entire sum of absolute coupling differences by an initial reciprocal mismatch. A moving family and two contraction semigroups separate this estimate from identification at fixed physical time. Decreasing coupling and contracting irrelevant activities belong to opposite physical directions in the proposed blocking argument. The conditional estimates therefore establish no repair for Yang--Mills theory. A supplement supplies proofs and a replayable Lean~4 project.
+A divergent upper bound leaves open how closely the two trajectories track each other. Under a stronger recursion with multiplicative contraction of the irrelevant activities, we prove that for small bare couplings $z,w$ satisfying the initial bounds,
+\[
+ a\sum_{n\ge0}|x_n-y_n|=|1/z-1/w|+O(z+w).
+\]
+The estimate compares equal step numbers and is uniform for fixed bounds and common cubic coefficient $a>0$, even for different update maps. For two contraction semigroups the entire sum of one-step operator differences can tend to zero while correlations at time one stay apart. On the regular branch the coupling eventually decreases while activities contract. These behaviors belong to opposite physical directions under the proposed blocking. The identification remains unproved by these estimates.
 \end{abstract}
 
+Theorem 10.8 of Faizal and Shabir \cite{FS} asserts that the Schwinger functions obtained along an asymptotically free trajectory agree with those obtained by transport from strong coupling. It would transfer the claimed gap and area law to the ultraviolet construction and asymptotic freedom to the infrared construction. We examine the argument in the June arXiv version. Numbers such as (10.58) refer to its main text. We identify the four companion Parts separately.
+
+At a common scale, (10.58) bounds the difference of two one-slice kernels in a polymer norm by differences of running couplings and irrelevant activities. After (10.59) the authors argue that the kernel differences are summable over scales and infer equality of continuum correlations. There are two distinct operations here. A sum over scales uses one step at each mesh. A correlation at fixed time can use an increasing number of steps \emph{at the same mesh}.
+
+Public discussions \cite{Dashi,RAKL,QS,Notes} already raised the conflicting directions, mixed terms, harmonic bound and difficulties with the telescope. Liu \cite[\S\S3, 5--6]{Liu} also questions common entry into the weak regime and distinguishes the two activity laws. Figurelli \cite[\S V]{Figurelli} discusses physical time in gap transport. The later construction \cite{SGF} has different hypotheses.
+
+We ask how far the comparison can go even if one grants the more favorable recursion. Summability for each fixed pair need not give uniform tails over pairs (\key{T1}). Under the local and initial bounds, matching reciprocal bare values as $z,w\to0$ makes the whole scalar sum small (\key{R5}). A common Lipschitz bound then gives a vanishing sum for one-step responses such as kernels. Fixed-time agreement can still fail (\key{T2}). The mathematical proofs are accompanied by a Lean~4 formalization.
+
+\clearpage
 \section{Which scales can be matched?}\label{sec:sign}
-Theorem 10.8 of Faizal and Shabir \cite{FS} identifies Schwinger functions along an asymptotically free trajectory with those transported from strong coupling. We examine three questions. Do the couplings run in the stated direction? Are differences of one-step kernels summable? What follows about fixed-time correlations? We cite the main article of the June arXiv file by its equation numbers. Its four companion Parts give further calculations. Lettered links lead to a proof concordance.
+Write $x_n=g_n$, $B=11N/(48\pi^2)$ for $SU(N)$, $N\ge2$, $\ell=\log b$ with $b>1$, and $a=B\ell$. One loop gives a particularly simple sign test. Lowering momentum by a factor $b$ decreases $h(x)=x^{-2}$ by $2B\ell$ \cite[\S14.1]{Gupta}, so the coupling increases. The step-scaling convention in \cite[\S3.5]{LSWW} uses length as the variable.
 
-\paragraph{Prior criticism.}
-Public working notes flag the two momentum grids, harmonic order and finite telescope (RAKL\_math \#166, 11 August 2026), mixed feedback (DASHI, commit dated 5 August, and RAKL\_math \#189, 11 August), and accumulation at fixed time (qs \#792, 17 August) \cite{Dashi,RAKL,QS}. These include Agda source and reports of Lean checks. YM-W04 gives the one-loop sign. RGENTRY also discusses logarithmic drift and potentially summable differences \cite{Notes}. Liu \cite[\S\S3, 5--6]{Liu} questions common entry, derives the square-series obstruction, contrasts additive and multiplicative activity bounds and explains the gap in (10.81). Figurelli \cite[\S V]{Figurelli} discusses physical time in gap transport. We give precise tests of the June implications. The conditional December construction \cite{SGF} uses different hypotheses.
+The spacing grows by $b$ after (10.38), Lemma 10.5 uses an infrared scale proportional to $b^{-k_0}$, and the irrelevant activities are to contract under blocking. Yet (10.55) decreases the coupling on the descending momentum grid before (10.57). Theorem 10.7 adopts an ascending grid, although its proof still invokes momenta much smaller than $b^{-k}$ and blocking (printed p.~124). Ascending momentum restores the scalar sign. The activity estimate would need a separate argument in that direction. Even $k_+=qk$ with $0<q<1$ gives the expanding inverse $k=k_+/q$. The later paper \cite[Hypotheses I.25--I.26]{SGF} treats scalar inversion separately.
 
-\paragraph{Direction.}
-Write $x_n=g_n$, $B=11N/(48\pi^2)>0$ for $SU(N)$, $N\ge2$, $\ell=\log b$, $b>1$, $a=B\ell$, $h(x)=x^{-2}$. Here $a$ is a step coefficient. At one loop lowering momentum by $b$ changes $h$ by $-2B\ell$ \cite[\S14.1]{Gupta}. Compare step scaling in length variables \cite{LSWW}. The coupling should grow. The spacing grows by $b$ after (10.38), Lemma 10.5 uses an infrared scale proportional to $b^{-k_0}$, and the irrelevant activities are to contract under blocking. Yet (10.55) gives a decreasing coupling on the descending momentum grid before (10.57). Theorem 10.7 uses an ascending grid but its own proof invokes momenta $\ll b^{-k}$ and blocking (printed p.~124). No single direction reconciles all three features. Reversing a scalar step does not reverse the activity estimate. Compare the separate scalar inverse in \cite[Hypotheses I.25--I.26]{SGF}.
-
-Fix $M>0$. Put $\mu_n^-=M b^{-n}$ and $\mu_n^+=M b^n$. A positive tail means positivity for all sufficiently large integers. Use the following two hypotheses separately.
+Fix $M>0$ and put $\mu_n^-=M b^{-n}$ and $\mu_n^+=M b^n$. We first test the ratio claim after (10.57) against a \emph{single} function on $(0,M]$. The sequence and the comparison function have separate hypotheses.
 \begin{align}
  &0<x_n,\qquad x_{n+1}\le x_n-cx_n^3\quad\text{on a tail},\qquad c>0, \tag{D}\label{eq:D}\\
  &\abs{\mu f'(\mu)+Bf(\mu)^3}\le C f(\mu)^5
@@ -67,23 +78,28 @@ Fix $M>0$. Put $\mu_n^-=M b^{-n}$ and $\mu_n^+=M b^n$. A positive tail means pos
 For \eqref{eq:W} take one continuous $f:(0,M]\to(0,\infty)$, differentiable at each interior point where the bound is required. We make no assumption about its beta function at strong coupling.
 
 \result{S1}{Fixed scale comparison}
-Under \eqref{eq:D}, $x_n\to0$, and the secant
+Under \eqref{eq:D}, $x_n\to0$, and the slope in $\log\mu$,
 \[
- \frac{x_{n+1}-x_n}{\log(\mu_{n+1}^{\pm}/\mu_n^{\pm})}
+ \frac{x_{n+1}-x_n}{\log(\mu_{n+1}^{\pm}/\mu_n^{\pm})},
 \]
 is eventually positive on the minus grid and negative on the plus grid. Under \eqref{eq:W} the function $f$ has a positive lower bound on $(0,M]$. Consequently $x_n/f(s_n)$ cannot tend to one for \emph{any} samples $s_n$ eventually in that interval, including either endpoint of each descending cell.
 
 The decrement makes the cubes summable. Below a fixed small threshold the derivative is negative, so $f$ cannot fall below both this threshold and $f(M)$. Details and the effect of scheme changes are in Appendix~\ref{app:scale}.
 
 \result{S2}{The step of a continuous flow}
-On a weak interval $[u,v]$, $0<u<v$, suppose $f$ is positive and continuous and the differential inequality in \eqref{eq:W} holds throughout the interior with $C f^2\le B/2$ there. Put $L=\log(v/u)$, $\alpha=BL$, $E=CL+9\alpha^2/2$, $x=f(u)$, $y=f(v)$. Then $y<x$, and if $3\alpha x^2\le1$,
+Call $[u,v]$, $0<u<v$, a \emph{weak interval} if $f$ is positive and continuous there and differentiable in the interior, with $|\mu f^\prime+Bf^3|\le Cf^5$ and $C f^2\le B/2$ at \emph{every} interior point, $C\ge0$. Put $L=\log(v/u)$, $\alpha=BL$, $E=CL+9\alpha^2/2$, $x=f(u)$, $y=f(v)$. Then $y<x$, and if $3\alpha x^2\le1$,
 \begin{equation}\label{eq:both}
  \abs{y-(x-\alpha x^3)}\le E x^5,
  \qquad \abs{x-(y+\alpha y^3)}\le 32 E y^5.
 \end{equation}
 Thus the negative cubic is the step from $u$ to $v$. The reverse scalar step has a positive cubic.
+The constants in this mean value estimate and in \key{S4} are not optimized.
 
-This is a mean value estimate. The constants here and in \key{S4} are not optimized.
+\smallskip
+\noindent\emph{Navigation.} A result number links to its Lean declarations. Its title links to the mathematical argument.
+\clearpage
+\subsection*{Changing the interval}
+Could the descending comparison hold for arbitrarily many consecutive steps if both the function and the upper momentum could change? We ask for cubic accuracy at just the two endpoints.
 
 \result{S3}{Finite descending intervals}
 Let $m\ge1$. Suppose $x_0,\ldots,x_m$ are positive and satisfy the decrement in \eqref{eq:D} at all $m$ steps. Let $[M b^{-m},M]$ be a weak interval as in \key{S2}. Suppose only at $j=0,m$ that, writing $y_j=f(M b^{-j})$,
@@ -94,14 +110,13 @@ Then
 \begin{equation}\label{eq:finite}
  (2c+B\ell)m\le12A.
 \end{equation}
-In particular the comparator and upper endpoint may change between intervals when $c,B,b,A$ are fixed.
+The bound is uniform in $M$ and $f$ for fixed $c,B,b,A$. Indeed the discrete $h$ gains at least $2c$ per step, the sampled $h$ loses at least $B\ell$, and each endpoint costs at most $6A$. Ratio accuracy alone allows arbitrarily long moving windows, as \eqref{eq:window} shows.
 
-Indeed the discrete $h$ gains at least $2c$ per step, the sampled $h$ loses at least $B\ell$, and each endpoint costs at most $6A$. Ratio accuracy alone allows arbitrarily long moving windows (Appendix~\ref{app:scale}).
-
-The authors qualify (10.75) by \textquotedblleft{}up to an error that is higher order in $g$\textquotedblright{} and \textquotedblleft{}in the sense of asymptotic expansions\textquotedblright{}. A logarithmic finite difference on the ascending grid is coherent. The classical derivative inside a constant cell is zero, leaving a cubic residual. A precise alternative follows.
+\subsection*{Changing the interpolant}
+On the ascending grid, (10.75) divides the step by $\ell$. The authors qualify the derivative interpretation by \textquotedblleft{}up to an error that is higher order in $g$\textquotedblright{} and \textquotedblleft{}in the sense of asymptotic expansions\textquotedblright{}. A finite difference can have the required leading coefficient. Inside a constant cell of value $z>0$ the classical derivative vanishes, leaving the residual $Bz^3$. Could a different curve through exactly the same samples satisfy the fifth-order bound?
 
 \result{S4}{A differentiable replacement on the ascending grid}
-What would justify the word \textquotedblleft Equivalently\textquotedblright{} in Theorem~10.7? Fix $M,B>0$, $b>1$, $a=B\ell$. The following two conditions on a real sequence are equivalent.
+Fix $M,B>0$, $b>1$, $a=B\ell$. The following two conditions on a real sequence are equivalent.
 \begin{enumerate}\setlength\itemsep{2pt}
 \item The sequence is eventually positive, $x_n\to0$ and, for some $K\ge0$,
 \[
@@ -115,12 +130,14 @@ What would justify the word \textquotedblleft Equivalently\textquotedblright{} i
 \end{enumerate}
 The first condition is the step estimate in (10.75) with its fixed log step restored and the weak tail specified. The second changes the interpolant in (10.64).
 
-Sample using \key{S2}. Conversely use the Hermite cubic with slopes $-ax_j^3$ in unit log steps \cite{Higham}. This constructs one curve through a sequence. Autonomous embedding results \cite{Szekeres,Takens} concern a single map with additional regularity. Even a bounded alternating offset in $h(x_n)-2an$ can spoil the step estimate (Appendix~\ref{app:scale}).
+Sampling the curve on successive late cells gives condition 1 by \key{S2}. Conversely, interpolate in $t=\log(\mu/M)/\ell$ with Hermite cubics of endpoint slopes $-ax_j^3$ \cite{Higham}. The endpoint slopes differ from the unit-cell secant by $O(x_n^5)$. The bounded derivatives of the Hermite basis preserve this accuracy throughout the cell, where the interpolant is $x_n+O(x_n^3)$. This gives positivity and the required residual on a late tail.
 
+This constructs one curve through a sequence. Autonomous embedding results \cite{Szekeres,Takens} concern a common map with additional regularity. Even a bounded alternating offset in $h(x_n)-2an$ can spoil the step estimate (Appendix~\ref{app:scale}).
+\clearpage
 \section{From sizes to differences}\label{sec:sum}
-Allow any $a>0$ in abstract recurrences. Write $s_n(a,D)=(D+2an)^{-1/2}$ for $D>0$. For $\lambda>0$ write $\lead{\lambda}(x)$ for $x_n\sqrt{2\lambda n}\to1$. This is equivalent to $x_n=(1+e_n)/\sqrt{2\lambda n}$ on a tail with $e_n\to0$. No assertion at index zero is needed.
+Set aside physical orientation for the moment. What do the estimates imply for sequences indexed by step number? In the abstract recurrences $a>0$ is arbitrary. Write $s_n(a,D)=(D+2an)^{-1/2}$ for $D>0$ and $\lead{\lambda}(x)$ for $x_n\sqrt{2\lambda n}\to1$, $\lambda>0$.
 
-\result{H1}{Divergence on every tail \cite[\S5]{Liu}}
+\result{H1}{Divergence on every tail}Liu \cite[\S5]{Liu} identifies the harmonic obstruction.
 If $\lead{\lambda}(x)$ holds then $n x_n^2\to1/(2\lambda)$, and for every $k\ge0$, any real sequence $y$ and any $A>0$,
 \begin{equation}\label{eq:harm}
  \sum_{j=k}^{k+m-1}x_j^2\longrightarrow+\infty,\qquad
@@ -129,12 +146,12 @@ If $\lead{\lambda}(x)$ holds then $n x_n^2\to1/(2\lambda)$, and for every $k\ge0
 \end{equation}
 The first sum divided by $\log m$ tends to $1/(2\lambda)$.
 
-Square the defining limit and apply Stolz--Ces\`aro with denominator $\log m$. Compare \cite[Theorem I.17]{SGF} for a bounded remainder under stronger conditions.
+\prooflink{H1}Square the defining limit and apply Stolz--Ces\`aro with denominator $\log m$. Theorem I.17 of \cite{SGF} gives a bounded remainder under stronger hypotheses.
 
-This contradicts the convergence assertion after (10.55) under (10.63). A decrement with unspecified $\beta'_0$ alone does not fix a leading coefficient. Equations (10.63) and (10.74) require $\log b=1$ for the same raw index, or the stated change of time unit. Part~4 instead invokes exponential decay of the full activity and a two-sided comparison with the renormalized coupling (source lines 20418, 21085). Geometric decay would contradict (10.63) for the same sequence. Using that argument here would require identifying the variables and indices.
+Under (10.63) this contradicts the square-sum convergence assertion after (10.55). The decrement alone, with its unspecified primed coefficient, does not fix a leading equivalent. More importantly, divergence of a majorant cannot decide whether the actual differences are summable.
 
 \result{H2}{Tests of the comparison after (10.59)}
-Equations (10.58)--(10.59) compare one-slice kernels in a polymer norm. Let $p_n=\norm{U_n-V_n}$ denote an activity difference and $d_n=\norm{S_n-T_n}$ a response difference. Take a common normed space for $U,V$ and another for $S,T$. The estimates used there have the form
+Let $U_n,V_n$ be activities in a common normed space and $S_n,T_n$ their one-step responses in another. The motivating responses in (10.58) are kernels. Write $p_n=\norm{U_n-V_n}$ and $d_n=\norm{S_n-T_n}$. We retain the numerical content of (10.58) and the comparisons following (10.59), respectively,
 \begin{align}
  d_n &\le L(\abs{x_n-y_n}+p_n),\label{eq:lip}\\
  \abs{x_n-y_n}&\le A(x_n^2+y_n^2),\qquad
@@ -142,7 +159,22 @@ Equations (10.58)--(10.59) compare one-slice kernels in a polymer norm. Let $p_n
 \end{align}
 Here $A,C,L$ are finite nonnegative constants independent of $n$. Even with common leading equivalent $\lead{a}$ and common decrement constant $a/16$, these inequalities permit divergence of $\sum d_n$ through either term separately. They also permit $d_n=0$ identically.
 
-Take $x_n=(D+2an)^{-1/2}$, $D>0$, with readout $x+U$. Change either the coupling or the activity by $x_n^2$, or change neither. Appendix~\ref{app:sum} also computes the cost of iterating the majorant. Likewise the one-sided marginal inequality in Liu \S5 permits zero discrepancy even for positive forcing $c/(n+1)$. An upper bound alone cannot force a nonzero limit.
+For $x_n=s_n(a,D)$ take $V_n=0$ and the real response $(x,U)\mapsto x+U$. Each row works for $L=A=C=1$ and every $0\le q<1$.
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Choice & $y_n$ & $U_n$ & $d_n$\\
+\midrule
+Coupling only & $x_n+x_n^2$ & $0$ & $x_n^2$\\
+Activity only & $x_n$ & $x_n^2$ & $x_n^2$\\
+Coincidence & $x_n$ & $0$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus either term in \eqref{eq:lip} can account for divergence. The iterated activity upper bound itself tends to zero but its partial sums grow logarithmically under the leading laws and positive square forcing (Appendix~\ref{app:sum}). These examples test the inequalities. They do not model the two proposed gauge theories.
+\clearpage
+\subsection*{Why compare inverse squares?}
+For $0<x_n,y_n\le w_n$, a bounded difference $h(x_n)-h(y_n)$ gives $|x_n-y_n|=O(w_n^3)$. An envelope with summable cubes would therefore suffice. Bounding the two offsets from $2an$ individually would be stronger. Does the scalar step give that much control?
 
 \result{H3}{Leading order versus an accumulated error}
 For a positive tail $x_n\to0$ set
@@ -154,59 +186,70 @@ If $\abs{r_n(x)}\le C x_n^5$ eventually, then $G_n(x)\to2a$ and $\lead{a}(x)$ ho
 
 For $x_{n+1}=x_n-a x_n^3$ the logarithmic correction is classical \cite{deBruijn,Stevic,Resman}. For sufficiently small starts \cite[Lemma I.16, Theorem I.17]{SGF} and its public Lean proof \cite{Archive} give coefficient $3a/2$ with bounded remainder in the Euler case. Our direct test gives explicit two-sided step bounds for $a x_0^2\le1/2$ (Appendix~\ref{app:sum}).
 
-Thus the numerical recursion (10.65)--(10.66) need not give the bounded correction claimed in (10.72)--(10.73), even with zero activities and zero scalar remainder. Here we have not assumed the additional inverse-square assertions in Hypothesis~1 or (10.68). A separate normalization issue arises in (10.68). With the displayed factor $1/4$ and the same $a$, it reads
+Thus the numerical recursion (10.65)--(10.66) need not give the bounded correction claimed in (10.72)--(10.73), even with zero activities and zero scalar remainder. Here we have not assumed the additional inverse-square assertions in Hypothesis~1 or (10.68).
+\paragraph{Normalization in (10.68).}
+There is a separate numerical issue. In the proof of Theorem 10.7, (10.67) puts $1/(4g_k^2)$ in front of the field-strength integral. The text sets $h_k=g_k^{-2}$ before (10.71). Take $x_n=g_n$ and $a=\beta_0\log b$ with $\beta_0=B$. With one index increment per step, (10.68) reads
 \begin{equation}\label{eq:quarter}
  \left|\frac{h(x_{n+1})}{4}-\frac{h(x_n)}{4}-a\right|
  \le C(x_n^2+k_n),\qquad k_n=\norm{K_n}.
 \end{equation}
-For $x_n,k_n\to0$ this forces $G_n\to4a$, inconsistent with $2a$. Even $\lead{a}(x)$ alone with $k_n\to0$ excludes \eqref{eq:quarter}, since averaging the $4a$ increments gives $\lead{2a}(x)$. The sequence $s_n(2a,D)$ with $k_n=0$ realizes \eqref{eq:quarter} exactly. This objection concerns the numerical normalization across equations. It requires no evaluation of a functional determinant.
+For $x_n,k_n\to0$ this forces $G_n\to4a$. With the same coupling and index, (10.72) gives $2a$ if its error tends to zero, as the subsequent summability claim requires. The fifth-order premise of \key{H3} also gives $2a$ independently. The change of time unit after (10.74) does not distinguish the two increments. This comparison concerns the displayed normalizations only.
 
-For the mixed-term objection \cite{Dashi,RAKL,QS}, consider
+Even $\lead{a}(x)$ alone with $k_n\to0$ excludes \eqref{eq:quarter}, since averaging the $4a$ increments gives $\lead{2a}(x)$. The sequence $s_n(2a,D)$ with $k_n=0$ realizes \eqref{eq:quarter} exactly.
+
+\paragraph{Does the decrement follow?}
+The earlier bounds raise a different question \cite{Dashi,RAKL,QS}. Can shrinking a product neighborhood ensure the scalar decrement (10.42) despite mixed feedback? Consider
 \[
  \Psi(x,k)=\bigl(x-a x^3+a x k,x^2\bigr).
 \]
-This real analytic map satisfies the additive bound and the scalar error estimate of (10.34)--(10.35) with $a=B$ there, since the error has magnitude $a\abs{x}\abs{k}$. Yet it fixes $(z,z^2)$ for every $z>0$, violating (10.42) arbitrarily close to the origin. Thus shrinking a product neighborhood cannot by itself ensure the claimed domination of the mixed term.
-
+With $a=B$ this real analytic map satisfies the additive activity and scalar error bounds of (10.34)--(10.35). The scalar error has magnitude $a\abs{x}\abs{k}$. On $k=x^2$ it cancels the entire cubic decrement. Thus $\Psi$ fixes $(z,z^2)$ for every $z>0$, violating (10.42) arbitrarily close to the origin. This tests uniform domination on the neighborhood, without assuming a physical orbit reaches the fixed curve.
+\clearpage
 \section{A conditional comparison}\label{sec:repair}
-We now grant the stronger recursion as printed. Its regular tail combines decreasing coupling and contracting irrelevant activities, which belong to opposite directions in the physical interpretation of \S\ref{sec:sign}. The conclusions below concern this abstract system only. Throughout, $a>0$ may be any fixed cubic coefficient.
+A common leading term can disappear on subtraction. We first study the resulting damping for two scalar sequences, without any activity equation. We then ask when the stronger recursion in (10.65)--(10.66) supplies the needed control. On the regular branch that recursion combines eventual decrease of the coupling with contraction of the activities. As \S\ref{sec:sign} explains, these run in opposite physical directions under the proposed blocking. The point of granting the bounds is to isolate what would still be needed for identification.
+
+\subsection{When are scalar differences summable?}
 
 \result{R1}{A weighted criterion and its power threshold}
 Suppose $\lead{a}(x)$ and $\lead{a}(y)$ hold with the same $a>0$. Write
 \[
  D_n=x_n-y_n,\qquad e_n=r_n(x)-r_n(y),\qquad
- d_n=a(x_n^2+x_n y_n+y_n^2).
+\gamma_n=a(x_n^2+x_n y_n+y_n^2).
 \]
-Here $d_n$ is the cubic difference coefficient. Then
+Subtracting the recursions and using the leading equivalents gives
+\begin{equation}\label{eq:diff}
+ D_{n+1}=(1-\gamma_n)D_n+e_n,\qquad
+ \gamma_n\to0,\qquad (n+1)\gamma_n\to3/2 .
+\end{equation}
+The limit of $(n+1)\gamma_n$ exceeds one. Thus on a late tail the drop in $n|D_n|$ controls a positive multiple of $|D_n|$ up to the error $(n+1)|e_n|$. Summing gives
 \begin{equation}\label{eq:weighted}
  \sum_n(n+1)\abs{e_n}<\infty
  \quad\Longrightarrow\quad \sum_n\abs{D_n}<\infty .
 \end{equation}
-In particular, for positive tails $x_n,y_n\to0$ one may replace \emph{both} leading equivalents and the weighted hypothesis by the separate estimates
+Alternatively, take positive tails $x_n,y_n\to0$ and replace both leading equivalents and the weighted hypothesis by separate bounds for some real $p>4$,
 \[
  \abs{r_n(x)}\le C_x x_n^p,\qquad
  \abs{r_n(y)}\le C_y y_n^p
 \]
-eventually, for any real $p>4$ and finite nonnegative constants. The corresponding assertion for $p=4$ is false.
+eventually, with finite nonnegative constants. These imply the leading equivalents, making the weighted errors $O(n^{1-p/2})$. At $p=4$ the pair $y_n=x_n+x_n^2$ in \key{H2} shows that the separate estimates no longer guarantee summability.
 
-The proof is a weighted telescoping argument of Robbins--Siegmund type. The power case is a Chung comparison \cite{Chung54,Chung}. Szekeres \cite[Thm.~1c]{Szekeres} already gives a scaled difference limit for a common map under a derivative expansion. Compare also \cite[\S2.2.1]{Polyak}. For different sector inputs at common terminal coupling, \cite[Lemma I.29]{SGF} bounds a cubic-weighted supremum by controlling the derivative in inverse-square coordinates.
+The weighted argument is of Robbins--Siegmund type. The power case also follows by Chung comparison \cite{Chung54,Chung}. Szekeres \cite[Thm.~1c]{Szekeres} obtains a scaled difference limit for iterates of one map under a derivative expansion.
 
 \result{R2}{Exact criterion allowing signed cancellation}
-Under just the common leading equivalents of \key{R1}, the ordered tails
+This refinement is independent of the later small-data argument. Under just the common leading equivalents of \key{R1}, the ordered tails
 \[
  E_n=\lim_{m\to\infty}\sum_{j=n}^{n+m-1}e_j
+     =\sum_{j\ge n}\gamma_jD_j-D_n
 \]
-exist for every $n$, and
+exist for every $n$. Indeed $\gamma_nD_n=a(x_n^3-y_n^3)$ is absolutely summable and $D_n\to0$, so the identity follows by summing \eqref{eq:diff} in order. We have
 \begin{equation}\label{eq:iff}
  \sum_n\abs{D_n}<\infty
  \quad\Longleftrightarrow\quad
  \sum_n\abs{E_n}<\infty .
 \end{equation}
-
-The identity $E_n=\sum_{j\ge n}d_jD_j-D_n$ gives necessity. For sufficiency $D+E$ satisfies the same damped recursion with forcing $d_nE_n$ (Appendix~\ref{app:repair}). This combines ordinary remainder estimates \cite{Migda} with the weighted argument. Trench \cite{Trench} treats mode asymptotics under coefficient perturbations. Here cancellation concerns the weighted test. If $E\in\ell^1$, then $e$ itself is absolutely summable.
-
+Take absolute values \emph{after} forming the signed tails. This retains cancellation lost in \eqref{eq:weighted}. The identity gives necessity. For sufficiency, $D+E$ satisfies the damped recursion with forcing $\gamma_n E_n$, to which the weighted argument applies. If $E\in\ell^1$, then $e$ itself is absolutely summable. The extra latitude concerns its first absolute moment.
+\clearpage
 \subsection{The stronger activity equation}
-
-Write $k_n=\norm{K_n}$. Equations (10.65)--(10.66) posit a linear factor $q=b^{-\omega}$ and a remainder proportional to $k_n$ in the activity update. Taking norms gives the numerical system
+The earlier individual activity bounds (10.34), (10.39) and (10.56) allow a source of order $x_n^2$ even at $k_n=0$. The text near (10.39) and after (10.47) discusses generation of such a term. In (10.65)--(10.66), by contrast, the activity update has linear factor $q=b^{-\omega}$ and even the remainder bound contains a factor $k_n=\norm{K_n}$. Taking norms gives
 \begin{equation}\label{eq:mixed}
  \begin{split}
  0\le k_{n+1} &\le \big(q+C(x_n^2+k_n)\big)k_n,\\
@@ -214,33 +257,37 @@ Write $k_n=\norm{K_n}$. Equations (10.65)--(10.66) posit a linear factor $q=b^{-
  \qquad 0\le q<1,\quad C\ge0 .
  \end{split}
 \end{equation}
-The bounds in (10.34), (10.39) and (10.56) allow an additive source. The text around (10.39) and after (10.47) discusses generation of a quadratic term. An additive upper bound permits a sharper estimate without establishing it. Following Liu's distinction \cite[\S5]{Liu}, we grant \eqref{eq:mixed} separately, in the same coordinates and direction for each use.
+As Liu \cite[\S5]{Liu} emphasizes, an additive bound does not establish this stronger law. We impose \eqref{eq:mixed} separately. This assumption is conditional on using the same direction and coordinates throughout.
 
-\result{R3}{Two possibilities and a conditional repair of (10.59)}
+\result{R3}{Two scalar regimes and summability of one-step differences}
 Suppose $x_n>0$, $k_n\ge0$ on a tail, both tend to zero and \eqref{eq:mixed} holds eventually. Then $k_n$ contracts geometrically on a tail. Either
 \begin{equation}\label{eq:dichotomy}
  \abs{r_n(x)}\le3C x_n^5\ \text{eventually}
  \qquad\text{or}\qquad \sum_n\abs{x_n}<\infty .
 \end{equation}
-In particular this system with these limits is incompatible with \eqref{eq:quarter}, even without assuming (10.74).
+Once $k_n\le x_n^4$ sufficiently late, geometric decay of $k_n$ and a lower bound on $x_{n+1}/x_n$ preserve that inequality. Otherwise $x_n<k_n^{1/4}$ eventually, giving a summable majorant. Equation \eqref{eq:quarter} would give $G_n\to4a$ and hence $\lead{2a}(x)$. The first branch gives $\lead{a}(x)$ by \key{H3}, while the summable branch excludes every such positive leading equivalent.
 
-For two such trajectories with the same $a>0$ (possibly different $q,C$), assume either the coupling bound in \eqref{eq:compare} or that each has a leading equivalent $\lead{\lambda}$ for some positive coefficient. Then $\sum\abs{x_n-y_n}<\infty$. If $k_n=\norm{U_n}$ and the second trajectory has activity norm $\norm{V_n}$ in a common normed space, \eqref{eq:lip} with a fixed $L\ge0$ now gives
+For two such trajectories with common $a$ and possibly different $q,C$, assume in addition either $|x_n-y_n|\le A(x_n^2+y_n^2)$ as in \eqref{eq:compare}, or a leading equivalent $\lead{\lambda}$ for each trajectory with some positive coefficient for each. Then $\sum_n|x_n-y_n|<\infty$. Two fifth-order branches use \key{R1}. If one scalar is summable, say $x$, the two-square bound gives $y_n\le3x_n$ eventually, so both are summable. A shared map alone cannot replace the additional assumption, as \eqref{eq:branches} shows.
+
+Let the activity norms be $\norm{U_n},\norm{V_n}$ in a common space. For responses in another common normed space satisfying \eqref{eq:lip} with fixed $L\ge0$, we obtain
 \begin{equation}\label{eq:tails}
  \sum_n\norm{S_n-T_n}<\infty,\qquad
  \lim_{k\to\infty}\sum_{j\ge k}\norm{S_j-T_j}=0 .
 \end{equation}
 
-\result{R4}{Small bare entry selects the first branch}
-Fix $a>0$, $q\in[0,1)$, $C,D,F\ge0$ and a radius $\rho>0$. For sequences $x,k$ require \eqref{eq:mixed} at each index whose \emph{input} satisfies $0<x_n\le\rho$, $0\le k_n\le\rho$. Suppose
+\result{R4}{Small bare initial data select the fifth-order branch}
+Here convergence follows from local bounds. Fix $a>0$, $0\le q<1$, $C,D,F\ge0$ and $\rho>0$. Require \eqref{eq:mixed} whenever $0<x_n\le\rho$ and $0\le k_n\le\rho$. For a bare coupling $z>0$ assume
 \begin{equation}\label{eq:bare}
- 0\le k_0\le D z^2,\qquad \abs{x_0-z}\le F z^3
+ 0\le k_0\le D z^2,\qquad \abs{x_0-z}\le F z^3.
 \end{equation}
-for a bare value $z>0$. For all sufficiently small $z$, depending only on these fixed parameters, every input stays in the box, with $k_n\le x_n$. Both coordinates tend to zero, $k_n/x_n^4$ contracts geometrically on a tail, the first bound of \eqref{eq:dichotomy} holds eventually and $\lead{a}(x)$ follows.
+For all sufficiently small $z$, depending only on the fixed parameters, the trajectory remains in this region with $k_n\le x_n$. Both coordinates tend to zero, $k_n/x_n^4$ contracts geometrically on a tail, the first bound of \eqref{eq:dichotomy} holds eventually and $\lead{a}(x)$ follows.
 
-For the distinct boundary problem with an additive source see \cite[Hypothesis I.28 and Theorem I.33]{SGF}. A decreasing quantity $x_n+A k_n$ keeps the orbit in the box. See Appendix~\ref{app:repair} for the invariant region and both branches.
+The orders in \eqref{eq:bare} occur in (10.44)--(10.45). They must hold in the coordinates of \eqref{eq:mixed} at the very step where we start using it. For some $0<t<s<1$ with $t<s^4$, the proof in Appendix~\ref{app:repair} gives $k_{n+1}\le t k_n$ and $x_{n+1}\ge s x_n$. Thus $k_n/x_n$ decays geometrically from $O(z)$. The drop of $x_n+A k_n$ for a suitable $A$ controls $x_n^3$, giving $\sum_n x_n^3=O(z)$. These uniform bounds explain the error term in the next estimate.
+\clearpage
+\subsection{Uniform comparison for two bare starts}
 
-\result{R5}{The comparison for changing bare values}
-Use the fixed parameters of \key{R4}. There are $\delta>0$ and $B_*,J\ge0$ depending only on these parameters with the following property. Take two infinite trajectories $(x,k)$ and $(y,l)$ as in \key{R4} with respective bare values $0<z,w\le\delta$. They need not obey the same update map. Put
+\result{R5}{Two-sided estimate for the scalar sum}
+Fix the parameters of \key{R4}. There are $\delta>0$ and $B_*,J\ge0$ such that the following holds for any two trajectories $(x,k),(y,l)$ as in \key{R4} with bare values $0<z,w\le\delta$, even for different maps. Put
 \[
  D_*=\abs{1/z-1/w},\quad P_m=\abs{1/x_m-1/y_m},\quad
  A_m=\sum_{n<m}\abs{x_n-y_n}.
@@ -250,18 +297,22 @@ Then $A_\infty=\sum_{n\ge0}\abs{x_n-y_n}$ is finite, and
  \abs{P_m+aA_m-D_*}\le B_*(z+w),\qquad
  \abs{aA_\infty-D_*}\le B_*(z+w).
 \end{equation}
-For a sequence of such pairs with $z,w\to0$, the total $A_\infty$ tends to zero if and only if $D_*$ tends to zero. With $k_n=\norm{U_n}$, $l_n=\norm{V_n}$, suppose \eqref{eq:lip} holds from index zero with a common $L\ge0$. Then
+With $k_n=\norm{U_n}$, $l_n=\norm{V_n}$, suppose \eqref{eq:lip} holds from index zero with a common $L\ge0$. Then
 \begin{equation}\label{eq:matchedkernel}
  \sum_{n\ge0}\norm{S_n-T_n}\le
  L\left(\frac{D_*+B_*(z+w)}{a}+J(z^2+w^2)\right).
 \end{equation}
-In particular matching reciprocals suffice for this entire series to tend to zero. This includes the choice $z=w\to0$.
+As $z,w\to0$, $A_\infty\to0$ exactly when $D_*\to0$. This matching suffices for the response sum to vanish. Equal step numbers need not align physical scales.
 
-The key is to sum the absolute errors in $1/x_{n+1}-1/x_n=a x_n+u_n$ against the decreases of $x_n+A k_n$ and $k_n/x_n$. This costs $O(z)$ including the initial error. For $a x_n y_n\le1$ the unperturbed reciprocal distance drops by exactly $a|x_n-y_n|$. This argument accommodates changes of ordering. Appendix~\ref{app:repair} proves both bounds.
-
-Squaring the cubic step gives the standard quadratic marginal drift in $u=x^2$. Compare the single-path sum--integral estimate \cite[(2.12)]{BBS} and \cite[(B.6.12)]{Book}. Constructive analyses also compare changes of mass or cutoff \cite{Constructive}. Here we sum over equal step numbers from independent bare starts. This does not align physical scales in (10.78)--(10.81) or compute the shifted, weighted inter-horizon defect and physical data in \cite[Hypothesis I.31]{SGF}.
+\paragraph{Why reciprocals?}
+By \eqref{eq:mixed} and the bounds in \key{R4}, $|1/x_{n+1}-1/x_n-ax_n|\le C_*(x_n^3+k_n/x_n)$ for a uniform constant $C_*$. For $a x_n y_n\le1$,
+\[
+ |(1/x_n-1/y_n)+a(x_n-y_n)|=P_n-a|x_n-y_n|.
+\]
+Thus even across changes of ordering, the summed absolute errors cost $O(z+w)$ including initial mismatches. Telescoping gives the finite bound, so $A_m$ stays bounded. Failure of the infinite lower bound would force $P_m\ge\varepsilon>0$ for every $m$, impossible since $|x_m-y_m|=P_m x_m y_m$ and $m x_m y_m\to1/(2a)$ by \key{R4}.
 
 \section{Two limit tests for identification}\label{sec:tests}
+For a fixed pair, summability makes every sufficiently late tail small. What happens if the pair changes with the starting index?
 
 \result{T1}{Tails need not vanish uniformly over initial data}
 For each integer $m\ge2$ take
@@ -269,57 +320,92 @@ For each integer $m\ge2$ take
  x^{(m)}_n=(m^2+n)^{-1/2},\qquad
  y^{(m)}_n=(m^2+m+n)^{-1/2}.
 \]
-Both use the same positive update $w^2(1+z^2)=z^2$ from $z$ to $w$. From step zero they satisfy \eqref{eq:D} with $c=1/4$ and the fifth-order bound with $a=C=1/2$. For each $m$, $\sum_n\abs{x_n^{(m)}-y_n^{(m)}}<\infty$. Nevertheless
+Both use $z\mapsto w=z/\sqrt{1+z^2}$ and satisfy \eqref{eq:D} with $c=1/4$ and the fifth-order bound with $a=C=1/2$ from step zero. For each $m$ the differences are absolutely summable, yet
 \begin{equation}\label{eq:uniform}
  \sum_{n=m}^{m+m^2-1}\abs{x_n^{(m)}-y_n^{(m)}}\ge 1/16 .
 \end{equation}
+Here $y_n^{(m)}=x_{n+m}^{(m)}$. The initial reciprocal distance is $\sqrt{m^2+m}-m\ge1/3$. Thus these starts miss the vanishing criterion in \key{R5}.
 
-\begin{proof}
-Use \eqref{eq:sample} and \key{R1}. Suppressing $m,n$, we have $0<y\le x$, $mx\le1$ and $(x-y)(x+y)=m x^2 y^2$. Hence $m y^3/2\le x-y\le x^2$. Throughout the block $n\le2m^2$ so $y\ge1/(2m)$. There are $m^2$ terms, each at least $1/(16m^2)$. Here $y_n^{(m)}=x_{n+m}^{(m)}$. The initial reciprocal distance is $\sqrt{m^2+m}-m\ge1/3$, so these starts do not meet the vanishing criterion in \key{R5}.
+\prooflink{T1}\begin{proof}
+For $0<z\le1/2$ put $v=\sqrt{1+z^2}$. Then $(z-w)/z^3=1/(v(1+v))\ge1/4$ and $|w-z+z^3/2|\le z^5/2$. Apply \key{R1}. Suppressing $m,n$, we have $0<y\le x$, $mx\le1$ and $(x-y)(x+y)=m x^2 y^2$. Hence $m y^3/2\le x-y\le x^2$. In the block $n\le2m^2$, so $y\ge1/(2m)$. Each of the $m^2$ terms is at least $1/(16m^2)$.
 \end{proof}
-
+\clearpage
+\subsection{From one step to a fixed time}
 \result{T2}{One-step sums and a fixed physical time}
-In a common two-dimensional real Hilbert space, positive definite contraction semigroups can satisfy \eqref{eq:tails} at the mesh steps, have the same vacuum and observable, and give different correlations at time one. They can also satisfy the displayed numerical interlacing and finite telescoping estimates in (10.78), (10.80) and (10.81).
+Two positive definite contraction semigroups can have the same vacuum and observable and satisfy \eqref{eq:tails} at mesh steps, yet give different correlations at time one. This persists for a family meeting the small-data hypotheses of \key{R5} in which the \emph{entire} response sum tends to zero.
 
-\begin{proof}
-In the Euclidean operator norm use
+\prooflink{T2}\begin{proof}
+On a common real Euclidean plane, with its operator norm, put
 \[
- P(t)=\begin{pmatrix}1&0\\0&e^{-t}\end{pmatrix},\quad
- X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad
- \Omega=\binom10,\quad
- H=\frac{1}{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+ P(t)=\begin{pmatrix}1&0\\0&e^{-t}\end{pmatrix},\qquad
+ X=\begin{pmatrix}0&1\\1&0\end{pmatrix},\qquad
+ \Omega=\binom10 .
 \]
-For $t\ge0$, $P(t)$ is a positive definite contraction, $P(0)=I$, $P(t+u)=P(t)P(u)$ and $P(t)\Omega=\Omega$. The orthogonal involution $H$ takes $X$ to $\operatorname{diag}(1,-1)$ and $P(t)$ to a symmetric stochastic matrix with diagonal $(1+e^{-t})/2$ and off-diagonal $(1-e^{-t})/2$. Thus the example also has a two-state transition interpretation.
-
-Let $\tau_n=2^{-n}$ and $P_{m,n}=P(m\tau_n)$ for $m=1,2$. Since
-$\norm{P(u)-P(v)}=\abs{e^{-u}-e^{-v}}\le\abs{u-v}$ for $u,v\ge0$, we have $\norm{P_{1,n}-P_{2,n}}\le\tau_n$. This gives \eqref{eq:tails}. But
+For $t\ge0$, $P(t)$ is a positive definite contraction with $P(0)=I$, $P(t+u)=P(t)P(u)$ and $P(t)\Omega=\Omega$. Compare the two evolutions $t\mapsto P(mt)$ with rates $m=1,2$. At mesh $\tau_n=2^{-n}$ write $P_{m,n}=P(m\tau_n)$. For $u,v\ge0$,
+\[
+ \norm{P(u)-P(v)}=|e^{-u}-e^{-v}|\le|u-v|.
+\]
+Thus $\norm{P_{1,n}-P_{2,n}}\le\tau_n$, giving \eqref{eq:tails}. But time one requires $2^n$ steps, so
 \[
  P_{m,n}^{\,2^n}=P(m),\qquad
  \langle\Omega,X P_{m,n}^{\,2^n}X\Omega\rangle=e^{-m}.
 \]
-The absolute difference $\Delta_n=e^{-1}-e^{-2}>0$ is constant. For every nonnegative error sequence $u_n$ it satisfies both
+The difference $e^{-1}-e^{-2}>0$ is independent of the mesh.
+
+\medskip
+\noindent\emph{Now let the entire sum tend to zero.}
+Fix $a,\rho>0$. In row $i$ take equal bare couplings $z=w=\sqrt{\tau_i}$ and the same scalar sequence $x_0=z$, $x_{n+1}=x_n-ax_n^3$ for both rates. Use nonnegative scalar activities
+\[
+ k_n^{(m)}=m\tau_{n+i},\qquad m=1,2 .
+\]
+Their initial values are $z^2$ and $2z^2$. The local bounds \eqref{eq:mixed} and initial bounds \eqref{eq:bare} hold with $q=1/2$, $D=2$ and $F=C=0$. For large $i$, \key{R5} applies. The common response $k\mapsto P(k)$ satisfies \eqref{eq:lip} with $L=1$. In fact
+\[
+ \sum_{n\ge0}\norm{P(\tau_{n+i})-P(2\tau_{n+i})}
+ \le \sum_{n\ge0}\tau_{n+i}=2\tau_i\longrightarrow0 .
+\]
+At mesh $\tau_{n+i}$ the time-one power is $2^{n+i}$. The correlations remain $e^{-1}$ and $e^{-2}$ in every row.
+\end{proof}
+
+\paragraph{A sufficient estimate for powers.}
+A small sum across meshes does not control repetition at one mesh. For contractions on a common space, induction gives
+\begin{equation}\label{eq:power}
+ \norm{A^J-B^J}\le J\norm{A-B}.
+\end{equation}
+Hence $\norm{A_n-B_n}=o(\tau_n)$ suffices for agreement of powers in the limit if $J_n\tau_n$ stays bounded and $\tau_n>0$. This sufficient condition is related to the consistency estimates of \cite{Lax}. The polymer norm in (10.58) has not been identified with this operator norm. One must also compare states and observables on identified spaces.
+\clearpage
+\subsection{Two telescoping arguments in the June paper}
+The proof of Theorem 10.8 gives a separate argument. It fixes $a_k=a_0L^{-k}$ and compares the transfer operators of the two constructions. Here $L$ is the refinement factor. The interlacing relation (10.78) links neighboring scales by a partial isometry $V_k$, a subtracted positive operator $D_k$ and a summable error $E_k$. It places $V_k$ on both sides of the power $T_k^b$. The argument after (10.79) also uses $V_k V_k$ as an identity insertion.
+
+\paragraph{Refinement and the starting scale.}
+Specialize the numerical relation to $L=b=2$ with $V_n=I$ and $D_n=0$ in the source notation. All spaces in \key{T2} are already identified. Exact refinement squares the finer step, whereas the printed order squares the coarser one. The two relations are
+\[
+ P_{m,n+1}^2=P_{m,n},\qquad
+ P_{m,n+1}=P_{m,n}^2+E_{m,n}.
+\]
+Defining $E_{m,n}$ by the second equality gives $E_{m,n}\Omega=0$ and $\norm{E_{m,n}}\le2m\tau_n\le4\tau_n$, a common summable bound. Thus the numerical relation holds even in the printed order. Appendix~\ref{app:tests} discusses positive insertions separately.
+
+For our observable the absolute discrepancy $\Delta_n=e^{-1}-e^{-2}$ satisfies the inequalities of (10.80)--(10.81) for \emph{any} nonnegative error budget $u_n$,
 \[
  \Delta_{n+1}\le\Delta_n+u_n,\qquad
  \Delta_n\le\Delta_0+\sum_{j<n}u_j .
 \]
-Exact refinement is $P_{m,n+1}^2=P_{m,n}$. Even in the order printed in (10.78), take $V_n=I$, $D_n=0$ and $E_{m,n}=P_{m,n+1}-P_{m,n}^2$. This error kills $\Omega$ and its norm is at most $2m\tau_n\le4\tau_n$, a common summable bound.
-\end{proof}
+The authors suggest after (10.81) that the initial difference \textquotedblleft{}can be absorbed\textquotedblright{} by \textquotedblleft{}adjusting the starting scale\textquotedblright{}. The example has the same positive discrepancy at every starting scale. A finite bound on the initial difference need not make it small.
 
-The suggestion after (10.81) that the initial difference \textquotedblleft{}can be absorbed\textquotedblright{} by \textquotedblleft{}adjusting the starting scale\textquotedblright{} needs a further estimate. The example has the same positive discrepancy at every starting scale. Finite Lipschitz distance supplies no such smallness. Theorem~10.8 refines by $L$ while (10.78) takes a power $b$ of the coarser step. Even for $L=b=2$ the exact power relation here runs in reverse.
+\paragraph{Could the earlier estimates supply the comparison?}
+For fixed observables and admissible pairs of projector and blocking schemes, Theorem 9.3 (\S9.1) asserts a bound (9.28) tending to zero with the mesh. The kernel estimate (9.32) contains a spacing factor $a_\ell$ absent from (10.58). Yet control of changes with scale still leaves an endpoint to compare. Write $S_j^A,S_j^B$ for the two correlations and $\delta_j^A=S_j^A-S_{j+1}^A$, and similarly for $B$. Subtracting the finite telescopes in (9.34) gives
+\[
+ S_k^A-S_k^B=S_K^A-S_K^B+
+       \sum_{j=k}^{K-1}(\delta_j^A-\delta_j^B).
+\]
+The terminal difference is absent from (9.35), as RAKL\_math \#172 observed \cite{RAKL}. In \key{T2} both increments vanish while that difference stays positive. This tests the subtraction alone. We have not verified the admissible regulator, locality or scheme comparison hypotheses for these matrices. To use this route one needs both applicability to the proposed pair and justification for dropping the terminal contribution.
 
-An operator error $o(\tau_n)$ suffices for agreement of contraction powers at bounded times, a consistency estimate related to \cite{Lax}. States and observables require separate comparison. For admissible pairs the bound (9.28) in Theorem~9.3 tends to zero as $k\to\infty$, and (9.32) carries a factor $a_\ell$ absent from (10.58). But subtracting (9.34) leaves a terminal difference absent from (9.35), as noted in RAKL\_math \#172 \cite{RAKL}. In \key{T2} both correlations have zero scale increments while their difference stays positive. This tests the subtraction alone. The terminal limit and applicability to these families both need justification.
-
-\paragraph{Scope.}
-The December paper \cite[Prop.~H.31, Cor.~H.32]{SGF} already prices a blocking error in physical units. Its Corollary I.34 and the archive's \code{YM.UVShift.running_countermodel} separate coordinate control from uniform decay. Here we test equality between two families at fixed time. The June estimates examined above do not establish this equality. The orientation assumed in \key{R3}--\key{R5} lacks justification for the physical blocking step. The existence of either continuum limit and the Yang--Mills gap remain outside these tests.
-
-\paragraph{Preparation and review.}
-The project owner designed and supervised the research framework and directed the investigation. AI agents performed the mathematical research, formalization and substantive manuscript drafting, including source comparisons and adversarial checks. The project owner has no advanced mathematical training and cannot independently certify the reasoning. The reviews are internal. Authorship awaits approval.
-
+\paragraph{Conclusion.}
+Under the stronger recursion and small-data bounds, the reciprocal bare values determine the total absolute coupling difference at equal step numbers to the accuracy of \eqref{eq:match}. Applying that estimate requires a consistent physical direction for both coordinates and matching of scales. Even vanishing total one-step error can leave a fixed discrepancy at time one. The June estimates examined here leave the identification unproved. The existence of the two limits and the Yang--Mills gap remain outside these tests.
 \clearpage
 \appendix
 \begin{center}\Large\bfseries\color{ink} Mathematical supplement\end{center}
 \section{Scale estimates and examples}\label{app:scale}
-\begin{proof}[Proof of \key{S1}]
+\prooflink{S1}\begin{proof}[Proof of \key{S1}]
 Summing $c x_n^3\le x_n-x_{n+1}$ gives summable cubes and hence the limit zero. The denominators are $-\ell$ and $\ell$. Set
 \[
  \eta=\min\{\delta,\sqrt{B/(2(C+1))}\}.
@@ -329,9 +415,9 @@ At interior points with $f\le\eta$, \eqref{eq:W} gives $f'<0$. If $0<u<v\le M$ a
 
 A same-scale change $\abs{x_n-y_n}\le A y_n^3$ with $y_n>0$ tending to zero gives $x_n/y_n\to1$. It cannot recover the proposed fixed descending comparison on that weak branch. Smallness of $x_n$ alone is not being used to assume smallness of a scheme comparator.
 
-There are two difficulties with a literal interpolation reading. First, on any open constant cell of value $0<z\le\eta$ the classical derivative vanishes and the residual $Bz^3$ exceeds $Cz^5$. This applies also to the increasing cells of (10.64). Second, the descending cells eventually miss every fixed compact subset of $(0,M]$, since $\mu_n^-\to0$. There is no specified sequence of interpolants at a fixed momentum in the sentence after (10.57). If one supplies such a family, its values at two fixed points $u<v$ covered by the decreasing-step regime obey $F_j(u)\le F_j(v)$ once all intervening steps satisfy \eqref{eq:D}. Ratio convergence at both points is impossible when $f(u)\le\eta$, by the strict opposite order proved above.
+On any open constant cell of value $0<z\le\eta$ the classical derivative vanishes and the residual $Bz^3$ exceeds $Cz^5$. This applies also to the increasing cells of (10.64). The descending cells eventually miss every fixed compact subset of $(0,M]$, since $\mu_n^-\to0$. There is no specified sequence of interpolants at a fixed momentum in the sentence after (10.57). For a family of piecewise-constant interpolants on descending grids, the values at two fixed points $u<v$ covered by the decreasing-step regime obey $F_j(u)\le F_j(v)$ once all intervening steps satisfy \eqref{eq:D}. Ratio convergence at both points is impossible when $f(u)\le\eta$, by the strict opposite order proved above.
 
-\begin{proof}[Proof of \key{S2}]
+\prooflink{S2}\begin{proof}[Proof of \key{S2}]
 The derivative is negative in the interior. Cauchy's mean value theorem applied to $f$ and $\log$ gives a value $z\in[y,x]$ at an interior point with
 $\abs{x-y-\alpha z^3}\le CLz^5$. Hence $x-y\le3\alpha x^3/2$. For any $w\in[y,x]$,
 $\abs{w^3-z^3}\le3x^2(x-y)$, so replacing $z$ by $w$ costs at most $9\alpha^2 x^5/2$. The smallness hypothesis ensures $y\ge x/2$. Take $w=x,y$ in turn.
@@ -345,9 +431,10 @@ Suppose $x_n$ is eventually positive, $x_n\to0$ and $\abs{x_{n+1}-x_n+a x_n^3}\l
 The curve solves the exact negative beta equation for $u>1$, satisfies \eqref{eq:W} with $C=0,\delta=1/2$, and $f_B(b^n)=s_n(a,1)$. For any $D>0$ consecutive samples $z,w$ obey $w^2(1+2az^2)=z^2$. Factoring $z^2-w^2$ gives $0<z-w\le az^3$ and $\abs{w-z+az^3}\le 2a^2z^5$. In particular \eqref{eq:D} holds eventually with $c=a/2$.
 
 \paragraph{Changing conventions.}
-One could assign the descending coordinate the meaning of a length and its reciprocal that of a momentum. The two opposite secants above then apply to different variables. This requires changing the interpretation of (10.57) with respect to the printed variable. Alternatively one can keep momentum, use the ascending grid for ultraviolet evolution, and distinguish it from the step $a_{k+1}=b a_k$ for the lattice spacing after (10.38). Reversing the order of a scalar flow does not justify retaining a forward bound for the other coordinates. Already $k_+=qk$ for $k>0$, $0<q<1$, gives $k=k_+/q>\theta k_+$ for every $\theta\le1$. Nor does changing to a positive cubic preserve indefinite weak evolution in the same direction. If $x_{j+1}\ge x_j+c x_j^3$ for $m$ successive steps starting at $x_0>0$, then $x_m\ge x_0+mc x_0^3$ by induction.
+Reading the descending coordinate as length would change the variable in (10.57). Alternatively one can keep momentum, use the ascending grid for ultraviolet evolution, and distinguish it from the step $a_{k+1}=b a_k$ for the lattice spacing after (10.38). Reversing the order of a scalar flow does not justify retaining a forward bound for the other coordinates. Already $k_+=qk$ for $k>0$, $0<q<1$, gives $k=k_+/q>\theta k_+$ for every $\theta\le1$. Nor does changing to a positive cubic preserve indefinite weak evolution in the same direction. If $x_{j+1}\ge x_j+c x_j^3$ for $m$ successive steps starting at $x_0>0$, then $x_m\ge x_0+mc x_0^3$ by induction.
 
-\begin{proof}[Proof of \key{S3}]
+\clearpage
+\prooflink{S3}\begin{proof}[Proof of \key{S3}]
 Write $h(z)=z^{-2}$. For positive $w\le z-cz^3$,
 $h(w)-h(z)\ge2(z-w)/z^3\ge2c$ by factoring the difference. On the continuous interval,
 $\mu(h\circ f)'(\mu)\ge B$, whence
@@ -370,9 +457,9 @@ All $m$ decrements hold with $c=a/2$ since $1+2ap\ge4a$. Yet
  \left|\frac{x_j}{f_B(t)}-1\right|\le\frac{2}{m+1}
  \quad (u_{j+1}\le t<u_j,\ j<m).
 \end{equation}
-The ratio bound also holds at the nodes, including $j=m$. There $(x_j/f_B(u_j))^2=(1+2a(p-j))/(1+2a(p+j))$. The deficit of the ratio is at most the deficit of its square, bounded by $2j/p$. On a cell, monotonicity bounds the deficit using $x_{j+1}$ at the lower endpoint. After writing $t=b^p s$, the cells eventually cover each compact subset of $0<s<1$ with the same error bound. Thus a family of moving ultraviolet windows can give excellent ratios even with opposite steps. For any fixed $A$ the two final endpoint conditions in \key{S3} cannot both hold for sufficiently large $m$.
+The ratio bound also holds at the nodes, including $j=m$. There $(x_j/f_B(u_j))^2=(1+2a(p-j))/(1+2a(p+j))$. The deficit of the ratio is at most the deficit of its square, bounded by $2j/p$. On a cell, monotonicity bounds the deficit using $x_{j+1}$ at the lower endpoint. After writing $t=b^p s$, the cells fill $[b^{-m},1)$ in the $s$ coordinate. They eventually cover each compact subset of $0<s<1$ with the same error bound. Thus a family of moving ultraviolet windows can give excellent ratios even with opposite steps. For any fixed $A$ the two final endpoint conditions in \key{S3} cannot both hold for sufficiently large $m$.
 
-\begin{proof}[Proof of \key{S4}]
+\prooflink{S4}\begin{proof}[Proof of \key{S4}]
 Sampling the second condition gives the first with $K=L\ell+9a^2/2$ by \key{S2}, since both smallness requirements hold on all late cells.
 
 Conversely, use cubic Hermite interpolation with prescribed endpoint slopes, a standard device in differential equation error analysis \cite[\S2]{Higham}. Write $t=(\log\mu-\log M)/\ell=n+s$, $0\le s\le1$. Set $x=x_n$, $y=x_{n+1}$, $r=y-x+a x^3$ and take
@@ -393,51 +480,43 @@ This gives positivity, convergence to zero and
 Since $\mu f'=p'/\ell$, take $L=32(2K+33a^2)/\ell$.
 \end{proof}
 
-The leading equivalent alone cannot supply either condition, even granting \eqref{eq:D} and a bounded inverse-square offset. Put $D=1+2a$ and
+The leading equivalent alone does not suffice, even with \eqref{eq:D} and a bounded inverse-square offset. For alternating increments $3a,a$, put $D=1+2a$ and
 \[
  x_n=\bigl(D+2an+a(n\bmod 2)\bigr)^{-1/2}.
 \]
-The even and odd terms use $s_n(a,D)$ and $s_n(a,D+a)$ respectively. Thus $x_n\sqrt{2an}\to1$ and $x_n/s_n(a,D)\to1$. These are samples of $s_j(a/2,D)$ at $j=2n+(n\bmod2)$. Each index advance is at least one, so \eqref{eq:D} holds with $c=a/4$. Yet $x_{n+1}^{-2}-x_n^{-2}$ alternates between $3a$ and $a$. Any finite limit of $(x_n-x_{n+1})/x_n^3$ would force these increments to converge by the gain identity in Appendix~\ref{app:sum}. Thus even the corrected time unit does not turn leading order into (10.75). This example tests the numerical implication alone, without the stronger recursion used later.
+The even and odd terms use $s_n(a,D)$ and $s_n(a,D+a)$ respectively. Thus $x_n\sqrt{2an}\to1$ and $x_n/s_n(a,D)\to1$. These are samples of $s_j(a/2,D)$ at $j=2n+(n\bmod2)$. Each index advance is at least one, so \eqref{eq:D} holds with $c=a/4$. Any finite limit of $(x_n-x_{n+1})/x_n^3$ would force these increments to converge by the \hyperlink{proof.H3}{gain identity below}. Thus even the corrected time unit does not turn leading order into (10.75). This example tests the numerical implication alone, without the stronger recursion used later.
 
 \section{Summation and the inverse square}\label{app:sum}
 \key{H1} contradicts the explicit square-sum convergence assertion between (10.55) and (10.56) if the trajectory has (10.63). The word \emph{product} there is followed by a sum symbol, and it is sums that (10.59) uses. The decrement by itself allows both outcomes. The samples \eqref{eq:sample} have $\lead{a}$ and divergent square sum, whereas $x_n=4^{-(n+1)}$ satisfies \eqref{eq:D} with $c=1$ and has summable squares.
 
-\begin{proof}[Proof of \key{H2}]
-For $x_n=s_n(a,D)$ take the fixed real response $T(x,U)=x+U$ and $V=0$. The following choices work for every $q\in[0,1)$ with $L=A=C=1$.
-\begin{center}
-\begin{tabular}{@{}lccc@{}}
-\toprule
-Choice & $y_n$ & $U_n$ & $d_n$\\
-\midrule
-Coupling only & $x_n+x_n^2$ & $0$ & $x_n^2$\\
-Activity only & $x_n$ & $x_n^2$ & $x_n^2$\\
-Coincidence & $x_n$ & $0$ & $0$\\
-\bottomrule
-\end{tabular}
-\end{center}
+For the same sequence with one unit per step, (10.63) and (10.74) agree only if $\log b=1$. The text after (10.74) instead allows a log momentum increment $\log b$ per step. Part~4 (\code{main.tex}, lines 20418 and 21085) invokes exponential decay of the full activity and a two-sided comparison with the renormalized coupling. Geometric decay would contradict (10.63) if applied to the same sequence and index. The identification of those variables needs justification.
+
+\prooflink{H2}\begin{proof}[Proof of \key{H2}]
+Take the three rows in the table of \key{H2}. The response bound follows from the triangle inequality.
 In the first row $y_n/x_n\to1$, $y_n\le2x_n$ eventually and $y_n-y_{n+1}\ge x_n-x_{n+1}\ge(a/2)x_n^3$ eventually. In the second, $U_{n+1}\le x_n^2$. Apply \key{H1}.
 \end{proof}
 
-These examples test numerical implications using a Lipschitz response. They do not model the two proposed gauge theories. A divergent majorant does not imply that the kernels differ. Even the conclusion $\norm{K_n}\to0$ suggested by (10.56) can survive. If $p_n\ge0$ and $p_{n+1}\le q p_n+r_n$ on a tail with $r_n\to0$, then eventually $r_n\le(1-q)\varepsilon/2$. Iteration from there gives $p_{k+j}\le q^j p_k+\varepsilon/2$, proving the limit.
+Even the conclusion $\norm{K_n}\to0$ suggested by (10.56) can survive. If $p_n\ge0$ and $p_{n+1}\le q p_n+r_n$ on a tail with $r_n\to0$, then eventually $r_n\le(1-q)\varepsilon/2$. Iteration from there gives $p_{k+j}\le q^j p_k+\varepsilon/2$, proving the limit.
 
 \paragraph{Cost of iterating the comparison.}
 Liu \cite[\S5]{Liu} notes the $O(1/n)$ bound from a geometric contraction with an additive square source. We compute the coefficient for the iterated two-trajectory bound. For $\lead{\lambda}(x),\lead{\nu}(y)$, $C>0$, $0\le q<1$, take $r_n=C(x_n^2+y_n^2)$. At any fixed start $k$, the iterated upper bound in \eqref{eq:compare} starting from $u\ge0$ is
 \[
- P_0=u,\qquad P_{m+1}=qP_m+r_{m+k},\qquad
- P_m=q^m u+\sum_{j=0}^{m-1}q^j r_{m-1-j+k}.
+ M_0=u,\qquad M_{m+1}=qM_m+r_{m+k},\qquad
+ M_m=q^m u+\sum_{j=0}^{m-1}q^j r_{m-1-j+k}.
 \]
 It bounds $p_{m+k}$ if $p_k\le u$ and the comparison holds from $k$, by induction. Compare Polyak \cite[Lemma 3 and corollary]{Polyak}. This is the same geometric convolution as in (10.56) with the two-square forcing after (10.59). Put $d=C(1/(2\lambda)+1/(2\nu))$. Then
 \[
- P_m\to0,\qquad mP_m\to\frac{d}{1-q},\qquad
- \frac1{\log m}\sum_{j=0}^{m-1}P_j\to\frac{d}{1-q}>0 .
+ M_m\to0,\qquad mM_m\to\frac{d}{1-q},\qquad
+ \frac1{\log m}\sum_{j=0}^{m-1}M_j\to\frac{d}{1-q}>0 .
 \]
-Indeed $n r_n\to d$, giving $P_m\to0$ as above. For $w_m=mP_m$,
+Indeed $n r_n\to d$, giving $M_m\to0$ as above. For $w_m=mM_m$,
 \[
- w_{m+1}-qw_m=qP_m+(m+1)r_{m+k}\to d .
+ w_{m+1}-qw_m=qM_m+(m+1)r_{m+k}\to d .
 \]
-The same contraction argument on $\abs{w_m-d/(1-q)}$ gives the second limit. The last follows by the same Stolz--Ces\`aro argument as in \key{H1}, applied to $mP_m\to d/(1-q)$. Thus this upper bound has a divergent sum even though it tends to zero. Coincident data in \key{H2} preclude inferring a strictly positive lower bound on the actual activity difference.
+The same contraction argument on $\abs{w_m-d/(1-q)}$ gives the second limit. The last follows by the same Stolz--Ces\`aro argument as in \key{H1}, applied to $mM_m\to d/(1-q)$. Thus this upper bound has a divergent sum even though it tends to zero. Coincident data in \key{H2} preclude inferring a strictly positive lower bound on the actual activity difference.
 
-\begin{proof}[Proof of \key{H3}]
+\clearpage
+\prooflink{H3}\begin{proof}[Proof of \key{H3}]
 The speed $v_n=(x_n-x_{n+1})/x_n^3$ tends to $a$. Put $t_n=x_{n+1}/x_n=1-v_nx_n^2$. Then $t_n\to1$ and
 \[
  G_n(x)=v_n\frac{1+t_n}{t_n^2}\to 2a .
@@ -458,7 +537,7 @@ Analyticity and the additional decrement in (10.42) still permit the activity ob
 \]
 For $a x^2\le1/2$ one has $\abs{w}\le\abs{x}(1-a x^2/2)$ and $\abs{dw^2}\le q\abs{k}+x^2$ for any $q\in[0,1)$. Both scalar remainders are zero. Start both maps at $(z,0)$ with $z>0$ and $a z^2\le1/2$. Their common scalar is the Euler sequence of \key{H3}. From index one onward their activities are $0$ and $x_n^2$. Thus \eqref{eq:lip}--\eqref{eq:compare} hold with the response of \key{H2}, and every tail of $\sum d_n$ diverges. The activity for $d=1$ is not summable and consequently has no exponential upper bound. This test uses different activity maps. Nothing here asserts that either map arises from an admissible regulator.
 
-\paragraph{What if Hypothesis 1 is granted?}
+\paragraph{Individual and relative inverse-square bounds.}
 The asserted bounded individual offset after (10.4) fails for the Euler recurrence by \key{H3}. Under the controlled expansion of \cite[Def.~I.14, Thm.~I.17]{SGF} with cubic $-a$, quintic $+\beta_1$ and seventh-order remainder, their logarithmic coefficient is $(3a^2-2\beta_1)/(2a)$. Thus boundedness requires $2\beta_1=3a^2$ in that class. The comparison uses only a bounded \emph{relative} offset and a common envelope $w_n$ with summable cubes. For $0<x_n,y_n\le w_n$ and $|h(x_n)-h(y_n)|\le C$ on a tail,
 \[
  |x_n-y_n|=|h(x_n)-h(y_n)|\,\frac{x_n^2y_n^2}{x_n+y_n}\le Cw_n^3.
@@ -466,13 +545,9 @@ The asserted bounded individual offset after (10.4) fails for the Euler recurren
 Compare \cite[(I.161)]{SGF}. Bounded individual offsets from $2an$ suffice with $w_n=s_n(a/2,1)$ eventually. Summable activity norms then give a summable right side in \eqref{eq:lip}.
 
 \section{Proofs for the conditional comparisons}\label{app:repair}
-\begin{proof}[Proof of \key{R1}]
-The cubic difference factors exactly. The leading equivalents give
-\begin{equation}\label{eq:diff}
- D_{n+1}=(1-d_n)D_n+e_n,\qquad
- d_n\to0,\qquad (n+1)d_n\to3/2 .
-\end{equation}
-Eventually $d_n\le1$ and $(n+1)d_n\ge5/4$. Thus
+\prooflink{R1}\begin{proof}[Proof of \key{R1}]
+Use the difference equation and limits in \eqref{eq:diff}.
+Eventually $\gamma_n\le1$ and $(n+1)\gamma_n\ge5/4$. Thus
 \begin{equation}\label{eq:reserve}
  \abs{D_n}\le 4n\abs{D_n}-4(n+1)\abs{D_{n+1}}+4(n+1)\abs{e_n}.
 \end{equation}
@@ -486,26 +561,29 @@ $0\le z^2-w^2\le2(a+C)z^4$ and $0\le(z+z^2)^3-z^3\le7z^4$. In
 these give $\abs{r_n(y)}\le(9a+3C)y_n^4$. The other bound holds with $C$, yet $\abs{D_n}=x_n^2$.
 \end{proof}
 
-\begin{proof}[Proof of \key{R2}]
-Both cube sequences are absolutely summable, for instance by eventual comparison with $4s_n(a,1)$ before cubing. Thus $d_n D_n=a(x_n^3-y_n^3)$ is absolutely summable. Summing \eqref{eq:diff} in order and using $D_n\to0$ gives
+\clearpage
+\prooflink{R2}\begin{proof}[Proof of \key{R2}]
+Both cube sequences are absolutely summable, for instance by eventual comparison with $4s_n(a,1)$ before cubing. Thus $\gamma_n D_n=a(x_n^3-y_n^3)$ is absolutely summable. Summing \eqref{eq:diff} in order and using $D_n\to0$ gives
 \[
- E_n=\sum_{j\ge n}d_jD_j-D_n .
+ E_n=\sum_{j\ge n}\gamma_jD_j-D_n .
 \]
-If $D$ is absolutely summable, so is $((n+1)d_nD_n)_n$, by the bound on $(n+1)d_n$. The absolute tails of $d_j D_j$ are then summable since index $j$ is counted $j+1$ times. This proves necessity. Conversely, set $Z_n=D_n+E_n$. Since $E_n-E_{n+1}=e_n$,
+If $D$ is absolutely summable, so is $((n+1)\gamma_nD_n)_n$, by the bound on $(n+1)\gamma_n$. The absolute tails of $\gamma_j D_j$ are then summable since index $j$ is counted $j+1$ times. This proves necessity. Conversely, set $Z_n=D_n+E_n$. Since $E_n-E_{n+1}=e_n$,
 \[
- Z_{n+1}=(1-d_n)Z_n+d_n E_n .
+ Z_{n+1}=(1-\gamma_n)Z_n+\gamma_n E_n .
 \]
-The argument of \eqref{eq:reserve} applies with $Z_n$ and $d_n E_n$. If $E$ is absolutely summable then $\sum(n+1)\abs{d_n E_n}<\infty$, so $Z$ and then $D$ are absolutely summable.
+The argument of \eqref{eq:reserve} applies with $Z_n$ and $\gamma_n E_n$. If $E$ is absolutely summable then $\sum(n+1)\abs{\gamma_n E_n}<\infty$, so $Z$ and then $D$ are absolutely summable.
 \end{proof}
 
-\begin{proof}[Proof of \key{R3}]
+This combines the ordinary remainder estimates of \cite{Migda} with weighted summation. Trench \cite{Trench} studies mode asymptotics for coefficient perturbations. Here the signed forcing is additive. For a different comparison, Lemma I.29 of \cite{SGF} fixes common terminal coupling and bounds a cubic-weighted supremum by controlling the derivative in inverse-square coordinates.
+
+\prooflink{R3}\begin{proof}[Proof of \key{R3}]
 Eventually $k_{n+1}\le t k_n$ for some $0\le t<1$. Put $s=(3+t)/4$, so $t\le s^4$ and $s<1$. At any sufficiently late index with $k_n\le x_n^4$, \eqref{eq:mixed} gives the fifth-order bound in \eqref{eq:dichotomy}. Hence $x_{n+1}\ge s x_n$, and
 $k_{n+1}\le t x_n^4\le x_{n+1}^4$. The bound persists. If there is no such index then eventually $x_n< k_n^{1/4}$, a summable majorant. On the first branch \key{H3} gives the leading coefficient $a$. On the second branch no positive leading equivalent is possible, by \key{H1} and $x_n^2\le x_n$ eventually. This also excludes \eqref{eq:quarter}, which would force coefficient $2a$.
 
 Two fifth-order branches give the difference estimate by \key{R1}. If either coupling is summable, say $x$, the comparison $\abs{x-y}\le A(x^2+y^2)$ with $Ax,Ay\le1/2$ implies $y\le3x$. Both are then summable. Finally $\norm{U_n-V_n}\le\norm{U_n}+\norm{V_n}$ has a summable geometric majorant on a tail. Apply \eqref{eq:lip}.
 \end{proof}
 
-The second possibility is real, even for a common polynomial update. Consider
+The extra assumption for a pair cannot simply be dropped. The second possibility is real, even for a common polynomial update. Consider
 \begin{equation}\label{eq:branches}
  (x,k)\longmapsto \big(x-x^3-\tfrac34 k^2+k^6,\ k/2\big).
 \end{equation}
@@ -513,7 +591,8 @@ For $x\ge0$, $0\le k\le1$ this has the error bounds with $a=1$, $q=1/2$, $C=2$. 
 
 For a geometric precedent see Ueda \cite[Prop.~7.2]{Ueda}, for a holomorphic map with quadratic neutral term. Here only inequalities on sequences are imposed.
 
-\begin{proof}[Proof of \key{R4}]
+\clearpage
+\prooflink{R4}\begin{proof}[Proof of \key{R4}]
 Take $t=(1+q)/2$, $s=(7+t)/8$, $A=2C/(1-t)$. Then $t<s^4$, since $s^4\ge4s-3>t$. Take $0<R\le\min(1,\rho)$ small enough for
 \[
  C R^2\le a/2,\qquad q+C(R^2+R)\le t,\qquad
@@ -527,9 +606,9 @@ For small $z$ the initial conditions give $x_0>0$, $k_0\le x_0$ and $V_0\le R$, 
 Indeed $x_n\le1$ and $A(1-t)=2C$ absorb $2Cx_n k_n$. This closes induction. Sum the last inequality to get $x_n\to0$. The ratio $k_n/x_n^4$ decreases by a factor at most $t/s^4<1$, so eventually $k_n\le x_n^4$. Apply \key{H3}.
 \end{proof}
 
-Equation \eqref{eq:bare} uses precisely the orders displayed in (10.44)--(10.45) in the proof of Lemma 10.5. The estimates have to hold in the coordinates in which \eqref{eq:mixed} applies, starting at the same step. The hypotheses are consistent, for example with $x_0=z$, Euler evolution and $k=0$. The lemma proves invariance for sequences with the local bounds. It does not construct the renormalization map. We next examine how the sum depends on the starting data.
+The hypotheses allow $x_0=z$, Euler evolution and $k=0$. Invariance does not construct a renormalization map. Hypothesis I.28 and Theorem I.33 of \cite{SGF} treat a distinct boundary problem with an additive source.
 
-\begin{proof}[Proof of \key{R5}]
+\prooflink{R5}\begin{proof}[Proof of \key{R5}]
 Use the constants of \key{R4}, reducing the entry threshold so that $Fz^2,Dz\le1/2$ and likewise for $w$. Then $aR^2\le1$, $z/2\le x_0\le2z$ and $k_0/x_0\le 2Dz$. Geometric decay gives $\sum k_n\le Jz^2$ for $J=D/(1-t)$. For one trajectory put
 \[
  u_n=1/x_{n+1}-1/x_n-a x_n.
@@ -538,7 +617,7 @@ Multiplication by $x_n x_{n+1}$ gives $a^2x_n^5-(1+a x_n^2)r_n(x)$. Using $x_{n+
 \[
  \abs{u_n}\le s^{-1}\big((a^2+2C)x_n^3+4C k_n/x_n\big).
 \]
-Since $k_n/x_n$ contracts by at most $t/s<1$, the right side is bounded by $W_n-W_{n+1}$, where
+The decrease of $V_n$ controls $x_n^3$, while $k_n/x_n$ contracts by a factor at most $t/s<1$. Combining these estimates bounds the right side by $W_n-W_{n+1}$, where
 \[
  W_n=\frac1s\left(\frac{a^2+2C}{a/2}V_n+
              \frac{4C}{1-t/s}\frac{k_n}{x_n}\right).
@@ -553,41 +632,48 @@ The analogous estimate holds for $y$. Since $a x_n y_n\le1$, the unperturbed dif
 \[
  \abs{(1/x_n-1/y_n)+a(x_n-y_n)}=P_n-a\abs{x_n-y_n}.
 \]
-The reverse triangle inequality bounds the change due to the two errors by the sum of their magnitudes. Telescoping gives the first estimate in \eqref{eq:match}. Dropping $P_m\ge0$ proves summability and the upper bound on $aA_\infty$. If the lower bound failed, the finite estimate would give $P_m\ge\varepsilon>0$ for every $m$. Then $\abs{x_m-y_m}\ge\varepsilon x_m y_m$, impossible since $m x_m y_m\to1/(2a)$ by \key{R4}. This proves \eqref{eq:match} and the asserted equivalence. The triangle inequality and the two activity sums give \eqref{eq:matchedkernel}.
+The reverse triangle inequality bounds the change due to the two errors by the sum of their magnitudes. Telescoping gives the first estimate in \eqref{eq:match}. Dropping $P_m\ge0$ proves summability and the upper bound on $aA_\infty$. If the lower bound failed, the finite estimate would give $P_m\ge\varepsilon>0$ for every $m$. Then $\abs{x_m-y_m}\ge\varepsilon x_m y_m$, whose right side has divergent sum since $m x_m y_m\to1/(2a)$ by \key{R4}. This proves \eqref{eq:match} and the asserted equivalence. The triangle inequality and the two activity sums give \eqref{eq:matchedkernel}.
 \end{proof}
 
-\paragraph{Two active maps.}
+\paragraph{Two distinct maps with nonzero activity.}
 For $c=1,1/2$ use the polynomial update
 \[
  (x,k)\mapsto\big(x-x^3+c(x^5+xk+k^2),\ k/2+c(x^2+k)k\big)
 \]
-from $(z+z^3,z^2)$ and $(w+w^3,w^2)$ respectively, with $0<z<w$ sufficiently small. Both satisfy \eqref{eq:mixed}--\eqref{eq:bare} with $a=C=D=F=\rho=1$, $q=1/2$. By \key{R4} and the second coordinate both variables stay positive. The scalar residual and the excess over $k/2$ are strictly positive at every step. The starts differ and \eqref{eq:match} applies.
+from $(z+z^3,z^2)$ and $(w+w^3,w^2)$ respectively, with $0<z<w$ sufficiently small. Both trajectories satisfy the local bounds \eqref{eq:mixed} and the initial conditions \eqref{eq:bare} with $a=C=D=F=\rho=1$, $q=1/2$. By \key{R4} and the second coordinate both variables stay positive. The scalar residual and the excess over $k/2$ are strictly positive at every step. The starts differ and \eqref{eq:match} applies.
 
-\section{Additional fixed-time tests}
-The example in \key{T2} even allows the full response sum in \key{R5} to vanish in the limit. In row $i$ take the identical bare value $z=w=\sqrt{\tau_i}$, the same Euler scalar from $z$, and activities $m\tau_{n+i}$, $m=1,2$. The initial activities are different, $z^2$ and $2z^2$. These satisfy \eqref{eq:bare} and the local \eqref{eq:mixed} with $D=2$, $F=C=0$, $q=1/2$. The common response $P(k)$ on nonnegative activities satisfies \eqref{eq:lip} with $L=1$. The sum over $n\ge0$ of response differences in norm tends to zero as $i\to\infty$, but the powers $2^{n+i}$ retain exactly the same positive discrepancy.
+\paragraph{Other comparison estimates.}
+Squaring the cubic step gives the standard quadratic marginal drift in $u=x^2$. The sum--integral estimates in \cite[(2.12)]{BBS} and \cite[(B.6.12)]{Book} concern one trajectory. Constructive analyses also compare variations in mass or cutoff \cite{Constructive,GK2,FMRS,HT}. Hypothesis I.31 of \cite{SGF} compares horizons $N$ and $N+1$ with common target data, shifting the longer trajectory by one step. It requires compatibility or summable bounds over horizons on weighted maxima, with physical data controlled separately. The equal-index sum in \key{R5} does not compute that defect.
 
-Alternatively, for \emph{any} $q\in[0,1)$ use zero activities and the two couplings $x_n=s_n(a,8a)$ and $x_{n+1}$. Then
+\section{Additional fixed-time tests}\label{app:tests}
+\paragraph{A two-state representation.}
+The orthogonal involution
+$H=2^{-1/2}\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)$
+conjugates $X$ to $\operatorname{diag}(1,-1)$ and $P(t)$ to a symmetric stochastic matrix with diagonal $(1+e^{-t})/2$ and off-diagonal $(1-e^{-t})/2$.
+
+\paragraph{Zero activities.}
+For \emph{any} $q\in[0,1)$ use zero activities and the two couplings $x_n=s_n(a,8a)$ and $x_{n+1}$. Then
 \[
  (a/2)x_n^3\le x_n-x_{n+1}\le a x_n^3,\qquad
  \norm{P_{1,n}-P_{2,n}}\le\frac{2}{a x_0^3}\abs{x_n-x_{n+1}} .
 \]
-Indeed $x_{n+1}\ge(4/5)x_n$ implies $x_n^3\ge\tau_n x_0^3$ by induction. This last test is only a bound along the chosen pair. Separately, positivity and vacuum annihilation alone do not eliminate an insertion between observables in (10.79). With $Q=\operatorname{diag}(0,1)$, $Q\ge0$ and $Q\Omega=0$, yet $\langle\Omega,X Q X\Omega\rangle=1$.
+Indeed $x_{n+1}\ge(4/5)x_n$ implies $x_n^3\ge\tau_n x_0^3$ by induction. This last test is only a bound along the chosen pair.
 
-For background on strong approximation with a prescribed generator see Chernoff \cite{Chernoff}. For two contractions on a common space we use
-\begin{equation}\label{eq:power}
- \norm{A^J-B^J}\le J\norm{A-B},
-\end{equation}
-which follows by induction, splitting $A^{J+1}-B^{J+1}=A^J(A-B)+(A^J-B^J)B$. Thus $\norm{A_n-B_n}=o(\tau_n)$ with $J_n\tau_n$ bounded and $\tau_n>0$ gives convergence of the difference of powers to zero. This conclusion is about powers only. One must still compare states and observables on identified spaces. We make no identification of a polymer norm with the operator norm in \eqref{eq:power}.
+\paragraph{An insertion between observables.}
+Positivity and vacuum annihilation alone do not eliminate an insertion between observables in (10.79). With $Q=\operatorname{diag}(0,1)$, $Q\ge0$ and $Q\Omega=0$, yet $\langle\Omega,X Q X\Omega\rangle=1$.
+
+\paragraph{Comparing powers.}
+For \eqref{eq:power}, split $A^{J+1}-B^{J+1}=A^J(A-B)+(A^J-B^J)B$ and use the contraction bounds in the induction step. Chernoff \cite{Chernoff} discusses strong approximation with a prescribed generator. Proposition H.31 and Corollary H.32 of \cite{SGF} estimate a blocking error in physical units. Corollary I.34 there and \code{YM.UVShift.running_countermodel} in \cite{Archive} separate coordinate control from uniform decay. Our test concerns agreement between two families at a fixed time.
 
 \clearpage
 \section{Formal verification}
-The linked results and their mathematical examples are proved in Lean~4. Numerical equation labels in the concordance refer to this document. Literature statements are attributed comparisons and are not dependencies of the proofs. See \code{CROSSWALK.md} for the full inventory.
+The accompanying archive \code{scale-direction-and-summability.zip} contains the Lean~4 proofs, the complete inventory \code{CROSSWALK.md}, the paper and the build scripts. Appendices A--D are the mathematical supplement. The inventory uses the equation numbers of this Comment.
 
 \begin{center}
 \small
 \begin{tabular}{@{}l l l@{}}
 \toprule
- & Subject & Selected Lean declarations\\
+Result & Subject & Selected Lean declarations\\
 \midrule
 \rowid{S1} & Fixed grid and cells & \code{scale_direction}, \code{down_no_ratio}, \code{step_failure}\\
 \rowid{S2} & Both scalar steps & \code{WeakInterval.both_signs}, \code{Fifth.log_steps}\\
@@ -602,19 +688,26 @@ The linked results and their mathematical examples are proved in Lean~4. Numeric
 \rowid{R4} & Initial data & \code{from_bare}, \code{bare_witness}\\
 \rowid{R5} & Matching & \code{active_pair}, \code{bare_comparison}, \code{bare_limits}\\
 \rowid{T1} & Nonuniformity & \code{family_block}, \code{no_uniform_tail}\\
-\rowid{T2} & Physical time & \code{two_rates}, \code{finite_telescope}, \code{fixed_time_repair}\\
+\rowid{T2} & Physical time & \code{two_rates}, \code{row_budget}, \code{row_discrepancy}\\
 \bottomrule
 \end{tabular}
 \end{center}
 
 \noindent\emph{Selected declarations in \code{FSComment}. Lean checks mathematical implications. It does not check the reading of the source articles.}
 
-Run \code{python3 verify.py --cache} from the extracted supplement. The script uses prebuilt dependency files, checks revisions and Git trees, compiles the proofs, checks the declaration inventory and runs two axiom checks. The second traverses proof terms directly, following the independent implementation by Claude Fable 5.2. Only \code{propext}, \code{Classical.choice} and \code{Quot.sound} are permitted. Fresh replay uses Lean's own kernel. The README specifies the trust boundary and the PDF check.
+Extract the ZIP. In the folder containing \code{README.md}, run
+\begin{verbatim}
+python3 verify.py --cache
+\end{verbatim}
+The script uses prebuilt dependency files, checks revisions and Git trees, compiles the proofs, checks the declaration inventory and runs two axiom checks. The second traverses proof terms directly, following the independent implementation by Claude Fable 5.2. Only \code{propext}, \code{Classical.choice} and \code{Quot.sound} are permitted. Fresh replay uses Lean's own kernel. The README specifies the trust boundary and the PDF check.
 
 \paragraph{Sources and attribution.}
 The accompanying \code{SOURCES.md} gives source locations, dated public discussions and fingerprints. The literature files compare the hypotheses of the cited results, including the constructive and difference-equation literature. We claim no priority for the objections or their formalization. The contribution is a set of explicit tests tied to the printed equations, with a uniform comparison for independent starts and reproducible proofs.
+\paragraph{Preparation and review.}
+The project owner designed and supervised the research framework and directed the investigation. AI agents performed the mathematical research, formalization and substantive manuscript drafting, including source comparisons and adversarial checks. The project owner has no advanced mathematical training and cannot independently certify the reasoning. The reviews are internal. Authorship awaits approval.
 
 \clearpage
+\pdfbookmark[1]{References}{bibliography}
 \begin{thebibliography}{99}
 \raggedright
 \setlength{\itemsep}{4pt}
@@ -638,7 +731,7 @@ Zenodo (2026), \doi{10.5281/zenodo.22759416}.
 \bibitem{SGF}
 A.~Shabir, B.~E.~Gunara and M.~Faizal,
 \emph{Spectral Convergence and Continuum Gap Persistence in Yang--Mills Theory},
-\arx{2612.30552v1} (18 December 2026), Appendix~I.
+\arx{2612.30552v1} (18 December 2026), Appendices H and I.
 
 \bibitem{Higham}
 D.~J.~Higham,
@@ -675,7 +768,7 @@ Ann. Henri Poincar\'e \textbf{16} (2015), 1033--1065,
 \href{https://github.com/FujoJTOP/yang-mills-mass-gap/blob/484e1b8b5b5d37ba0f89474091d4c169fe9fafbe/research/unconditional/CHATGPT-METHOD-RGENTRY.md}{RGENTRY}, \S\S5.5--5.6 (23--24 November 2026). Working notes, Git dates.
 \bibitem{Archive} Shabir, Gunara and Faizal, \href{https://github.com/aslone186/yang-mills-mass-gap-lean/releases/tag/v1.0.0}{Lean archive v1.0.0} (2026), Lean 4.36.0. See \code{YM.Marginal.quantitative_decay} in \code{MarginalDecay.lean}. Source inspected without replay.
 \bibitem{Gupta} R.~Gupta, \emph{Introduction to Lattice QCD}, \arx{hep-lat/9807028}, (14.1)--(14.3).
-\bibitem{LSWW} M.~L\"{u}scher, R.~Sommer, P.~Weisz and U.~Wolff, \arx{hep-lat/9309005}, \S3.5, (3.21)--(3.24). See also L\"{u}scher, Weisz and Wolff, \doi{10.1016/0550-3213(91)90298-C}.
+\bibitem{LSWW} M.~L\"{u}scher, R.~Sommer, P.~Weisz and U.~Wolff, \emph{A precise determination of the running coupling in the $SU(3)$ Yang--Mills theory}, \arx{hep-lat/9309005}, \S3.5, (3.21)--(3.24). See also L\"{u}scher, Weisz and Wolff, \emph{A numerical method to compute the running coupling in asymptotically free theories}, \doi{10.1016/0550-3213(91)90298-C}.
 \bibitem{Szekeres} G.~Szekeres, \emph{Regular iteration of real and complex functions}, Acta Math. \textbf{100} (1958), 203--258, Thm.~1c, \doi{10.1007/BF02559539}.
 \bibitem{Takens} F.~Takens, \emph{Normal forms for certain singularities of vectorfields}, Ann. Inst. Fourier \textbf{23} (1973), 163--195, Thm.~4, \doi{10.5802/aif.467}.
 \bibitem{deBruijn} N.~G. de Bruijn, \emph{Asymptotic Methods in Analysis}, \S\S8.5--8.6, 8.11, Ex.~1. For leading order see G.~P\'{o}lya and G.~Szeg\H{o}, \emph{Problems and Theorems in Analysis I}, Part I, nos.~173--174.
@@ -686,7 +779,10 @@ Ann. Henri Poincar\'e \textbf{16} (2015), 1033--1065,
 \bibitem{Trench} W.~F. Trench, \emph{Asymptotic behavior of solutions of Poincar\'{e} difference equations}, Proc. Amer. Math. Soc. \textbf{119} (1993), 431--438, Thm.~3.
 \bibitem{Ueda} T.~Ueda, \emph{Local structure of analytic transformations of two complex variables, I}, J. Math. Kyoto Univ. \textbf{26} (1986), 233--261, \doi{10.1215/kjm/1250520921}.
 \bibitem{Book} R.~Bauerschmidt, D.~C.~Brydges and G.~Slade, \emph{Introduction to a Renormalisation Group Method}, LNM 2242 (2019), \arx{1907.05474v2}, \S6.1 and App.~B.6.
-\bibitem{Constructive} K.~Gaw\k{e}dzki and A.~Kupiainen, Comm. Math. Phys. \textbf{99} (1985), 197--252, \S12, and \textbf{102} (1985), 1--30, \S7. J.~Feldman, J.~Magnen, V.~Rivasseau and R.~S\'{e}n\'{e}or, ibid. \textbf{103} (1986), 67--103, \S V. T.~Hara and H.~Tasaki, Prog. Theor. Phys. Suppl. \textbf{92} (1987), 26--45, (4.17).
+\bibitem{Constructive} K.~Gaw\k{e}dzki and A.~Kupiainen, \emph{Massless lattice $\varphi^4_4$ theory: rigorous control of a renormalizable asymptotically free model}, Comm. Math. Phys. \textbf{99} (1985), 197--252, \S12, \doi{10.1007/BF01212281}.
+\bibitem{GK2} K.~Gaw\k{e}dzki and A.~Kupiainen, \emph{Gross--Neveu model through convergent perturbation expansions}, Comm. Math. Phys. \textbf{102} (1985), 1--30, \S7, \doi{10.1007/BF01208817}.
+\bibitem{FMRS} J.~Feldman, J.~Magnen, V.~Rivasseau and R.~S\'{e}n\'{e}or, \emph{A renormalizable field theory: the massive Gross--Neveu model in two dimensions}, Comm. Math. Phys. \textbf{103} (1986), 67--103, \S V, \doi{10.1007/BF01464282}.
+\bibitem{HT} T.~Hara and H.~Tasaki, \emph{Rigorous renormalization group analysis of $\varphi^4$ field theory}, Prog. Theor. Phys. Suppl. \textbf{92} (1987), 26--45, (4.17), \doi{10.1143/PTPS.92.26}.
 \bibitem{Lax} P.~D. Lax and R.~D. Richtmyer, \emph{Survey of the stability of linear finite difference equations}, Comm. Pure Appl. Math. \textbf{9} (1956), 267--293, Part I, \S\S5--8, \doi{10.1002/cpa.3160090206}.
 \bibitem{Chernoff} P.~R. Chernoff, \emph{Note on product formulas for operator semigroups}, J. Funct. Anal. \textbf{2} (1968), 238--242, \doi{10.1016/0022-1236(68)90020-7}.
 \end{thebibliography}

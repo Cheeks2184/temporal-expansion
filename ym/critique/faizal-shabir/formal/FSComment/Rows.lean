@@ -57,4 +57,27 @@ theorem row_discrepancy :
   have e := (two_rates (n+i)).2.2.2
   exact ⟨congrArg₂ (· - ·) e.1 e.2.1, sub_pos.mpr e.2.2⟩
 
+/-- The cost across all meshes of a row is at most twice its first spacing. -/
+theorem row_budget (i : ℕ) :
+    (∑' n, ‖transfer (rowK i 1 n) - transfer (rowK i 2 n)‖) ≤
+      ∑' n, mesh (n+i) ∧ (∑' n, mesh (n+i)) = 2 * mesh i := by
+  constructor
+  · apply (row_discrepancy.1 i).tsum_le_tsum _ ((summable_nat_add_iff i).mpr mesh_sum)
+    intro n
+    exact (two_rates (n+i)).2.2.1
+  · simp only [mesh, pow_add, tsum_mul_right]
+    rw [tsum_geometric_of_lt_one (by norm_num) (by norm_num)]
+    ring
+
+/-- Subtract before taking absolute values. A horizon of length m retains
+the difference at i+m even if every increment agrees. -/
+theorem terminal_identity (S T : ℕ → ℝ) (i m : ℕ) :
+    S i - T i = (S (i+m) - T (i+m)) +
+      ∑ j ∈ Finset.range m, ((S (i+j) - S (i+j+1)) - (T (i+j) - T (i+j+1))) := by
+  induction m with
+  | zero => simp
+  | succ m ih =>
+    rw [Finset.sum_range_succ, ← Nat.add_assoc]
+    linarith
+
 end FSComment

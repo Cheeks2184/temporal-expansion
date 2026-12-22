@@ -6,6 +6,8 @@ Current frontier and external pins are in the [source assessment](sources/fronti
 
 **Review amendment, 22 December 2026.** Retain the [acceptance at `fc2c261`](reviews/fs-final-audit.md), [subsequent reports](critique/faizal-shabir/README.md#review-record) and [original release check](reviews/fs-verification.md) for their named revisions. They did not adequately assess the earlier public audits, classical precedents or the December Lean archive. They establish no priority. The [response to Fable's audit at `28032ae` of `8286be6`](reviews/fs-revision-report.md) records corrected attribution, independent mathematical and formal challenges, their disposition and the replacement verification record. Historical priority of the specific R5 estimate remains open. A previous equivalent two-trajectory estimate would change its assessment without changing the proof.
 
+**Editorial revision, 22 December 2026.** The [blind report and disposition](reviews/fs-editorial-revision.md) led to a main-text test that meets reciprocal matching and has vanishing full response sums, yet retains a fixed discrepancy at time one. The numerical example does not realize the cited regulator hypotheses. [Three additional Lean proofs](critique/faizal-shabir/CROSSWALK.md) expose the uniform estimates, the row sum and the terminal comparison. See the [current distribution check](reviews/fs-publication-readiness.md) for the exact package and review limits. No physical proof obligation is discharged by this revision.
+
 ```mermaid
 flowchart LR
   W[Wilson law and tuning] --> X[Reported continuum hierarchy]
